@@ -8484,9 +8484,9 @@ Le montant des indemnités des gardes médicales et des astreintes effectuées d
 
 #### Article R6153-93
 
-Les internes des hôpitaux des armées en formation sont appelés “ docteurs juniors ” dans le cadre de l'accomplissement de la phase 3 dite de consolidation mentionnée à l' article R. 632-20 du code de l'éducation et “ internes ” dans le cadre de l'accomplissement des phases mentionnées à l'article R. 6193-2.
+Les internes des hôpitaux des armées en formation sont appelés “ docteurs juniors ” dans le cadre de l'accomplissement de la phase 3 dite de consolidation mentionnée à l'article R. 632-20 du code de l'éducationet “ internes ” dans le cadre de l'accomplissement des phases mentionnées à l'article R. 6193-2.
 
-En application des dispositions du I de l'article R. 632-49 et de l'article R. 632-54 du code de l'éducation, les internes et les assistants des hôpitaux des armées sont affectés par le ministre de la défense dans les lieux de stage fixés au deuxième alinéa de l'article L. 632-5 du même code.
+En application des dispositions du I de l'article R. 632-49et de l'article R. 632-54du code de l'éducation, les internes et les assistants des hôpitaux des armées sont affectés par le ministre de la défense dans les lieux de stage fixés au deuxième alinéa de l'article L. 632-5 du même code.
 
 Les internes et les assistants des hôpitaux des armées qui effectuent un stage ailleurs que dans un établissement du service de santé des armées restent soumis à leur statut et continuent de percevoir leur solde.
 
