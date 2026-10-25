@@ -1,0 +1,11 @@
+---
+code: "Code de la commande publique"
+cid_texte: LEGITEXT000037701019
+section: "partie-l-gislative — livre-iii-dispositions-relatives-l-outre — titre-ier-dispositions-particuli-res-la-guadeloupe-la-guyane"
+version_du: 2026-09-01
+articles: 0
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# Titre Ier : DISPOSITIONS PARTICULIÈRES À LA GUADELOUPE, LA GUYANE, LA MARTINIQUE, LA RÉUNION ET MAYOTTE

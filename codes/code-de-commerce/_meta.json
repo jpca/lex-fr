@@ -1,0 +1,17 @@
+{
+ "articles": 7247,
+ "cid": "LEGITEXT000005634379",
+ "etat": "VIGUEUR",
+ "fichiers": 188,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/",
+ "nature": "CODE",
+ "titre": "Code de commerce",
+ "titrefull": "Code de commerce",
+ "version_du": "2026-10-01",
+ "versions_a_venir": [
+  "2027-01-01",
+  "2027-01-06",
+  "2029-01-01"
+ ]
+}

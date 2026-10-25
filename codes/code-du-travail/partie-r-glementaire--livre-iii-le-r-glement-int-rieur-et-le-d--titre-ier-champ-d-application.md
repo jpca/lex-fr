@@ -1,0 +1,11 @@
+---
+code: "Code du travail"
+cid_texte: LEGITEXT000006072050
+section: "partie-r-glementaire — livre-iii-le-r-glement-int-rieur-et-le-d — titre-ier-champ-d-application"
+version_du: 2026-10-01
+articles: 0
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# Titre Ier : Champ d'application

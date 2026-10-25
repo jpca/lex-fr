@@ -1,0 +1,27 @@
+{
+ "articles": 1295,
+ "cid": "LEGITEXT000044595989",
+ "etat": "VIGUEUR",
+ "fichiers": 29,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/",
+ "nature": "CODE",
+ "titre": "Code des impositions sur les biens et services",
+ "titrefull": "Code des impositions sur les biens et services",
+ "version_du": "2026-09-01",
+ "versions_a_venir": [
+  "2027-01-01",
+  "2027-02-01",
+  "2027-03-26",
+  "2027-07-01",
+  "2028-01-01",
+  "2028-07-01",
+  "2029-01-01",
+  "2030-01-01",
+  "2030-07-01",
+  "2031-01-01",
+  "2032-01-01",
+  "2035-01-01",
+  "2222-02-22"
+ ]
+}

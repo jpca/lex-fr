@@ -1,0 +1,16 @@
+{
+ "articles": 260,
+ "cid": "LEGITEXT000006070302",
+ "etat": "VIGUEUR",
+ "fichiers": 39,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/",
+ "nature": "CODE",
+ "titre": "Code des pensions civiles et militaires de retraite",
+ "titrefull": "Code des pensions civiles et militaires de retraite",
+ "version_du": "2026-09-01",
+ "versions_a_venir": [
+  "2027-01-01",
+  "2029-01-01"
+ ]
+}

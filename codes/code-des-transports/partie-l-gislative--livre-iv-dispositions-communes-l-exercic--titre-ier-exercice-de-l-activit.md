@@ -1,0 +1,29 @@
+---
+code: "Code des transports"
+cid_texte: LEGITEXT000023086525
+section: "partie-l-gislative — livre-iv-dispositions-communes-l-exercic — titre-ier-exercice-de-l-activit"
+version_du: 2026-09-22
+articles: 1
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# TITRE IER : EXERCICE DE L'ACTIVITÉ
+
+
+## Chapitre unique
+
+
+### Article L3411-1
+
+Les activités de transport routier public de personnes ou de marchandises et de location de véhicules industriels avec conducteur destinés au transport de marchandises s'effectuent sous le couvert d'une licence communautaire ou d'une licence de transport intérieur.
+
+La licence communautaire est délivrée dans les conditions prévues par le règlement (CE) n° 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché international des services de transport par autocars et autobus ou le règlement (CE) n° 1072/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l'accès au marché du transport international de marchandises par route.
+
+La licence de transport intérieur est délivrée aux entreprises inscrites au registre mentionné aux articles L. 3113-1 et L. 3211-1 et qui n'ont pas l'obligation de détenir une licence communautaire. Elle est exigée de toute entreprise de transport routier public de personnes ou de marchandises ou de location de véhicules industriels avec conducteur disposant d'un ou plusieurs véhicules automobiles motorisés.
+
+Elle est établie au nom de l'entreprise et incessible. L'entreprise reçoit des copies certifiées conformes de sa licence de transport intérieur en nombre égal à celui des véhicules qu'elle détient.
+
+Les modalités d'application du présent article sont fixées par décret en Conseil d'Etat en tenant compte notamment des spécificités de chaque type de transport.
+
+> Ordonnance n° 2010-1307 du 28 octobre 2010 - art. 15 · Loi n°82-1153 du 30 décembre 1982 - art. 36 (Ab) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)

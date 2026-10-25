@@ -1,0 +1,5 @@
+Contenus juridiques : Licence Ouverte / Open Licence version 2.0 (Etalab).
+Producteur / source : DILA — diffusion open data du contenu de Légifrance
+https://echanges.dila.gouv.fr/OPENDATA/LEGI/
+
+Pipeline de synchronisation (scripts) : MIT.

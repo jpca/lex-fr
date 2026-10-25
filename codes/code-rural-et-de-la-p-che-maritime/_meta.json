@@ -1,0 +1,23 @@
+{
+ "articles": 9717,
+ "cid": "LEGITEXT000006071367",
+ "etat": "VIGUEUR",
+ "fichiers": 138,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/",
+ "nature": "CODE",
+ "titre": "Code rural et de la pêche maritime",
+ "titrefull": "Code rural et de la pêche maritime",
+ "version_du": "2026-10-01",
+ "versions_a_venir": [
+  "2026-11-01",
+  "2027-01-01",
+  "2027-10-01",
+  "2027-12-31",
+  "2028-01-01",
+  "2029-01-01",
+  "2029-08-18",
+  "2030-01-01",
+  "2222-02-22"
+ ]
+}

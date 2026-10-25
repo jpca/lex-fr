@@ -1,0 +1,11 @@
+---
+code: "Code de la route"
+cid_texte: LEGITEXT000006074228
+section: "partie-r-glementaire — livre-ier-dispositions-g-n-rales — titre-iii-bis-conseil-national-de-la-s-curit-routi-re"
+version_du: 2026-05-01
+articles: 0
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# Titre III bis : Conseil national de la sécurité routière

@@ -1,0 +1,17 @@
+{
+ "articles": 4242,
+ "cid": "LEGITEXT000044416551",
+ "etat": "VIGUEUR",
+ "fichiers": 71,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/",
+ "nature": "CODE",
+ "titre": "Code général de la fonction publique",
+ "titrefull": "Code général de la fonction publique",
+ "version_du": "2026-08-19",
+ "versions_a_venir": [
+  "2027-01-01",
+  "2028-01-01",
+  "2029-01-01"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "articles": 733,
+ "cid": "LEGITEXT000006070987",
+ "etat": "VIGUEUR",
+ "fichiers": 23,
+ "introuvables": 0,
+ "lien_site": "https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/",
+ "nature": "CODE",
+ "titre": "Code des postes et des communications électroniques",
+ "titrefull": "Code des postes et des communications électroniques",
+ "version_du": "2026-08-19",
+ "versions_a_venir": [
+  "2027-01-01",
+  "2029-01-01"
+ ]
+}
