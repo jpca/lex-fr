@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 277 articles en vigueur.
-- **Dernière synchronisation** : 2026-10-25T22:56:59+00:00
+- **Volume** : 76 codes, ~159 261 articles en vigueur.
+- **Dernière synchronisation** : 2026-10-26T22:57:15+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -30,12 +30,12 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de l'expropriation pour cause d'utilité publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074224/) | 2026-10-01 | — | 372 | [`code-de-l-expropriation-pour-cause-d-utilit-publique`](codes/code-de-l-expropriation-pour-cause-d-utilit-publique/) |
 | [Code de l'organisation judiciaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/) | 2026-09-01 | 2026-12-31, 2027-01-01, 2029-01-01 | 980 | [`code-de-l-organisation-judiciaire`](codes/code-de-l-organisation-judiciaire/) |
 | [Code de l'urbanisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/) | 2026-09-01 | 2027-01-01, 2029-01-01, 2222-02-22 | 2450 | [`code-de-l-urbanisme`](codes/code-de-l-urbanisme/) |
-| [Code de l'éducation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/) | 2026-10-01 | 2027-01-01, 2027-09-01, 2028-01-01, 2028-09-01, 2029-01-01, 2030-01-01, 2036-01-01, 2222-02-22 | 5030 | [`code-de-l-ducation`](codes/code-de-l-ducation/) |
+| [Code de l'éducation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/) | 2026-10-01 | 2027-01-01, 2027-09-01, 2028-01-01, 2028-09-01, 2029-01-01, 2030-01-01, 2036-01-01, 2222-02-22 | 5015 | [`code-de-l-ducation`](codes/code-de-l-ducation/) |
 | [Code de l'énergie](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/) | 2026-10-23 | 2027-01-01, 2027-07-01, 2028-06-16, 2029-01-01, 2030-01-01, 2222-02-22 | 3220 | [`code-de-l-nergie`](codes/code-de-l-nergie/) |
 | [Code de la commande publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/) | 2026-09-01 | 2027-01-01, 2030-12-31 | 1790 | [`code-de-la-commande-publique`](codes/code-de-la-commande-publique/) |
 | [Code de la consommation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/) | 2026-10-01 | 2026-11-20, 2027-01-01, 2028-01-01, 2029-01-01, 2222-02-22 | 1915 | [`code-de-la-consommation`](codes/code-de-la-consommation/) |
 | [Code de la construction et de l'habitation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/) | 2026-10-01 | 2027-01-01, 2027-02-21, 2028-01-01, 2029-01-01 | 4063 | [`code-de-la-construction-et-de-l-habitation`](codes/code-de-la-construction-et-de-l-habitation/) |
-| [Code de la défense](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/) | 2026-09-01 | 2027-01-01, 2027-08-01, 2027-08-16, 2029-01-01 | 3419 | [`code-de-la-d-fense`](codes/code-de-la-d-fense/) |
+| [Code de la défense](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/) | 2026-09-01 | 2027-01-01, 2027-08-01, 2027-08-16, 2027-09-01, 2029-01-01 | 3418 | [`code-de-la-d-fense`](codes/code-de-la-d-fense/) |
 | [Code de la famille et de l'aide sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072637/) | 2019-12-30 | — | 12 | [`code-de-la-famille-et-de-l-aide-sociale`](codes/code-de-la-famille-et-de-l-aide-sociale/) |
 | [Code de la justice pénale des mineurs](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000039086952/) | 2026-07-25 | 2027-01-01, 2027-03-01, 2029-01-01 | 471 | [`code-de-la-justice-p-nale-des-mineurs`](codes/code-de-la-justice-p-nale-des-mineurs/) |
 | [Code de la Légion d'honneur, de la Médaille militaire et de l'ordre national du Mérite](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071007/) | 2025-01-24 | — | 230 | [`code-de-la-l-gion-d-honneur-de-la-m-daille-militaire-et-de-l-ordre-nat`](codes/code-de-la-l-gion-d-honneur-de-la-m-daille-militaire-et-de-l-ordre-nat/) |
