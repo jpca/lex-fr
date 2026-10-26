@@ -1781,7 +1781,7 @@ II. - Le II de l'article L. 136-3 est applicable aux travailleurs indépendants 
 
 III. - L'assiette résultant de l'application des I et II du présent article fait l'objet d'un abattement calculé selon les règles mentionnées au III de l'article L. 136-3.
 
-IV. - La contribution due au titre des activités mentionnées au A du I du présent article par les travailleurs indépendants agricoles relevant des articles 64 bis et 76 du code général des impôts et, lorsque leur exercice relève du champ définiaux articles L. 722-1 à L. 722-3 du code rural et de la pêche maritime, des articles 50-0 et 102 ter du code général des impôts est assise sur le montant des bénéfices déterminés articles 50-0, 64 bis, 76 et 102 ter du même code, sous réserve de l'exclusion du montant des recettes des sommes mentionnées aux 1° à 4° du A du I du présent article et sous réserve de l'application, le cas échéant, des B et C du même I.
+IV. - La contribution due au titre des activités mentionnées au A du I du présent article par les travailleurs indépendants agricoles relevant des articles 64 bis et 76 du code général des impôts et, lorsque leur exercice relève du champ défini aux articles L. 722-1 à L. 722-3 du code rural et de la pêche maritime, des articles 50-0 et 102 ter du code général des impôts est assise sur le montant des bénéfices déterminés articles 50-0, 64 bis, 76 et 102 ter du même code, sous réserve de l'exclusion du montant des recettes des sommes mentionnées aux 1° à 4° du A du I du présent article et sous réserve de l'application, le cas échéant, des B et C du même I.
 
 **Notes :**
 
