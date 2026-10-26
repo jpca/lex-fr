@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-ier-statut-g-n-ral-des-militaires — titre-iii-dispositions-statutaires-relatives-aux-d-roulement-2"
 version_du: 2026-09-01
-articles: 373
+articles: 372
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -71,16 +71,6 @@ Les aspirants sont soumis aux dispositions applicables aux officiers pour ce qui
  Dans les autres domaines, les aspirants sont soumis aux dispositions applicables aux sous-officiers et officiers mariniers.
 
 > Décret n°2008-948 du 12 septembre 2008 - art. 2
-
-### Article R4131-8
-
-Les élèves officiers de carrière sont nommés aspirant :
-
-1° Dès leur admission dans les écoles militaires d'élèves officiers de carrière ou les écoles de formation spécialisées, sauf les officiers sous contrat qui conservent leur grade lors de leur entrée en école ;
-
-2° Dès leur admission en deuxième ou troisième année de premier cycle des formations de médecine, de pharmacie ou d'odontologie pour les élèves praticiens, dès leur admission dans les écoles du service de santé des armées pour les élèves médecins, les élèves pharmaciens, les élèves vétérinaires et les élèves chirurgiens-dentistes.
-
-> Décret n°2020-782 du 25 juin 2020 - art. 14
 
 ### Article R4131-9
 
