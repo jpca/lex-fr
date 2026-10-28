@@ -3054,7 +3054,7 @@ Les quantités de produits pétroliers qui font l'objet de l'obligation de stock
 
 1° Le volume des stocks stratégiques que chaque opérateur est tenu de constituer et de conserver en proportion des quantités de produits ayant fait l'objet des opérations mentionnées à l'article L. 642-2 du code de l'énergie est fixé :
 
-a) Pour la France métropolitaine à 29,5 % ;
+a) Pour la France métropolitaine à 27 % ;
 
 b) En Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte, par arrêté ministériel ;
 
@@ -3062,7 +3062,7 @@ b) En Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte, par ar
 
 3° Le pétrole brut ou ses dérivés extraits du sol du territoire de la métropole et en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte viennent en déduction de l'obligation de chaque opérateur, dans la limite de 25 % de cette obligation.
 
-> Décret 93-131 1993-01-29 art. 1 · Décret n°93-131 du 29 janvier 1993 - art. 1 (Ab) · Décret n° 2007-586 du 23 avril 2007 · Décret n°2021-427 du 8 avril 2021 - art. 8
+> Décret 93-131 1993-01-29 art. 1 · Décret n°93-131 du 29 janvier 1993 - art. 1 (Ab) · Décret n° 2007-586 du 23 avril 2007 · Décret n°2026-998 du 27 octobre 2026 - art. 1
 
 ##### Article D1336-48
 
@@ -3074,7 +3074,7 @@ Les opérateurs pétroliers non agréés, mentionnés à l'article L. 642-8 du c
 
 I.-L'obligation totale de stockage stratégique à la charge de chaque opérateur mentionné aux II et III du présent article est la somme des obligations élémentaires résultant des opérations prévues à l'article L. 642-2 du code de l'énergie, qu'il a réalisées au cours de l'année civile précédente. La nouvelle obligation entre en vigueur le 1er juillet de l'année suivant l'année de référence.
 
-II.-Les opérateurs pétroliers agréés mentionnés à l'article L. 642-7 du code de l'énergie s'acquittent de l'obligation définie au 1° du même article, au choix, à raison de 44 % ou 10 % de leur obligation de stockage.
+II.-Les opérateurs pétroliers agréés mentionnés à l'article L. 642-7 du code de l'énergie s'acquittent de l'obligation définie au 1° du même article, au choix, à raison de 48,1 % ou 10,9 % de leur obligation de stockage.
 
 Les opérateurs pétroliers agréés qui optent pour un taux le font pour une durée qui ne peut être inférieure à deux ans, et en observant un préavis de six mois.
 
@@ -3086,7 +3086,7 @@ III.-Les opérateurs pétroliers exerçant leur activité en Guadeloupe, en Guya
 
 Un arrêté ministériel fixe la liste des installations de stockage, d'appontement, de déchargement et de transport massif situées sur le territoire de ces collectivités qui sont indispensables à la conservation et à la distribution des produits mentionnés à l'article L. 642-3 du code de l'énergie et qu'il serait impossible de reproduire par des moyens économiquement raisonnables. Les entreprises qui exploitent ces installations permettent aux opérateurs soumis à obligation de stockage stratégique d'y accéder pour la satisfaction de leur obligation. Cet accès est rendu possible dans des conditions non discriminatoires et par la pratique de prix orientés vers les coûts incluant une rémunération raisonnable du capital.
 
-> Décret 93-131 1993-01-29 art. 2 al. 2 à 9 · Décret n°93-131 du 29 janvier 1993 - art. 2 (Ab) · Décret n° 2007-586 du 23 avril 2007 · Décret n°2016-55 du 29 janvier 2016 - art. 3
+> Décret 93-131 1993-01-29 art. 2 al. 2 à 9 · Décret n°93-131 du 29 janvier 1993 - art. 2 (Ab) · Décret n° 2007-586 du 23 avril 2007 · Décret n°2026-998 du 27 octobre 2026 - art. 2
 
 ##### Article D1336-50
 
