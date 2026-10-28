@@ -3,7 +3,7 @@ code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-r-glementaire — livre-iii-les-dispositions-relatives-l-l — titre-ier-la-production"
 version_du: 2026-10-23
-articles: 302
+articles: 303
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -736,15 +736,19 @@ Lorsqu'il en a connaissance, le cocontractant informe le préfet de région des 
 
 ##### Article R311-27-3
 
-Le contrat conclu en application du 1° ou du 2° de l'article L. 311-12 précise les modalités relatives aux indemnités dues en cas de résiliation de celui-ci par le producteur avant le terme prévu. Celles-ci sont égales :
+Le cahier des charges de la procédure de mise en concurrence détermine la méthode de calcul des indemnités dues par le producteur en cas de résiliation, à son initiative, du contrat conclu en application de l'article L. 311-12 avant le terme prévu.
 
-- dans le cas d'un contrat conclu en application du 2° de l'article L. 311-12, aux sommes actualisées perçues et versées au titre du complément de rémunération depuis la date de prise d'effet du contrat jusqu'à sa résiliation ;
+ Les indemnités mentionnées au premier alinéa sont calculées selon l'une des deux méthodes suivantes :
 
-- dans le cas d'un contrat conclu en application du 1° de l'article L. 311-12, aux sommes actualisées perçues et versées au titre de l'obligation d'achat depuis la date de prise d'effet du contrat jusqu'à sa résiliation dans la limite des surcoûts, mentionnés au 1° de l'article L. 121-7, en résultant.
+ - en fonction du surcoût ou des charges résultant du contrat, calculés depuis la date de prise d'effet du contrat jusqu'à sa résiliation ; ou
+
+ - en fonction du manque à gagner théorique pour l'Etat résultant de la résiliation du contrat, calculé sur la période qui débute à la date de cette résiliation, pour une durée correspondant au minimum entre la durée résiduelle du contrat et une durée, fixée dans le cahier des charges, d'au moins trois ans.
+
+ Ces indemnités ne peuvent être inférieures à un montant plancher de 10 000 euros par mégawatt installé, ou mégawatt crête installé pour les installations photovoltaïques.
 
 Le producteur qui demande la résiliation de son contrat à la suite de l'arrêt définitif de son installation indépendant de sa volonté, n'est pas tenu de verser à son cocontractant les indemnités de résiliation prévues au premier alinéa, sous réserve qu'il respecte les prescriptions relatives à la mise à l'arrêt définitif ou au démantèlement de son installation ou toute autre obligation prévue par les cahiers des charges des procédures de mise en concurrence mentionnées à l'article L. 311-10. Le préfet de région, dès qu'il est informé par le producteur de la mise en œuvre de ces prescriptions ou obligations et, s'il l'estime nécessaire, après s'être assuré de leur correcte application, informe le cocontractant que le producteur est dispensé du versement de ces indemnités.
 
-> Décret n°2016-1726 du 14 décembre 2016 - art. 2
+> Décret n°2026-997 du 26 octobre 2026 - art. 2
 
 #### Sous-section 4 : Mise en œuvre de l'obligation d'achat ou du complément de rémunération
 
@@ -771,11 +775,11 @@ En cas de changement de producteur sur une installation bénéficiant d'un contr
 
 Le producteur qui a conclu le contrat mentionné à l'article R. 311-12 tient à disposition du préfet les documents relatifs aux caractéristiques de l'installation de production, à ses performances et aux résultats des contrôles mentionnés à l'article L. 311-13-5 ainsi que les documents relatifs aux autres contrôles réalisés sur l'installation le cas échéant. Le préfet adresse ces documents à la Commission de régulation de l'énergie sur demande de celle-ci.
 
-Le producteur transmet chaque année à la Commission de régulation de l'énergie et tient à disposition du ministre chargé de l'énergie le détail des coûts et des recettes relatifs à son installation dans les conditions et dans un format proposés par la Commission de régulation de l'énergie et approuvés par le ministre chargé de l'énergie. Il tient à disposition de la Commission de régulation de l'énergie les documents contractuels et comptables justifiant ces données, qu'il lui transmet sur demande dans un délai d'un mois.
+Le producteur transmet chaque année à la Commission de régulation de l'énergie et tient à disposition du ministre chargé de l'énergie le détail des coûts et des recettes relatifs à son installation dans les conditions et dans un format déterminés par la Commission de régulation de l'énergie. Il tient à disposition de la Commission de régulation de l'énergie les documents contractuels et comptables justifiant ces données, qu'il lui transmet sur demande dans un délai d'un mois.
 
 Le producteur ayant conclu un contrat de complément de rémunération en application du 2° de l'article L. 311-12 autorise les gestionnaires des réseaux publics de distribution ou de transport à transmettre à Electricité de France les données de production nécessaire au calcul et à la facturation du complément de rémunération. Le cas échéant, les gestionnaires du réseau public de distribution peuvent transmettre au gestionnaire du réseau public de transport les données de comptage. Les formats de transmission de données sont élaborés conjointement par les gestionnaires des réseaux publics de distribution et de transport et Electricité de France et approuvés par le ministre chargé de l'énergie.
 
-> Décret n°2021-1691 du 17 décembre 2021 - art. 2
+> Décret n°2026-997 du 26 octobre 2026 - art. 3
 
 ##### Article R311-27-7
 
@@ -903,15 +907,15 @@ Pour l'application de la présente section :
 
 Le préfet de région peut engager à l'encontre du producteur une procédure de sanction :
 
- 1° Lorsqu'un manquement est constaté en application des deux premiers alinéas de l'article L. 311-14 ;
+1° Lorsqu'un manquement est constaté en application des deux premiers alinéas de l'article L. 311-14 ou du troisième alinéa de l'article L. 311-15 ;
 
- 2° Lorsqu'il est informé de la non-conformité d'une installation par un organisme agréé en application des articles R. 311-44 à R. 311-46, par un délégataire en application de l'article R. 311-47, par le cocontractant en application des articles R. 311-45, R. 311-46, R. 314-7, R. 311-27-1, ou par un organisme à l'égard duquel le producteur a, en vertu des dispositions des chapitres Ier et IV du présent titre, des obligations ;
+2° Lorsqu'il est informé de la non-conformité d'une installation par un organisme agréé en application des articles R. 311-44 à R. 311-46, par un délégataire en application de l'article R. 311-47, par le cocontractant en application des articles R. 311-45, R. 311-46, R. 314-7, R. 311-27-1, ou par un organisme à l'égard duquel le producteur a, en vertu des dispositions des chapitres Ier et IV du présent titre, des obligations ;
 
- 3° Lorsqu'il est informé par le cocontractant d'un manquement en application des articles R. 314-8 et R. 311-27-2.
+3° Lorsqu'il est informé par le cocontractant d'un manquement en application des articles R. 314-8 et R. 311-27-2.
 
-A cette fin, il met en demeure le producteur concerné de régulariser sa situation dans un délai qu'il fixe. Il lui demande l'identité de son cocontractant et l'informe que les manquements qui lui sont reprochés sont susceptibles d'entraîner la suspension du contrat conclu, selon le cas, en application des articles L. 311-12, L. 314-1 ou L. 314-18, ainsi que du versement des sommes qu'il prévoit, et sa résiliation, en application des dispositions de l'article L. 311-14. Enfin, il l'invite à présenter ses observations dans un délai qu'il fixe, qui ne peut être inférieur à un mois.
+A cette fin, il met en demeure le producteur concerné de régulariser sa situation dans un délai qu'il fixe. Il lui demande l'identité de son cocontractant et l'informe que les manquements qui lui sont reprochés sont susceptibles, d'une part, d'entraîner la suspension du contrat conclu, selon le cas, en application des articles L. 311-12, L. 314-1 ou L. 314-18, ainsi que du versement des sommes qu'il prévoit, et sa résiliation, en application des dispositions de l'article L. 311-14, et d'autre part, d'entraîner des sanctions pécuniaires en application de l'article L. 311-15. Enfin, il l'invite à présenter ses observations dans un délai qu'il fixe, qui ne peut être inférieur à un mois.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2021-1691 du 17 décembre 2021 - art. 2
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 4
 
 #### Article R311-30
 
@@ -1716,7 +1720,7 @@ La prise d'effet du contrat est subordonnée à la fourniture, par le producteur
 
 Lorsque les arrêtés régissant les filières mentionnés à l'article R. 314-12 le prévoient, la prise d'effet du contrat est également subordonnée à l'avis favorable du préfet de région portant sur les éléments précisés par ces arrêtés.
 
-Par dérogation au premier alinéa, les producteurs des installations d'une puissance crête installée inférieure ou égale à 100 kilowatts mentionnées au 3° de l'article D. 314-15, des installations d'une puissance inférieure à 100 kilowatts mentionnées aux 1° et 4° de l'article D. 314-15, au 1° de l'article D. 314-23 et au 1° de l'article D. 314-23-1, des installations de cogénération d'électricité et de chaleur valorisée à partir de gaz naturel d'une puissance inférieure à 50 kilowatts ainsi que des installations utilisant l'énergie mécanique du vent implantées à terre de puissance inférieure à 100 kilowatts bénéficiant de l'obligation d'achat d'électricité en application de l'article L. 314-1 ou citées au 7° de l'article D. 314-23, ne sont pas soumis à la transmission d'une attestation de conformité. Pour ces installations, la prise d'effet du contrat est subordonnée à la fourniture par le producteur d'une attestation sur l'honneur par laquelle il déclare avoir fait construire son installation par des personnes possédant les qualifications requises, employer des équipements conformes aux normes et réglementations en vigueur et respecter les dispositions de sa demande de contrat et de la réglementation applicable à son installation. Avant la prise d'effet du contrat, l'énergie éventuellement livrée au cocontractant n'est pas rémunérée. Lorsque les arrêtés mentionnés à l'article R. 314-12 régissant les filières des installations le prévoient, certains points de cette attestation sur l'honneur peuvent être attestés par l'entreprise ayant réalisé l'installation. Le modèle de cette attestation est défini par le modèle de contrat mentionné à l'article R. 314-2 pour la filière concernée.
+Par dérogation au premier alinéa, les producteurs des installations d'une puissance crête installée inférieure ou égale à 100 kilowatts mentionnées au 2° et au 3° de l'article D. 314-15, des installations d'une puissance inférieure à 100 kilowatts mentionnées aux 1° et 4° de l'article D. 314-15, au 1° de l'article D. 314-23 et au 1° de l'article D. 314-23-1, des installations de cogénération d'électricité et de chaleur valorisée à partir de gaz naturel d'une puissance inférieure à 50 kilowatts ainsi que des installations utilisant l'énergie mécanique du vent implantées à terre de puissance inférieure à 100 kilowatts bénéficiant de l'obligation d'achat d'électricité en application de l'article L. 314-1 ou citées au 7° de l'article D. 314-23, ne sont pas soumis à la transmission d'une attestation de conformité. Pour ces installations, la prise d'effet du contrat est subordonnée à la fourniture par le producteur d'une attestation sur l'honneur par laquelle il déclare avoir fait construire son installation par des personnes possédant les qualifications requises, employer des équipements conformes aux normes et réglementations en vigueur et respecter les dispositions de sa demande de contrat et de la réglementation applicable à son installation. Avant la prise d'effet du contrat, l'énergie éventuellement livrée au cocontractant n'est pas rémunérée. Lorsque les arrêtés mentionnés à l'article R. 314-12 régissant les filières des installations le prévoient, certains points de cette attestation sur l'honneur peuvent être attestés par l'entreprise ayant réalisé l'installation. Le modèle de cette attestation est défini par le modèle de contrat mentionné à l'article R. 314-2 pour la filière concernée.
 
 Ces attestations ne sont délivrées que lorsque l'installation est achevée, soit à la puissance installée figurant dans la demande de contrat mentionnée à l'article R. 314-3 soit, si le contrat a déjà été signé, à la puissance installée figurant dans le contrat.
 
@@ -1730,7 +1734,7 @@ Le cas échéant, la prise d'effet des avenants à un contrat existant est subor
 
 Le contrat prend effet, après la fourniture de cette attestation, le premier jour du mois souhaité par le producteur, sauf disposition contraire prévue par les arrêtés mentionnés à l'article R. 314-12.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2021-1691 du 17 décembre 2021 - art. 2
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 5
 
 ##### Article R314-8
 
@@ -1748,15 +1752,21 @@ Lorsqu'il en a connaissance, le cocontractant informe le préfet de région des 
 
 ##### Article R314-9
 
-Les contrats mentionnés à l'article R. 314-2 précisent les modalités relatives aux indemnités dues en cas de résiliation par le producteur avant le terme prévu. Ces indemnités sont égales :
+Les arrêtés mentionnés à l'article R. 314-12 déterminent la méthode de calcul des indemnités dues par le producteur en cas de résiliation, à son initiative, du contrat conclu en application de l'article R. 314-2 avant le terme prévu.
 
--pour un contrat de complément de rémunération, aux sommes actualisées perçues et versées au titre du complément de rémunération depuis la date de prise d'effet du contrat jusqu'à sa résiliation ;
+Les indemnités mentionnées au premier alinéa sont calculées selon l'une des deux méthodes suivantes :
 
--pour un contrat d'achat, aux sommes actualisées perçues et versées au titre de l'obligation d'achat depuis la date de prise d'effet du contrat jusqu'à sa résiliation, dans la limite des surcoûts mentionnés au 1° de l'article L. 121-7 en résultant.
+- en fonction du surcoût ou des charges résultant du contrat, calculé depuis la date de prise d'effet du contrat jusqu'à sa résiliation ; ou
+
+- en fonction du manque à gagner théorique pour l'Etat résultant de la résiliation du contrat, calculé sur la période qui débute à la date de cette résiliation, pour une durée correspondant au minimum entre la durée résiduelle du contrat et une durée, fixée dans les arrêtés mentionnés à l'article R. 314-12, d'au moins trois ans.
+
+Ces indemnités ne peuvent être inférieures à un montant plancher de 10 000 euros par mégawatt installé, ou mégawatt crête installé pour les installations photovoltaïques.
+
+Par dérogation aux alinéas précédents, l'arrêté mentionné à l'article R. 314-12 relatif aux installations photovoltaïques de puissance installée inférieure à 36 kilowatts crête peut fixer le montant de cette indemnité à une valeur nulle ou forfaitaire, selon des conditions qu'il détermine.
 
 Le producteur qui demande la résiliation de son contrat à la suite de l'arrêt définitif de son installation indépendant de sa volonté ou dans les cas prévus par les arrêtés de filières mentionnés à l'article R. 314-12, n'est pas tenu de verser les indemnités de résiliation prévues au premier alinéa, sous réserve qu'il respecte les prescriptions relatives à la mise à l'arrêt définitif ou au démantèlement de son installation ou toute autre condition spécifique prévues par ces arrêtés. Le préfet de région, dès qu'il est informé par le producteur de la mise en œuvre de ces prescriptions ou conditions et, s'il l'estime nécessaire, après s'être assuré de leur correcte application, informe le cocontractant que le producteur est dispensé du versement de ces indemnités.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2016-1726 du 14 décembre 2016 - art. 2
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 6
 
 ##### Article R314-10
 
@@ -1816,17 +1826,25 @@ Le cocontractant préserve la confidentialité des informations d'ordre économi
 
 Le producteur qui a conclu le contrat mentionné à l'article R. 314-2 tient à disposition du préfet les documents relatifs aux caractéristiques de l'installation de production, à ses performances et aux résultats des contrôles mentionnés aux articles L. 314-7-1 et L. 314-25 ainsi que les documents relatifs aux autres contrôles réalisés sur l'installation le cas échéant. Le préfet adresse ces documents à la Commission de régulation de l'énergie sur demande de celle-ci.
 
-Pour les installations de puissance installée supérieure à 100 kW, le producteur transmet chaque année à la Commission de régulation de l'énergie et tient à disposition du ministre chargé de l'énergie le détail des coûts et des recettes relatifs à son installation, dans les conditions et dans un format proposés par la Commission de régulation de l'énergie et approuvés par le ministre chargé de l'énergie. Il tient à disposition de la Commission de régulation de l'énergie les documents contractuels et comptables justifiant ces données, qu'il lui transmet sur demande dans un délai d'un mois.
+Pour les installations de puissance installée supérieure à 100 kW, le producteur transmet chaque année à la Commission de régulation de l'énergie et tient à disposition du ministre chargé de l'énergie le détail des coûts et des recettes relatifs à son installation, dans les conditions et dans un format déterminés par la Commission de régulation de l'énergie. Il tient à disposition de la Commission de régulation de l'énergie les documents contractuels et comptables justifiant ces données, qu'il lui transmet sur demande dans un délai d'un mois.
 
 Pour les installations de puissance installée inférieure ou égale à 100 kW, le producteur tient à disposition du ministre chargé de l'énergie et de la Commission de régulation de l'énergie le détail des coûts et des recettes relatifs à son installation ainsi que les documents contractuels et comptables justifiant ces données, qu'il lui transmet sur demande dans un délai d'un mois.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2021-1691 du 17 décembre 2021 - art. 2
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 7
 
 ##### Article D314-14-1
 
 Lorsque les conditions d'achat ou de complément de rémunération définies en application de la présente section prévoient un soutien en faveur de la cogénération, celui-ci est subordonné à la condition que les installations soutenues présentent une efficacité énergétique particulière et que la chaleur fatale soit réellement valorisée pour réaliser des économies d'énergie primaire. Les caractéristiques de ces installations, notamment en ce qui concerne le rendement énergétique, sont définies par arrêté du ministre chargé de l'énergie.
 
 > Décret n°2016-691 du 28 mai 2016 - art. 3
+
+##### Article R314-14-2
+
+Les arrêtés mentionnés à l'article R. 314-12 caractérisent les périodes pendant lesquelles le volume produit n'est pas rémunéré au tarif d'achat ou ne fait pas l'objet du complément de rémunération, les conditions dans lesquelles le producteur bénéficie d'une compensation à ce titre, ainsi que le mode de calcul de cette compensation.
+
+Le montant de cette compensation ne dépend pas de la production réelle de l'installation pendant les unités de temps considérées. Celle-ci est versée après une durée minimum durant laquelle le volume produit n'est pas rémunéré au tarif d'achat ou ne fait pas l'objet du complément de rémunération et son montant peut être limité dans des conditions fixées par les arrêtés mentionnés à l'article R. 314-12.
+
+> Décret n°2026-997 du 26 octobre 2026 - art. 8
 
 #### Sous-section 2 : Dispositions propres à l'obligation d'achat
 
@@ -1883,6 +1901,22 @@ Les nouvelles installations destinées au turbinage des débits minimaux prévus
 En dehors, le cas échéant, de l'électricité autoconsommée au sens de l'article L. 315-1 ou de l'article L. 315-2, des restitutions et réserves relevant respectivement des articles L. 521-14 et L. 522-1 et suivants ou de l'électricité vendue dans le cadre des dispositions de l'article L. 314-11, le producteur ayant conclu le contrat prévu à l'article L. 314-1 est tenu de vendre la totalité de l'électricité produite par l'installation concernée à la société Electricité de France ou à l'entreprise locale de distribution qui exploite le réseau public auquel est raccordée l'installation de production, ou aux organismes agréés mentionnés à l'article L. 314-6-1.
 
 > Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2021-1280 du 1er octobre 2021 - art. 3
+
+###### Article R314-17-1
+
+Les contrats conclus en application de l'article L. 314-1 ne font pas obstacle à la participation de l'installation aux services nécessaires au fonctionnement des réseaux publics de transport et de distribution mentionnés aux articles L. 321-11 et L. 322-9 ainsi qu'au mécanisme d'ajustement défini à l'article L. 321-10. Le producteur peut soumettre des offres d'ajustement dans le cadre du mécanisme d'ajustement :
+
+- à la baisse, dans des conditions prévues par les arrêtés mentionnés à l'article R. 314-12 ;
+
+- à la hausse lorsque les acheteurs mentionnés aux articles L. 314-1 et L. 314-6-1 ont demandé au producteur d'arrêter ou de limiter sa production dans les conditions prévues par les arrêtés mentionnés à l'article R. 314-12.
+
+Le producteur ayant participé à l'un des trois dispositifs mentionnés au premier alinéa est rémunéré au titre du contrat d'achat en tenant compte du volume qu'il aurait produit s'il n'avait pas participé à ces dispositifs. Ce volume comprend les corrections effectuées au titre de la participation de l'installation à ces dispositifs pour le calcul de l'écart mentionné à l'article L. 321-14.
+
+Toutefois, dans le cadre d'une participation au mécanisme d'ajustement, les corrections ne sont prises en compte qu'à condition que le volume d'électricité offert l'ait été à un prix compris dans une plage définie dans les arrêtés mentionnés à l'article R. 314-12.
+
+Ces arrêtés précisent les délais et les modalités de transmission par les gestionnaires de réseaux des volumes concernés par des corrections.
+
+> Décret n°2026-997 du 26 octobre 2026 - art. 9
 
 ###### Article R314-18
 
@@ -2089,13 +2123,13 @@ Quel que soit le pas de temps de calcul de la prime à l'énergie mentionnée au
 
 ###### Article R314-35
 
-Les paramètres E et Ei représentent, respectivement sur une année civile, le cas échéant calendaire, et sur le pas de temps i, la somme, sur les heures à cours au comptant positif ou nul sur la plate-forme de marché organisé français de l'électricité pour livraison le lendemain, des volumes d'électricité affectés par le gestionnaire de réseau, le cas échéant par une formule de calcul de pertes ou une convention de décompte, au périmètre d'équilibre désigné par le producteur pour la production de son installation, le cas échéant, hors corrections, pour le calcul de l'écart mentionné à l'article L. 321-14, liées à la participation de l'installation aux services nécessaires au fonctionnement du réseau ou au mécanisme d'ajustement. Ces volumes sont nets des consommations des auxiliaires nécessaires au fonctionnement de l'installation.
+Les paramètres E et Ei représentent, respectivement sur une année civile, le cas échéant calendaire, et sur le pas de temps i, la somme, sur les périodes définies dans les arrêtés mentionnés à l'article R. 314-12 pour le versement du complément de rémunération, des volumes d'électricité affectés par le gestionnaire de réseau, le cas échéant par une formule de calcul de pertes ou une convention de décompte, au périmètre d'équilibre désigné par le producteur pour la production de son installationLe cas échéant, ces volumes comprennent les corrections effectuées au titre de la participation de l'installation aux services nécessaires au fonctionnement du réseau mentionnés aux articles L. 321-11 et L. 322-9 ou au mécanisme d'ajustement défini à l'article L. 321-10 pour le calcul de l'écart mentionné à l'article L. 321-14. Toutefois, dans le cadre d'une participation au mécanisme d'ajustement, les corrections ne sont prises en compte qu'à condition que le volume d'électricité offert l'ait été à un prix compris dans une plage définie dans les arrêtés mentionnés à l'article R. 314-12. Ces volumes sont nets des consommations des auxiliaires nécessaires au fonctionnement de l'installation et des volumes autoconsommés dans le cadre d'une opération d'autoconsommation définie aux articles L. 315-1 et L. 315-2, si les arrêtés mentionnés à l'article R. 314-12 le prévoient.
 
-Le paramètre Ej représente la somme, sur les heures à cours au comptant positif ou nul sur la plate-forme de marché organisé français de l'électricité pour livraison le lendemain du mois j, des volumes d'électricité affectés par le gestionnaire de réseau, le cas échéant par une formule de calcul de pertes ou une convention de décompte, au périmètre d'équilibre désigné par le producteur pour la production de son installation, le cas échéant, hors corrections, pour le calcul de l'écart mentionné à l'article L. 321-14, liées à la participation de l'installation aux services nécessaires au fonctionnement du réseau ou au mécanisme d'ajustement. Ces volumes sont nets des consommations des auxiliaires nécessaires au fonctionnement de l'installation.
+Le paramètre Ej représente la somme, sur les périodes définies dans les arrêtés mentionnés à l'article R. 314-12 pour le versement du complément de rémunération du mois j, des volumes d'électricité affectés par le gestionnaire de réseau, le cas échéant par une formule de calcul de pertes ou une convention de décompte, au périmètre d'équilibre désigné par le producteur pour la production de son installation. Le cas échéant, ces volumes comprennent les corrections effectuées au titre de la participation de l'installation aux services nécessaires au fonctionnement du réseau mentionnés au premier alinéa du présent article ou au mécanisme d'ajustement pour le calcul de l'écart mentionné à l'article L. 321-14. Toutefois, dans le cadre d'une participation au mécanisme d'ajustement, les corrections ne sont prises en compte qu'à condition que le volume d'électricité offert l'ait été à un prix compris dans une plage définie dans les arrêtés mentionnés à l'article R. 314-12. Ces volumes sont nets des consommations des auxiliaires nécessaires au fonctionnement de l'installation.
 
-La production prise en compte pour le calcul du complément de rémunération peut être plafonnée dans les conditions fixées dans les arrêtés mentionnés à l'article R. 314-12. Ce plafonnement peut tenir compte de la performance technologique des installations.
+La production prise en compte pour le calcul du complément de rémunération peut être plafonnée dans les conditions fixées dans les arrêtés mentionnés à l'article R. 314-12. Ce plafonnement peut tenir compte de la performance technologique des installations et des volumes autoconsommés dans le cadre d'une opération d'autoconsommation définie aux articles L. 315-1 et L. 315-2, si les arrêtés mentionnés à l'article R. 314-12 le prévoient.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2018-243 du 5 avril 2018 - art. 3 · Code de l'énergie - art. R314-64 (M)
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 10 · Code de l'énergie - art. R314-64 (M)
 
 ###### Article R314-36
 
@@ -2121,7 +2155,7 @@ Les arrêtés mentionnés à l'article R. 314-12 peuvent prévoir un ajustement 
 
 Le prix de marché de référence M0 i est défini par les arrêtés mentionnés à l'article R. 314-12 pour chaque filière sur le pas de temps i :
 
-1° Soit comme la moyenne des prix positifs et nuls constatés sur la plate-forme de marché organisé français de l'électricité pour livraison le lendemain, éventuellement pondérée par une production représentative des installations au pas horaire ;
+1° Soit comme la moyenne des prix positifs et nuls constatés sur la plate-forme de marché organisé français de l'électricité pour livraison le lendemain, éventuellement pondérée par une production représentative des installations au pas temporel défini dans les arrêtés mentionnés à l'article R. 314-12 ;
 
 2° Soit comme une moyenne de prix à terme de l'électricité sur la plate-forme de marché organisé français de l'électricité, calculée dans les conditions fixées par les arrêtés susmentionnés ;
 
@@ -2129,13 +2163,7 @@ Le prix de marché de référence M0 i est défini par les arrêtés mentionnés
 
 Ces paramètres sont fixés pour chaque filière par les arrêtés prévus à l'article R. 314-12. Pour le calcul de la prime à l'énergie mensuelle mentionnée à l'article R. 314-34, si le pas de temps i est supérieur à un pas de temps mensuel, le prix de marché M0 j est calculé sur une période mensuelle selon la même méthodologie que le prix de référence M0 i.
 
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2016-682 du 27 mai 2016 - art. 3 · Code de l'énergie - art. R314-67 (M)
-
-###### Article R314-39
-
-Si le nombre d'heures de prix strictement négatifs constaté sur une année civile ou calendaire suivant la référence retenue en application du I de l'article R. 314-33 est supérieur à un nombre d'heures, consécutives ou non, défini pour chaque filière dans les arrêtés prévus à l'article R. 314-12, l'installation qui n'a pas produit pendant ces heures peut recevoir une prime dans la limite d'un nombre d'heures de fonctionnement de référence de l'installation sur l'année. Le niveau de cette prime ainsi que ses modalités d'attribution sont définies dans les arrêtés susmentionnés.
-
-> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2016-682 du 27 mai 2016 - art. 3 · Code de l'énergie - art. R314-68 (M)
+> Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2026-997 du 26 octobre 2026 - art. 11 · Code de l'énergie - art. R314-67 (M)
 
 ###### Article R314-40
 
@@ -2204,11 +2232,13 @@ Les gestionnaires des réseaux publics de distribution sont responsables des don
 
 Avant le 15 février, ou par exception avant le 15 juin pour les installations de cogénération d'électricité et de chaleur à partir de gaz naturel éligibles au complément de rémunération, dans le cas où les gestionnaires des réseaux publics de distribution ou de transport procèdent à des régularisations de la production de l'installation, ces derniers transmettent à Electricité de France, pour chaque installation ayant conclu le contrat prévu à l'article R. 314-2 ou le contrat prévu au 2° de l'article L. 311-12, les valeurs régularisées de production mensuelle nette d'électricité de l'installation Ej respectivement pour l'année civile écoulée ou, le cas échéant, pour l'année calendaire écoulée. Electricité de France transmet ces valeurs régularisées à chaque installation ayant conclu le contrat dans les cinq jours ouvrés suivant cette transmission.
 
+Toutefois, pour les installations ayant participé au mécanisme d'ajustement mentionné à l'article L. 321-10, aux services nécessaires au fonctionnement du réseau public de transport mentionnés à l'article L. 321-11 ou aux services de flexibilité mentionnés à l'article L. 322-9, ces données sont transmises au plus tard le 15 avril de chaque année, ou le 15 septembre de chaque année pour les installations de cogénération d'électricité et de chaleur à partir de gaz naturel éligibles au complément de rémunération.
+
 Les gestionnaires des réseaux publics de distribution peuvent mandater un autre gestionnaire du réseau public de distribution ou une entité regroupant plusieurs gestionnaires des réseaux publics de distribution pour le calcul des valeurs régularisées et leur transmission à Electricité de France. Ils en informent Electricité de France.
 
 Les gestionnaires des réseaux publics de distribution, le gestionnaire du réseau public de transport et l'entité de regroupement le cas échéant sont responsables des données qu'ils transmettent à Electricité de France.
 
-> Décret n°2016-682 du 27 mai 2016 - art. 3
+> Décret n°2026-997 du 26 octobre 2026 - art. 13
 
 ###### Article R314-46
 
