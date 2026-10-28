@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 261 articles en vigueur.
-- **Dernière synchronisation** : 2026-10-27T22:57:51+00:00
+- **Volume** : 76 codes, ~159 264 articles en vigueur.
+- **Dernière synchronisation** : 2026-10-28T22:58:21+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -31,7 +31,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de l'organisation judiciaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/) | 2026-09-01 | 2026-12-31, 2027-01-01, 2029-01-01 | 980 | [`code-de-l-organisation-judiciaire`](codes/code-de-l-organisation-judiciaire/) |
 | [Code de l'urbanisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/) | 2026-09-01 | 2027-01-01, 2029-01-01, 2222-02-22 | 2450 | [`code-de-l-urbanisme`](codes/code-de-l-urbanisme/) |
 | [Code de l'éducation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/) | 2026-10-01 | 2027-01-01, 2027-09-01, 2028-01-01, 2028-09-01, 2029-01-01, 2030-01-01, 2036-01-01, 2222-02-22 | 5015 | [`code-de-l-ducation`](codes/code-de-l-ducation/) |
-| [Code de l'énergie](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/) | 2026-10-23 | 2027-01-01, 2027-07-01, 2028-06-16, 2029-01-01, 2030-01-01, 2222-02-22 | 3220 | [`code-de-l-nergie`](codes/code-de-l-nergie/) |
+| [Code de l'énergie](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/) | 2026-10-23 | 2027-01-01, 2027-07-01, 2028-06-16, 2029-01-01, 2030-01-01, 2222-02-22 | 3221 | [`code-de-l-nergie`](codes/code-de-l-nergie/) |
 | [Code de la commande publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/) | 2026-09-01 | 2027-01-01, 2030-12-31 | 1790 | [`code-de-la-commande-publique`](codes/code-de-la-commande-publique/) |
 | [Code de la consommation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/) | 2026-10-01 | 2026-11-20, 2027-01-01, 2028-01-01, 2029-01-01, 2222-02-22 | 1915 | [`code-de-la-consommation`](codes/code-de-la-consommation/) |
 | [Code de la construction et de l'habitation](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/) | 2026-10-01 | 2027-01-01, 2027-02-21, 2028-01-01, 2029-01-01 | 4063 | [`code-de-la-construction-et-de-l-habitation`](codes/code-de-la-construction-et-de-l-habitation/) |
@@ -43,7 +43,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de la propriété intellectuelle](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/) | 2025-03-13 | 2026-09-01, 2029-01-01 | 1892 | [`code-de-la-propri-t-intellectuelle`](codes/code-de-la-propri-t-intellectuelle/) |
 | [Code de la recherche](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/) | 2026-09-01 | — | 1027 | [`code-de-la-recherche`](codes/code-de-la-recherche/) |
 | [Code de la route](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/) | 2026-05-01 | 2027-01-01, 2029-01-01 | 1141 | [`code-de-la-route`](codes/code-de-la-route/) |
-| [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-09-26 | 2026-11-01, 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2030-01-01, 2222-02-22 | 13528 | [`code-de-la-sant-publique`](codes/code-de-la-sant-publique/) |
+| [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-09-26 | 2026-11-01, 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2030-01-01, 2222-02-22 | 13530 | [`code-de-la-sant-publique`](codes/code-de-la-sant-publique/) |
 | [Code de la sécurité intérieure](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-01-01, 2222-02-22 | 2890 | [`code-de-la-s-curit-int-rieure`](codes/code-de-la-s-curit-int-rieure/) |
 | [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-10-01 | 2026-11-01, 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7246 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
 | [Code de la voirie routière](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070667/) | 2026-01-01 | 2029-01-01 | 444 | [`code-de-la-voirie-routi-re`](codes/code-de-la-voirie-routi-re/) |
