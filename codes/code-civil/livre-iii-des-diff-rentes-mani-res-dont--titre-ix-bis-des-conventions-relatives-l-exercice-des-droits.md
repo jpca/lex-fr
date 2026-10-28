@@ -22,7 +22,7 @@ Ceux qui ont des droits à exercer sur des biens indivis, à titre de propriéta
 
 ### Article 1873-2
 
-Les coïndivisaires, s'ils y consentent tous, peuvent convenir de demeurer dans l'indivision.
+Les coindivisaires, s'ils y consentent tous, peuvent convenir de demeurer dans l'indivision.
 
 A peine de nullité, la convention doit être établie par un écrit comportant la désignation des biens indivis et l'indication des quotes-parts appartenant à chaque indivisaire. Si les biens indivis comprennent des créances, il y a lieu aux formalités de l'article 1690 ; s'ils comprennent des immeubles, aux formalités de la publicité foncière.
 
@@ -48,13 +48,13 @@ La convention tendant au maintien de l'indivision requiert la capacité ou le po
 
 ### Article 1873-5
 
-Les coïndivisaires peuvent nommer un ou plusieurs gérants, choisis ou non parmi eux. Les modalités de désignation et de révocation du gérant peuvent être déterminées par une décision unanime des indivisaires.
+Les coindivisaires peuvent nommer un ou plusieurs gérants, choisis ou non parmi eux. Les modalités de désignation et de révocation du gérant peuvent être déterminées par une décision unanime des indivisaires.
 
- A défaut d'un tel accord, le gérant pris parmi les indivisaires ne peut être révoqué de ses fonctions que par une décision unanime des autres indivisaires.
+A défaut d'un tel accord, le gérant pris parmi les indivisaires ne peut être révoqué de ses fonctions que par une décision unanime des autres indivisaires.
 
- Le gérant, qui n'est pas indivisaire, peut être révoqué dans les conditions convenues entre ses mandants ou, à défaut, par une décision prise à la majorité des indivisaires en nombre et en parts. Dans tous les cas, la révocation peut être prononcée par le tribunal à la demande d'un indivisaire lorsque le gérant, par ses fautes de gestion, met en péril les intérêts de l'indivision.
+Le gérant, qui n'est pas indivisaire, peut être révoqué dans les conditions convenues entre ses mandants ou, à défaut, par une décision prise à la majorité des indivisaires en nombre et en parts. Dans tous les cas, la révocation peut être prononcée par le tribunal à la demande d'un indivisaire lorsque le gérant, par ses fautes de gestion, met en péril les intérêts de l'indivision.
 
- Si le gérant révoqué est un indivisaire, la convention sera réputée conclue pour une durée indéterminée à compter de sa révocation.
+Si le gérant révoqué est un indivisaire, la convention sera réputée conclue pour une durée indéterminée à compter de sa révocation.
 
 > Loi 76-1286 1976-12-31 · Loi n°76-1286 du 31 décembre 1976 - art. 10 () JORF 1er janvier 1977 en vigueur le 1er juillet 1977 · Loi n°76-1286 du 31 décembre 1976 - art. 19 (V)
 
@@ -113,7 +113,7 @@ Chaque indivisaire est tenu de participer aux dépenses de conservation des bien
 
 ### Article 1873-12
 
-En cas d'aliénation de tout ou partie des droits d'un indivisaire dans les biens indivis, ou dans un ou plusieurs de ces biens, les coïndivisaires bénéficient des droits de préemption et de substitution prévus par les articles 815-14 à 815-16 et 815-18 du présent code.
+En cas d'aliénation de tout ou partie des droits d'un indivisaire dans les biens indivis, ou dans un ou plusieurs de ces biens, les coindivisaires bénéficient des droits de préemption et de substitution prévus par les articles 815-14 à 815-16 et 815-18 du présent code.
 
 La convention est réputée conclue pour une durée indéterminée lorsque, pour quelque cause que ce soit, une part indivise est dévolue à une personne étrangère à l'indivision.
 

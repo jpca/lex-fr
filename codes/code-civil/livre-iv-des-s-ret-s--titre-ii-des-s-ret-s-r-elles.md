@@ -2025,11 +2025,11 @@ Le tiers acquéreur qui n'est pas personnellement obligé à la dette peut s'opp
 
 Une fois sommé de payer, et sauf le bénéfice de discussion prévu à l'article précédent, le tiers acquéreur peut :
 
--soit payer,
+- soit payer,
 
--soit purger l'immeuble suivant les règles prévues à la sous-section suivante,
+- soit purger l'immeuble suivant les règles prévues à la sous-section suivante,
 
--soit se laisser saisir.
+- soit se laisser saisir.
 
 > Ordonnance n°2021-1192 du 15 septembre 2021 - art. 15 · Ordonnance n°2021-1192 du 15 septembre 2021 - art. 22 · Code civil - art. 2203 (M) · Code civil - art. 2203 (T) · Loi 1804-03-19
 

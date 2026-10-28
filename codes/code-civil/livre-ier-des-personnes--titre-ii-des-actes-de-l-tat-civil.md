@@ -816,7 +816,7 @@ Un même acte peut être dressé portant les énonciations relatives à la naiss
 
 ### Article 98-3
 
-Les actes visés aux articles 98 à 98- 2 indiquent en outre :
+Les actes visés aux articles 98 à 98-2 indiquent en outre :
 
 – la date à laquelle ils ont été dressés ;
 
