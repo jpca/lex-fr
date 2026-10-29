@@ -1398,7 +1398,7 @@ Tableau II
 
  |
 
-11° Nirsévimab.
+11° Anticorps monoclonaux antiviraux : nirsevimab (ATC : J06BD08), clesrovimab (ATC : J06BD10).
 
  |
 
@@ -1512,7 +1512,7 @@ Tableau VI
 
  13° Pessaires.
 
-> Décret n°2023-878 du 14 septembre 2023 - art. 1
+> Décret n°2026-1006 du 28 octobre 2026 - art. 1
 
 ## Article Annexe statuts types
 
