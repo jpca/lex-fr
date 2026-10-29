@@ -2753,7 +2753,7 @@ III. – Lorsqu'elles sont commises à l'égard de plusieurs personnes parmi les
 
 Pour l'application des articles 225-13 à 225-14-2, les mineurs ou les personnes qui ont été victimes des faits décrits par ces articles à leur arrivée sur le territoire français sont considérés comme des personnes vulnérables ou en situation de dépendance.
 
-> Loi n°92-684 du 22 juillet 1992 · LOI n°2013-711 du 5 août 2013 - art. 1
+> Loi n° 92-684 du 22 juillet 1992 · LOI n°2013-711 du 5 août 2013 - art. 1
 
 #### Article 225-16
 
