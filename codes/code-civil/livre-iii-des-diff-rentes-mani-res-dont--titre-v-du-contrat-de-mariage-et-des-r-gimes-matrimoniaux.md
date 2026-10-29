@@ -1099,7 +1099,7 @@ Après la dissolution du mariage par le décès de l'un des conjoints, le partag
 
 Les mêmes règles s'appliquent après divorce ou séparation de corps. Toutefois, l'attribution préférentielle n'est jamais de droit. Il peut toujours être décidé que la totalité de la soulte éventuellement due sera payable comptant.
 
-> Loi 65-570 1965-07-13
+> Loi 65-570 1965-07-13 · Loi n° 75-617 du 11 juillet 1975 - art. 15
 
 ### Article 1543
 

@@ -3,7 +3,7 @@ code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-ier-des-personnes — titre-v-du-mariage"
 version_du: 2026-06-27
-articles: 94
+articles: 95
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -628,7 +628,19 @@ Si les conventions matrimoniales ne règlent pas la contribution des époux aux 
 
  Si l'un des époux ne remplit pas ses obligations, il peut y être contraint par l'autre dans les formes prévues au code de procédure civile.
 
-> Loi n°65-570 du 13 juillet 1965 - art. 1 () JORF 14 juillet 1965 en vigueur le 1er février 1966 · Loi n°65-570 du 13 juillet 1965 - art. 9, v. init · Loi 1803-03-14 · Loi 1803-03-17 promulguée le 27 mars 1803
+> Loi n°65-570 du 13 juillet 1965 - art. 9, v. init · Loi n° 75-617 du 11 juillet 1975 - art. 6 · Loi 1803-03-14 · Loi 1803-03-17 promulguée le 27 mars 1803
+
+### Article 214
+
+Si les conventions matrimoniales ne règlent pasla contribution des époux aux charges du mariage, ils y contribuent à proportion de leurs facultés respectives.
+
+Les charges du mariage incombent au mari, à titre principal. Il est obligé de fournir à la femme tout ce qui est nécessaire pour les besoins de la vie selon ses facultés et son état.
+
+La femme s’acquitte de sa contribution en la prélevant sur les ressources dont elle a l’administration et la jouissance, par ses apports en dot ou en communauté, par son activité au foyer ou sa collaboration à la profession du mari.
+
+Si l’un des époux ne remplit pas ses obligations, il peut y être contraint par l’autre dans les formes prévues au code de procédure civile.
+
+> Loi n°65-570 du 13 juillet 1965 - art. 1
 
 ### Article 215
 
@@ -638,7 +650,7 @@ Les époux s'obligent mutuellement à une communauté de vie.
 
  Les époux ne peuvent l'un sans l'autre disposer des droits par lesquels est assuré le logement de la famille, ni des meubles meublants dont il est garni. Celui des deux qui n'a pas donné son consentement à l'acte peut en demander l'annulation : l'action en nullité lui est ouverte dans l'année à partir du jour où il a eu connaissance de l'acte, sans pouvoir jamais être intentée plus d'un an après que le régime matrimonial s'est dissous.
 
-> Loi n°65-570 du 13 juillet 1965 - art. 1 () JORF 14 juillet 1965 en vigueur le 1er février 1966 · Loi n°65-570 du 13 juillet 1965 - art. 9, v. init · Loi n°70-459 du 4 juin 1970 - art. 2 () JORF 5 juin 1970 en vigueur le 1er janvier 1971 · Loi 75-617 1975-07-11 art. 3 JORF 12 juillet 1975 en vigueur le 1er juillet 1976 · Loi 1803-03-14 · Loi 1803-03-17 promulguée le 27 mars 1803
+> Loi n°65-570 du 13 juillet 1965 - art. 1 () JORF 14 juillet 1965 en vigueur le 1er février 1966 · Loi n°65-570 du 13 juillet 1965 - art. 9, v. init · Loi n°70-459 du 4 juin 1970 - art. 2 () JORF 5 juin 1970 en vigueur le 1er janvier 1971 · Loi n° 75-617 du 11 juillet 1975 - art. 3 · Loi 1803-03-14 · Loi 1803-03-17 promulguée le 27 mars 1803
 
 ### Article 216
 

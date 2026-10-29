@@ -57,13 +57,13 @@ Le mari et la femme peuvent avoir un domicile distinct sans qu'il soit pour auta
 
  Toute notification faite à un époux, même séparé de corps, en matière d'état et de capacité des personnes, doit également être adressée à son conjoint, sous peine de nullité.
 
-> Loi 1803-03-14 · Loi 1803-03-14 promulguée le 24 mars 1803 · Loi 75-617 1975-07-11 art. 2 JORF 12 juillet 1975 en vigueur le 1er juillet 1976
+> Loi n° 75-617 du 11 juillet 1975 - art. 2 · Loi 1803-03-14 · Loi 1803-03-14 promulguée le 24 mars 1803
 
 ## Article 108-1
 
 La résidence séparée des époux, au cours de la procédure de divorce ou de séparation de corps, entraîne de plein droit domicile distinct.
 
-> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 2 JORF 12 juillet 1975 en vigueur le 1er juillet 1976
+> Loi 1803-03-14 · Loi n° 75-617 du 11 juillet 1975 - art. 2
 
 ## Article 108-2
 
@@ -71,13 +71,13 @@ Le mineur non émancipé est domicilié chez ses père et mère.
 
  Si les père et mère ont des domiciles distincts, il est domicilié chez celui des parents avec lequel il réside.
 
-> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 2 JORF 12 juillet 1975 en vigueur le 1er juillet 1976
+> Loi 1803-03-14 · Loi n° 75-617 du 11 juillet 1975 - art. 2
 
 ## Article 108-3
 
 Le majeur en tutelle est domicilié chez son tuteur.
 
-> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 2 JORF 12 juillet 1975 en vigueur le 1er juillet 1976
+> Loi 1803-03-14 · Loi n° 75-617 du 11 juillet 1975 - art. 2
 
 ## Article 109
 
