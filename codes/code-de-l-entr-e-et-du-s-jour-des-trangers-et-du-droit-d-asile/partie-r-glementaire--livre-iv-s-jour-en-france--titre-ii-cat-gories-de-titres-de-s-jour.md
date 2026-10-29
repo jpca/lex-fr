@@ -3,7 +3,7 @@ code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-r-glementaire — livre-iv-s-jour-en-france — titre-ii-cat-gories-de-titres-de-s-jour"
 version_du: 2026-08-01
-articles: 146
+articles: 149
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -72,12 +72,13 @@ La carte de séjour temporaire ou pluriannuelle portant la mention " salarié " 
 
 La carte de séjour temporaire portant la mention " travailleur temporaire " prévue à l'article L. 421-3 autorise l'exercice d'une activité professionnelle dans les conditions définies aux articles R. 5221-1 et suivants du code du travail.
 
-**Notes :**
+Cette carte de séjour ne peut être retirée au motif que l'étranger s'est trouvé, autrement que de son fait, privé d'emploi pendant une période totale ne dépassant pas trois mois au cours de sa période de validité.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
+ Lorsqu'il trouve un nouvel employeur au cours de la période pendant laquelle il est privé d'emploi, l'étranger est autorisé à séjourner pendant l'instruction de la nouvelle demande d'autorisation de travail prévue aux articles L. 5221-2 et suivants du code du travail.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-15-1, alinéa 5 (Ab)
+ La période visée au deuxième alinéa est prolongée de trois mois lorsque l'étranger a été soumis à des conditions de travail relevant des articles 225-4-1, 225-13, 225-14 et 225-15-1 du code pénal.
+
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 1 · Code de l'entrée et du séjour des étrangers et ... - art. R313-15-1, alinéa 5 (Ab)
 
 ##### Article R421-5
 
@@ -175,9 +176,11 @@ Lorsque l'étranger qui sollicite la délivrance de la carte de séjour pluriann
 
 ###### Article R421-12
 
-La carte de séjour pluriannuelle portant la mention " talent-salarié qualifié " prévue à l'article L. 421-9, la carte de séjour pluriannuelle portant la mention " passeport talent-carte bleue européenne " prévue à l'article L. 421-11, la carte de séjour pluriannuelle portant la mention " talent-profession médicale et de la pharmacie " prévue à l'article L. 421-13-1 et la carte de séjour pluriannuelle portant la mention " passeport talent-chercheur " ou " passeport talent-chercheur-programme de mobilité " prévue à l'article L. 421-14 ont une durée de validité identique à celle du contrat de travail ou de la convention d'accueil présentés à l'appui de la demande de titre de séjour, dans la limite d'une durée de quatre ans.
+La carte de séjour pluriannuelle portant la mention "talent-salarié qualifié" prévue à l'article L. 421-9, la carte de séjour pluriannuelle portant la mention "talent-profession médicale et de la pharmacie" prévue à l'article L. 421-13-1 et la carte de séjour pluriannuelle portant la mention "passeport talent-chercheur" ou " passeport talent-chercheur-programme de mobilité" prévue à l'article L. 421-14 ont une durée de validité identique à celle du contrat de travail ou de la convention d'accueil présentés à l'appui de la demande de titre de séjour, dans la limite d'une durée de quatre ans.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-42, I (Ab)
+Lorsque le contrat de travail est conclu pour une durée d'au moins deux ans, la carte de séjour pluriannuelle portant la mention "talent - carte bleue européenne", prévue à l'article L. 421-11, a une durée de validité identique à celle du contrat de travail présenté à l'appui de la demande de titre de séjour, dans la limite de quatre ans. Lorsque la période couverte par le contrat de travail est inférieure à deux ans, la carte de séjour pluriannuelle est délivrée dans les mêmes conditions pour une durée au moins équivalente à celle du contrat de travail augmentée de trois mois, dans la limite de deux ans.
+
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 6 · Code de l'entrée et du séjour des étrangers et ... - art. R313-42, I (Ab)
 
 ###### Article R421-13
 
@@ -303,23 +306,33 @@ Pour l'application de l'article L. 421-11, un arrêté des ministres chargés de
 
 ###### Article R421-21
 
-Lorsqu'un étranger justifiant d'un séjour d'au moins dix-huit mois dans un autre Etat membre sous couvert d'une " carte bleue européenne " délivrée par cet Etat sollicite en France la carte de séjour pluriannuelle portant la mention " talent-carte bleue européenne ", la décision d'admission au séjour en France est communiquée à l'autorité compétente de l'Etat membre concerné.
+Lorsqu'un étranger justifiant d'un séjour, sous couvert d'une “carte bleue européenne”, d'au moins douze mois dans un autre Etat membre, ou d'au moins six mois à partir de la deuxième mobilité dans un Etat membre de l'Union européenne, sollicite en France une carte de séjour pluriannuelle portant la mention “talent-carte bleue européenne”, la décision d'admission au séjour est communiquée par le préfet à l'autorité de l'Etat membre qui a délivré la carte bleue européenne précédente.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-49 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 7 · Code de l'entrée et du séjour des étrangers et ... - art. R313-49 (Ab)
 
 ###### Article R421-22
 
-Lorsque la carte de séjour pluriannuelle portant la mention " talent-carte bleue européenne " prévue à l'article L. 421-11 est délivrée sur justification d'un séjour d'au moins dix-huit mois dans un autre Etat membre sous couvert d'une carte bleue européenne délivrée par cet Etat, elle est délivrée au plus tard dans les six mois suivant le dépôt de la demande.
+Lorsque la carte de séjour pluriannuelle portant la mention " talent-carte bleue européenne " prévue à l'article L. 421-11 est délivrée sur justification d'un séjour sous couvert d'une “carte bleue européenne” d'au moins douze mois dans un autre Etat membre ou d'au moins six mois à partir de la deuxième mobilité dans un Etat membre de l'Union européenne, elle est délivrée au plus tard dans les six mois suivant le dépôt de la demande.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-44, II, alinéa 2, dernière phrase (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 8 · Code de l'entrée et du séjour des étrangers et ... - art. R313-44, II, alinéa 2, dernière phrase (Ab)
 
 ###### Article R421-23
 
-La décision de l'autorité administrative sur la demande de carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” prévue à l'article L. 421-11 est notifiée au plus tard quatre-vingt-dix jours après la date d'introduction de la demande complète. Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
+La décision de l'autorité administrative sur la demande de carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ” prévue à l'article L. 421-11 est notifiée au plus tard quatre-vingt-dix jours après la date d'introduction de la demande complète. Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-Si l'étranger est titulaire d'une carte bleue européenne en cours de validité délivrée par un autre Etat membre, la décision est notifiée à l'étranger et au premier Etat membre au plus tard trente jours après la date d'introduction de la demande complète. En cas de circonstances exceptionnelles justifiées par la complexité de la demande, ce délai peut être prolongé de trente jours par l'autorité administrative qui en informe l'étranger. Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de trente jours suivant le dépôt de la demande complète ou la prolongation.
+Si l'étranger est titulaire d'une carte bleue européenne en cours de validité délivrée par un autre Etat membre, la décision est notifiée à l'étranger et au premier Etat membre au plus tard trente jours après la date d'introduction de la demande complète. En cas de circonstances exceptionnelles justifiées par la complexité de la demande, ce délai peut être prolongé de trente jours par l'autorité administrative qui en informe l'étranger. Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de trente jours suivant le dépôt de la demande complète ou la prolongation.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-50 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-50 (Ab)
+
+###### Article R421-24 A
+
+Lorsque le préfet envisage de refuser le renouvellement d'une carte de séjour “talent - carte bleue européenne” ou de la retirer en application de l'article L. 421-11, il en informe l'étranger et lui accorde un délai pour lui permettre de rechercher un nouvel emploi.
+
+Ce délai est de six mois à compter de la date de notification par le préfet de la décision de refuser le renouvellement d'une carte de séjour “talent - carte bleue européenne” ou de la retirer au motif d'un manquement de son employeur à ses obligations légales. Il est augmenté afin de correspondre à la date du terme des droits acquis au titre de l'allocation d'assurance mentionnée à l'article L. 5422-1 du code du travail.
+
+Le maintien temporaire du droit au séjour donne lieu selon les cas à la délivrance d'une attestation de prolongation d'instruction, d'une autorisation provisoire de séjour ou d'une carte de séjour “talent - carte bleue européenne” permettant de justifier de la régularité du séjour et autorisant à exercer une activité professionnelle.
+
+> Décret n°2026-1001 du 26 octobre 2026 - art. 9
 
 ###### Article R421-24
 
@@ -359,11 +372,11 @@ Pour l'application de l'article L. 421-13-1, le seuil de rémunération dont le 
 
 ###### Article R421-26
 
-La décision de l'autorité administrative sur la demande de délivrance de la carte de séjour pluriannuelle portant la mention " talent-chercheur " ou " talent-chercheur-programme de mobilité " prévue à l‘article L. 421-14 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les soixante jours à compter de la date d'introduction de la demande complète.
+La décision de l'autorité administrative sur la demande de délivrance de la carte de séjour pluriannuelle portant la mention "talent-chercheur" ou "talent-chercheur-programme de mobilité" prévue à l‘article L. 421-14 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les soixante jours à compter de la date d'introduction de la demande complète.
 
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de soixante jours.
+Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de soixante jours suivant le dépôt de la demande complète.
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-53, II (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 5 · Code de l'entrée et du séjour des étrangers et ... - art. R313-53, II (Ab)
 
 ###### Article R421-27
 
@@ -594,9 +607,9 @@ Lorsque la demande complète de carte de séjour pluriannuelle portant la mentio
 
 Le titre de séjour prévu pour les membres de famille à l'article L. 421-23 est délivré en même temps que la carte de séjour pluriannuelle portant la mention “ talent-carte bleue européenne ˮ de l'étranger accompagné lorsque ces demandes de titres de séjour sont déposées simultanément. Si les demandes de ces membres de famille sont introduites séparément, leur titre de séjour est délivré au plus tard trente jours après la date d'introduction des demandes complètes. Ce délai peut être prolongé de trente jours si la complexité des demandes le justifie.
 
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours. Si le demandeur accompagne ou rejoint le titulaire d'une carte bleue européenne en cours de validité délivrée par un autre Etat membre, une décision implicite de rejet naît au terme d'un délai de trente jours suivant le dépôt de la demande complète ou la prolongation prévue au deuxième alinéa de l'article R. 421-23.
+Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours. Si le demandeur accompagne ou rejoint le titulaire d'une carte bleue européenne en cours de validité délivrée par un autre Etat membre, une décision implicite de rejet naît au terme d'un délai de trente jours suivant le dépôt de la demande complète ou la prolongation prévue au deuxième alinéa de l'article R. 421-23.
 
-> Décret n°2025-539 du 13 juin 2025 - art. 3
+> Décret n°2026-1001 du 26 octobre 2026 - art. 3
 
 ### Section 4 : Étranger effectuant un détachement temporaire intragroupe
 
@@ -606,6 +619,12 @@ Par dérogation à l'article R. 432-2, le silence gardé par l'autorité adminis
 
 ##### Paragraphe 1 : Dispositions communes
 
+
+###### Article R421-38 A
+
+Pour la délivrance des cartes de séjour pluriannuelles portant la mention “salarié détaché ICT” et “salarié détaché mobile ICT” prévues aux articles L. 421-26 et L. 421-27, l'étranger doit justifier d'une rémunération annuelle brute au moins égale au montant du salaire brut moyen annuel de référence fixé par arrêté du ministre en charge de l'immigration.
+
+> Décret n°2026-1001 du 26 octobre 2026 - art. 10
 
 ###### Article R421-38
 
@@ -680,14 +699,8 @@ Lorsque l'étranger est déjà admis au séjour sur le territoire français, la 
 ###### Article R421-43
 
 La décision des autorités compétentes sur la demande de carte de séjour pluriannuelle portant la mention " salarié détaché ICT " prévue à l'article L. 421-26 est notifiée par écrit au demandeur dans les meilleurs délais et au plus tard dans les 90 jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
-
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-72, alinéas 8 et 9 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R313-72, alinéas 8 et 9 (Ab)
 
 ###### Article R421-44
 
@@ -728,14 +741,8 @@ Pour l'application des deux premiers alinéas de l'article L. 421-27, l'établis
 ###### Article R421-47
 
 La décision du préfet sur la demande de délivrance de la carte de séjour pluriannuelle portant la mention " salarié détaché mobile ICT " prévue à l'article L. 421-27 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les 90 jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
-
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-74, II, alinéas 7 et 8 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R313-74, II, alinéas 7 et 8 (Ab)
 
 ###### Article R421-48
 
@@ -778,17 +785,17 @@ Lorsque l'étranger est déjà admis au séjour sur le territoire français, la 
 ##### Paragraphe 1 : Carte de séjour temporaire portant la mention « stagiaire ICT » ou « stagiaire mobile ICT »
 
 
+###### Article R421-51 A
+
+Pour la délivrance des cartes de séjour temporaires portant la mention “stagiaire ICT” et “stagiaire mobile ICT” prévues aux articles L. 421-30 et L. 421-31, l'étranger doit justifier d'une rémunération annuelle brute au moins égale au montant du salaire brut moyen annuel de référence fixé par arrêté du ministre en charge de l'immigration.
+
+> Décret n°2026-1001 du 26 octobre 2026 - art. 11
+
 ###### Article R421-51
 
 La décision des autorités compétentes sur la demande de carte de séjour temporaire portant la mention " stagiaire ICT " prévue à l'article L. 421-30 est notifiée par écrit au demandeur dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
-
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-6, alinéa 8 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-6, alinéa 8 (Ab)
 
 ###### Article R*421-52
 
@@ -815,14 +822,8 @@ Pour l'application des deux premiers alinéas de l'article L. 421-31, l'établis
 ###### Article R421-54
 
 La décision de l'autorité administrative sur la demande de carte de séjour temporaire portant la mention " stagiaire mobile ICT " prévue à l'article L. 421-31 est notifiée par écrit au demandeur dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
-
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-10, alinéa 6 du II (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-10, alinéa 6 du II (Ab)
 
 ##### Paragraphe 2 : Refus et retrait de la carte de séjour temporaire portant la mention « stagiaire ICT » ou « stagiaire mobile ICT »
 
@@ -895,14 +896,9 @@ Les autorités compétentes fournissent au travailleur saisonnier des informatio
 
 #### Article R421-60
 
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande de carte de séjour pluriannuelle portant la mention " travailleur saisonnier " prévue à l'article L. 421-34 fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
+Le silence gardé par l'autorité administrative sur la demande de carte de séjour pluriannuelle portant la mention " travailleur saisonnier " prévue à l'article L. 421-34 fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
-
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3
 
 ## Chapitre II : Titres de séjour pour motif d'études
 
@@ -946,14 +942,10 @@ L'établissement d'enseignement qui accueille l'étranger doit fonctionner dans 
 #### Article R422-5
 
 La décision du préfet sur la demande de délivrance de la carte de séjour temporaire portant la mention " étudiant " prévue aux articles L. 422-1 ou L. 422-2, ou de la carte de séjour temporaire ou pluriannuelle portant la mention " étudiant-programme de mobilité " prévue aux articles L. 422-5 ou L. 422-6 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
+Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-7, II (Ab) · Code de l'entrée et du séjour des étrangers et ... - art. R313-75-3, II (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-7, II (Ab) · Code de l'entrée et du séjour des étrangers et ... - art. R313-75-3, II (Ab)
 
 #### Article D422-6
 
@@ -1053,14 +1045,10 @@ Le ministre chargé de l'immigration peut retirer l'autorisation d'exercer une m
 ##### Article R422-12
 
 La décision du préfet sur la demande de carte de séjour portant la mention " recherche d'emploi ou création d'entreprise " prévue aux articles L. 422-10 ou L. 422-14 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
+Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 4 · Code de l'entrée et du séjour des étrangers et ... - art. R313-11-4, alinéas 1 et 2 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-11-4, alinéas 1 et 2 (Ab)
 
 ##### Article D422-13
 
@@ -1693,14 +1681,10 @@ Un arrêté du ministre chargé de l'immigration fixe également la somme minima
 ##### Article R426-14
 
 La décision du préfet sur la demande de délivrance de la carte de séjour temporaire portant la mention " jeune au pair " prévue à l'article L. 426-22 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
+Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-12, III (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-12, III (Ab)
 
 ##### Article R426-15
 
@@ -1737,14 +1721,10 @@ Pour l'obtention de la carte de séjour temporaire portant la mention " stagiair
 ###### Article R426-17
 
 La décision du préfet sur la demande de délivrance de la carte de séjour temporaire portant la mention " stagiaire " prévue à l'article L. 426-23 est notifiée par écrit à l'étranger dans les meilleurs délais et au plus tard dans les quatre-vingt-dix jours à compter de la date d'introduction de la demande complète.
-Par dérogation à l'article R. 432-2, le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-**Notes :**
+Le silence gardé par l'autorité administrative sur la demande fait naître une décision implicite de rejet au terme d'un délai de quatre-vingt-dix jours.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-2, II (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 3 · Code de l'entrée et du séjour des étrangers et ... - art. R313-10-2, II (Ab)
 
 ##### Paragraphe 3 : Durées de stage
 

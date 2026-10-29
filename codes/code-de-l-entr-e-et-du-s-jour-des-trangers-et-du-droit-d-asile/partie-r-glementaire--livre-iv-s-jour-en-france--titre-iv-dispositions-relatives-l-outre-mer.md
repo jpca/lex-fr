@@ -204,7 +204,19 @@ R. 413-14. et R. 413-15
 
  |
 
- R. 421-1 à R. 421-5
+ R. 421-1 à R. 421-3
+ |
+
+ |
+
+ R. 421-4
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-5
  |
 
  |
@@ -212,19 +224,37 @@ R. 413-14. et R. 413-15
  R. 421-7 et R. 421-8
  |
 
- | R. 421-9
  |
 
-du décret n° 2025-539 du 13 juin 2025
+ R. 421-9
+ |
 
- | R. 421-10 à R. 421-15
+ du décret n° 2025-539 du 13 juin 2025
+
+ |
+
+ R. 421-10 et R. 421-11
  |
 
  |
 
-R. 421-21
+ R. 421-12
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
 
  |
+
+ R. 421-13 à R. 421-15
+ |
+
+ |
+
+ R. 421-21
+
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -234,20 +264,57 @@ R. 421-21 A et R. 421-21 B
 
  |
 
-R. 421-22
+ R. 421-21 C
+ |
+
+ du décret n° 2026-308 du 24 avril 2026
+
+ |
+
+ R. 421-22
+
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-23
+
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-24 A
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-24
+ |
+
+ du décret n° 2025-539 du 13 juin 2025
+
+ |
+
+ R. 421-25
 
  |
 
  |
 
-R. 421-23 et R. 421-24
+ R. 421-26
+ |
 
- | du décret n° 2025-539 du 13 juin 2025
+ du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
-R. 421-25 à R. 421-27
-
+ R. 421-27
  |
 
  |
@@ -286,45 +353,135 @@ R. 421-35 et R. 421-36
 
  |
 
-R. 421-37 à R. 421-37-7
+R. 421-37 à R. 421-37-6
 
  | du décret n° 2025-539 du 13 juin 2025
 
  |
 
-R. 421-38 à R. 421-51
+ R. 421-37-7
 
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-38 A
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-38 à R. 421-42
  |
 
  |
 
- R. 421-53 à R. 421-60
+ R. 421-43
  |
 
- | R. 422-1
+ du décret n° 2026-1001 du 26 octobre 2026
+
  |
 
- | R. 422-2
+ R. 421-44 à R. 421-46
+ |
+
+ |
+
+ R. 421-47
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-48 à R. 421-50
+ |
+
+ |
+
+ R. 421-51 A à R. 421-51
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-53 à R. 421-53
+ |
+
+ |
+
+ R. 421-54
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 421-55 à R. 421-59
+ |
+
+ |
+
+ R. 421-60
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 422-1
+ |
+
+ |
+
+ R. 422-2
  | du décret n° 2026-526 du 22 juin 2026
 
- | R. 422-4 et R. 422-5
  |
+
+ R. 422-4
+ |
+
+ |
+
+ R. 422-5
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
  R. 422-7
  |
 
- | R. 422-8
- | du décret n° 2026-526 du 22 juin 2026
+ |
 
- | R. 422-9
+ R. 422-8
+ |
+
+ du décret n° 2026-526 du 22 juin 2026
+
+ |
+
+ R. 422-9
  |
 
  |
 
- R. 422-11 et R. 422-12
+ R. 422-11
  |
+
+ |
+
+ R. 422-12
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -376,7 +533,21 @@ R. 422-15
  | R. 426-7 à R. 426-11
  |
 
- | R. 426-13 à R. 426-15
+ |
+
+ R. 426-13
+ |
+
+ |
+
+ R. 426-14
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 426-15
  |
 
  |
@@ -387,8 +558,15 @@ R. 426-16
 
  |
 
-R. 426-17 à R. 426-21
+ R. 426-17
 
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 426-18 à R. 426-21
  |
 
  |
@@ -480,9 +658,18 @@ R. 431-12 à R. 431-15
 
  |
 
-R. 432-2 et R. 432-3
+ R. 432-2
 
- | du décret n° 2025-539 du 13 juin 2025
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 432-3
+ |
+
+ du décret n° 2025-539 du 13 juin 2025
 
  |
 
@@ -498,7 +685,19 @@ R. 432-4 à R. 432-8
 
  |
 
- R. 433-1 à R. 433-6
+ R. 433-1
+ |
+
+ |
+
+ R. 433-2
+ |
+
+ du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+ R. 433-3 à R. 433-6
  |
 
  |
@@ -516,12 +715,7 @@ R. 432-4 à R. 432-8
  R. 436-43
  |
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 15
 
 ### Article R442-3
 
@@ -538,6 +732,14 @@ Pour l'application des dispositions du présent livre à Saint-Barthélemy :
 4° A l'article R. 421-4, les mots : " ans les conditions définies aux articles R. 5221-1 et suivants du code du travail " sont remplacés par les mots : " dans les conditions fixées par les dispositions applicables localement en matière d'accès au travail des étrangers " ;
 
 4° bis A l'article R. 421-9, la référence au service en charge de la main d'œuvre étrangère compétent dans le département est remplacée par la référence au service compétent localement en matière d'accès au travail des étrangers ;
+
+4° ter A. A l'article R. 421-24 A :
+
+ 1° Les mots : “et autorisant à exercer une activité professionnelle” sont supprimés ;
+
+ 2° Il est ajouté une phrase ainsi rédigée :
+
+ “L'autorisation d'exercer une activité professionnelle relève des dispositions applicables localement.” ;
 
 4° ter Aux articles R. 421-33 et R. 421-34-1, la référence au ministère chargé de l'économie est remplacée par la référence au service compétent localement en matière d'accès au travail des étrangers ;
 
@@ -559,12 +761,7 @@ Pour l'application des dispositions du présent livre à Saint-Barthélemy :
 
 8° A l'article R. 436-3, après les mots : " Les taxes prévues aux articles L. 436-1 à L. 436-5 sont acquittées " sont insérés les mots : " soit au moyen de timbres mobiles, soit ".
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 19
 
 ### Article D442-4
 
@@ -712,9 +909,13 @@ du décret n° 2021-1790 du 23 décembre 2021
  Au titre II
  |
 
+ | R. 421-1 à R. 421-3
  |
 
- R. 421-1 à R. 421-5
+ | R. 421-4
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-5
  |
 
  |
@@ -728,14 +929,20 @@ R. 421-9
 
  | du décret n° 2025-539 du 13 juin 2025
 
- | R. 421-10 à R. 421-15
+ | R. 421-10 à R. 421-11
+ |
+
+ | R. 421-12
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-13 à R. 421-15
  |
 
  |
 
 R. 421-21
 
- |
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -743,29 +950,41 @@ R. 421-21 A et R. 421-21 B
 
  | du décret n° 2025-539 du 13 juin 2025
 
+ | R. 421-21 C
+ | du décret n° 2026-308 du 24 avril 2026
+
  |
 
 R. 421-22
 
- |
+ | du décret n° 2026-1001 du 26 octobre 2026
 
- |
+ | R. 421-23
+ | du décret n° 2026-1001 du 26 octobre 2026
 
-R. 421-23 et R. 421-24
+ | R. 421-24 A
+ | du décret n° 2026-1001 du 26 octobre 2026
 
+ | R. 421-24
  | du décret n° 2025-539 du 13 juin 2025
 
  |
 
-R. 421-25 à R. 421-27
+R. 421-25
 
  |
 
  |
 
-R. 421-27-1
+R. 421-26
 
- | du décret n° 2025-539 du 13 juin 2025
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ |
+
+R. 421-27
+
+ |
 
  |
 
@@ -797,20 +1016,50 @@ R. 421-35 et R. 421-36
 
  |
 
-R. 421-37 à R. 421-37-7
+R. 421-37 à R. 421-37-6
 
  | du décret n° 2025-539 du 13 juin 2025
 
  |
 
-R. 421-38 à R. 421-51
+R. 421-37-7
+
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
+ R. 421-38 A
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-38 à R. 421-42
  |
 
- R. 421-53 à R. 421-60
+ | R. 421-43
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-44 à R. 421-46
  |
+
+ | R. 421-47
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-48 à R. 421-50
+ |
+
+ | R. 421-51 A à R. 421-51
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-53 à R. 421-53
+ |
+
+ | R. 421-54
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-55 à R. 421-59
+ |
+
+ | R. 421-60
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -820,8 +1069,11 @@ R. 421-38 à R. 421-51
  | R. 422-2
  | du décret n° 2026-526 du 22 juin 2026
 
- | R. 422-4 et R. 422-5
+ | R. 422-4
  |
+
+ | R. 422-5
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -836,8 +1088,11 @@ R. 421-38 à R. 421-51
 
  |
 
- R. 422-11 et R. 422-12
+ R. 422-11
  |
+
+ | R. 422-12
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  |
 
@@ -891,7 +1146,13 @@ R. 422-15
 
  |
 
- R. 426-13 à R. 426-15
+ R. 426-13
+ |
+
+ | R. 426-14
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 426-15
  |
 
  |
@@ -902,8 +1163,11 @@ R. 426-16
 
  |
 
-R. 426-17 à R. 426-21
+R. 426-17
 
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 426-18 à R. 426-21
  |
 
  |
@@ -981,10 +1245,13 @@ R. 431-12 à R. 431-15
  R. 431-23 et R. 431-24
  |
 
- | R. 432-2 et R. 432-3
+ | R. 432-2
  |
 
-du décret n° 2025-539 du 13 juin 2025
+du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 432-3
+ | du décret n° 2025-539 du 13 juin 2025
 
  |
 
@@ -999,7 +1266,13 @@ R. 432-4 et R. 432-5
 
  |
 
- R. 433-1 à R. 433-6
+ R. 433-1
+ |
+
+ | R. 433-2
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 433-3 à R. 433-6
  |
 
  |
@@ -1017,12 +1290,7 @@ R. 432-4 et R. 432-5
  R. 436-3
  |
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 15
 
 ### Article R443-3
 
@@ -1040,6 +1308,14 @@ Pour l'application des dispositions du présent livre à Saint-Martin :
 
 4° bis A l'article R. 421-9, la référence au service en charge de la main d'œuvre étrangère compétent dans le département est remplacée par la référence au service compétent localement en matière d'accès au travail des étrangers ;
 
+4° ter A. A l'article R. 421-24 A :
+
+ 1° Les mots : “et autorisant à exercer une activité professionnelle” sont supprimés ;
+
+ 2° Il est ajouté une phrase ainsi rédigée :
+
+ “L'autorisation d'exercer une activité professionnelle relève des dispositions applicables localement.” ;
+
 4° ter Aux articles R. 421-33 et R. 421-34-1, la référence au ministère chargé de l'économie est remplacée par la référence au service compétent localement en matière d'accès au travail des étrangers ;
 
 5° A l'article R. 430-2, la référence à l'article R. 431-22 est supprimée ;
@@ -1056,12 +1332,7 @@ Pour l'application des dispositions du présent livre à Saint-Martin :
 
 7° A l'article R. 436-3, après les mots : " Les taxes prévues aux articles L. 436-1 à L. 436-5 sont acquittées " sont insérés les mots : " soit au moyen de timbres mobiles, soit ".
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 19
 
 ### Article D443-4
 
@@ -1185,7 +1456,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | Au titre II
  |
 
- | R. 421-1 à R. 421-5
+ | R. 421-1 à R. 421-3
+ |
+
+ | R. 421-4
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-5
  |
 
  | R. 421-7 et R. 421-8
@@ -1197,7 +1474,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-10 à R. 421-15
  |
 
- | R. 421-26 à R. 421-28
+ | R. 421-26
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-27 à R. 421-28
  |
 
  | R. 421-34-1
@@ -1209,14 +1489,17 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-37 à R. 421-37-6
  | du décret n° 2025-539 du 13 juin 2025
 
- | R. 421-51
- |
+ | R. 421-51 A à R. 421-51
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 421-55 et R. 421-56
  |
 
- | R. 421-58 à R. 421-60
+ | R. 421-58 à R. 421-59
  |
+
+ | R. 421-60
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-1
  |
@@ -1236,8 +1519,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 422-9
  |
 
- | R. 422-11 et R. 422-12
+ | R. 422-11
  |
+
+ | R. 422-12
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-14
  | du décret n° 2025-539 du 13 juin 2025
@@ -1272,7 +1558,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 426-9 à R. 426-11
  |
 
- | R. 426-16 à R. 426-22
+ | R. 426-16
+ |
+
+ | R. 426-17
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 426-18 à R. 426-22
  |
 
  | Au titre III
@@ -1300,7 +1592,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  |
 
  | R. 432-2
- |
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 432-3
  | du décret n° 2025-539 du 13 juin 2025
@@ -1349,7 +1641,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 > Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 16 · Décret n°2026-1001 du 26 octobre 2026 - art. 17
 
 ### Article R444-3
 
@@ -1407,7 +1699,7 @@ Pour l'application du présent livre dans les îles Wallis et Futuna :
 
 20° A l'article R. 421-37-5, la référence à l'article L. 421-23 est supprimée ;
 
-21° Aux articles R. 421-55, R. 421-56 et R. 421-58, les références au stagiaire mobile ICT et à l' article L. 421-31 sont supprimées ;
+21° Aux articles R. 421-51 A, R. 421-55, R. 421-56 et R. 421-58, les références au stagiaire mobile ICT et à l' article L. 421-31 sont supprimées ;
 
 22° A l'article R. 421-55 :
 
@@ -1489,7 +1781,7 @@ b) Les références aux articles L. 421-9 à L. 421-11, L. 421-15, L. 421-16, L.
 
 44° A l'article R. 431-23, les mots : " d'une durée supérieure à un an " sont supprimés et les mots : " à l'autorité administrative territorialement compétente " sont remplacés par les mots : " auprès du chef de la circonscription territoriale en indiquant le lieu de son ancienne résidence ainsi que sa profession " ;
 
-45° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-43, R. 421-46, R. 421-52 et R. 426-14 sont supprimées ;
+45° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-37-7, R. 421-43, R. 421-47, R. 421-54 et R. 426-14 sont supprimées ;
 
 46° A l'article R. 432-3, la référence à l'article R. 421-40 et le 7° sont supprimés ;
 
@@ -1575,12 +1867,7 @@ c) Le 2° est supprimé ;
 
 65° A l'article R. 436-3, après les mots : " Les taxes prévues aux articles L. 436-1 à L. 436-5 sont acquittées " sont insérés les mots : " soit au moyen de timbres mobiles, soit ".
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 19
 
 ### Article R444-3-1
 
@@ -1711,7 +1998,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | Au titre II
  |
 
- | R. 421-1 à R. 421-5
+ | R. 421-1
+ |
+
+ | R. 421-4
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-5
  |
 
  | R. 421-7 et R. 421-8
@@ -1723,7 +2016,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-10 à R. 421-15
  |
 
- | R. 421-26 à R. 421-28
+ | R. 421-26
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-27 à R. 421-28
  |
 
  | R. 421-34-1
@@ -1735,14 +2031,17 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-37 à R. 421-37-6
  | du décret n° 2025-539 du 13 juin 2025
 
- | R. 421-51
- |
+ | R. 421-51 A à R. 421-51
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 421-55 et R. 421-56
  |
 
- | R. 421-58 à R. 421-60
+ | R. 421-58 à R. 421-59
  |
+
+ | R. 421-60
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-1
  |
@@ -1762,8 +2061,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 422-9
  |
 
- | R. 422-11 et R. 422-12
+ | R. 422-11
  |
+
+ | R. 422-12
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-14
  | du décret n° 2025-539 du 13 juin 2025
@@ -1801,7 +2103,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 426-16
  | du décret n° 2022-1740 du 30 décembre 2022
 
- | R. 426-17 à R. 426-21
+ | R. 426-17
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 426-18 à R. 426-21
  |
 
  | R. 426-22
@@ -1832,7 +2137,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  |
 
  | R. 432-2
- |
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 432-3
  | du décret n° 2025-539 du 13 juin 2025
@@ -1878,7 +2183,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 > Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 16 · Décret n°2026-1001 du 26 octobre 2026 - art. 18
 
 ### Article R445-3
 
@@ -1934,7 +2239,7 @@ Pour l'application du présent livre en Polynésie française :
 
 19° A l'article R. 421-37-5, la référence à l'article L. 421-23 est supprimée ;
 
-20° Aux articles R. 421-55, R. 421-56 et R. 426-58, la référence au stagiaire mobile ICT et la référence à l'article L. 421-31 sont supprimées ;
+20° Aux articles R. 421-51 A, R. 421-55, R. 421-56 et R. 426-58, la référence au stagiaire mobile ICT et la référence à l'article L. 421-31 sont supprimées ;
 
 21° A l'article R. 421-55 :
 
@@ -2018,7 +2323,7 @@ b) Les références aux articles L. 421-9 à L. 421-11, L. 421-15, L. 421-16, L.
 
 43° A l'article R. 434-23, les mots : " d'une durée supérieure à un an " sont supprimés, et les mots : " à l'autorité administrative territorialement compétente " sont remplacés par les mots : " à la mairie en indiquant le lieu de son ancienne résidence ainsi que sa profession " ;
 
-44° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-43, R. 421-46, R. 421-52 et R. 426-14 sont supprimées ;
+44° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-37-7, R. 421-43, R. 421-47, R. 421-54 et R. 426-14 sont supprimées ;
 
 45° A l'article R. 432-3, la référence à l'article R. 421-40 et le 7° sont supprimés ;
 
@@ -2124,12 +2429,7 @@ b) Les mots : " Cette autorité " sont remplacés par le mot : " il " ;
 
 67° A l'article R. 436-3, après les mots : " Les taxes prévues aux articles L. 436-1 à L. 436-5 sont acquittées " sont insérés les mots : " soit au moyen de timbres mobiles, soit ".
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 19
 
 ### Article R445-3-1
 
@@ -2245,7 +2545,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | Au titre II
  |
 
- | R. 421-1 à R. 421-5
+ | R. 421-1 à R. 421-3
+ |
+
+ | R. 421-4
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-5
  |
 
  | R. 421-7 et R. 421-8
@@ -2257,7 +2563,10 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-10 à R. 421-15
  |
 
- | R. 421-26 à R. 421-28
+ | R. 421-26
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 421-27 à R. 421-28
  |
 
  | R. 421-34-1
@@ -2269,14 +2578,17 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 421-37 à R. 421-37-6
  | du décret n° 2025-539 du 13 juin 2025
 
- | R. 421-51
- |
+ | R. 421-51 A à R. 421-51
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 421-55 et R. 421-56
  |
 
- | R. 421-58 à R. 421-60
+ | R. 421-58 à R. 421-59
  |
+
+ | R. 421-60
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-1
  |
@@ -2296,8 +2608,11 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 422-9
  |
 
- | R. 422-11 et R. 422-12
+ | R. 422-11
  |
+
+ | R. 422-12
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 422-14
  | du décret n° 2025-539 du 13 juin 2025
@@ -2332,7 +2647,13 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | R. 426-9 à R. 426-11
  |
 
- | R. 426-16 à R. 426-22
+ | R. 426-16
+ |
+
+ | R. 426-17
+ | du décret n° 2026-1001 du 26 octobre 2026
+
+ | R. 426-18 à R. 426-22
  |
 
  | Au titre III
@@ -2360,7 +2681,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  |
 
  | R. 432-2
- |
+ | du décret n° 2026-1001 du 26 octobre 2026
 
  | R. 432-3
  | du décret n° 2025-539 du 13 juin 2025
@@ -2406,7 +2727,7 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
 > Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
 >
 
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 16 · Décret n°2026-1001 du 26 octobre 2026 - art. 17
 
 ### Article R446-3
 
@@ -2462,7 +2783,7 @@ Pour l'application du présent livre en Nouvelle-Calédonie :
 
 19° A l'article R. 421-37-5, la référence à l'article L. 421-23 est supprimée ;
 
-20° Aux articles R. 421-55, R. 421-56 et R. 421-58, les références au stagiaire mobile ICT et à l'article L. 421-31 sont supprimées ;
+20° Aux articles R. 421-51 A, R. 421-55, R. 421-56 et R. 421-58, les références au stagiaire mobile ICT et à l'article L. 421-31 sont supprimées ;
 
 21° A l'article R. 421-55 :
 
@@ -2550,7 +2871,7 @@ b) Les références aux articles L. 421-9 à L. 421-11, L. 421-15, L. 421-16, L.
 
 43° A l'article R. 431-23, les mots : " d'une durée supérieure à un an " sont supprimés et les mots : " à l'autorité administrative territorialement compétente " sont remplacés par les mots : " à la mairie en indiquant le lieu de son ancienne résidence ainsi que sa profession " ;
 
-44° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-43, R. 421-46, R. 421-52 et R. 426-14 sont supprimées ;
+44° A l'article R. 432-2, les références aux articles R. 421-23, R. 421-37-7, R. 421-43, R. 421-47, R. 421-54 et R. 426-14 sont supprimées ;
 
 45° A l'article R. 432-3, la référence à l'article R. 421-40 et le 7° sont supprimés ;
 
@@ -2656,12 +2977,7 @@ b) Les mots ; " Cette autorité " sont remplacés par le mot : " il " ;
 
 66° A l'article R. 436-3, après les mots : " Les taxes prévues aux articles L. 436-1 à L. 436-5 sont acquittées " sont insérés les mots : " soit au moyen de timbres mobiles, soit ".
 
-**Notes :**
-
-> Conformément à l'article 4 du décret n° 2026-526 du 22 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 1er août 2026.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-526 du 22 juin 2026 - art. 3
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 19
 
 ### Article R446-3-1
 

@@ -465,15 +465,13 @@ Le silence gardé par l'autorité administrative sur les demandes de titres de s
 
 #### Article R432-2
 
-La décision implicite de rejet mentionnée à l'article R.* 432-1 naît au terme d'un délai de quatre mois.
+La décision de l'autorité administrative sur la demande d'une carte de séjour est notifiée par écrit dans les meilleurs délais, et au plus tard quatre-vingt-dix jours à compter du dépôt d'une demande complète. Cette disposition n'est pas applicable pour les demandes de cartes mentionnées au second alinéa de l'article R. 421-23, à l'article R. 421-26 et au troisième alinéa de l'article R. 421-37-7.
 
-Par dérogation au premier alinéa, ce délai est de quatre-vingt-dix jours lorsque l'étranger sollicite la délivrance d'un titre de séjour mentionné aux articles R. 421-43, R. 421-47, R. 421-54, R. 421-54, R. 421-60, R. 422-5, R. 422-12, R. 426-14 et R. 426-17.
+Lorsque la demande présente des éléments d'une complexité particulière, ce délai peut être prolongé de trente jours par l'autorité administrative qui en informe l'étranger. Cette prolongation n'est pas applicable aux demandes de carte de séjour visées au premier alinéa de l'article R. 421-23 et aux articles R. 421-26, R. 421-37-7, R. 421-43, R. 421-47, R. 421-51, R. 421-54, R. 421-60, R. 422-5, R. 422-12, R. 426-14 et R. 426-17.
 
-Par dérogation au premier alinéa ce délai est de soixante jours lorsque l'étranger sollicite la délivrance du titre de séjour mentionné à l'article R. 421-26.
+La décision implicite de rejet mentionnée à l'article R.* 432-1 naît au terme d'un délai de quatre-vingt-dix jours à compter du dépôt d'une demande complète. Cette disposition n'est pas applicable pour les demandes de cartes mentionnées au second alinéa de l'article R. 421-23, à l'article R. 421-26 et au quatrième alinéa de l'article R. 421-37-7.
 
-Par dérogation au premier alinéa, les délais applicables à l'étranger qui sollicite la délivrance de la carte de séjour visée aux articles R. 421-23 et R. 421-37-7 sont mentionnés auxdits articles.
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-539 du 13 juin 2025 - art. 5 · Code de l'entrée et du séjour des étrangers et ... - art. R311-12-1 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 2 · Code de l'entrée et du séjour des étrangers et ... - art. R311-12-1 (Ab)
 
 ### Section 2 : Retrait des titres de séjour
 
@@ -677,14 +675,10 @@ L'étranger qui sollicite le renouvellement d'une carte de séjour temporaire pr
 #### Article R433-2
 
 L'étranger déjà admis à résider en France qui sollicite le renouvellement d'une carte de séjour pluriannuelle présente à l'appui de sa demande les pièces prévues pour une première délivrance de la carte de séjour temporaire correspondant au motif de séjour de la carte de séjour pluriannuelle dont il est détenteur et justifiant qu'il continue de satisfaire aux conditions requises pour celle-ci ainsi, le cas échéant, que les pièces particulières requises à l'occasion du renouvellement du titre conformément à la liste fixée par arrêté annexé au présent code.
-Les dispositions du présent article s'appliquent sous réserve de celles des articles L. 421-2 et L. 421-6.
 
-**Notes :**
+Les dispositions du présent article s'appliquent sous réserve de celles des articles L. 421-2 et L. 421-6. Ces dispositions ne s'appliquent pas pour les cas visés au dernier alinéa de l'article L. 421-22.
 
-> Conformément à l'article 18 du décret n° 2020-1734 du 16 décembre 2020, ces dispositions entrent en vigueur le 1er mai 2021.
->
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Code de l'entrée et du séjour des étrangers et ... - art. R313-76, alinéas 1 et 3 (Ab)
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1001 du 26 octobre 2026 - art. 12 · Code de l'entrée et du séjour des étrangers et ... - art. R313-76, alinéas 1 et 3 (Ab)
 
 #### Article R433-3
 
