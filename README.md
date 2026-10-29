@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 264 articles en vigueur.
-- **Dernière synchronisation** : 2026-10-28T22:58:21+00:00
+- **Volume** : 76 codes, ~159 267 articles en vigueur.
+- **Dernière synchronisation** : 2026-10-29T22:57:45+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -17,7 +17,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 
 | Code | Version du | À venir | Articles | Dossier |
 |---|---|---|---|---|
-| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2896 | [`code-civil`](codes/code-civil/) |
+| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2897 | [`code-civil`](codes/code-civil/) |
 | [Code de commerce](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/) | 2026-10-01 | 2027-01-01, 2027-01-06, 2029-01-01 | 7247 | [`code-de-commerce`](codes/code-de-commerce/) |
 | [Code de déontologie des architectes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/) | 1992-09-23 | — | 48 | [`code-de-d-ontologie-des-architectes`](codes/code-de-d-ontologie-des-architectes/) |
 | [Code de justice administrative](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/) | 2026-09-01 | — | 1279 | [`code-de-justice-administrative`](codes/code-de-justice-administrative/) |
@@ -25,7 +25,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de l'action sociale et des familles](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069/) | 2026-07-23 | 2027-01-01, 2027-07-01, 2028-01-01, 2028-12-01, 2029-01-01, 2029-05-01, 2030-01-01, 2030-12-01, 2031-12-01, 2034-12-31, 2035-01-01 | 3660 | [`code-de-l-action-sociale-et-des-familles`](codes/code-de-l-action-sociale-et-des-familles/) |
 | [Code de l'artisanat](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006075116/) | 2025-12-11 | 2027-01-01 | 392 | [`code-de-l-artisanat`](codes/code-de-l-artisanat/) |
 | [Code de l'aviation civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074234/) | 2025-02-07 | — | 12 | [`code-de-l-aviation-civile`](codes/code-de-l-aviation-civile/) |
-| [Code de l'entrée et du séjour des étrangers et du droit d'asile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/) | 2026-08-01 | 2026-12-31, 2027-01-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01 | 2463 | [`code-de-l-entr-e-et-du-s-jour-des-trangers-et-du-droit-d-asile`](codes/code-de-l-entr-e-et-du-s-jour-des-trangers-et-du-droit-d-asile/) |
+| [Code de l'entrée et du séjour des étrangers et du droit d'asile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/) | 2026-08-01 | 2026-12-31, 2027-01-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01 | 2466 | [`code-de-l-entr-e-et-du-s-jour-des-trangers-et-du-droit-d-asile`](codes/code-de-l-entr-e-et-du-s-jour-des-trangers-et-du-droit-d-asile/) |
 | [Code de l'environnement](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/) | 2026-09-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2030-01-01, 2222-02-22 | 7232 | [`code-de-l-environnement`](codes/code-de-l-environnement/) |
 | [Code de l'expropriation pour cause d'utilité publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074224/) | 2026-10-01 | — | 372 | [`code-de-l-expropriation-pour-cause-d-utilit-publique`](codes/code-de-l-expropriation-pour-cause-d-utilit-publique/) |
 | [Code de l'organisation judiciaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/) | 2026-09-01 | 2026-12-31, 2027-01-01, 2029-01-01 | 980 | [`code-de-l-organisation-judiciaire`](codes/code-de-l-organisation-judiciaire/) |
@@ -76,7 +76,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code du travail](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/) | 2026-10-01 | 2026-11-01, 2026-12-26, 2027-01-01, 2027-01-15, 2027-06-25, 2027-07-01, 2027-12-31, 2028-01-01, 2028-07-01, 2029-01-01, 2029-03-01, 2032-01-01, 2035-01-01, 2036-01-01, 2222-02-22 | 11477 | [`code-du-travail`](codes/code-du-travail/) |
 | [Code du travail maritime](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072051/) | 2020-09-25 | — | 3 | [`code-du-travail-maritime`](codes/code-du-travail-maritime/) |
 | [Code forestier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/) | 2026-07-01 | 2029-01-01 | 1367 | [`code-forestier-nouveau`](codes/code-forestier-nouveau/) |
-| [Code général de la fonction publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/) | 2026-08-19 | 2027-01-01, 2028-01-01, 2029-01-01 | 4242 | [`code-g-n-ral-de-la-fonction-publique`](codes/code-g-n-ral-de-la-fonction-publique/) |
+| [Code général de la fonction publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/) | 2026-08-19 | 2027-01-01, 2028-01-01, 2029-01-01 | 4241 | [`code-g-n-ral-de-la-fonction-publique`](codes/code-g-n-ral-de-la-fonction-publique/) |
 | [Code général de la propriété des personnes publiques](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070299/) | 2026-09-01 | 2028-01-01, 2029-01-01, 2222-02-22 | 1128 | [`code-g-n-ral-de-la-propri-t-des-personnes-publiques`](codes/code-g-n-ral-de-la-propri-t-des-personnes-publiques/) |
 | [Code général des collectivités territoriales](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/) | 2026-10-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2222-02-22 | 6547 | [`code-g-n-ral-des-collectivit-s-territoriales`](codes/code-g-n-ral-des-collectivit-s-territoriales/) |
 | [Code général des impôts](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/) | 2026-09-01 | 2027-01-01, 2028-01-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2222-02-22 | 1978 | [`code-g-n-ral-des-imp-ts`](codes/code-g-n-ral-des-imp-ts/) |
