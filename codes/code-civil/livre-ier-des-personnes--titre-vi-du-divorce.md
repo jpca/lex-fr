@@ -243,7 +243,7 @@ Si le demandeur forme une demande en divorce pour altération définitive du lie
 
 Les débats sur la cause, les conséquences du divorce et les mesures provisoires ne sont pas publics.
 
-> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 1 JORF 12 juillet 1975 en vigueur le 1er janvier 1976 · Loi n°75-617 du 11 juillet 1975 - art. 23, v. init · Loi n°75-617 du 11 juillet 1975 - art. 24 (M)
+> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 1 JORF 12 juillet 1975 en vigueur le 1er janvier 1976 · Loi n°75-617 du 11 juillet 1975 - art. 23, v. init · Loi n°75-617 du 11 juillet 1975 - art. 24 (M) · Loi n° 75-617 du 11 juillet 1975 - art. 1
 
 #### Article 249
 
@@ -482,7 +482,7 @@ Toute obligation contractée par l'un des époux à la charge de la communauté,
 
 Si les époux divorcés veulent contracter entre eux une autre union, une nouvelle célébration du mariage est nécessaire.
 
-> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 1 JORF 12 juillet 1975 en vigueur le 1er janvier 1976 · Loi n°75-617 du 11 juillet 1975 - art. 23, v. init · Loi n°75-617 du 11 juillet 1975 - art. 24 (M)
+> Loi 1803-03-14 · Loi 75-617 1975-07-11 art. 1 JORF 12 juillet 1975 en vigueur le 1er janvier 1976 · Loi n°75-617 du 11 juillet 1975 - art. 23, v. init · Loi n°75-617 du 11 juillet 1975 - art. 24 (M) · Loi n° 75-617 du 11 juillet 1975 - art. 1
 
 ##### Article 264
 
