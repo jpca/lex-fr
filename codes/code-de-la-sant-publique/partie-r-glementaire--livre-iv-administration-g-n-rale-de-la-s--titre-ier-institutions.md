@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-r-glementaire — livre-iv-administration-g-n-rale-de-la-s — titre-ier-institutions"
 version_du: 2026-09-26
-articles: 265
+articles: 264
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -371,153 +371,6 @@ j) Un représentant des régulateurs du service d'accès aux soins, désigné pa
 k) Un représentant des professionnels des services des urgences, désigné par le Conseil national de l'urgence hospitalière.
 
 > Décret n°2025-1307 du 24 décembre 2025 - art. 1
-
-###### Article D1411-38
-
-Participent notamment, avec voix consultative, aux travaux de la Conférence nationale de santé, les membres de droit :
-
--le président du Conseil économique, social et environnemental ou son représentant ;
-
--le défenseur des droits ou son représentant ;
-
--le président du Conseil national consultatif des personnes handicapées ou son représentant ;
-
--le président de la Haute Autorité de santé ou son représentant ;
-
--le contrôleur général des lieux de privation de liberté ou son représentant ;
-
--le haut-commissaire à la stratégie et au plan ou son représentant ;
-
--le président du Conseil d'orientation des politiques de jeunesse ou son représentant ;
-
--le président du Conseil national des villes ou son représentant ;
-
--le président du Haut conseil de la famille, de l'enfance et de l'âge ou son représentant ;
-
--le président du Conseil national de la protection de l'enfance ou son représentant ;
-
--le haut-commissaire à l'enfance ou son représentant ;
-
--le président du Haut Conseil à l'égalité entre les femmes et les hommes ou son représentant ;
-
--le président de la Commission nationale consultative des droits de l'homme ou son représentant ;
-
--le commissaire général et délégué interministériel au développement durable ou son représentant ;
-
--le délégué interministériel pour l'hébergement et l'accès au logement ou son représentant ;
-
--le délégué interministériel à la jeunesse, ou son représentant ;
-
--le directeur de la jeunesse, de l'éducation populaire et de la vie associative ou son représentant ;
-
--le délégué ministériel du numérique en santé ou son représentant ;
-
--le délégué interministériel à la santé mentale et à la psychiatrie ou son représentant ;
-
--le secrétaire général du Comité interministériel du handicap ou son représentant ;
-
--le directeur général de l'Agence nationale de la sécurité sanitaire, de l'alimentation, de l'environnement et du travail ou son représentant ;
-
--le directeur de la protection judiciaire de la jeunesse ou son représentant ;
-
--le directeur central du service de santé des armées ou son représentant ;
-
--le secrétaire général des ministères chargés des affaires sociales ou son représentant ;
-
--le directeur général de la santé ou son représentant ;
-
--le directeur général de l'offre de soins ou son représentant ;
-
--le directeur général de la cohésion sociale ou son représentant ;
-
--le directeur de la sécurité sociale ou son représentant ;
-
--le directeur de la recherche, des études, de l'évaluation et des statistiques ou son représentant ;
-
--le chef de l'inspection générale des affaires sociales ou son représentant ;
-
--le directeur général de l'Union nationale des caisses d'assurance maladie ou son représentant ;
-
--le directeur de la Caisse nationale de solidarité pour l'autonomie ou son représentant ;
-
--le directeur général de l'Agence nationale de santé publique ou son représentant ;
-
--le président du Haut Conseil de la santé publique ou son représentant ;
-
--le président du Haut Conseil pour l'avenir de l'assurance maladie ou son représentant ;
-
--le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé ou son représentant ;
-
--le directeur général de l'Agence nationale d'appui à la performance des établissements de santé et médico-sociaux ou son représentant ;
-
--le président du Comité consultatif national d'éthique pour les sciences de la vie et de la santé ou son représentant ;
-
--le coordonnateur de la Conférence nationale des espaces de réflexion éthiques régionaux ou son représentant ;
-
--le président du Conseil national des politiques de lutte contre la pauvreté et l'exclusion sociale ou son représentant ;
-
--le président du Comité national de l'organisation sanitaire et sociale ou son représentant ;
-
--le président du Haut Conseil du travail social ou son représentant ;
-
--le président du Conseil national du syndrome immunodéficitaire acquis (sida) et des hépatites virales chroniques ou son représentant ;
-
--le président du GIP pour la protection de l'enfance, l'adoption et l'accès aux origines personnelles ou son représentant ;
-
--le directeur de l'Ecole des hautes études en santé publique ou son représentant ;
-
--le président de l'Observatoire national de la démographie des professions de santé ou son représentant ;
-
--le directeur général de la concurrence, de la consommation et de la répression des fraudes ou son représentant ;
-
--le directeur général du travail ou son représentant ;
-
--le président du Conseil d'orientation des conditions de travail ou son représentant ;
-
--le directeur général de l'Agence nationale de la cohésion des territoires ou son représentant ;
-
--le directeur général de l'Agence nationale pour l'amélioration des conditions de travail ou son représentant ;
-
--le directeur général de l'enseignement scolaire ou son représentant ;
-
--le directeur général de l'enseignement supérieur et de l'insertion professionnelle ou son représentant ;
-
--le directeur général de l'enseignement et de la recherche ou son représentant ;
-
--Le directeur général de l'alimentation ou son représentant ;
-
--le directeur général des outre-mer ou son représentant ;
-
--le directeur général d'une agence régionale de santé ou son représentant désigné par le Ministre de la santé ;
-
--Le secrétaire interministériel du Conseil national de l'alimentation ou son représentant ;
-
--le président de l'Autorité de régulation de la communication audiovisuelle et numérique ou son représentant ;
-
--le directeur des affaires civiles et du sceau ou son représentant ;
-
--le directeur des affaires criminelles et des grâces ou son représentant ;
-
--le chef de la Mission interministérielle de vigilance et de lutte contre les dérives sectaires ou son représentant ;
-
--le directeur général de la gendarmerie nationale ou son représentant ;
-
--le directeur général de la police nationale ou son représentant ;
-
--le chef du service de l'accès au droit et à la justice et de l'aide aux victimes ou son représentant ;
-
--le chef du service des droits des femmes et de l'égalité entre les hommes et les femmes ou son représentant ;
-
--le délégué interministériel à l'aide aux victimes ou son représentant ;
-
--Cinq personnalités qualifiées, désignées par le ministre chargé de la santé à raison de leur qualification, action ou expertise dans les domaines de compétence de la Conférence.
-
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2026-905 du 28 septembre 2026, ces dispositions, dans leur rédaction issue de l'article 4 du décret précité, entrent en vigueur le 1er octobre 2026.
->
-
-> Décret n°2026-905 du 28 septembre 2026 - art. 4
 
 ###### Article D1411-39
 
@@ -2410,37 +2263,37 @@ Lorsqu'une déclaration ou un signalement, portant sur une catégorie d'événem
 
 #### Article R1413-58-1
 
-I. - Il est créé un système d'information dénommé “LABOé-SI”, mis en œuvre sous la responsabilité de la direction générale de santé, qui a pour finalité de contribuer à la surveillance épidémiologique et à la veille sanitaire.
+I. - Il est créé un système d'information dénommé “LABOé-SI”, mis en œuvre sous la responsabilité du ministre chargé de la santé, qui a pour finalité de contribuer à la surveillance épidémiologique et à la veille sanitaire.
 
- Ce traitement est mis en œuvre dans le cadre d'une mission d'intérêt public conformément aux dispositions du e du 1. de l'article 6 du règlement (UE) 2016/679 du 27 avril 2016 et pour les motifs d'intérêt public mentionnés au i du 2 de l'article 9 du même règlement.
+Ce traitement est mis en œuvre dans le cadre d'une mission d'intérêt public conformément aux dispositions du e du 1. de l'article 6 du règlement (UE) 2016/679 du 27 avril 2016 et pour les motifs d'intérêt public mentionnés au i du 2 de l'article 9 du même règlement.
 
- Il permet aux services et laboratoires de biologie médicale publics et privés de procéder aux signalements et transmissions de données prévus aux articles R. 3113-1 à R. 3113-7. Il permet également aux agences régionales de santé et à l'Agence nationale de santé publique de disposer des informations et données nécessaires à l'exercice de leurs missions de veille sanitaire et de surveillance épidémiologique, respectivement prévues au 1° de l'article L. 1431-2 et aux 1° et 2° de l'article L. 1413-1.
+Il permet aux services et laboratoires de biologie médicale publics et privés de procéder aux signalements et transmissions de données prévus aux articles R. 3113-1 à R. 3113-7. Il permet également aux agences régionales de santé et à l'Agence nationale de santé publique de disposer des informations et données nécessaires à l'exercice de leurs missions de veille sanitaire et de surveillance épidémiologique, respectivement prévues au 1° de l'article L. 1431-2 et aux 1° et 2° de l'article L. 1413-1.
 
- II. - Les catégories de données mentionnées à l'article R. 3113-2 peuvent être collectées et enregistrées dans le traitement LABOé-SI.
+II. - Les catégories de données mentionnées à l'article R. 3113-2 peuvent être collectées et enregistrées dans le traitement LABOé-SI.
 
- En application des dispositions des articles L. 1413-7 et L. 1413-12-3, les catégories de données mentionnées aux 1°, 2°, 4° et 5° de l'article R. 3113-2 relatives aux personnes ayant fait l'objet d'un examen biologique négatif de dépistage de l'une des maladies mentionnées à l'article R. 3113-1 peuvent également, lorsque ces données sont indispensables à l'observation épidémiologique ou à la veille sur les risques sanitaires menaçant les populations, ou lorsque les caractéristiques de la dynamique virale de la maladie entraînent des risques importants pour la santé des populations, être enregistrées dans ce traitement aux fins de leur mise à disposition de l'Agence nationale de santé publique. Un arrêté du ministre chargé de la santé fixe la liste des maladies donnant lieu à cet enregistrement ainsi que la liste des données à transmettre.
+En application des dispositions des articles L. 1413-7 et L. 1413-12-3, les catégories de données mentionnées aux 1°, 2°, 4° et 5° de l'article R. 3113-2 relatives aux personnes ayant fait l'objet d'un examen biologique négatif de dépistage de l'une des maladies mentionnées à l'article R. 3113-1 peuvent également, lorsque ces données sont indispensables à l'observation épidémiologique ou à la veille sur les risques sanitaires menaçant les populations, ou lorsque les caractéristiques de la dynamique virale de la maladie entraînent des risques importants pour la santé des populations, être enregistrées dans ce traitement aux fins de leur mise à disposition de l'Agence nationale de santé publique. Un arrêté du ministre chargé de la santé fixe la liste des maladies donnant lieu à cet enregistrement ainsi que la liste des données à transmettre.
 
- III. - Les personnels des services et laboratoires de biologie médicale individuellement habilités par le responsable du service ou laboratoire sont habilités à accéder au traitement LABOé-SI aux seules fins de transmettre les données mentionnées au II.
+III. - Les personnels des services et laboratoires de biologie médicale individuellement habilités par le responsable du service ou laboratoire sont habilités à accéder au traitement LABOé-SI aux seules fins de transmettre les données mentionnées au II.
 
- Seuls sont destinataires des données enregistrées dans le traitement LABOé-SI, dans la limite de leurs attributions respectives :
+Seuls sont destinataires des données enregistrées dans le traitement LABOé-SI, dans la limite de leurs attributions respectives :
 
- 1° Les personnels de l'agence régionale de santé territorialement compétente, individuellement désignés et spécialement habilités par le directeur général ;
+1° Les personnels de l'agence régionale de santé territorialement compétente, individuellement désignés et spécialement habilités par le directeur général ;
 
- 2° Les personnels de l'Agence nationale de santé publique, individuellement désignés et spécialement habilités par le directeur général ;
+2° Les personnels de l'Agence nationale de santé publique, individuellement désignés et spécialement habilités par le directeur général ;
 
- 3° Le cas échéant et sans préjudice du respect du secret médical, les sous-traitants auxquels le responsable de traitement peut recourir, dans le respect des conditions fixées par l'article 28 du règlement (UE) 2016/679 du 27 avril 2016 précité.
+3° Le cas échéant et sans préjudice du respect du secret médical, les sous-traitants auxquels le responsable de traitement peut recourir, dans le respect des conditions fixées par l'article 28 du règlement (UE) 2016/679 du 27 avril 2016 précité.
 
- IV. - Les données sont conservées dans le traitement LABOé-SI pendant un délai d'un mois à compter de leur réception par l'agence régionale de santé compétente ou par l'Agence nationale de santé publique. A l'issue de ce délai, elles font l'objet d'un effacement sécurisé.
+IV. - Les données sont conservées dans le traitement LABOé-SI pendant un délai d'un mois à compter de leur réception par l'agence régionale de santé compétente ou par l'Agence nationale de santé publique. A l'issue de ce délai, elles font l'objet d'un effacement sécurisé.
 
- Toute opération portant sur les données du traitement fait l'objet d'un enregistrement, qui comporte l'identification de l'utilisateur ainsi que les données de traçabilité, notamment la date, l'heure et la nature de l'intervention dans le traitement.
+Toute opération portant sur les données du traitement fait l'objet d'un enregistrement, qui comporte l'identification de l'utilisateur ainsi que les données de traçabilité, notamment la date, l'heure et la nature de l'intervention dans le traitement.
 
- V. - Les services et laboratoires de biologie médicale procédant aux signalements et transmissions de données prévus aux articles R. 3113-1 à R. 3113-7 fournissent aux personnes concernées l'information prévue par l'article 14 du règlement (UE) 2016/679 du 27 avril 2016 ainsi que les informations relatives aux limitations de leurs droits prévus par le présent V. Cette information figure également sur les sites internet des agences régionales de santé et de l'Agence nationale de santé publique.
+V. - Les services et laboratoires de biologie médicale procédant aux signalements et transmissions de données prévus aux articles R. 3113-1 à R. 3113-7 fournissent aux personnes concernées l'information prévue par l'article 14 du règlement (UE) 2016/679 du 27 avril 2016 ainsi que les informations relatives aux limitations de leurs droits prévus par le présent V. Cette information figure également sur les sites internet des agences régionales de santé et de l'Agence nationale de santé publique.
 
- En application du e du 1. de l'article 23 du règlement mentionné à l'alinéa précédent, le droit à l'effacement et le droit d'opposition, respectivement prévus aux articles 17 et 21 du même règlement, ne s'appliquent pas au traitement LABOé-SI.
+En application du e du 1. de l'article 23 du règlement mentionné à l'alinéa précédent, le droit à l'effacement et le droit d'opposition, respectivement prévus aux articles 17 et 21 du même règlement, ne s'appliquent pas au traitement LABOé-SI.
 
- Les droits d'accès, de rectification et de limitation des données, respectivement prévus aux articles 15, 16 et 18 du même règlement, s'exercent auprès de l'agence régionale de santé ou de l'Agence nationale de santé publique à laquelle ont été transmises, par l'intermédiaire du traitement LABOé-SI, les données en cause.
+Les droits d'accès, de rectification et de limitation des données, respectivement prévus aux articles 15, 16 et 18 du même règlement, s'exercent auprès de l'agence régionale de santé ou de l'Agence nationale de santé publique à laquelle ont été transmises, par l'intermédiaire du traitement LABOé-SI, les données en cause.
 
-> Décret n°2023-700 du 31 juillet 2023 - art. 2
+> Décret n°2026-1009 du 28 octobre 2026 - art. 1
 
 ### Section 4 : Veille et sécurité sanitaire
 

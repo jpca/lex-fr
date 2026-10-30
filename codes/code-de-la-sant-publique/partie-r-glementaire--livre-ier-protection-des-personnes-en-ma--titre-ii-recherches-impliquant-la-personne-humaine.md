@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-r-glementaire — livre-ier-protection-des-personnes-en-ma — titre-ii-recherches-impliquant-la-personne-humaine"
 version_du: 2026-09-26
-articles: 193
+articles: 192
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -764,12 +764,6 @@ Au-delà de trois absences consécutives non justifiées d'un membre aux séance
 ##### Article D1123-32
 
 La commission se réunit au moins deux fois par an sur convocation de son président ou à la demande du ministre chargé de la santé.
-
-> Décret n°2016-1537 du 16 novembre 2016 - art. 11
-
-##### Article D1123-33
-
-Le secrétariat de la commission est assuré par la direction générale de la santé.
 
 > Décret n°2016-1537 du 16 novembre 2016 - art. 11
 
