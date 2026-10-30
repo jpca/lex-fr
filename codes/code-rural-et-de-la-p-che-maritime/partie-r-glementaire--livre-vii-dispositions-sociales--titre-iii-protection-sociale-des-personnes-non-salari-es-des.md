@@ -2313,7 +2313,7 @@ I. - Pour l'appréciation de la durée d'assurance ayant donné lieu à cotisati
 > Conformément au II de l’article 1er du décret n° 2026-347 du 7 mai 2026, ces dispositions, dans leur rédaction résultant du 1° du I dudit article s'appliquent aux pensions et aux allocations prenant effet à compter du 1er janvier 2026.
 >
 
-> Décret 55-753 1955-05-31 art. 28 quater · Décret 2004-232 2004-03-17 art. 5, ecqc les professions agricoles · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1410 du 30 décembre 2025 - art. 1 (V) · Décret n°2026-347 du 7 mai 2026 - art. 1 (V) · Code rural et de la pêche maritime - art. D732-40-1 (T)
+> Décret 55-753 1955-05-31 art. 28 quater · Décret 2004-232 2004-03-17 art. 5, ecqc les professions agricoles · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-347 du 7 mai 2026 - art. 1 (V) · Code rural et de la pêche maritime - art. D732-40-1 (T)
 
 ###### Article D732-42
 
@@ -2336,7 +2336,7 @@ Les dispositions de l'article D. 351-1-11 du code de la sécurité sociale s'app
 > Conformément au II de l’article 1 du décret n° 2025-1410 du 30 décembre 2025, ces dispositions, dans leur rédaction issue dudit décret, s'appliquent aux pensions et aux allocations prenant effet à compter du 1er janvier 2026.
 >
 
-> Décret n°55-753 du 31 mai 1955 - art. 29-1 (Ab) · Décret n°2025-1409 du 30 décembre 2025 - art. 1 · Décret n°2025-1410 du 30 décembre 2025 - art. 1 (V) · Code rural et de la pêche maritime - art. D732-41-4 (T)
+> Décret n°55-753 du 31 mai 1955 - art. 29-1 (Ab) · Décret n°2025-1409 du 30 décembre 2025 - art. 1 · Décret n°2025-1410 du 30 décembre 2025 - art. 1 (M) · Code rural et de la pêche maritime - art. D732-41-4 (T)
 
 ###### Article D732-43
 
