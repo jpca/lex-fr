@@ -866,8 +866,14 @@ D. 642-11 à D. 642-13
 
 D. 642-14 et D. 642-15
 
-D. 642-17 à D. 642-31
+ D. 642-17 à D. 642-28
 
+ | Résultant du décret n° 2025-144 du 17 février 2025
+
+ | D. 642-29
+ | Résultant du décret n° 2026-1012 du 28 octobre 2026
+
+ | D. 642-30 et D. 642-31
  | Résultant du décret n° 2025-144 du 17 février 2025
 
  | D. 642-33
@@ -1427,7 +1433,7 @@ b) Au 5°, la phrase : " Celui-ci est désigné sur proposition du conseil acad�
 > Conformément au II de l'article 5 du décret n° 2026-947 du 9 octobre 2026, ces dispositions, dans leur rédaction issue de l'article 4 dudit décret, sont applicables aux personnes autorisées à s'inscrire en formation conduisant au diplôme d'expertise automobile à compter de l'année scolaire 2027-2028.
 >
 
-> Décret n°2026-947 du 9 octobre 2026 - art. 4
+> Décret n°2026-1012 du 28 octobre 2026 - art. 2
 
 ## Chapitre VI : Polynésie française
 
@@ -2173,8 +2179,14 @@ D. 642-11 à D. 642-13
 
 D. 642-14 et D. 642-15
 
-D. 642-17 à D. 642-31
+ D. 642-17 à D. 642-28
 
+ | Résultant du décret n° 2025-144 du 17 février 2025
+
+ | D. 642-29
+ | Résultant du décret n° 2026-1012 du 28 octobre 2026
+
+ | D. 642-30 et D. 642-31
  | Résultant du décret n° 2025-144 du 17 février 2025
 
  | D. 642-33
@@ -2716,7 +2728,7 @@ b) Au 3°, après les mots : "établissement public" est inséré le mot : "nati
 > Conformément au I de l'article 3 du décret n° 2026-130 du 20 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur pour les étudiants qui débutent leur formation après le 1er septembre 2026. Les étudiants ayant débuté leur formation avant cette date restent régis par les dispositions du code de l'éducation et du code de la santé publique dans leur rédaction antérieure à l'entrée en vigueur du décret précité.
 >
 
-> Décret n°2026-130 du 20 février 2026 - art. 1
+> Décret n°2026-1012 du 28 octobre 2026 - art. 2
 
 ## Chapitre VII : Nouvelle-Calédonie
 
@@ -3535,8 +3547,14 @@ D. 642-11 à D. 642-13
 
 D. 642-14 et D. 642-15
 
-D. 642-17 à D. 642-31
+D. 642-17 à D. 642-28
 
+ | Résultant du décret n° 2025-144 du 17 février 2025
+
+ | D. 642-29
+ | Résultant du décret n° 2026-1012 du 28 octobre 2026
+
+ | D. 642-30 et D. 642-31
  | Résultant du décret n° 2025-144 du 17 février 2025
 
  |
@@ -4137,5 +4155,7 @@ b) Au 3°, après les mots : " établissement public " est inséré le mot : " n
 
 > Conformément au I de l'article 3 du décret n° 2026-130 du 20 février 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur pour les étudiants qui débutent leur formation après le 1er septembre 2026. Les étudiants ayant débuté leur formation avant cette date restent régis par les dispositions du code de l'éducation et du code de la santé publique dans leur rédaction antérieure à l'entrée en vigueur du décret précité.
 >
+
+> Décret n°2026-1012 du 28 octobre 2026 - art. 2
 
 ## Livre VII : Les établissements d'enseignement supérieur
