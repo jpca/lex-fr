@@ -729,11 +729,11 @@ Lorsqu'en application des dispositions de l'article L. 228-4 un assistant matern
 
 > Décret n°94-909 du 14 octobre 1994 - art. 19 (Ab) · Décret 2004-1136 2004-10-21 · Décret 2006-1153 2006-09-14 art. 1 I, VII JORF 16 septembre 2006 en vigueur le 1er janvier 2007 · Décret n°2006-1153 du 14 septembre 2006 - art. 1 () JORF 16 septembre 2006 en vigueur le 1er janvier 2007
 
-#### Article D422-7
+#### Article R422-7
 
-Dans le cadre des dispositions de l'article 7 du décret du 29 octobre 1936 modifié relatif aux cumuls de retraites, de rémunérations et de fonctions, les assistantes maternelles ou les assistants maternels mentionnés à l'article R. 422-1 peuvent exercer un deuxième emploi, à condition que celui-ci ne porte pas préjudice à l'exercice de leur fonction d'accueil d'enfants à domicile et sous réserve de l'autorisation préalable de la collectivité ou de l'établissement employeur. Ce cumul d'emplois n'est ouvert aux assistants et assistantes maternels accueillant des enfants à titre non permanent que pour l'activité d'accueil d'enfants et dans la limite fixée par l'agrément.
+Les règles de cumul prévues par le chapitre III du titre II du livre Ier du code général de la fonction publique s'appliquent aux assistants maternels et aux assistants familiaux mentionnés à l'article R. 422-1 du présent code.
 
-> Décret n°94-909 du 14 octobre 1994 - art. 20 (Ab) · Décret 2004-1136 2004-10-21 · Décret 2006-1153 2006-09-14 art. 1 I, VII JORF 16 septembre 2006 en vigueur le 1er janvier 2007 · Décret n°2006-1153 du 14 septembre 2006 - art. 1 () JORF 16 septembre 2006 en vigueur le 1er janvier 2007
+> Décret n°2026-1011 du 28 octobre 2026 - art. 2
 
 ### Section 2 : Congés
 
