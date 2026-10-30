@@ -97,11 +97,13 @@ L'Office est également chargé :
 
 3° bis De faciliter les démarches administratives des descendants jusqu'au second degré des personnes rapatriées d'Algérie anciennement de statut civil de droit local, notamment l'accès aux dispositifs d'aide de droit commun auxquels ils peuvent prétendre et à ceux réservés aux enfants des anciens membres des formations supplétives et assimilés de statut civil de droit local ;
 
+ 3° ter D'instruire et de statuer sur les demandes de réparation déposées au titre de l'article 3 de la loi n° 2026-1008 du 29 octobre 2026 portant reconnaissance de la Nation envers les rapatriés d'Indochine et réparation des préjudices subis par ceux-ci et leurs familles du fait de l'indignité de leurs conditions d'accueil et de vie dans certaines structures sur le territoire français ;
+
 4° De mettre en œuvre des actions d'information, d'évaluation et de médiation.
 
 Pour l'exercice de ses attributions, l'Office bénéficie, dans des conditions fixées par convention avec l'Etat, du concours des services compétents de l'Etat.
 
-> Ordonnance n°2015-1781 du 28 décembre 2015 - art · LOI n°2022-229 du 23 février 2022 - art. 5
+> Ordonnance n°2015-1781 du 28 décembre 2015 - art · LOI n°2026-1008 du 29 octobre 2026 - art. 4
 
 ### Article L611-6
 
