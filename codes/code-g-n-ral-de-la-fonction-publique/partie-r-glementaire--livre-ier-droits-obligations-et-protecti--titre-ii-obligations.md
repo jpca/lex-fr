@@ -762,13 +762,15 @@ Les activités dont l'exercice à titre accessoire est susceptible d'être autor
 
 11° Vente de biens produits personnellement par l'agent ;
 
-12° Conduite d'un véhicule de transport de personnes affecté aux services de transport scolaire ou assimilés mentionnés à l'article R. 3111-5 du code des transports.
+12° Conduite d'un véhicule de transport de personnes affecté aux services de transport scolaire ou assimilés mentionnés à l'article R. 3111-5 du code des transports ;
+
+13° Activité d'assistant familial dans les conditions fixées par le titre II du livre IV du code de l'action sociale et des familles, sous réserve que l'agent public n'accueille qu'un seul mineur ou jeune majeur de moins de vingt et un ans, en âge d'être scolarisé, étudiant ou en emploi, dans le cadre d'un accueil continu ou intermittent tels que définis à l'article L. 421-16 du même code.
 
 Les activités mentionnées aux 1° à 9° et au 12° du présent article peuvent être exercées sous le régime prévu à l'article L. 613-7 du code de la sécurité sociale.
 
 Pour les activités mentionnées aux 10° et 11° du présent article, l'affiliation au régime mentionné à l'article L. 613-7 du code la sécurité sociale est obligatoire.
 
-> Décret n°2024-1038 du 6 novembre 2024 - art · Décret n°2026-409 du 26 mai 2026 - art. 1
+> Décret n°2024-1038 du 6 novembre 2024 - art · Décret n°2026-1011 du 28 octobre 2026 - art. 1
 
 ##### Article R123-9
 
