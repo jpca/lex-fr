@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-en-conseil — livre-iv-accidents-du-travail-et-maladie — titre-iii-prestations"
 version_du: 2026-10-01
-articles: 69
+articles: 84
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -374,6 +374,161 @@ La notification de la décision de la caisse primaire est adressée à la victim
 ### Section 1 : Victimes
 
 
+#### Article R434-1
+
+Le taux d'incapacité permanente professionnelle, prévu au premier alinéa de l'article L. 434-1 et au premier alinéa du I de l'article L. 434-2, est fixé à 10 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L450-1 ELEMENTS REGLEMENTAIRES, L453 al. 1 ELEMENTS REGLEMENTAIRES
+
+#### Article R434-1-1
+
+Lorsque la part de l'indemnité en capital prévue au 1° de l'article L. 434-1 a déjà été versée et qu'un nouveau taux d'incapacité permanente professionnelle est fixé, supérieur au taux précédemment notifié à la victime, il est tenu compte de l'indemnité en capital précédemment versée dans les conditions suivantes :
+
+a) Si le nouveau taux d'incapacité permanente professionnelle reste inférieur au taux prévu à l'article R. 434-1, la victime reçoit une indemnité en capital correspondant à ce nouveau taux, diminuée d'une somme égale à l'indemnité correspondant, à la date de la révision, à l'ancien taux ;
+
+b) Si le nouveau taux d'incapacité permanente professionnelle est au moins égal au taux prévu à l'article R. 434-1, la rente due à la victime est calculée suivant les règles fixées par les articles L. 434-2, L. 434-15 et L. 434-16 ; les arrérages annuels de cette rente sont diminués de 30 % au plus, à concurrence d'une somme égale à la moitié de l'indemnité en capital précédemment versée.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-1-1-1
+
+I. - Le montant annuel de la part fonctionnelle de la rente mentionnée au 2° du I de l'article L. 434-2 est égal au résultat de la division :
+
+1° Du produit du nombre de points d'incapacité permanente fonctionnelle par le pourcentage et la valeur de point fixés par l'arrêté prévu aux articles L. 434-1 et L. 434-2 ;
+
+2° Par la valeur de conversion du capital en rente établie selon le barème fixé par l'arrêté prévu aux articles R. 376-1 et R. 454-1. La valeur de conversion prise en compte est celle correspondant à l'âge de la victime à la date de consolidation.
+
+II. - Lorsque le taux d'incapacité permanente fonctionnelle est révisé, la part mentionnée au 2° de l'article L. 434-1 et au 2° du I de l'article L. 434-2 est attribuée en tenant compte de l'âge de la victime à la date de révision de ce taux selon les conditions fixées au I.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-1-2
+
+Lorsque la part professionnelle de la rente versée à la victime d'un accident du travail ou d'une maladie professionnelle a été partiellement remplacée par un capital et qu'un nouveau taux d'incapacité permanente professionnelle est fixé pour la même personne, il est tenu compte du capital précédemment versé dans les conditions suivantes :
+
+a) Si le nouveau taux d'incapacité permanente professionnelle est inférieur au taux prévu à l'article R. 434-1, la rente est remplacée par l'indemnité en capital prévue à l'article L. 434-1 ;
+
+b) Si le nouveau taux d'incapacité permanente professionnelle est au moins égal au taux prévu à l'article R. 434-1, le montant de la rente due à la victime et correspondant à ce taux est diminué du montant de la fraction de la rente correspondant à l'ancien taux et qui a été précédemment remplacée par un capital.éqs
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-1-3
+
+Lorsqu'un nouveau taux d'incapacité permanente professionnelle inférieur à 10 % est fixé pour une personne bénéficiaire d'une rente, cette rente est remplacée par l'indemnité en capital prévue à l'article L. 434-1. La part fonctionnelle de cette indemnité en capital est calculée en tenant compte de l'âge de la victime à la date de révision du taux.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-1-4
+
+Lorsque la part fonctionnelle de la rente versée à la victime d'un accident du travail ou d'une maladie professionnelle a été partiellement versée en capital au titre du 2° du I. de l'article L. 434-2 et qu'un nouveau taux d'incapacité permanente fonctionnelle est fixé pour la même personne, le montant mentionné à l'article R. 434-1-1-1 est déterminé après soustraction du capital précédemment versé.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-2
+
+La part professionnelle de la rente à laquelle a droit la victime en application du 1° du I de l'article L. 434-2 est égale au salaire annuel multiplié par le taux d'incapacité permanente professionnelle préalablement réduit de moitié pour la partie de ce taux qui ne dépasse pas 50 % et augmenté de la moitié pour la partie qui excède 50 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L453 al. 1 ELEMENTS REGLEMENTAIRES
+
+#### Article R434-2-1
+
+En cas d'accidents successifs, le calcul de la part professionnelle de la rente afférente au dernier accident prend en compte la somme de tous les taux d'incapacité permanente professionnelle antérieurement reconnus, qu'ils aient donné lieu au versement d'une rente ou d'une indemnité en capital, pour déterminer, en application de l'article R. 434-2, la partie du taux de l'accident considéré inférieure ou supérieure à 50 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1
+
+#### Article R434-3
+
+I.-Le taux d'incapacité permanente professionnelle prévu au II de l'article L. 434-2 est fixé à 80 %.
+
+II.-Le montant annuel de la prestation complémentaire pour recours à tierce personne est fixé par décret.
+
+Il ne peut être inférieur au tiers du montant du salaire minimum mentionné au premier alinéa de l'article L. 434-16 lorsque la victime ne peut accomplir seule trois ou quatre des actes ordinaires de la vie figurant sur la grille d'appréciation des besoins d'assistance par une tierce personne prévue à l'article D. 434-2.
+
+Il ne peut être inférieur aux deux tiers du montant de ce salaire minimum lorsque la personne ne peut accomplir seule cinq ou six de ces actes.
+
+Il ne peut être inférieur à 100 % ni supérieur à 133 % du montant de ce salaire minimum lorsque la personne ne peut accomplir seule au moins sept de ces actes ou, lorsqu'en raison de troubles neuropsychiques, son état présente un danger pour elle-même ou pour autrui.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L453 al. 2 ELEMENTS REGLEMENTAIRES
+
+#### Article R434-4
+
+Lorsqu'à la date de consolidation d'un nouvel accident susceptible de donner lieu à une indemnité en capital, la somme des taux d'incapacité permanente professionnelle visés à l'article R. 434-1 atteint le taux de 10 %, la victime est informée par la caisse de son droit à bénéficier soit d'une rente qui tient compte de la ou des indemnités en capital précédemment versées, soit d'une indemnité en capital pour l'indemnisation de cet accident.
+
+En l'absence d'option de la victime dans un délai de deux mois à compter de la date de notification de cette information, la caisse verse au titre de ce nouvel accident une indemnité en capital dans les conditions prévues à l'article L. 434-1.
+
+L'option est souscrite à titre définitif.
+
+Lorsque la victime opte pour une rente, celle-ci est calculée conformément aux dispositions des articles R. 434-1-1-1, R. 434-2-1, R. 434-28 et R. 434-29 sur le salaire annuel perçu au moment de l'accident ouvrant droit à l'option et à l'âge de la victime au jour de la révision du taux ou de la consolidation de ce nouvel accident. Les arrérages annuels de la rente sont diminués de 30 % au plus, à concurrence d'une somme égale à la moitié du montant de la ou des indemnités en capital précédemment versées. Cette rente ne peut pas faire l'objet de la conversion mentionnée à l'article L. 434-3.
+
+Les modalités d'information de la victime et d'exercice de son droit d'option sont déterminées par un arrêté du ministre chargé de la sécurité sociale et du ministre chargé de l'agriculture.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L453 al. 3 ELEMENTS REGLEMENTAIRES
+
+#### Article R434-5
+
+Quels que soient le montant de la rente et le taux d'incapacité permanente professionnelle, le titulaire peut demander le bénéfice de la conversion partielle mentionnée à l'article L. 434-3.
+
+Si la part professionnelle de la rente est calculée sur un taux d'incapacité permanente professionnelle au plus égal à 50 %, le titulaire peut demander que le capital représentatif de cette part serve à constituer sur sa tête une rente viagère réversible pour moitié au plus sur la tête, selon le cas, soit de son conjoint, soit de son partenaire d'un pacte civil de solidarité, soit de son concubin. Si le taux d'incapacité permanente professionnelle est supérieur à 50 % cette transformation ne peut être demandée que pour la portion de la part professionnelle de la rente correspondant au taux d'incapacité permanente professionnelle de 50 %. La part professionnelle de la rente viagère est diminuée de façon qu'il ne résulte de la réversibilité aucune augmentation de charge pour la caisse.
+
+La conversion prévue ci-dessus est effectuée suivant le tarif arrêté par le ministre chargé de la sécurité sociale d'après le taux d'incapacité permanente fixé à la date de la demande.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret 46-2959 1946-12-31 art. 126 B al. 1 · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L462 al. 1 ELEMENTS REGLEMENTAIRES, al. 2, al. 3 ELEMENTS REGLEMENTAIRES, al. 4 ELEMENTS REGLEMENTAIRES
+
 #### Article R434-6
 
 La demande de conversion est adressée par le titulaire de la rente à la caisse primaire d'assurance maladie chargée du paiement de la rente sous pli recommandé avec demande d'accusé de réception.
@@ -521,6 +676,27 @@ Dès que la caisse primaire a connaissance du ou des accidents du travail entra�
 
 > Décret 84-1073 1984-12-03 art. 1 PARTIE · Décret 85-1353 1985-12-17 · Décret 2006-111 2006-02-02 art. 1 VII, VIII JORF 5 février 2006 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006 · Code de la sécurité sociale. - art. R434-19 (M) · Code de la sécurité sociale. - art. R434-19 (V)
 
+##### Article R434-21
+
+Par dérogation aux dispositions de l'article R. 434-20, le transfert est différé dans le cas où, à la date de réception de la demande, on se trouve dans l'un des cas suivants :
+
+1°) le taux de l'incapacité permanente professionnelle ou fonctionnelle n'a pas encore été fixé ;
+
+2°) la liquidation de la rente est en cours ;
+
+3°) une contestation est en cours, notamment sur un taux d'incapacité permanente professionnelle ou fonctionnelle, le caractère professionnel d'une lésion invoquée par la victime, le montant de la rente ;
+
+4°) une action récursoire est engagée par la caisse primaire en application des dispositions des articles L. 452-4, L. 452-5 et L. 454-1.
+
+Dans les cas énumérés ci-dessus, le transfert prend effet de la seconde échéance suivant la date à laquelle la décision prise par la caisse primaire ou par la juridiction compétente devient définitive, le paiement des arrérages en cours à cette date étant assuré par la caisse primaire avant son dessaisissement.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret 46-2959 1946-12-31 art. 126 F · Décret n°46-2959 du 31 décembre 1946 - art. 126 F (Ab) · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale. - art. R434-20 (M) · Code de la sécurité sociale. - art. R434-20 (V) · Code de la sécurité sociale. - art. R434-22 (M)
+
 ##### Article R434-22
 
 Le transfert de la charge de la gestion de la rente, dans les conditions prévues aux articles R. 434-20 et R. 434-21, n'entraîne un transfert de fonds que dans la limite des sommes dont le remboursement est opéré au profit de la caisse primaire dans les cas prévus aux articles L. 452-4, L. 452-5 et L. 454-1. En accord avec les caisses primaires intéressées, le débiteur peut, s'il y a lieu, rembourser directement à la caisse primaire à laquelle la rente a été transférée.
@@ -563,6 +739,17 @@ Le pourcentage de réduction prévu au premier alinéa de l'article L. 434-16 es
 Le salaire minimum prévu au premier alinéa de l'article L. 434-16 est fixé à 18 281,80 euros à la date du 1er avril 2016.
 
 > Décret n° 85-1353 du 17 décembre 1985 · Décret n°2016-398 du 1er avril 2016 - art. 3 · Code de la sécurité sociale L452 al. 1 ELEMENTS REGLEMENTAIRES · Code de la sécurité sociale. - art. R434-26 (T) · Code de la sécurité sociale. - art. R434-26 (V) · Code de la sécurité sociale. - art. R434-28 (T)
+
+##### Article R434-28
+
+Le salaire annuel sur lequel est calculée la part professionnelle de la rente prévue au 1° du I de l'article L. 434-2 et à l'article L. 434-16, s'il est supérieur au salaire minimum prévu au premier alinéa dudit article, et lorsqu'il s'agit de la victime de l'accident, quelle que soit la réduction de capacité subie, n'entre intégralement en compte pour le calcul de la rente que s'il ne dépasse pas le double de ce salaire minimum. S'il le dépasse, l'excédent n'est compté que pour un tiers. Toutefois, il n'est pas tenu compte de la fraction excédant huit fois le montant du salaire minimum.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale L458 · Code de la sécurité sociale. - art. R434-27 (M) · Code de la sécurité sociale. - art. R434-27 (T) · Code de la sécurité sociale. - art. R434-29 (T)
 
 ##### Article R434-29
 
@@ -609,6 +796,23 @@ Dès que ce document lui est parvenu ou, à défaut, après l'expiration du dél
 
 > Décret n°46-2959 du 31 décembre 1946 - art. 109 (Ab) · Décret 85-1353 1985-12-17 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006 · Code de la sécurité sociale. - art. R434-30 (M) · Code de la sécurité sociale. - art. R434-30 (V) · Code de la sécurité sociale. - art. R434-34 (T)
 
+##### Article R434-32
+
+Au vu de tous les renseignements recueillis, la caisse primaire se prononce sur l'existence d'une incapacité permanente et, le cas échéant, sur les taux d'incapacité permanente professionnelle et fonctionnelle de celle-ci et sur le montant de la rente due à la victime ou à ses ayants droit.
+
+La décision motivée fixant les deux taux d'incapacité est immédiatement notifiée par la caisse primaire par tout moyen permettant de déterminer la date de réception, avec mention des voies et délais de recours, à la victime ou à ses ayants droit et à l'employeur au service duquel se trouvait la victime au moment où est survenu l'accident. Le double de cette décision est envoyé à la caisse d'assurance retraite et de la santé au travail.
+
+La notification adressée à la victime ou à ses ayants droit invite ceux-ci à faire connaître à la caisse, dans un délai de dix jours, à l'aide d'un formulaire annexé à la notification, s'ils demandent l'envoi, soit à eux-mêmes, soit au médecin que désignent à cet effet la victime ou ses ayants droit, d'une copie du rapport médical prévu au cinquième alinéa de l'article R. 434-31.
+
+La caisse procède à cet envoi dès réception de la demande, en indiquant que la victime, ses ayants droit ou le médecin désigné à cet effet peuvent, dans un délai de quinzaine suivant la réception du rapport, prendre connaissance au service du contrôle médical de la caisse des autres pièces médicales.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n°46-2959 du 31 décembre 1946 - art. 121 (Ab) · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale. - art. R434-35 (M) · Code de la sécurité sociale. - art. R434-35 (T)
+
 #### Sous-section 4 : Entrée en jouissance et service de la rente
 
 
@@ -621,6 +825,21 @@ Les arrérages courent du lendemain de la date de consolidation de la blessure, 
  En cas de contestations autres que celles portant sur le caractère professionnel de l'accident, la caisse d'assurance retraite et de la santé au travail peut accorder des avances sur rentes payables dans les conditions prévues à l'alinéa précédent. Ces avances viennent en déduction du montant des indemnités journalières ou de la rente qui seraient reconnues être dues. Elles ne peuvent être inférieures à la rente proposée par la caisse.
 
 > Décret n°46-2959 du 31 décembre 1946 - art. 122 (Ab) · Décret n°2010-344 du 31 mars 2010 - art. 317 · Code de la sécurité sociale. - art. R434-36 (M) · Code de la sécurité sociale. - art. R434-36 (T)
+
+##### Article R434-34
+
+Les rentes mentionnées aux articles L 434-2, L. 434-8, L. 434-9, L. 434-10 et L. 434-13 sont payables à la résidence du titulaire, par mois et à terme échu.
+
+Les dates de paiement sont fixées par un arrêté du ministre chargé de la sécurité sociale.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+> Conformément à l'article 4 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue du ii du a du 18° de l'article 1er dudit décret, sont applicables à compter du 1er janvier 2028 aux rentes mentionnées à l'article L. 434-2 du code de la sécurité, dans sa rédaction en vigueur au moment de la publication du décret, qui ont été notifiées avant le 1er novembre 2026.
+>
+
+> Décret n°46-2959 du 31 décembre 1946 - art. 123 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1 · Code de la sécurité sociale. - art. R434-31 (T) · Code de la sécurité sociale. - art. R434-31 (V) · Code de la sécurité sociale. - art. R434-37 (M)
 
 ##### Article R434-34-1
 

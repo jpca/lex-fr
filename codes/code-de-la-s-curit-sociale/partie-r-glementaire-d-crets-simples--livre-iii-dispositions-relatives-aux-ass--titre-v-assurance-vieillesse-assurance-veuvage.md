@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-iii-dispositions-relatives-aux-ass — titre-v-assurance-vieillesse-assurance-veuvage"
 version_du: 2026-10-01
-articles: 87
+articles: 89
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -201,6 +201,30 @@ L'assuré qui demande le bénéfice des dispositions de l'article L. 351-1-3 pro
 >
 
 > Décret n°85-1354 du 17 décembre 1985 · Décret n°2025-1410 du 30 décembre 2025 - art. 2 (V)
+
+#### Article D351-1-9
+
+Le taux d'incapacité permanente professionnelle mentionné au I de l'article L. 351-1-4 est fixé à 20 %. Ce taux peut être atteint par l'addition de plusieurs taux d'incapacité permanente professionnelle reconnus à la suite d'une maladie professionnelle ou d'un accident du travail ayant entraîné des lésions identiques à celles indemnisées au titre d'une maladie professionnelle, sous réserve qu'un taux d'incapacité permanente professionnelle au moins égal à 10 % ait été reconnu au titre d'une même maladie professionnelle ou d'un même accident du travail.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
+
+#### Article D351-1-10
+
+I. ― Le taux d'incapacité permanente professionnelle mentionné au 1° du III de l'article L. 351-1-4 est fixé à 10 %. Ce taux doit être atteint au titre d'une même maladie professionnelle ou d'un même accident du travail.
+
+II. ― La durée d'exposition mentionnée au 2° du III de l'article L. 351-1-4 est fixée à dix-sept ans.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
 
 #### Article D351-1-11
 

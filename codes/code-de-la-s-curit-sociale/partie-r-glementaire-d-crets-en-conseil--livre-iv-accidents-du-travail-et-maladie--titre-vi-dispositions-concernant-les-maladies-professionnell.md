@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-en-conseil — livre-iv-accidents-du-travail-et-maladie — titre-vi-dispositions-concernant-les-maladies-professionnell"
 version_du: 2026-10-01
-articles: 9
+articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -64,6 +64,17 @@ Par dérogation aux dispositions de l'article R. 434-29, dans le cas où, au mom
 Ce même salaire fictif est pris en considération dans le cas où, à la date de la première constatation médicale de la maladie, dans le délai de prise en charge mentionné au cinquième alinéa de l'article L. 461-2, la victime n'exerçait plus aucune activité salariée ou assimilée.
 
 > Décret n°46-2959 du 31 décembre 1946 - art. 135 (Ab) · Décret 85-1353 1985-12-17 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006
+
+## Article R461-8
+
+Le taux d'incapacité permanente professionnelle mentionné au septième alinéa de l'article L. 461-1 est fixé à 25 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-354 du 7 mai 2026 - art. 1
 
 ## Article R461-9
 

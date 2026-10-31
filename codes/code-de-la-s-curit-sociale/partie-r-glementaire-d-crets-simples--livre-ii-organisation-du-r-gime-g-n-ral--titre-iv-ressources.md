@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-ii-organisation-du-r-gime-g-n-ral — titre-iv-ressources"
 version_du: 2026-10-01
-articles: 105
+articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -825,6 +825,99 @@ Ne sont pas compris dans la valeur du risque les dépenses liées aux accidents 
 
 > Arrêté du 14 décembre 1995 · Arrêté du 14 décembre 1995 - art. 1 (V) · Arrêté du 14 décembre 1995 - art. 2 (V) · Arrêté du 27 mars 1996 - art. 3 (V) · Arrêté du 27 décembre 1996 · Arrêté du 27 décembre 1996 - art. 1 (V)
 
+###### Article D242-6-5
+
+La valeur du risque mentionnée à l'article D. 242-6-4 pour le calcul du taux brut collectif comprend :
+
+1° La totalité des prestations et indemnités, autres que les rentes, versées au cours de la période triennale de référence ; les indemnités en capital sont affectées d'un coefficient fixé par arrêté du ministre chargé de la sécurité sociale et du ministre chargé du budget ; sont exclues les indemnités en capital versées après révision ou rechute ;
+
+2° Les capitaux représentatifs des rentes notifiées au cours de la période triennale de référence aux victimes atteintes, à la date de consolidation initiale de leur état de santé, d'une incapacité permanente professionnelle afférente à l'accident ou à la maladie concernés, à l'exception de l'incapacité permanente professionnelle reconnue après révision ou rechute ;
+
+3° Les capitaux correspondant aux accidents et maladies mortels dont le caractère professionnel a été reconnu au cours de la même période, que la victime ait ou non laissé des ayants droit.
+
+Un arrêté du ministre chargé de la sécurité sociale et du ministre chargé du budget fixe les bases d'évaluation forfaitaire des capitaux mentionnés aux 2° et 3°.
+
+Les dépenses engagées par les caisses d'assurance maladie par suite de la prise en charge de maladies professionnelles constatées ou contractées dans des conditions fixées par arrêté du ministre chargé de la sécurité sociale et du ministre chargé du budget ne sont pas comprises dans la valeur du risque mais sont inscrites à un compte spécial.
+
+Lorsque des recours sont engagés contre les tiers responsables d'accidents du travail, le montant des prestations et indemnités afférentes à ces accidents du travail est déduit de la valeur du risque au prorata du pourcentage de responsabilité mis à la charge du tiers responsable par voie amiable ou contentieuse.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1 · Code de la sécurité sociale. - art. D242-6-10 (V)
+
+###### Article D242-6-6
+
+La valeur du risque telle que mentionnée à l'article D. 242-6-4 pour le calcul du taux brut individuel comprend la somme des termes suivants :
+
+1° Le produit du nombre total d'accidents du travail ou de maladies professionnelles déclarés pendant la période triennale de référence ayant donné lieu à des soins ou ayant entraîné un arrêt de travail par le coût moyen de la catégorie dans laquelle est rattaché chaque accident ou chaque maladie ;
+
+2° Le produit du nombre total d'accidents du travail ou de maladies professionnelles ayant donné lieu à la notification, pendant la période triennale de référence, soit de la reconnaissance du caractère professionnel du décès de la victime, soit d'un taux d'incapacité permanente professionnelle par le coût moyen de la catégorie dans laquelle est rattaché chaque accident ou chaque maladie.
+
+Les accidents du travail et maladies professionnelles sont classés en six catégories d'incapacité temporaire et en quatre catégories d'incapacité permanente pour lesquelles sont calculés des coûts moyens.
+
+Les six catégories d'incapacité temporaire sont définies en fonction du nombre de jours d'arrêt de travail prescrits :
+
+-sans arrêt de travail ou arrêt de travail de moins de 4 jours ;
+
+-arrêts de travail de 4 jours à 15 jours ;
+
+-arrêts de travail de 16 jours à 45 jours ;
+
+-arrêts de travail de 46 jours à 90 jours ;
+
+-arrêts de travail de 91 jours à 150 jours ;
+
+-arrêts de travail de plus de 150 jours.
+
+Les quatre catégories d'incapacité permanente sont définies en fonction du taux d'incapacité :
+
+-incapacité permanente de moins de 10 % ;
+
+-incapacité permanente de 10 % à 19 % ;
+
+-incapacité permanente de 20 % à 39 % ;
+
+-incapacité permanente de 40 % et plus ou décès de la victime.
+
+Pour les entreprises de bâtiment et de travaux publics, les catégories d'incapacité permanente de 10 % à 100 % et celles concernant les décès sont les suivantes :
+
+-incapacité permanente ou décès pour les activités de gros œuvre ;
+
+-incapacité permanente ou décès pour les activités de second œuvre ;
+
+-incapacité permanente ou décès pour les activités de bureaux.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Arrêté du 6 décembre 1995 · Arrêté du 6 décembre 1995 - art. 1 (V) · Arrêté du 6 décembre 1995 - art. 2 (V) · Arrêté du 6 décembre 1995 - art. 3 (V) · Arrêté du 6 décembre 1995 - art. 4 (V) · Arrêté du 6 décembre 1995 - art. ANNEXE (M)
+
+###### Article D242-6-7
+
+L'accident du travail ou la maladie professionnelle ayant donné lieu à une incapacité temporaire est classé de manière définitive dans une des catégories définies à l'article D. 242-6-6, le 31 décembre de l'année qui suit celle de sa déclaration, sans prise en compte de l'incapacité temporaire reconnue après rechute.
+
+L'accident du travail ou la maladie professionnelle ayant donné lieu à une incapacité permanente professionnelle est classé de manière définitive dans une des catégories définies à l'article D. 242-6-6 lors de la première notification du taux d'incapacité permanente ou en cas de décès lors de la reconnaissance de son caractère professionnel, sans prise en compte de l'incapacité permanente reconnue après révision ou rechute ou du décès survenu après consolidation.
+
+L'accident du travail ou la maladie professionnelle donnant lieu à une incapacité temporaire puis à une incapacité permanente professionnelle est classé dans les catégories d'incapacité temporaire et d'incapacité permanente correspondantes.
+
+Les maladies professionnelles constatées ou contractées dans des conditions fixées par arrêté du ministre chargé de la sécurité sociale et du ministre chargé du budget ne sont pas imputées au compte de l'employeur mais sont inscrites à un compte spécial.
+
+L'accident du travail résultant d'une agression perpétrée au moyen d'armes ou d'explosifs n'est pas imputé au compte de l'employeur lorsque celle-ci est attribuable à un tiers qui n'a pu être identifié.
+
+Lorsque des recours sont engagés contre les tiers responsables d'accidents du travail, les montants des coûts moyens correspondant aux catégories dans lesquelles sont classées ces accidents sont proratisés selon le pourcentage de responsabilité mis à la charge du tiers responsable par voie amiable ou contentieuse.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
+
 ###### Article D242-6-8
 
 Les coûts moyens de chacune des catégories d'accident du travail ou de maladie professionnelle mentionnées à l'article D. 242-6-6 sont déterminés, pour chaque comité technique national mentionné à l'article L. 422-1, sur la base des résultats statistiques des trois dernières années connues de la valeur du risque définie à l'article D. 242-6-5, à laquelle est ajouté le montant des prestations et indemnités afférentes aux accidents du travail pour lesquels ont été engagés des recours contre les tiers responsables.
@@ -981,6 +1074,21 @@ Ne peut être considéré comme un établissement nouvellement créé celui issu
 Pour le calcul des taux nets de cotisation dus au titre des agents statutaires des industries électriques et gazières, les majorations visées aux 1° et 3° de l'article D. 242-6-9 sont prises en compte pour le quart de leur valeur.
 
 > Décret n°2010-753 du 5 juillet 2010 - art. 1 · Code de la sécurité sociale. - art. D242-6-14 (T) · Code de la sécurité sociale. - art. D242-6-23 (V)
+
+###### Article D242-6-19
+
+Pour les établissements ou groupes d'établissements qui ont été autorisés à assumer la charge partielle de la réparation des accidents du travail et des maladies professionnelles, en application de l'article L. 413-13, les taux nets de la cotisation due par les employeurs sont calculés selon les dispositions des articles D. 242-6-2 à D. 242-6-4 et D. 242-6-6 à D. 242-6-9, sous les réserves ci-après :
+
+1° Il n'est tenu compte, pour le calcul de la valeur du risque, que des coûts moyens des catégories relevant de l'incapacité permanente professionnelle définies à l'article D. 242-6-6 ;
+
+2° La majoration prévue au 1° de l'article D. 242-6-9 est diminuée de 30 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1 · Code de la sécurité sociale. - art. D242-6-14-1 (T)
 
 ###### Article D242-6-20
 
@@ -1344,6 +1452,27 @@ Ne sont pas compris dans la valeur du risque les dépenses liées aux accidents 
 La valeur du risque mentionnée à l'article D. 242-32 pour le calcul du taux brut collectif est déterminée suivant les mêmes règles que celles définies à l'article D. 242-6-5.
 
 > Décret n°2010-753 du 5 juillet 2010 - art. 2
+
+#### Article D242-34
+
+La valeur du risque mentionnée à l'article D. 242-32 pour le calcul du taux brut individuel est déterminée en application des articles D. 242-6-6 à D. 242-6-8.
+
+Toutefois, par dérogation au dernier alinéa de l'article D. 242-6-6, pour les entreprises de bâtiment et de travaux publics, les accidents du travail et les maladies professionnelles sont classés dans les catégories d'incapacité permanente professionnelle suivantes :
+
+-incapacité permanente professionnelle de moins de 10 % ;
+
+-incapacité permanente professionnelle de 10 % à 19 % ;
+
+-incapacité permanente professionnelle de 20 % à 39 % ;
+
+-incapacité permanente professionnelle de 40 % et plus ou décès de la victime.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
 
 #### Article D242-35
 

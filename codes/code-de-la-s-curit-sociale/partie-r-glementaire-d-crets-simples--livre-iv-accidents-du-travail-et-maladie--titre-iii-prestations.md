@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-iv-accidents-du-travail-et-maladie — titre-iii-prestations"
 version_du: 2026-10-01
-articles: 35
+articles: 39
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -185,6 +185,17 @@ Le montant des charges résultant de la présente sous-section est supporté par
 #### Sous-section 3 : Reconversion professionnelle
 
 
+##### Article D432-15
+
+Le taux d'incapacité permanente professionnelle mentionné à l'article L. 432-12 est fixé à 10 %.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
+
 ## Chapitre 3 : Indemnisation de l'incapacité temporaire
 
 
@@ -296,6 +307,127 @@ Pour l'application du deuxième alinéa de l'article L. 433-1 :
 ### Section 1 : Victimes
 
 
+#### Article D434-1
+
+Au 1er avril 2016, le montant de la part professionnelle de l'indemnité en capital mentionnée à l'article L. 434-1 est fixé selon le barème suivant :
+
+ |
+
+ TAUX D'INCAPACITÉ PERMANENTE
+
+(en pourcentage)
+
+ |
+
+ MONTANT DE L'INDEMNITÉ
+
+(en euros)
+
+ |
+
+ 1
+ |
+
+ 411,12
+
+ |
+
+ 2
+ |
+
+ 668,20
+
+ |
+
+ 3
+ |
+
+ 976,44
+
+ |
+
+ 4
+ |
+
+ 1 541,13
+
+ |
+
+ 5
+ |
+
+ 1 952,33
+
+ |
+
+ 6
+ |
+
+ 2 414,71
+
+ |
+
+ 7
+ |
+
+ 2 928,25
+
+ |
+
+ 8
+ |
+
+ 3 493,59
+
+ |
+
+ 9
+ |
+
+ 4 110,06
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-355 du 7 mai 2026 - art. 1
+
+#### Article D434-2
+
+I. ― Les besoins d'assistance par une tierce personne de la victime qui remplit la condition d'incapacité minimale mentionnée au II de l'article L. 434-2 sont déterminés par le médecin-conseil à partir de la grille d'appréciation des dix actes ordinaires de la vie prévue au II.
+
+Le montant mensuel de la prestation complémentaire pour recours à tierce personne est fixé à 541,22 € lorsque la victime ne peut accomplir seule trois ou quatre des dix actes de cette grille, à 1 082,43 € lorsqu'elle ne peut accomplir seule cinq ou six de ces actes et à 1 623,65 € lorsqu'elle ne peut accomplir seule au moins sept de ces actes ou lorsque, en raison de troubles neuropsychiques, son état présente un danger pour elle-même ou pour autrui.
+
+II. ― Les actes ordinaires de la vie pris en compte pour la détermination du montant de la prestation complémentaire pour recours à tierce personne sont énumérés dans la grille suivante :
+
+1. La victime peut-elle se lever seule et se coucher seule ?
+
+2. La victime peut-elle s'asseoir seule et se lever seule d'un siège ?
+
+3. La victime peut-elle se déplacer seule dans son logement, y compris en fauteuil roulant ?
+
+4. La victime peut-elle s'installer seule dans son fauteuil roulant et en sortir seule ?
+
+5. La victime peut-elle se relever seule en cas de chute ?
+
+6. La victime pourrait-elle quitter seule son logement en cas de danger ?
+
+7. La victime peut-elle se vêtir et se dévêtir totalement seule ?
+
+8. La victime peut-elle manger et boire seule ?
+
+9. La victime peut-elle aller uriner et aller à la selle sans aide ?
+
+10. La victime peut-elle mettre seule son appareil orthopédique ? (le cas échéant).
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
+
 #### Article D434-3
 
 La demande est adressée à la caisse primaire d'assurance maladie chargée du paiement de la majoration pour tierce personne. La décision de la caisse est adressée à la personne concernée par tout moyen permettant d'en déterminer la date de réception.
@@ -305,6 +437,17 @@ Lorsque le montant de la prestation complémentaire pour recours à tierce perso
 La date d'ouverture du droit à la prestation complémentaire pour recours à tierce personne est le premier jour du mois du dépôt de la demande.
 
 > Décret n°2013-278 du 2 avril 2013 - art. 1
+
+#### Article D434-3-1
+
+Les assurés indemnisés au titre d'une incapacité permanente professionnelle d'un taux au moins égal à 10 % reçoivent, à leur cinquante-neuvième anniversaire, une information assurée par la Caisse nationale d'assurance vieillesse sur le dispositif mentionné à l'article L. 351-1-4.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret n°2026-355 du 7 mai 2026 - art. 1
 
 ### Section 2 : Ayants droit
 

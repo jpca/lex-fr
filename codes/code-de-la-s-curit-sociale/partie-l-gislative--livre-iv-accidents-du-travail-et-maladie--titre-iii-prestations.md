@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-iv-accidents-du-travail-et-maladie — titre-iii-prestations"
 version_du: 2026-10-01
-articles: 38
+articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,6 +13,27 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre 1er : Dispositions générales
 
+
+### Article L431-1
+
+Les prestations accordées aux bénéficiaires du présent livre comprennent :
+
+1°) la couverture des frais médicaux, chirurgicaux, pharmaceutiques et accessoires, des frais liés à l'accident afférents aux produits et prestations inscrits sur la liste prévue à l'article L. 165-1 et aux prothèses dentaires inscrites sur la liste prévue à l'article L. 162-1-7, des frais de transport de la victime à sa résidence habituelle ou à l'établissement hospitalier et, d'une façon générale, la prise en charge des frais nécessités par le traitement, la réadaptation fonctionnelle, la rééducation professionnelle, le reclassement et la reconversion professionnelle de la victime. Ces prestations sont accordées qu'il y ait ou non interruption de travail ;
+
+2°) l'indemnité journalière due à la victime pendant la période d'incapacité temporaire qui l'oblige à interrompre son travail ; lorsque la victime est pupille de l'éducation surveillée, l'indemnité journalière n'est pas due aussi longtemps que la victime le demeure sous réserve de dispositions fixées par décret en Conseil d'Etat ;
+
+3°) les prestations autres que les rentes, dues en cas d'accident suivi de mort ;
+
+4°) pour les victimes atteintes d'une incapacité permanente, une indemnité en capital lorsque le taux de l'incapacité professionnelle est inférieur à un taux déterminé, une rente au-delà et, en cas de mort, les rentes dues aux ayants droit de la victime.
+
+La charge des prestations et indemnités prévues par le présent livre incombe aux caisses d'assurance maladie.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n°83-396 du 18 mai 1983 - art. 24 (Ab) · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L434 ELEMENTS LEGISLATIFS, L435 al. 1 · Code de la sécurité sociale. - art. R431-1 (V)
 
 ### Article L431-2
 
@@ -234,6 +255,61 @@ L'indemnité journalière n'est cessible et saisissable que dans les limites fix
 ### Section 1 : Victimes
 
 
+#### Article L434-1 A
+
+L'indemnisation de l'incapacité permanente dont est atteinte la victime d'un accident du travail ou d'une maladie professionnelle comprend celle due au titre de son incapacité permanente professionnelle ainsi que celle due au titre de son incapacité permanente fonctionnelle.
+
+Le taux de l'incapacité permanente professionnelle est déterminé d'après la nature de l'infirmité, l'état général, l'âge et les facultés physiques et mentales de la victime ainsi que d'après ses aptitudes et sa qualification professionnelle, à partir d'un barème indicatif d'incapacité professionnelle des accidents du travail et des maladies professionnelles déterminé par arrêté des ministres chargés du travail et de la santé.
+
+Le taux de l'incapacité permanente fonctionnelle est déterminé en fonction des atteintes persistant après la consolidation qui relèvent du déficit fonctionnel permanent, à partir d'un barème indicatif déterminé par arrêté des ministres chargés du travail et de la santé.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> LOI n°2025-199 du 28 février 2025 - art. 90 (M)
+
+#### Article L434-1
+
+Une indemnité en capital est attribuée à la victime d'un accident du travail atteinte d'une incapacité permanente professionnelle inférieure à un pourcentage déterminé. Elle est constituée :
+
+1° D'une part professionnelle correspondant à la perte de gains professionnels et à l'incidence professionnelle de l'incapacité. Son montant est déterminé, en fonction du taux d'incapacité permanente professionnelle de la victime, par un barème forfaitaire fixé par décret et revalorisé au 1er avril de chaque année par application du coefficient mentionné à l'article L. 161-25. Elle est révisée lorsque le taux d'incapacité permanente professionnelle de la victime augmente tout en restant inférieur à un pourcentage déterminé. Cette part est due même si la consolidation intervient alors que la victime est bénéficiaire d'une pension de retraite ;
+
+2° D'une part fonctionnelle correspondant au déficit fonctionnel permanent de la victime. Son montant est égal au nombre de points d'incapacité permanente fonctionnelle multiplié par un pourcentage d'une valeur de point fixée par un référentiel prenant en compte l'âge de la victime. Ce pourcentage et ce référentiel sont définis par arrêté des ministres chargés du travail et de la santé. Cet arrêté définit également les conditions dans lesquelles ce référentiel est actualisé. Le montant de cette part est révisé lorsque le taux d'incapacité permanente fonctionnelle de la victime augmente.
+
+Cette indemnité est versée lorsque la décision est devenue définitive. Elle est incessible et insaisissable.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L450-1 ELEMENTS LEGISLATIFS · Code de la sécurité sociale. - art. D434-1 (M) · Code de la sécurité sociale. - art. R434-1 (V) · Code de la sécurité sociale. - art. R434-1-1 (V)
+
+#### Article L434-2
+
+I. - Lorsque l'incapacité permanente professionnelle est égale ou supérieure à un taux minimum, la victime a droit à une rente composée :
+
+1° D'une part professionnelle correspondant à la perte de gains professionnels et à l'incidence professionnelle de l'incapacité. Elle est égale au taux d'incapacité permanente professionnelle multiplié par le salaire annuel issu de l'application de la formule dégressive mentionnée au dernier alinéa de l'article L. 434-16 ou, si ce salaire annuel est inférieur au minimum mentionné au premier alinéa du même article L. 434-16, par ce minimum. Le taux d'incapacité permanente professionnelle peut être réduit ou augmenté en fonction de la gravité de cette incapacité. Cette part est due même si la consolidation intervient alors que la victime est bénéficiaire d'une pension de retraite ;
+
+2° D'une part fonctionnelle correspondant au déficit fonctionnel permanent de la victime. Elle est égale au nombre de points d'incapacité permanente fonctionnelle multiplié par un pourcentage d'une valeur de point fixée par un référentiel prenant en compte l'âge de la victime. Ce pourcentage et ce référentiel sont définis par arrêté des ministres chargés du travail et de la santé. Cet arrêté définit également les conditions dans lesquelles ce référentiel est actualisé. Lorsque l'incapacité permanente fonctionnelle est supérieure ou égale à un taux minimal, cette part peut être partiellement versée en capital, dans des conditions définies par arrêté.
+
+II. - La victime titulaire d'une rente, dont l'incapacité permanente professionnelle est égale ou supérieure à un taux minimum, a droit à une prestation complémentaire pour recours à tierce personne lorsqu'elle est dans l'incapacité d'accomplir seule les actes ordinaires de la vie. Le barème de cette prestation est fixé en fonction des besoins d'assistance par une tierce personne de la victime, évalués selon des modalités précisées par décret. Elle est revalorisée au 1er avril de chaque année par application du coefficient mentionné à l'article L. 161-25.
+
+III. - En cas d'accidents successifs, les taux ou la somme des taux d'incapacité permanente antérieurement reconnue constituent le point de départ de la réduction ou de l'augmentation prévue au 1° du I du présent article pour le calcul de la rente afférente au dernier accident. Lorsque, par suite d'un ou plusieurs accidents du travail, la somme des taux d'incapacité permanente professionnelle est égale ou supérieure à un taux minimum, l'indemnisation se fait, sur demande de la victime, soit par l'attribution d'une rente qui tient compte de la ou des indemnités en capital précédemment versées, soit par l'attribution d'une indemnité en capital dans les conditions prévues à l'article L. 434-1. Le montant de la part professionnelle de la rente afférente au dernier accident ne peut dépasser le montant de la part professionnelle du salaire servant de base au calcul de la rente.
+
+IV. - Lorsque l'état d'incapacité apprécié conformément aux dispositions du présent article est susceptible d'ouvrir droit, si cet état relève de l'assurance invalidité, à une pension dans les conditions prévues par les articles L. 341-1 et suivants, la rente accordée à la victime en vertu du présent titre dans le cas où elle est inférieure à ladite pension d'invalidité, est portée au montant de celle-ci. Toutefois, cette disposition n'est pas applicable si la victime est déjà titulaire d'une pension d'invalidité des assurances sociales.
+
+Les victimes titulaires d'une rente sont informées, selon des modalités prévues par décret, des dispositions prévues à l'article L. 351-1-4 avant un âge fixé par décret.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L453 al. 1 ELEMENTS LEGISLATIFS, al. 2 ELEMENTS LEGISLATIFS, al. 3 ELEMENTS LEGISLATIFS, al. 4 · Code de la sécurité sociale. - art. R434-1 (V) · Code de la sécurité sociale. - art. R434-1-1 (V) · Code de la sécurité sociale. - art. R434-3 (V) · Code de la sécurité sociale. - art. R434-4 (M)
+
 #### Article L434-3
 
 La victime titulaire d'une rente mentionnée au I de l'article L. 434-2 peut en demander la conversion partielle en rente réversible au bénéfice de son conjoint, du partenaire lié à elle par un pacte civil de solidarité ou de son concubin. Les conditions de cette conversion sont fixées par décret en Conseil d'Etat.
@@ -390,6 +466,45 @@ Le total des rentes allouées en application du présent article à l'ensemble d
 
 #### Sous-section 2 : Calcul de la rente
 
+
+##### Article L434-15
+
+Les rentes dues aux victimes atteintes d'une incapacité permanente professionnelle égale ou supérieure à un taux minimum ou, en cas de mort, à leurs ayants droit, sont calculées d'après le salaire annuel de la victime.
+
+Le salaire servant de base au calcul de la rente est déterminé suivant les modalités fixées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L451 al. 1 ELEMENTS LEGISLATIFS, al. 2 · Code de la sécurité sociale. - art. R434-25 (V) · Code de la sécurité sociale. - art. R434-26 (T)
+
+##### Article L434-16
+
+La rente due aux ayants droit de la victime d'un accident mortel ou à la victime d'un accident ayant occasionné une réduction de capacité égale ou supérieure à un taux minimum ne peut être calculée sur un salaire annuel inférieur à un minimum déterminé au 1er avril de chaque année d'après le coefficient mentionné à l'article L. 161-25, compte tenu du III de l'article L. 434-2.
+
+Dans tous les cas où l'article L. 434-2 et les articles L. 434-7 et suivants déterminent en fonction du salaire annuel une rente individuelle ou collective, ou la limite assignée à l'ensemble des rentes dues aux ayants droit de la victime, le salaire annuel est le salaire réduit, le cas échéant, par application de l'alinéa suivant.
+
+Lorsqu'il s'agit de la victime de l'accident, quelle que soit la réduction de capacité subie, si son salaire annuel est supérieur au salaire minimum déterminé à l'alinéa précédent, le calcul de la rente est effectué selon une formule dégressive dont les modalités sont déterminées par un décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L452 al. 1 ELEMENTS LEGISLATIFS, al. 2 ELEMENTS LEGISLATIFS · Code de la sécurité sociale. - art. R434-26 (V) · Code de la sécurité sociale. - art. R434-27 (M) · Code de la sécurité sociale. - art. R434-28 (T)
+
+##### Article L434-17
+
+Les rentes mentionnées à l'article L. 434-15 sont revalorisées au 1er avril de chaque année par application du coefficient mentionné à l'article L. 161-25. La part versée en capital mentionnée au 2° du I de l'article L. 434-2 est exclue de la revalorisation.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L455 al. 1
 
 #### Sous-section 4 : Entrée en jouissance et service de la rente
 

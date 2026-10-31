@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-iv-accidents-du-travail-et-maladie — titre-v-faute-de-l-assur-ou-d-un-tiers"
 version_du: 2026-10-01
-articles: 12
+articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -33,6 +33,42 @@ Sous réserve des dispositions prévues aux articles L. 452-1 à L. 452-5, L. 45
 Lorsque l'accident est dû à la faute inexcusable de l'employeur ou de ceux qu'il s'est substitués dans la direction, la victime ou ses ayants droit ont droit à une indemnisation complémentaire dans les conditions définies aux articles suivants.
 
 > Décret 85-1353 1985-12-17 · Décret 85-1353 1985-12-17 art. 1 JORF 21 décembre 1985 · Code de la sécurité sociale L468 · Code de la sécurité sociale. - art. L455-2 (M)
+
+### Article L452-2
+
+Dans le cas mentionné à l'article précédent, la victime ou ses ayants droit reçoivent une majoration des indemnités qui leur sont dues en vertu du présent livre.
+
+Lorsqu'une indemnité en capital a été attribuée à la victime, le montant de la majoration ne peut dépasser le montant de ladite indemnité.
+
+Lorsqu'une rente a été attribuée à la victime, la majoration porte sur la part professionnelle et la part fonctionnelle mentionnées respectivement au 1° et au 2° du I de l'article L. 434-2. Le montant de la majoration de la part professionnelle est fixé de telle sorte que la rente part professionnelle majorée allouée à la victime ne puisse excéder, soit la fraction du salaire annuel correspondant à la réduction de capacité, soit le montant de ce salaire dans le cas d'incapacité totale. Le montant de la majoration de la part fonctionnelle est fixé de sorte que la part fonctionnelle majorée allouée à la victime ne puisse excéder le montant total correspondant au nombre de points d'incapacité fonctionnelle multiplié par la valeur du point fixée par le référentiel mentionné au 2° du I de l'article L. 434-2. A la demande de la victime, le montant de la majoration de la part fonctionnelle peut être versé en capital, dans des conditions définies par arrêté.
+
+En cas d'accident suivi de mort, le montant de la majoration est fixé sans que le total des rentes et des majorations servies à l'ensemble des ayants droit puisse dépasser le montant du salaire annuel ; lorsque la rente d'un ayant droit cesse d'être due, le montant de la majoration correspondant à la ou aux dernières rentes servies est ajusté de façon à maintenir le montant global des rentes majorées tel qu'il avait été fixé initialement ; dans le cas où le conjoint, le partenaire d'un pacte civil de solidarité ou le concubin survivant recouvre son droit à la rente en application du troisième alinéa de l'article L. 434-9, la majoration dont il bénéficiait est rétablie à son profit.
+
+Le salaire annuel et la majoration visée au troisième et au quatrième alinéa du présent article sont soumis à la revalorisation prévue pour les rentes par l'article L. 434-17, à l'exception de la majoration de la part fonctionnelle lorsqu'elle est versée en capital.
+
+La majoration est payée par la caisse, qui en récupère le capital représentatif auprès de l'employeur dans des conditions déterminées par décret.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L468 al. 1 ELEMENTS LEGISLATIFS
+
+### Article L452-3
+
+Indépendamment de la majoration de rente qu'elle reçoit en vertu de l'article précédent, la victime a le droit de demander à l'employeur devant la juridiction de sécurité sociale la réparation de l'ensemble des préjudices ne faisant pas l'objet d'une réparation forfaitaire au titre du présent livre, notamment du préjudice causé par les souffrances physiques et morales par elle endurées avant la date de consolidation, de ses préjudices esthétiques et d'agrément ainsi que celle du préjudice résultant de la perte ou de la diminution de ses possibilités de promotion professionnelle. Si la victime est atteinte d'un taux d'incapacité permanente de 100 %, il lui est alloué, en outre, une indemnité forfaitaire égale au montant du salaire minimum légal en vigueur à la date de consolidation.
+
+De même, en cas d'accident suivi de mort, les ayants droit de la victime mentionnés aux articles L. 434-7 et suivants ainsi que les ascendants et descendants qui n'ont pas droit à une rente en vertu desdits articles, peuvent demander à l'employeur réparation du préjudice moral devant la juridiction précitée.
+
+La réparation de ces préjudices est versée directement aux bénéficiaires par la caisse qui en récupère le montant auprès de l'employeur.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L468 al. 2
 
 ### Article L452-3-1
 
