@@ -1,5 +1,5 @@
 {
- "articles": 13527,
+ "articles": 13531,
  "cid": "LEGITEXT000006072665",
  "etat": "VIGUEUR",
  "fichiers": 286,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code de la santé publique",
  "titrefull": "Code de la santé publique",
- "version_du": "2026-09-26",
+ "version_du": "2026-11-01",
  "versions_a_venir": [
-  "2026-11-01",
   "2027-01-01",
   "2027-02-01",
   "2027-09-01",

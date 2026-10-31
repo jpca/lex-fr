@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-r-glementaire — livre-pr-liminaire-dispositions-communes — titre-iv-la-soci-t-interprofessionnelle-de-soins-ambulatoire"
-version_du: 2026-09-26
+version_du: 2026-11-01
 articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

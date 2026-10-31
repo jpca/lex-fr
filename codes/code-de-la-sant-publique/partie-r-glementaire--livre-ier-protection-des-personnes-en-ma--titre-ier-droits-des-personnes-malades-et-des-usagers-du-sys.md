@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-r-glementaire — livre-ier-protection-des-personnes-en-ma — titre-ier-droits-des-personnes-malades-et-des-usagers-du-sys"
-version_du: 2026-09-26
+version_du: 2026-11-01
 articles: 250
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
