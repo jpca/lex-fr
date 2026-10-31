@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-l-gislative — livre-ii-le-contrat-de-travail — titre-iii-rupture-du-contrat-de-travail-dur-e-ind-termin-e"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 221
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

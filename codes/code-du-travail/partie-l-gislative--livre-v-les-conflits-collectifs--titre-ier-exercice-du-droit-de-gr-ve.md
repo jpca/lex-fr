@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-l-gislative — livre-v-les-conflits-collectifs — titre-ier-exercice-du-droit-de-gr-ve"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

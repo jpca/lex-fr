@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-l-gislative — livre-ii-la-n-gociation-collective-les-c — titre-ii-objet-et-contenu-des-conventions-et-accords-collect"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

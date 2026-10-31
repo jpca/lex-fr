@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-r-glementaire — livre-iii-voyageurs-repr-sentants-ou-pla — titre-iv-travailleurs-utilisant-une-plateforme-de-mise-en-re"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 160
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-r-glementaire — livre-ier-dispositions-pr-liminaires — titre-iv-egalit-professionnelle-entre-les-femmes-et-les-homm"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-l-gislative — livre-ier-dur-e-du-travail-repos-et-cong — titre-vii-contr-le-de-la-dur-e-du-travail-et-des-repos"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
