@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-l-gislative — livre-v-organismes-professionnels-agrico — titre-ier-du-r-seau-des-chambres-d-agriculture"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 42
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

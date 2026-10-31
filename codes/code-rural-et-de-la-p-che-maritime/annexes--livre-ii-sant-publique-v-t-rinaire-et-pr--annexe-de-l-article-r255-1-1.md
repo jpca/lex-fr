@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "annexes — livre-ii-sant-publique-v-t-rinaire-et-pr — annexe-de-l-article-r255-1-1"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

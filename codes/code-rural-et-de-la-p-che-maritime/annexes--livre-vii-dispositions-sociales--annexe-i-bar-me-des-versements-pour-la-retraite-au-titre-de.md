@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "annexes — livre-vii-dispositions-sociales — annexe-i-bar-me-des-versements-pour-la-retraite-au-titre-de"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

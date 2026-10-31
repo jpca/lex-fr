@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-r-glementaire — livre-ii-alimentation-sant-publique-v-t — titre-iv-l-exercice-de-la-profession-de-v-t-rinaire"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 266
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

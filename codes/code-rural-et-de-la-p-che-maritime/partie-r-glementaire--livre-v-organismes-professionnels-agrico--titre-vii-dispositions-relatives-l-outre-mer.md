@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-r-glementaire — livre-v-organismes-professionnels-agrico — titre-vii-dispositions-relatives-l-outre-mer"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 61
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

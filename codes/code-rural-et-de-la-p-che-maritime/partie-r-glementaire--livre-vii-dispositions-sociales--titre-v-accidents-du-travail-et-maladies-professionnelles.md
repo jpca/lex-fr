@@ -2,8 +2,8 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-r-glementaire — livre-vii-dispositions-sociales — titre-v-accidents-du-travail-et-maladies-professionnelles"
-version_du: 2026-10-01
-articles: 255
+version_du: 2026-11-01
+articles: 257
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -860,6 +860,25 @@ Pour l'application des dispositions de l'article R. 434-17 du code de la sécuri
 
 > Décret 73-752 1973-07-31 art. 27 · Décret n° 2005-368 du 19 avril 2005 · Décret n°2017-1492 du 25 octobre 2017 - art. 23
 
+###### Article R751-63
+
+Au vu de tous les renseignements recueillis, la caisse de mutualité sociale agricole se prononce sur l'existence d'une incapacité permanente et, le cas échéant, sur les taux d'incapacité permanente professionnelle et fonctionnelle.
+
+Elle évalue compte tenu du salaire annuel de la victime, apprécié conformément aux dispositions des articles R. 751-57 à R. 751-59, le montant de la part professionnelle de la rente due à la victime ou à ses ayants droit sur la base du taux d'incapacité permanente professionnelle mentionné au premier alinéa.
+
+La décision motivée est immédiatement notifiée par la caisse par tout moyen conférant date certaine, avec mention des taux d'incapacité permanente professionnelle et fonctionnelle, des éléments de calcul de la rente ainsi que des voies et délais de recours, à la victime ou à ses ayants droit et à l'employeur au service duquel se trouvait la victime au moment où est survenu l'accident.
+
+La caisse procède à la liquidation de la rente à l'expiration du délai d'un mois suivant la date de notification de sa décision, sauf si un recours mentionné aux chapitres Ier et II du titre IV du livre Ier du code de la sécurité sociale a été introduit.
+
+En cas de nouvelle fixation des réparations motivées par une atténuation ou une aggravation de l'infirmité de la victime ou par son décès des suites de l'accident, les taux d'incapacité permanente professionnelle et fonctionnelle et le montant de la rente font l'objet d'une nouvelle décision de la caisse notifiée à la victime ou à ses ayants droit.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-354 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026 dans les conditions prévues à l'article 90 de la loi n° 2025-199 du 28 février 2025.
+>
+
+> Décret 73-752 1973-07-31 art. 29, al. 1 à 12 · Décret n°2026-354 du 7 mai 2026 - art. 2
+
 ###### Article R751-64
 
 Les décisions prises par la caisse en application de l'article R. 751-63 sont médicalement motivées. La notification adressée à la victime invite celle-ci à faire connaître à la caisse, dans un délai de dix jours, à l'aide d'un formulaire annexé à la notification, si elle demande l'envoi, soit à elle-même, soit au médecin qu'elle désigne à cet effet, d'une copie du rapport médical établi par le médecin conseil de la caisse. La caisse procède à cet envoi dès réception de la demande, en indiquant que la victime ou le médecin qu'elle désigne à cet effet peuvent, dans un délai de quinzaine suivant la réception du rapport, prendre connaissance au service du contrôle médical des autres pièces médicales.
@@ -962,6 +981,27 @@ Le taux de risque est déterminé par le rapport de la valeur du risque propre �
 Le taux de risque trajet est déterminé par le rapport de la valeur du risque trajet de l'ensemble des catégories de risque et de la masse salariale totale versée au personnel de l'ensemble de ces catégories au cours des trois dernières années connues.
 
 > Décret 73-523 1973-06-08 art. 2, al. 1 à 4 · Décret n°73-523 du 8 juin 1973 - art. 2 (M) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2017-1769 du 27 décembre 2017 - art. 4
+
+###### Article D751-76
+
+La valeur du risque calculée pour la période triennale de référence comprend :
+
+1° La totalité des frais de santé et indemnités autres que les rentes, y compris celles afférentes à la rééducation et à la réadaptation professionnelle versée au cours de cette période ;
+
+2° Les capitaux représentatifs des rentes attribuées en premier règlement définitif au cours de ladite période aux victimes atteintes d'une incapacité permanente professionnelle, ces capitaux comprenant les frais d'appareillage ;
+
+3° Les capitaux correspondant aux accidents mortels dont le caractère professionnel a été reconnu au cours de cette période, que la victime ait ou non des ayants droit, ces capitaux comprenant les frais funéraires.
+
+Les bases d'évaluation forfaitaire des capitaux définis aux 2° et 3° ci-dessus sont déterminées par arrêté conjoint du ministre chargé de l'agriculture, du ministre chargé de la sécurité sociale et du ministre chargé du budget.
+
+Les dépenses liées à la reconversion professionnelle prévue à l'article L. 752-3 ne sont pas comprises dans la valeur du risque mentionnée au premier alinéa.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-355 du 7 mai 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er novembre 2026.
+>
+
+> Décret 73-523 1973-06-08 art. 2, al. 5 à 9 · Décret n°73-523 du 8 juin 1973 - art. 2 (M) · Décret n°2026-355 du 7 mai 2026 - art. 2
 
 ###### Article D751-77
 
