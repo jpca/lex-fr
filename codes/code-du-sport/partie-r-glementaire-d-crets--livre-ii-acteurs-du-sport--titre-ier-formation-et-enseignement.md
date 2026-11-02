@@ -2441,7 +2441,7 @@ Ces arrêtés définissent les référentiels professionnels, de certification, 
 
 Ils peuvent être enregistrés au répertoire spécifique mentionné à l'article L. 6113-6 du code du travail.
 
-> Décret n°2006-1419 du 20 novembre 2006 - art. 15 (Ab) · Décret n°2007-1133 du 24 juillet 2007 · Décret n°2024-979 du 6 novembre 2024 - art. 13 · Art. 15 du décret n° 2006-1419 du 20 novembre 2006 portant règlement général du diplôme d'Etat supérieur de la jeunesse, de l'éducation populaire et du sport délivré par le ministère chargé de la jeunesse et des sports
+> Décret n°2006-1419 du 20 novembre 2006 - art. 15 (Ab) · Décret n°2007-1133 du 24 juillet 2007 · Art. 15 du décret n° 2006-1419 du 20 novembre 2006 portant règlement général du diplôme d'Etat supérieur de la jeunesse, de l'éducation populaire et du sport délivré par le ministère chargé de la jeunesse et des sports · Décret n°2024-979 du 6 novembre 2024 - art. 13
 
 ###### Article D212-66
 
