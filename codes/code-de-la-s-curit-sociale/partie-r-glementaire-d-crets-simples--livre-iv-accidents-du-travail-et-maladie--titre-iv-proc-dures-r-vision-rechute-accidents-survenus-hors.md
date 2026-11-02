@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-iv-accidents-du-travail-et-maladie — titre-iv-proc-dures-r-vision-rechute-accidents-survenus-hors"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-v-prestations-familiales-et-presta — titre-i-champ-d-application-g-n-ralit-s"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 8
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

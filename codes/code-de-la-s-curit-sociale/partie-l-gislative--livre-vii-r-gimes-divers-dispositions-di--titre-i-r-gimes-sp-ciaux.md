@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-vii-r-gimes-divers-dispositions-di — titre-i-r-gimes-sp-ciaux"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

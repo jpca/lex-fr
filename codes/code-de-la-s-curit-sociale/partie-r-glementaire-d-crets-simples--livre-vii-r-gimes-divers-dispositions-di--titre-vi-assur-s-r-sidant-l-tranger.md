@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-vii-r-gimes-divers-dispositions-di — titre-vi-assur-s-r-sidant-l-tranger"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 62
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

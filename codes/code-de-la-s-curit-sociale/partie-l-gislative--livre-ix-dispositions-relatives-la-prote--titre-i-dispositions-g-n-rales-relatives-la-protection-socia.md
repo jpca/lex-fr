@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-ix-dispositions-relatives-la-prote — titre-i-dispositions-g-n-rales-relatives-la-protection-socia"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 21
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,8 +2,8 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-iii-dispositions-relatives-aux-ass — titre-v-assurance-vieillesse-assurance-veuvage"
-version_du: 2026-10-01
-articles: 70
+version_du: 2026-11-01
+articles: 71
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -160,6 +160,35 @@ Les périodes d'assurance ne peuvent être retenues, pour la détermination du d
 L'assuré qui pendant tout ou partie d'un congé formation n'a reçu aucune rémunération de son employeur est réputé, par dérogation au premier alinéa, avoir subi, au titre de cette période, des retenues égales à celles qu'il a effectivement subies au titre de la période immédiatement antérieure de même durée pendant laquelle il a perçu la rémunération prévue par son contrat de travail.
 
 > Décret 45-0179 1945-12-29 art. 71 2 bis · Décret n°45-0179 du 29 décembre 1945 - art. 81 c (Ab) · Décret n°45-0179 du 29 décembre 1945 - art. 82 (Ab) · Décret n°45-0179 du 29 décembre 1945 - art. 90 (Ab) · Décret n°45-0179 du 29 décembre 1945 - art. 91 (Ab) · LOI n°2015-1702 du 21 décembre 2015 - art. 52
+
+##### Article L351-3
+
+Sont prises en considération en vue de l'ouverture du droit à pension, dans des conditions fixées par décret en Conseil d'Etat :
+
+1°) les périodes pendant lesquelles l'assuré a bénéficié des prestations maladie, maternité, invalidité, accident du travail ou du congé supplémentaire de naissance et celles postérieures au 1er juillet 1930 pendant lesquelles les travailleurs salariés ont perçu une rente d'accident du travail prenant effet antérieurement à la date susmentionnée, pour une incapacité permanente professionnelle au moins égale à un taux fixé par le même décret ;
+
+2°) les périodes pendant lesquelles l'assuré a bénéficié de l'un des revenus de remplacement mentionnés à l'article L. 5421-2 du code du travail ou de l'une des allocations mentionnées à l'article L. 1233-68 du même code ou d'une allocation versée en cas d'absence complète d'activité, par application d'accords professionnels ou interprofessionnels, nationaux ou régionaux, mentionnés à l'article L. 5123-6 dudit code ou de la rémunération prévue à l'article L. 1233-72 du code du travail ou de l'allocation versée au titre du congé d'accompagnement spécifique pour le maintien dans l'emploi créé par l'ordonnance n° 2020-921 du 29 juillet 2020 portant diverses mesures d'accompagnement des salariés dans le cadre de la fermeture des centrales à charbon ou de l'indemnité horaire mentionnée au II de l'article L. 5122-1 du code du travail ;
+
+3°) dans les conditions et limites fixées par le décret prévu au présent article, les périodes pendant lesquelles l'assuré s'est trouvé, avant l'âge fixé par le même décret, en état de chômage involontaire non indemnisé ;
+
+4°) les périodes pendant lesquelles l'assuré a effectué son service national légal ou a été présent sous les drapeaux par suite de mobilisation ou comme volontaire en temps de guerre ;
+
+5°) les périodes postérieures au 1er septembre 1939, pour les assurés qui ont été prisonniers, déportés, réfractaires, réfugiés, sinistrés, requis au titre d'un service de travail obligatoire ou placés, du fait de la guerre, dans des conditions telles que les cotisations versées par eux n'ont pu être constatées ou ne peuvent être justifiées ; des arrêtés ministériels fixent, pour ces années, les justifications à produire par les intéressés ;
+
+6°) sauf dans la mesure où elle s'impute sur la durée de la peine, toute période de détention provisoire accomplie par une personne qui, au moment de son incarcération, relevait de l'assurance obligatoire ;
+
+7° Dans des conditions et limites d'âge, de ressources et de nombre total de trimestres validés à ce titre, fixées par le décret prévu au présent article, et sans condition d'affiliation préalable, les périodes n'ayant pas donné lieu à validation à un autre titre dans un régime de base pendant lesquelles une personne a été inscrite en tant que sportif de haut niveau sur la liste mentionnée au premier alinéa de l'article L. 221-2 du code du sport ;
+
+8° Les périodes de stage mentionnées à l'article L. 6342-3 du code du travail ;
+
+9° Les périodes de stage dont les cotisations sociales ont été prises en charge par l'Etat et ayant pour finalité l'insertion dans l'emploi par la pratique d'une activité professionnelle définies par décret en Conseil d'Etat ainsi que celles mentionnées à l'article 3 de la loi n° 79-575 du 10 juillet 1979 portant diverses mesures en faveur de l'emploi et à l'article L. 980-9 du code du travail, dans sa rédaction antérieure à la loi n° 91-1405 du 31 décembre 1991 relative à la formation professionnelle et à l'emploi.
+
+**Notes :**
+
+> Conformément au V de l'article 90 de la loi n° 2025-199 du 28 février 2025, dans sa rédaction résultant du I de l'article 95 de la loi n° 2025-1403 du 30 décembre 2025, le I de l'article précité entre en vigueur à une date fixée par décret, et au plus tard le 1er novembre 2026. Il s'applique aux victimes dont l'état est consolidé à compter de cette date.
+>
+
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-199 du 28 février 2025 - art. 90 (M) · Code de la sécurité sociale L342 al. 1, al. 2 ELEMENTS LEGISLATIFS, al. 3 ELEMENTS LEGISLATIFS, al. 4,L357 ELEMENTS LEGISLATIFS · Code de la sécurité sociale. - art. R351-12 (M)
 
 ##### Article L351-3-1
 

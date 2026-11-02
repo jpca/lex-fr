@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-iii-dispositions-relatives-aux-ass — titre-iii-assurance-maternit-cong-de-paternit-et-d-accueil-d"
-version_du: 2026-10-01
+version_du: 2026-11-01
 articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
