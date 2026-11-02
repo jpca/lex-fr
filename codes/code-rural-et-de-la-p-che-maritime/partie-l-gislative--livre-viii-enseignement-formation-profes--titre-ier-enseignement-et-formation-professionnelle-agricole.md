@@ -169,7 +169,7 @@ Le projet d'établissement est élaboré sous la responsabilité du chef d'étab
 
 La mise en oeuvre du projet d'établissement fait l'objet d'une évaluation dans des conditions fixées par le ministre de l'agriculture.
 
-> LOI n°2025-268 du 24 mars 2025 - art. 12 · LOI n°2025-268 du 24 mars 2025 - art. 9 · Code de l'éducation - art. L421-22 (V) · Code rural L815-1 al. 1, al. 6
+> Code rural L815-1 al. 1, al. 6 · LOI n°2025-268 du 24 mars 2025 - art. 12 · LOI n°2025-268 du 24 mars 2025 - art. 9 · Code de l'éducation - art. L421-22 (V)
 
 #### Article L811-8-1
 
