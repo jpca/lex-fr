@@ -1018,7 +1018,7 @@ Les entreprises ou les périmètres d'activités les plus exposés aux prix de l
 > Conformément au 1° du V de l'article 71 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 6° du I de l'article précité, s'appliquent à compter du 1er janvier 2026.
 >
 
-> LOI n°2026-103 du 19 février 2026 - art. 71 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 21 (V) · LOI n°2026-103 du 19 février 2026 - art. 71 (V)
 
 ###### Article L312-46
 
@@ -1340,7 +1340,7 @@ L. 312-71
 > Conformément au 1° du V de l'article 71 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 10° du I de l'article précité, s'appliquent à compter du 1er janvier 2026.
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2026-103 du 19 février 2026 - art. 71 (V) · Code des douanes - art. 266 quinquies C, 8, C, b (Ab)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2025-127 du 14 février 2025 - art. 21 (V) · LOI n°2026-103 du 19 février 2026 - art. 71 (V) · Code des douanes - art. 266 quinquies C, 8, C, b (Ab)
 
 ###### Article L312-66
 
@@ -1420,7 +1420,7 @@ b) Celle mentionnée au c du même 2°, lorsqu'elle concourt directement à la r
 > Conformément au 1° du V de l'article 71 de la loi n° 2026-103 du 19 février 2026, ces dispositions, dans leur rédaction résultant du 11° du I de l'article précité, s'appliquent à compter du 1er janvier 2026.
 >
 
-> LOI n°2026-103 du 19 février 2026 - art. 71 (V) · Code des douanes - art. 266 quinquies C, 8, C, d (Ab)
+> LOI n°2025-127 du 14 février 2025 - art. 21 (V) · LOI n°2026-103 du 19 février 2026 - art. 71 (V) · Code des douanes - art. 266 quinquies C, 8, C, d (Ab)
 
 ###### Sous-Paragraphe 5 : Activités relevant du système d'échange de quotas de gaz à effet de serre dans l'Union
 
