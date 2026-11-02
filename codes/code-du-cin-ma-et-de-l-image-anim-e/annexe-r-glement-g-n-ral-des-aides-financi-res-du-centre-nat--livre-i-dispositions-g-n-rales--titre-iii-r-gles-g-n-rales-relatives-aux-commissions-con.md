@@ -67,7 +67,9 @@ Les membres des commissions sont soumis à une obligation de réserve, selon laq
 
 Les membres des commissions sont soumis à une obligation de confidentialité, selon laquelle ils ne peuvent divulguer aucun fait, renseignement ou document dont ils ont connaissance à raison de leur participation aux travaux de ces commissions.
 
-> Délibération n°2022/CA/38 du 8 décembre 2022 - art
+Les membres des commissions ne peuvent verser dans des outils d'intelligence artificielle les éléments artistiques d'un dossier de demande couverts par des droits de propriété intellectuelle.
+
+> Délibération n°2026/CA/28 du 14 octobre 2026 - art. 2
 
 ### Article 132-7
 

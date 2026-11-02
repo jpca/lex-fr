@@ -3,7 +3,7 @@ code: "Code du cinéma et de l'image animée"
 cid_texte: LEGITEXT000020908868
 section: "annexe-r-glement-g-n-ral-des-aides-financi-res-du-centre-nat — livre-i-dispositions-g-n-rales — titre-ii-r-gles-g-n-rales-relatives-aux-aides-financi-re"
 version_du: 2026-09-01
-articles: 47
+articles: 48
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000020908868/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -294,6 +294,23 @@ Conformément à l'article D. 311-4 du code du cinéma et de l'image animée, le
 Les aides financières du Centre national du cinéma et de l'image animée ne peuvent être attribuées au titre ou pour des œuvres cinématographiques, audiovisuelles ou multimédia dont le contenu vise à favoriser la commercialisation de biens ou la fourniture de services, à valoriser les marques, l'image, ou les activités d'une entreprise ou d'une personne morale publique ou privée.
 
 > Délibération n°2022/CA/38 du 8 décembre 2022 - art
+
+##### Article 122-8-1
+
+Les aides financières du Centre national du cinéma et de l'image animée ne peuvent être attribuées pour l'élaboration, le développement, la préparation ou la production d'une œuvre cinématographique, d'une œuvre audiovisuelle ou d'un jeu vidéo, lorsque l'entreprise ou la personne morale qui en bénéficie ne justifie pas de l'intervention d'au moins un auteur pour l'écriture ou la réécriture du scénario et de la bible et, pour les œuvres d'animation, d'au moins un auteur graphique.
+
+ Lorsqu'une aide est attribuée pour la création d'une musique originale ou des sommes calculées à ce titre, l'aide n'est attribuée ou la somme calculée que si au moins un auteur est intervenu pour la composition de cette musique originale.
+
+ Lorsqu'une aide contribue à la prise en charge de dépenses de doublage, de postsynchronisation, d'audiodescription ou de réalisation d'une voix off ou d'un commentaire, ou que des sommes sont calculées au titre de ces dépenses, seules sont prises en compte les dépenses exposées pour la rémunération des auteurs des textes et la rémunération des artistes-interprètes ainsi que les dépenses techniques liées à l'enregistrement de leur prestation, son mixage et son incrustation dans l'œuvre.
+
+ Lorsqu'une aide contribue à la prise en charge de dépenses de sous-titrage ou que des sommes sont calculées au titre de ces dépenses, seules sont prises en compte les dépenses exposées pour la rémunération des auteurs des sous-titres ainsi que les dépenses techniques liées à la synchronisation de ces sous-titres et leur incrustation dans l'œuvre.
+
+**Notes :**
+
+> Conformément à l'article 3 de la délibération n° 2026/CA/28 du 14 octobre 2026, ces dispositions, dans leur rédaction résultant de l'article 1er de la délibération précitée, s'appliquent aux demandes d'aides adressées au Centre national du cinéma et de l'image animée à compter de l'entrée en vigueur de ladite délibération.
+>
+
+> Délibération n°2026/CA/28 du 14 octobre 2026 - art. 1
 
 #### Sous-section 2 : Respect des conditions d'admission des entreprises
 
