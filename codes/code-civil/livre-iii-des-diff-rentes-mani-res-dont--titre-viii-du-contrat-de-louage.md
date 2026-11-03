@@ -853,7 +853,7 @@ Le bail à cheptel simple est un contrat par lequel on donne à un autre des bes
 
 L'état numératif, descriptif et estimatif des animaux remis, figurant au bail, n'en transporte pas la propriété au preneur. Il n'a d'autre objet que de servir de base au règlement à intervenir au jour où le contrat prend fin.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 9 juin 1941 - art. 1
 
 #### Article 1806
 
@@ -883,9 +883,9 @@ Le preneur qui est déchargé par le cas fortuit est toujours tenu de rendre com
 
 Si le cheptel périt en entier sans la faute du preneur, la perte en est pour le bailleur.
 
- S'il n'en périt qu'une partie, la perte est supportée en commun, d'après le prix de l'estimation originaire et celui de l'estimation à l'expiration du cheptel.
+S'il n'en périt qu'une partie, la perte est supportée en commun, d'après le prix de l'estimation originaire, et celui de l'estimation à l'expiration du cheptel.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 5 octobre 1941 - art. 1
 
 #### Article 1811
 
@@ -943,7 +943,7 @@ A la fin du bail, ou lors de sa résolution, le bailleur prélève des animaux d
 
  Toute convention aux termes de laquelle le preneur, à la fin du bail ou lors de sa résolution, doit laisser un fonds de bétail d'une valeur égale au prix de l'estimation de celui qu'il aura reçu, est nulle.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 9 juin 1941 - art. 1
 
 ### Section 3 : Du cheptel à moitié
 
@@ -980,13 +980,13 @@ Toutes les autres règles du cheptel simple s'appliquent au cheptel à moitié.
 
 Ce cheptel (appelé aussi cheptel de fer) est celui par lequel le propriétaire d'une exploitation rurale la donne à ferme à charge qu'à l'expiration du bail, le fermier laissera un même fonds de bétail que celui qu'il a reçu.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 9 juin 1941 - art. 1
 
 ##### Article 1822
 
 L'état numératif, descriptif et estimatif des animaux remis, figurant au bail, n'en transporte pas la propriété au preneur ; il n'a d'autre objet que de servir de base au règlement à intervenir au moment où le contrat prend fin.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 9 juin 1941 - art. 1
 
 ##### Article 1823
 
@@ -1004,7 +1004,7 @@ Dans les cheptels donnés au fermier, le fumier n'est point dans les profits per
 
 La perte, même totale et par cas fortuit, est en entier pour le fermier, s'il n'y a convention contraire.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 5 octobre 1941 - art. 1
 
 ##### Article 1826
 
@@ -1016,7 +1016,7 @@ A la fin du bail ou lors de sa résolution, le preneur doit laisser des animaux 
 
  Toute convention aux termes de laquelle le preneur, à la fin du bail ou lors de sa résolution, doit laisser un fonds de bétail d'une valeur égale au prix de l'estimation de celui qu'il a reçu est nulle.
 
-> Loi 1804-03-07 · Loi 1804-03-07 promulguée le 17 mars 1804
+> Loi du 9 juin 1941 - art. 1
 
 #### Paragraphe 2 : Du cheptel donné au métayer
 

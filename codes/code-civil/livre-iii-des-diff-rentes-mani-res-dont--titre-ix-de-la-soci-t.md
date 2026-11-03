@@ -3,7 +3,7 @@ code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-iii-des-diff-rentes-mani-res-dont — titre-ix-de-la-soci-t"
 version_du: 2026-06-27
-articles: 76
+articles: 75
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -301,21 +301,6 @@ Sauf si la loi en dispose autrement, la violation des statuts ne constitue pas u
 >
 
 > Ordonnance n°2025-229 du 12 mars 2025 - art. 1 · Code civil - art. 1832-1 (V)
-
-### Article 1844-10-1
-
-La nullité de l'apport ne peut résulter que des causes mentionnées au troisième alinéa de l'article 1844-10.
-
-La nullité de l'apport entraîne l'annulation des parts sociales ou des actions émises en contrepartie, et, dans les conditions prévues aux articles 1352 à 1352-9, la restitution, par la société, des engagements exécutés par l'apporteur.
-
-La nullité de tous les apports, qu'ils soient souscrits au cours de la constitution ou postérieurement à celle-ci, entraîne la dissolution de la société. Il est alors procédé à sa liquidation conformément aux dispositions des statuts et du chapitre VII du titre III du livre II du code de commerce, sans préjudice des dispositions du troisième alinéa de l'article 1844-5.
-
-**Notes :**
-
-> Conformément à l’article 70 de l’ordonnance n° 2025-229 du 12 mars 2025, l’ordonnance précitée s’applique à compter du 1er octobre 2025.
->
-
-> Ordonnance n°2025-229 du 12 mars 2025 - art. 2
 
 ### Article 1844-11
 
