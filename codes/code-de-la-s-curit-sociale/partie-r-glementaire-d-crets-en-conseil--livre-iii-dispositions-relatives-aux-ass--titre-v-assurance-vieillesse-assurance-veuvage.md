@@ -1011,12 +1011,9 @@ Les assurés en instance de liquidation d'une pension ou d'une allocation mentio
 
 La caisse primaire d'assurance maladie ou la caisse d'assurance retraite et de la santé au travail notifie à l'intéressé sa décision portant attribution d'une pension ou rente.
 
-**Notes :**
+Les caisses débitrices peuvent opérer d'office et sans formalité les retenues sur les arrérages des pensions, rentes et avantages accessoires pour le recouvrement des sommes payées indûment aux titulaires. Les sommes retenues ne peuvent excéder la fraction saisissable, telle qu'elle résulte de l'application de l'article L. 355-2.
 
-> Se reporter aux modalités d’application prévues au II de l’article 2 du décret n° 2025-1409 du 31 décembre 2025.
->
-
-> Décret n°45-0179 du 29 décembre 1945 - art. 87 (Ab) · Décret n°2025-1409 du 30 décembre 2025 - art. 2 (V)
+> Décret n°45-0179 du 29 décembre 1945 - art. 87 (Ab) · Décret n°2026-1016 du 2 novembre 2026 - art. 2
 
 ## Chapitre 8 : Pension d'orphelin
 

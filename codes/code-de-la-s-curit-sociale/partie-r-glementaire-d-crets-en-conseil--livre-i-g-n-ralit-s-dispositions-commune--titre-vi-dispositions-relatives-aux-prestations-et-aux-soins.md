@@ -835,64 +835,156 @@ IV. - Le régime compétent pour attribuer la majoration de durée d'assurance e
 
 ###### Article R161-18
 
-L'âge mentionné au premier alinéa de l'article L. 161-22 est fixé à cinquante-cinq ans.
+La condition prévue au 1° du A du I de l'article L. 161-22 n'est pas applicable :
+
+ 1° Au titre des activités définies au 1° du B du même I :
+
+ a) Aux activités entraînant une affiliation au régime général de la sécurité sociale en application du 15° de l'article L. 311-3, à l'exception des salariés artistes-interprètes qui exercent dans le cadre d'un contrat de travail à durée indéterminée, et de l'article L. 382-1 ;
+
+ b) Aux activités à caractère artistique, littéraire ou scientifique, exercées à titre accessoire ;
+
+ c) Aux activités d'hébergement en milieu rural dans des biens patrimoniaux ;
+
+ d) Aux activités de parrainage définies aux articles L. 6522-2 à L. 6522-5 du code du travail ;
+
+ 2° Au titre des activités définies au 2° du B du même I, aux activités exercées à domicile par les assurés logés par leur employeur, notamment par les gardiens d'immeuble ;
+
+ 3° Au titre des activités définies au 3° du B du même I :
+
+ a) Aux assistants maternels mentionnés à l'article L. 421-1 du code de l'action sociale et des familles ;
+
+ b) Aux assistants familiaux mentionnés à l'article L. 421-2 du même code ;
+
+ c) Aux gardes d'enfants mentionnés au 1° de l'article L. 7231-1 du code du travail ;
+
+ d) Aux personnes assistant les personnes âgées, les personnes handicapées ou aux autres personnes qui ont besoin d'une aide personnelle à leur domicile ou d'une aide à la mobilité dans l'environnement de proximité favorisant leur maintien à domicile mentionnées au 2° de l'article L. 7231-1 du même code ;
+
+ 4° Au titre des activités définies au 4° du B du même I :
+
+ a) A la participation aux activités juridictionnelles ou assimilées, aux consultations données occasionnellement, à la participation à des jurys de concours publics ou à des instances consultatives ou délibératives réunies en vertu d'un texte législatif ou réglementaire ;
+
+ b) Aux vacations accomplies dans des établissements de santé ou dans des établissements ou services sociaux et médico-sociaux et à leur demande par des médecins ou infirmiers en retraite dans les conditions fixées à l'article R. 161-19 du présent code ;
+
+ c) Aux activités exercées dans les zones mentionnées au 1° de l'article L. 1434-4 du code de la santé publique en qualité de professionnel de santé au sens de la quatrième partie du même code ;
+
+ d) Aux activités de personnels navigants de transport sanitaire aérien défini aux articles R. 6312-24 à R. 6312-28 du code de la santé publique ;
+
+ e)Aux activités accomplies dans la réserve sanitaire mentionnée à l'article L. 3132-1 du même code ;
+
+ f) Aux activités donnant lieu à la perception des indemnités mentionnées à l'article L. 382-31 du présent code ;
+
+ g) Aux activités salariées de personnes en situation de handicap travaillant dans des établissements de soutien et d'aide par le travail, mentionnées au a du 5° du I de l'article L. 312-1 du code de l'action sociale et des familles ;
+
+ h) Aux activités de transports scolaires définies à l'article R. 3111-5 du code des transports ;
+
+ i) Aux activités de réserve militaire opérationnelle définies au 1° du III de L. 4211-1 du code de défense ;
+
+ j) Aux activités de réserve opérationnelle de la police nationale définies à l'article L. 411-7 du code de la sécurité intérieure ;
+
+ k) Aux activités de réserve opérationnelle de l'administration des douanes définies au chapitre II du titre III du livre 1er du code des douanes ;
+
+ l) Aux activités de réserve civile pénitentiaire définies au chapitre IV du titre 1er du livre 1er du code pénitentiaire ;
+
+ m) Aux activités de personnels navigants du groupement d'hélicoptères de la sécurité civile du ministère de l'intérieur définies par le décret n° 2018-951 du 31 octobre 2018 ;
+
+ n) Aux activités de personnels navigants du groupement d'avions de la sécurité civile du ministère de l'intérieur définies par le décret n° 2018-952 du 31 octobre 2018 ;
+
+ o) Aux activités de conducteur-accompagnateur de transport spécialisé de personnes à mobilité réduite par des entreprises exerçant cette activité à titre exclusif.
 
 **Notes :**
 
-> Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
 >
 
-> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-751 du 10 août 2023 - art. 2 · Code de la sécurité sociale. - art. R161-11 (M) · Code de la sécurité sociale. - art. R161-11 (T)
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-11 (M) · Code de la sécurité sociale. - art. R161-11 (T)
 
 ###### Article R161-19
 
-Pour l'application du 7° de l'article L. 161-22 :
+En application du B du III de l'article L. 161-22, ne sont pas pris en compte, pour l'application du A du III du même article, les revenus professionnels et de remplacement perçus à l'occasion des activités suivantes :
 
-1° La limite annuelle de la durée d'activité correspond, selon les modalités d'appréciation de la durée de travail applicables à l'intéressé, soit à 910 heures, soit à 260 demi-journées ;
+ 1° La participation aux activités juridictionnelles ou assimilées, les consultations données occasionnellement, la participation à des jurys de concours publics ou à des instances consultatives ou délibératives réunies en vertu d'un texte législatif ou réglementaire ;
 
-2° Le plafond annuel des revenus perçus au titre des activités en cause est égal au plafond annuel prévu à l'article L. 241-3. Les revenus à prendre en considération sont ceux retenus pour le calcul de la contribution sociale généralisée visée à l'article L. 136-1.
+ 2° Les activités correspondant à des vacations accomplies dans des établissements de santé ou dans des établissements ou services sociaux et médico-sociaux et à leur demande par des médecins ou infirmiers en retraite, dans les conditions suivantes :
+
+ a) La limite annuelle de la durée d'activité correspond, selon les modalités d'appréciation de la durée de travail applicables à l'intéressé, soit à 910 heures, soit à 260 demi-journées ;
+
+ b) Le plafond annuel des revenus perçus au titre des activités en cause est égal au plafond annuel prévu à l'article L. 241-3. Les revenus à prendre en considération sont ceux retenus pour le calcul de la contribution mentionnée à l'article L. 136-1. En cas de dépassement du plafond mentionné au présent b, la pension servie est réduite à due concurrence de la moitié du dépassement de ce seuil ;
+
+ c) L'âge de l'assuré est au moins égal à celui mentionné à l'article L. 161-17-2 et inférieur à celui prévu au 1° de l'article L. 351-8 ;
+
+ 3° Les activités donnant lieu à la perception des indemnités mentionnées à l'article L. 382-31 ;
+
+ 4° Les activités exercées dans les zones mentionnées au 1° de l'article L. 1434-4 du code de la santé publique en qualité de professionnel de santé au sens de la quatrième partie du même code ;
+
+ 5° Les activités accomplies dans la réserve sanitaire mentionnée à l'article L. 3132-1 du même code ;
+
+ 6° L'exercice, en activité libérale, de la mission de service public de permanence des soins mentionnée à l'article L. 6314-1 du même code ;
+
+ 7° Les activités de personnels navigants de transports sanitaires aérien définis aux articles R. 6312-24 à R. 6312-28 du même code ;
+
+ 8° Les activités d'assistants maternels mentionnés à l'article L. 421-1 du code de l'action sociale et des familles ;
+
+ 9° Les activités d'assistants familiaux mentionnés à l'articles L. 421-2 du même code ;
+
+ 10° Les activités de gardes d'enfants mentionnés au 1° de l'article L. 7231-1 du code du travail ;
+
+ 11° Les activités de parrainage définies aux articles L. 6522-2, L. 6523-3 et L. 6523-4 du même code ;
+
+ 12° Les activités de transports scolaires définies à l'article R. 3111-5 du code des transports ;
+
+ 13° Les activités de réserve militaire opérationnelle définies au 1° du III de L. 4211-1 du code de défense ;
+
+ 14° Les activités de réserve opérationnelle de la police nationale définies à l'article L. 411-7 du code de la sécurité intérieure ;
+
+ 15° Les activités de réserve opérationnelle de l'administration des douanes définies au chapitre II du titre III du livre 1er du code des douanes ;
+
+ 16° Les activités de réserve civile pénitentiaire définies au chapitre IV du titre 1er du livre 1er du code pénitentiaire ;
+
+ 17° Les activités de personnels navigants du groupement d'hélicoptères de la sécurité civile du ministère de l'intérieur définies par le décret n° 2018-951 du 31 octobre 2018 ;
+
+ 18° Les activités de personnels navigants du groupement d'avions de la sécurité civile du ministère de l'intérieur définies par le décret n° 2018-952 du 31 octobre 2018 ;
+
+ 19° Des activités de conducteur-accompagnateur de transport spécialisé de personnes à mobilité réduite, par des entreprises exerçant cette activité à titre exclusif.
 
 **Notes :**
 
-> Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
 >
 
-> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-751 du 10 août 2023 - art. 2 · Code de la sécurité sociale. - art. R161-11-1 (T)
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-11-1 (T)
+
+###### Article R161-19-1
+
+En application de l'article L. 634-6-1, les revenus professionnels perçus au titre d'activités relatives à la transmission d'entreprise ne sont pas pris en compte pour l'application du A du III de l'article L. 161-22.
+
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
+>
+
+> Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-19-11-1 (V)
 
 ###### Article R161-19-2
 
-Sous réserve de dispositions particulières, la nouvelle pension de vieillesse mentionnée à l'article L. 161-22-1-1 est calculée, liquidée et servie dans les conditions applicables à la pension de vieillesse dans le régime dont relève l'assuré au titre de cette nouvelle pension.
+Les revenus définis à l'article L. 382-3, dès lors qu'ils étaient également perçus avant la liquidation de la pension de retraite ou qu'ils sont tirés de l'exploitation d'une œuvre réputée créée, au sens de l'article L. 111-2 du code de la propriété intellectuelle, antérieurement à la date d'effet de cette liquidation, ne sont pas pris en compte pour l'application du A du III de l'article L. 161-22 du présent code.
 
 **Notes :**
 
-> Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
 >
 
-> Décret n°2023-751 du 10 août 2023 - art. 2 · Code de la sécurité sociale. - art. R161-19-13 (VD) · Code de la sécurité sociale. - art. R623-11 (T)
+> Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-19-13 (VD) · Code de la sécurité sociale. - art. R623-11 (T)
 
 ###### Article R161-19-3
 
-La demande est adressée par l'assuré, au moyen d'un formulaire commun à tous les régimes mentionnés au premier alinéa de l'article L. 161-22-1-1 et conforme à un modèle fixé par arrêté des ministres chargés de la sécurité sociale, du budget et de l'agriculture, au régime de retraite de base dont il relève au titre de la nouvelle pension qu'il sollicite. La caisse destinataire de la demande est tenue, le cas échéant, de communiquer aux autres régimes dont relève l'assuré la copie de la demande ainsi que les pièces justificatives nécessaires à la liquidation des droits qui leur incombe.
-
- Il est délivré au requérant récépissé de sa demande et des pièces qui l'accompagnent.
+Les assurés mentionnés aux 1° à 5° de l'article L. 161-22-1-2, ayant atteint l'âge mentionné au 3° du A du III de l'article L. 161-22, qui acquièrent des droits supplémentaires leur donnant droit à la liquidation d'une nouvelle pension de vieillesse en application de l'article L. 161-22-1-1, n'acquièrent aucun droit dans un régime de retraite de base après cette liquidation. Si plusieurs pensions sont liquidées simultanément après la première liquidation, des droits sont acquis au titre de chacune de ces pensions.
 
 **Notes :**
 
-> Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
 >
 
-> Décret n°2023-751 du 10 août 2023 - art. 2 · Code de la sécurité sociale. - art. R161-19-12 (VD)
-
-###### Article R161-19-4
-
-Les assurés mentionnés aux 1° à 3° de l'article L. 161-22-1-2, ayant atteint l'âge mentionné à l'article L. 161-17-2, qui se constituent des droits supplémentaires leur donnant droit à la liquidation d'une nouvelle pension de vieillesse en application de l'article L. 161-22-1-1, n'acquièrent aucun droit dans un régime de retraite de base après cette liquidation. Si plusieurs pensions sont liquidées simultanément après la première liquidation, des droits sont acquis au titre de chacune de ces pensions.
-
-**Notes :**
-
-> Conformément au I de l'article 9 du décret n° 2023-751 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d'application prévues au II de l'article 9 dudit décret.
->
-
-> Décret n°2023-751 du 10 août 2023 - art. 2 · Code de la sécurité sociale. - art. R161-19-14 (V)
+> Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-19-12 (VD)
 
 ###### Sous-paragraphe 2 : Retraite progressive
 

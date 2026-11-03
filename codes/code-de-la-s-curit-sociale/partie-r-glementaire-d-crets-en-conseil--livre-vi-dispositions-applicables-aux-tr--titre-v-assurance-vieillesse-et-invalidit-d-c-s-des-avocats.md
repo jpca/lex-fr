@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-en-conseil — livre-vi-dispositions-applicables-aux-tr — titre-v-assurance-vieillesse-et-invalidit-d-c-s-des-avocats"
 version_du: 2026-11-01
-articles: 66
+articles: 64
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,9 +32,9 @@ L'assemblée générale se compose de :
 
 1° Deux délégués désignés par l'ordre des avocats au Conseil d'Etat et à la Cour de cassation ;
 
-2° Cent vingt-neuf délégués élus par tous les avocats inscrits au tableau ou admis au stage, affiliés à la caisse et étant en règle au 31 décembre de l'année précédente pour le paiement de leurs cotisations, à l'exception des avocats qui bénéficient des dispositions de l'article L. 653-7 ;
+2° Cent vingt-neuf délégués élus par tous les avocats inscrits au tableau ou admis au stage, affiliés à la caisse et étant en règle au 31 décembre de l'année précédente pour le paiement de leurs cotisations, à l'exception des avocats qui bénéficient des dispositions de l'article L. 161-22 ;
 
-3° Quatorze délégués élus par les bénéficiaires d'une pension de retraite ou d'invalidité y compris les avocats qui bénéficient des dispositions de l'article L. 653-7.
+3° Quatorze délégués élus par les bénéficiaires d'une pension de retraite ou d'invalidité y compris les avocats qui bénéficient des dispositions de l'article L. 161-22.
 
 Les délégués sont élus ou désignés pour six ans au scrutin secret. Les candidats ayant obtenu le plus grand nombre de suffrages sont proclamés élus. En cas de décès ou de démission d'un délégué élu, celui-ci est remplacé, sans qu'il y ait lieu de procéder à de nouvelles élections, par le candidat non élu ayant obtenu le plus grand nombre de voix.
 
@@ -44,12 +44,10 @@ Sont déclarés démissionnaires d'office, par l'assemblée générale, les dél
 
 **Notes :**
 
-> Décret n° 2010-734 du 30 juin 2010 article 5 : Les dispositions de l'article 1er entrent en vigueur à compter du premier renouvellement des délégués et des administrateurs de la Caisse nationale des barreaux français suivant la publication du présent décret.
->
-> Conformément au décret n° 2014-1513 du 16 décembre 2014 article 4, ces dispositions sont applicables aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
 >
 
-> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2019-718 du 5 juillet 2019 - art. 5 · Code de la sécurité sociale. - art. R133-9-5 (V) · Code de la sécurité sociale. - art. R723-2 (M)
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1016 du 2 novembre 2026 - art. 2 · Code de la sécurité sociale. - art. R133-9-5 (V) · Code de la sécurité sociale. - art. R723-2 (M)
 
 #### Article R652-3
 
@@ -526,34 +524,6 @@ La pension de retraite est versée à trimestre échu. Elle peut faire l'objet d
  Les arrérages sont dus jusqu'au dernier jour du trimestre civil du décès.
 
 > Décret n°2019-718 du 5 juillet 2019 - art. 5 · Code de la sécurité sociale. - art. R723-44 (M)
-
-##### Article R653-9
-
-Lorsqu'une pension de retraite a été liquidée au profit d'un avocat qui reprend l'exercice de sa profession, le service de cette pension est suspendu du jour de la réinscription au tableau jusqu'au jour où il cesse d'y figurer.
-
-Les dispositions du premier alinéa ne sont pas applicables aux assurés remplissant les conditions prévues à l'article L. 653-7.
-
-**Notes :**
-
-> Conformément au décret n° 2014-1513 du 16 décembre 2014 article 4, ces dispositions sont applicables aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
->
-
-> Décret n°2019-718 du 5 juillet 2019 - art. 5 · Code de la sécurité sociale. - art. R723-45 (M)
-
-##### Article R653-10
-
-Le bénéficiaire d'une pension de retraite qui poursuit ou reprend une activité d'avocat en informe la Caisse nationale des barreaux français, dans le mois suivant la date de son entrée en jouissance de la pension de vieillesse versée par la caisse ou de la reprise de son activité, en lui adressant une déclaration qui précise son lieu d'exercice ainsi que, le cas échéant, la date de la réinscription au tableau. Lorsqu'il entend cumuler le bénéfice de cette pension de retraite avec son revenu d'activité, il joint à cette déclaration une attestation sur l'honneur énumérant les différents régimes mentionnés au premier alinéa de l'article L. 653-7 dont il a relevé et certifiant qu'il est entré en jouissance de toutes ses pensions de vieillesse personnelles.
-
-Le défaut de production, dans le délai prescrit, des documents prévus à l'alinéa précédent entraîne une pénalité d'un montant égal à celui fixé en application de l'article L. 133-3 pour l'abandon de la mise en recouvrement des créances à l'égard des cotisants. Si le retard excède un mois, une pénalité identique est automatiquement appliquée pour chaque mois ou fraction de mois de retard. Ces pénalités sont recouvrées dans les mêmes conditions et sous les mêmes garanties et sanctions que les majorations de retard afférentes aux cotisations dues au titre du présent chapitre.
-
-Les dispositions de l'article L. 653-7 sont applicables aux pensions dues à compter du premier jour du trimestre qui suit celui au cours duquel l'assuré remplit les conditions prévues par ces dispositions.
-
-**Notes :**
-
-> Conformément au décret n° 2014-1513 du 16 décembre 2014 article 4, ces dispositions sont applicables aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
->
-
-> Décret n°2019-718 du 5 juillet 2019 - art. 5 · Code de la sécurité sociale. - art. R723-45-1 (M)
 
 ##### Article R653-11
 

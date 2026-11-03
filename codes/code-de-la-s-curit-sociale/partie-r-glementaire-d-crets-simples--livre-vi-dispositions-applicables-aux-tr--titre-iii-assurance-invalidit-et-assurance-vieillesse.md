@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-vi-dispositions-applicables-aux-tr — titre-iii-assurance-invalidit-et-assurance-vieillesse"
 version_du: 2026-11-01
-articles: 36
+articles: 29
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -259,101 +259,6 @@ Lorsque le montant de la pension de vieillesse allouée au titre de l'inaptitude
 ### Section 3 : Service des pensions de vieillesse
 
 
-#### Article D634-11-1
-
-Pour l'application de l'article L. 634-6, la pension peut être servie sans cessation préalable de l'activité dans l'une ou l'autre des situations suivantes :
-
--lorsque l'assuré déclare vouloir exercer, postérieurement à l'entrée en jouissance de sa pension, une activité relevant du régime du présent titre et procurant des revenus inférieurs aux seuils prévus à l'article D. 634-11-2 ;
-
--lorsque l'assuré remplit les conditions prévues aux troisième, quatrième et cinquième alinéas de l'article L. 634-6, sous réserve d'adresser à la caisse qui assure le service de la pension, dans le mois suivant la date d'entrée en jouissance de la pension, une déclaration qui précise la nature de l'activité reprise ou poursuivie ainsi qu'une attestation sur l'honneur énumérant les différents régimes mentionnés au troisième alinéa de l'article précité dont il a relevé et certifiant qu'il est entré en jouissance de toutes ses pensions de vieillesse personnelles. L'assuré produit les documents prévus au présent alinéa dans le mois suivant la reprise ou la poursuite d'activité.
-
-En cas de reprise ou de poursuite d'activité, le service de la pension est maintenu dès lors que l'assuré remplit les conditions prévues au deuxième ou au troisième alinéa du présent article.
-
-La pension liquidée n'est pas susceptible d'être révisée pour tenir compte du versement de cotisations afférentes à des périodes d'activité relevant du premier alinéa de l'article L. 634-6.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
-#### Article D634-11-2
-
-Pour l'application du premier alinéa de l'article L. 634-6, les revenus professionnels annuels non salariés définis à l'article L. 131-6 procurés par l'exercice d'une activité par l'assuré postérieurement à l'entrée en jouissance de sa pension ne doivent pas excéder la moitié du plafond prévu au premier alinéa de l'article L. 241-3, rapportée à la durée de cet exercice lorsque cette durée est inférieure à un an. Lorsque l'assuré poursuit son activité conformément au deuxième alinéa de l'article D. 634-11-1, les revenus pris en compte sont également rapportés à la durée de cet exercice, lorsque celle-ci est inférieure à un an.
-
-Toutefois dans les zones de revitalisation rurales et dans les quartiers prioritaires de la politique de la ville mentionnés, respectivement, à l'article 1465 A et au I de l'article 1466 A du code général des impôts, cette limite est fixée au plafond prévu au premier alinéa de l'article L. 241-3.
-
-Pour la détermination de la durée d'exercice mentionnée au premier alinéa, il n'est pas tenu compte des mois civils suivant celui au cours duquel l'assuré remplit les conditions prévues aux troisième, quatrième et cinquième alinéas de l'article L. 634-6.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
-#### Article D634-11-3
-
-La caisse compétente mentionnée au deuxième alinéa de l'article L. 634-6 est la caisse qui assure le service de la pension.
-
-**Notes :**
-
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
->
-
-> Décret n°85-1354 du 17 décembre 1985 · DÉCRET n°2014-1713 du 30 décembre 2014 - art. 1
-
-#### Article D634-11-4
-
-Les caisses gérant le régime d'assurance vieillesse relevant du présent titre rappellent avant la liquidation de la pension, puis, chaque année, aux assurés l'obligation de déclaration en cas de reprise ou de poursuite d'activité ainsi que les règles prévues par l'article L. 634-6.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
-#### Article D634-11-5
-
-La réduction de pension prévue au deuxième alinéa de l'article L. 634-6 s'applique à compter du mois suivant celui au cours duquel la caisse a notifié à l'assuré le dépassement des seuils prévus à l'article D. 634-11-2 et le montant de cette réduction.
-
-Elle s'applique pendant le nombre de mois durant lesquels, au cours de l'année pour laquelle le dépassement est constaté, l'assuré a poursuivi ou repris une activité indépendante le faisant relever des dispositions du présent titre dans les conditions prévues au premier alinéa de l'article L. 634-6.
-
-Le montant mensuel net de la pension est réduit du montant moyen mensuel du dépassement. Toutefois, lorsque le dépassement a été constaté pour une période inférieure à douze mois, la réduction est effectuée sur la totalité de l'année civile et correspond, pour chacun des mois, à un douzième du montant constaté sur l'année civile du dépassement du seuil prévu au premier alinéa de l'article L. 634-6.
-
-Lorsque le montant de la réduction est supérieur au montant de la pension, cette dernière n'est pas servie.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions s'appliquent aux activités procurant des revenus soumis aux cotisations et contributions de sécurité sociale à compter du 1er janvier 2017.
->
-
-> Décret n°2020-621 du 22 mai 2020 - art. 1
-
-#### Article D634-11-6
-
-A défaut de déclaration de la reprise ou de poursuite d'activité, le service de la pension est suspendu, à titre conservatoire, jusqu'à ce que la déclaration soit effectuée par l'assuré.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
-
-#### Article D634-11-7
-
-L'assuré bénéficie des dispositions du troisième alinéa de l'article L. 634-6 à compter du premier jour du mois qui suit celui au cours duquel il remplit les conditions prévues à ce même article.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
 #### Article D634-13-1
 
 L'assuré qui transmet son entreprise entre l'âge prévu par l'article L. 161-17-2 et celui prévu au 1° de l'article L. 351-8 est autorisé, en application de l'article L. 634-6-1, à y poursuivre une activité rémunérée, tout en percevant ses prestations de vieillesse liquidées au titre d'un régime obligatoire, pendant une durée de six mois. Ce délai prend effet au premier jour du mois civil suivant celui au cours duquel est intervenue la transmission.
@@ -362,22 +267,27 @@ L'assuré atteste la transmission par tous moyens. Celle-ci ne peut être antér
 
 Au cours de la période de six mois mentionnée au premier alinéa, le service de la pension est suspendu à compter du premier jour du mois civil suivant celui au cours duquel les conditions fixées au deuxième alinéa ne sont plus remplies.
 
-A l'issue de la période de six mois, le service de la pension est effectué dans les conditions prévues aux articles D. 634-11-1 et D. 634-11-5.
+A l'issue de la période de six mois, le service de la pension est effectué dans les conditions prévues aux articles D. 161-2-18 et D. 161-2-22.
 
 **Notes :**
 
-> Conformément à l'article 9 du décret n° 2023-436 du 3 juin 2023, ces dispositions s'appliquent aux pensions prenant effet à compter du 1er septembre 2023.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-436 du 3 juin 2023 - art. 1
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 #### Article D634-13-2
 
-L'assuré qui cède une entreprise commerciale, artisanale ou de services au sens de l'article L. 129-1 du code de commerce s'engage avec son repreneur dans des actions de tutorat définies par convention respectant les conditions prévues par le décret n° 2007-478 du 29 mars 2007 pris pour l'application de l'article L. 129-1 du code de commerce et relatif au tutorat en entreprise et bénéficie d'une rémunération à ce titre est autorisé à percevoir ses prestations de vieillesse.
+L'assuré qui cède une entreprise commerciale, artisanale ou de services au sens de l'article L. 129-1 du code de commerce s'engage avec son repreneur dans des actions de tutorat définies par convention respectant les conditions prévues par le décret n° 2007-478 du 29 mars 2007 pris pour l'application de l'article L. 129-1 du code de commerce et relatif au tutorat en entreprise et bénéficie d'une rémunération à ce titre est autorisé à percevoir ses prestations de vieillesse. Toutefois, la durée maximale de cumul de la prestation vieillesse et de la rémunération de tutorat est fixée à douze mois ; les fractions de mois civil antérieures ou postérieures aux dates d'effet de début et de fin de la convention de tutorat n'étant pas prises en compte pour l'appréciation de la période de douze mois.
 
-Toutefois, la durée maximale de cumul de la prestation vieillesse et de la rémunération de tutorat est fixée à douze mois ; les fractions de mois civil antérieures ou postérieures aux dates d'effet de début et de fin de la convention de tutorat n'étant pas prises en compte pour l'appréciation de la période de douze mois.
+A l'issue de la période de douze mois, le service de la pension est effectué dans les conditions prévues aux articles D. 161-2-18 et D. 161-2-22.
 
-> Décret 85-1354 1985-12-17 · Décret n°2007-480 du 29 mars 2007 - art. 2 () JORF 30 mars 2007
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ### Section 4 : Pensions de réversion
 

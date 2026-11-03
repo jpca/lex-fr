@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-vi-dispositions-applicables-aux-tr — titre-iv-dispositions-applicables-aux-professions-lib-rales"
 version_du: 2026-11-01
-articles: 50
+articles: 47
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -649,59 +649,6 @@ Il ne peut être présenté de nouvelle demande avant l'expiration d'un délai d
 
 > Décret n°2010-1678 du 29 décembre 2010 - art. 3
 
-#### Article D643-10
-
-Le seuil de revenus nets issus de l'activité libérale, prévu au premier alinéa de l'article L. 643-6, est égal, annuellement, au plafond prévu à l'article L. 241-3, rapporté à la durée d'affiliation au titre de l'activité libérale exercée postérieurement à l'entrée en jouissance de la pension lorsque cette durée est inférieure à un an. Lorsque l'assuré poursuit son activité dans les conditions prévues aux premier et deuxième alinéas de l'article D. 643-10-1, les revenus pris en compte sont également rapportés à la durée d'affiliation au titre de l'activité libérale, lorsque celle-ci est inférieure à un an.
-
-Les revenus tirés de la participation à la permanence des soins mentionnée à l'article L. 6314-1 du code de la santé publique ne sont pas pris en compte pour l'application de l'alinéa précédent. Ne sont pas non plus pris en compte les revenus tirés des activités à caractère artistique, littéraire ou scientifique, exercées accessoirement avant la liquidation de la pension de retraite, ainsi que les revenus tirés de la participation à des activités juridictionnelles ou assimilées, de consultations données occasionnellement, de la participation à des jurys de concours publics ou à des instances consultatives ou délibératives réunies en vertu d'un texte législatif ou réglementaire.
-
-Pour la détermination de la durée d'affiliation mentionnée au premier alinéa, il n'est pas tenu compte des trimestres civils suivant celui au cours duquel l'assuré remplit les conditions prévues aux troisième, quatrième et cinquième alinéas de l'article L. 643-6.
-
-Le versement de ces cotisations ne peut entraîner la révision de la pension de retraite lorsque celle-ci a déjà été liquidée.
-
-**Notes :**
-
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
->
-
-> Décret n°49-456 du 30 mars 1949 - art. 10 (Ab) · DÉCRET n°2014-1713 du 30 décembre 2014 - art. 1
-
-#### Article D643-10-1
-
-La pension peut être servie sans cessation préalable de l'activité :
-
--lorsque l'assuré déclare vouloir exercer, postérieurement à l'entrée en jouissance de sa pension, une activité relevant du présent régime et procurant des revenus inférieurs au seuil prévu au premier alinéa de l'article D. 643-10 ;
-
--ou lorsqu'il remplit les conditions prévues aux troisième, quatrième et cinquième alinéas de l'article L. 643-6, sous réserve d'adresser à la section professionnelle compétente, dans le mois suivant la date d'entrée en jouissance de la pension, une déclaration qui précise la nature de l'activité reprise ainsi qu'une attestation sur l'honneur énumérant les différents régimes mentionnés au troisième alinéa du même article dont il a relevé et certifiant qu'il est entré en jouissance de toutes ses pensions de vieillesse personnelles.
-
-En cas de reprise d'activité, le service de la pension est maintenu dès lors que l'assuré remplit les conditions prévues aux deuxième et troisième alinéas du présent article. L'assuré produit les documents prévus au troisième alinéa dans le mois suivant la reprise d'activité.
-
-Le défaut de production, dans le délai prescrit, des documents prévus au troisième alinéa entraîne une pénalité d'un montant égal à celui fixé en application de l'article L. 133-3 pour l'abandon de la mise en recouvrement des créances à l'égard des cotisants. Si le retard excède un mois, une pénalité identique est automatiquement appliquée pour chaque mois ou fraction de mois de retard. Ces pénalités sont recouvrées dans les mêmes conditions et sous les mêmes garanties et sanctions que les majorations de retard afférentes aux cotisations dues au titre du deuxième chapitre du présent titre.
-
-**Notes :**
-
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
->
-
-> DÉCRET n°2014-1713 du 30 décembre 2014 - art. 1
-
-#### Article D643-10-2
-
-La réduction de pension prévue au deuxième alinéa de l'article L. 643-6 s'applique à compter du mois suivant celui au cours duquel la caisse a notifié à l'assuré le dépassement des seuils prévus à l'article D. 643-10 et le montant de cette réduction.
-
-Elle s'applique pendant le nombre de mois durant lesquels, au cours de l'année pour laquelle le dépassement est constaté, l'assuré a poursuivi ou repris une activité libérale dans les conditions prévues au premier alinéa de l'article L. 643-6.
-
-Le montant moyen mensuel du dépassement est déduit du montant mensuel net de la pension. Toutefois, lorsque le dépassement a été constaté pour une période inférieure à douze mois, la réduction est effectuée sur la totalité de l'année civile et correspond, pour chacun des mois, à un douzième du montant constaté sur l'année civile du dépassement du seuil prévu au premier alinéa de l'article L. 643-6.
-
-Lorsque le montant de la réduction est supérieur au montant de la pension, cette dernière n'est pas servie.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions s'appliquent aux activités procurant des revenus soumis aux cotisations et contributions de sécurité sociale à compter du 1er janvier 2017.
->
-
-> Décret n°2017-416 du 27 mars 2017 - art. 1
-
 #### Article D643-11
 
 Le versement des cotisations annuelles des conjoints collaborateurs définies à l'article D. 642-5-2 ouvre droit à l'acquisition d'un nombre de points calculés dans les conditions prévues au troisième alinéa de l'article D. 643-1 et à la détermination des périodes d'assurance dans les conditions définies à l'article D. 643-3. Les prestations du conjoint collaborateur peuvent être liquidées sur sa demande dans les conditions prévues au I de l'article L. 643-3.
@@ -751,14 +698,14 @@ La cotisation d'assurance invalidité-décès mentionnée à l'article L. 644-2 
 
 Ils peuvent demander, lors de la déclaration mentionnée au premier alinéa, à bénéficier d'une réduction de 75 % du montant de la cotisation mentionnée au premier alinéa. Dans ce cas, les droits acquis sont réduits dans les mêmes proportions.
 
-Par dérogation au premier alinéa, les médecins reprenant ou poursuivant une activité relevant de l'article L. 643-6 ne sont pas redevables de la cotisation d'assurance invalidité-décès mentionnée à l'article L. 644-2.
+Par dérogation au premier alinéa, les médecins reprenant ou poursuivant une activité relevant de l'article L. 161-22 ne sont pas redevables de la cotisation d'assurance invalidité-décès mentionnée à l'article L. 644-2.
 
 **Notes :**
 
-> Conformément à l'article 3 du décret n° 2019-1584 du 31 décembre 2019, ces dispositions s'appliquent aux cotisations dues sur les revenus perçus à compter du 1er janvier 2021.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2019-1584 du 31 décembre 2019 - art. 2
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ## Chapitre 5 : Avantages complémentaires ouverts aux praticiens et auxiliaires médicaux conventionnés
 
@@ -772,16 +719,16 @@ Le montant de la cotisation annuelle des bénéficiaires des régimes de prestat
 
 1°) pour les médecins par le décret n° 2011-1644 du 25 novembre 2011 relatif au régime des prestations complémentaires de vieillesse des médecins libéraux prévu à l'article L. 645-1 du code de la sécurité sociale ;
 
-La cotisation due par les assurés reprenant ou poursuivant une activité relevant de l'article L. 643-6 ainsi que par les assurés relevant de l'article L. 642-4-2 est fixée, en application de la seconde phrase du premier alinéa de l'article L. 645-2 et du premier alinéa de l'article L. 645-2-1, à 3 %. L'application du présent alinéa ne peut conduire à appeler une cotisation supérieure à celle qui résulterait des dispositions de l'alinéa qui précède.
+La cotisation due par les assurés reprenant ou poursuivant une activité relevant de l'article L. 161-22 ainsi que par les assurés relevant de l'article L. 642-4-2 est fixée, en application de la seconde phrase du premier alinéa de l'article L. 645-2 et du premier alinéa de l'article L. 645-2-1, à 3 %. L'application du présent alinéa ne peut conduire à appeler une cotisation supérieure à celle qui résulterait des dispositions de l'alinéa qui précède.
 
 2°) Paragraphe abrogé.
 
 **Notes :**
 
-> Conformément à l'article 3 du décret n° 2019-1584 du 31 décembre 2019, ces dispositions s'appliquent aux cotisations et contributions dues sur les revenus perçus à compter du 1er janvier 2020.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°71-544 du 2 juillet 1971 - art. 1 (Ab) · Décret n°86-1157 du 27 octobre 1986 · Décret n°86-1157 du 27 octobre 1986 - art. 2 (V) · Décret n°2019-1584 du 31 décembre 2019 - art. 2
+> Décret n°71-544 du 2 juillet 1971 - art. 1 (Ab) · Décret n°86-1157 du 27 octobre 1986 · Décret n°86-1157 du 27 octobre 1986 - art. 2 (V) · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 #### Article D645-3
 

@@ -1033,7 +1033,7 @@ Les articles L. 161-22-2 et L. 173-1 du présent code ne s'appliquent pas à cet
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-199 du 28 février 2025 - art. 87 (V) · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> LOI n°2025-199 du 28 février 2025 - art. 87 (V) · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 ###### Article L161-22-1-2
 
@@ -1060,7 +1060,7 @@ Par dérogation, les articles L. 161-22, L. 161-22-1 et le premier alinéa du pr
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 ###### Article L161-22-1-3
 

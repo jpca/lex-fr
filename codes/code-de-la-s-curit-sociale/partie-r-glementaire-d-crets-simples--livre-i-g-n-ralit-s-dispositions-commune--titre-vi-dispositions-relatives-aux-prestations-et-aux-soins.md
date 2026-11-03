@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-i-g-n-ralit-s-dispositions-commune — titre-vi-dispositions-relatives-aux-prestations-et-aux-soins"
 version_du: 2026-11-01
-articles: 183
+articles: 179
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -758,327 +758,280 @@ Pour bénéficier des dispositions susmentionnées, les intéressés doivent app
 
 ###### Article D161-2-5
 
-Pour l'application du premier alinéa de l'article L. 161-22 par le régime général de sécurité sociale, le régime des salariés agricoles ou l'un des régimes spéciaux de retraite au sens de l'article L. 711-1 auxquels s'appliquent les dispositions prévues du deuxième alinéa au quinzième alinéa de l'article L. 161-22 et pour l'application du deuxième alinéa de l'article L. 161-22-1-1, le service d'une pension de vieillesse est assuré à compter du premier jour du mois suivant celui au cours duquel l'assuré a rompu tout lien professionnel avec son employeur ou a cessé l'activité non salariée donnant lieu à affiliation au régime général.
-
-Dans le cas où il exerçait en dernier lieu une activité non salariée donnant lieu à affiliation au régime général, l'assuré doit établir, par tout mode de preuve, qu'il a cessé définitivement cette activité.
-
-Dans les autres cas, l'assuré doit produire une attestation sur l'honneur mentionnant la date de cessation de toute activité visée par le premier alinéa de l'article L. 161-22 dont il relevait au cours des six mois précédant la date d'effet de la pension. Lorsque l'assuré exerçait en dernier lieu une activité salariée relevant d'un régime spécial de retraite auquel s'appliquent les dispositions prévues du premier alinéa au quinzième alinéa de l'article L. 161-22 dont la gestion est assurée par l'employeur dont il relevait, il est dispensé, au titre de cette activité, de la production de cette attestation pour le service de la pension due par ce régime.
+L'âge mentionné au premier alinéa du A du I de l'article L. 161-22 est celui mentionné au troisième alinéa du 1° du I de l'article L. 24 du code des pensions civiles et militaires de retraite, sous réserve des dispositions prévues au 2° du F du XXIV de l'article 10 de la loi n° 2023-270 du 14 avril 2023, ainsi que des dispositions ayant le même objet propres aux régimes spéciaux de retraite au sens de l'article L. 711-1 et au régime spécial de retraite des clercs et employés de notaires.
 
 **Notes :**
 
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-> Conformément au 1° dudit article 6, ces dispositions s'appliquent aux nouvelles pensions mentionnées à l'article L. 161-22-1-1 du code de la sécurité sociale, dans sa rédaction issue de l'article 26 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, prenant effet à compter du 1er septembre 2023.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-6
 
-Les activités antérieures et postérieures à la date d'effet de la pension qui doivent être prises en compte pour l'application des deuxième et troisième alinéas de l'article L. 161-22, dans les conditions définies aux articles D. 161-2-7 à D. 161-2-10, D. 161-2-12, D. 161-2-15 et D. 161-2-16, sont celles qui ont donné lieu ou donnent lieu à affiliation aux régimes mentionnés au premier alinéa de l'article D. 161-2-5, à l'exception des activités mentionnées aux 1° à 7° et au seizième alinéa de l'article L. 161-22. Toutefois, lorsque les assurés exerçant les activités mentionnées au 7° de l'article L. 161-22 ne peuvent bénéficier des règles prévues par cet alinéa et que leur situation est alors examinée au regard des dispositions des deuxième et troisième alinéas de l'article L. 161-22, les revenus procurés par ces activités sont pris en compte pour l'application de ces dernières dispositions.
+Pour l'application du A du I de l'article L. 161-22 dans le régime général de sécurité sociale, le régime des salariés ou des non-salariés agricoles ou l'un des régimes spéciaux de retraite au sens de l'article L. 711-1 et le régime spécial de retraite des clercs et employés de notaires, le service d'une pension de vieillesse est assuré à compter du premier jour du mois suivant celui au cours duquel l'assuré a rompu tout lien professionnel avec son employeur, ou a cessé son activité non salariée et, le cas échéant, rompu tout lien professionnel avec son employeur, pour celles mentionnées à l'article L. 311-3 ou rempli les conditions prévues aux articles L. 732-39 et L. 732-40 du code rural et de la pêche maritime ou a été radié des cadres dans les conditions prévues à l'article L. 3 du code des pensions civiles et militaires de retraite.
+
+ Dans le cas où il exerçait en dernier lieu une activité non salariée mentionnée à l'article L. 311-3, l'assuré doit établir, par tout mode de preuve, qu'il a cessé définitivement cette activité.
+
+ Pour l'application du premier alinéa du présent article, l'assuré atteste sur l'honneur de la date de cessation de toute activité visée par le A du I de l'article L. 161-22. Lorsque l'assuré exerçait en dernier lieu une activité salariée relevant d'un régime spécial de retraite auquel s'appliquent les dispositions de l'article L. 161-22 dont la gestion est assurée par l'employeur auprès duquel il relevait, il est dispensé, au titre de cette activité, de la production de cette attestation pour le service de la pension due par ce régime.
 
 **Notes :**
 
-> Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-7
 
-I.-Sous réserve des dispositions des deux alinéas suivants et des II et IV ci-après, le revenu de l'activité antérieure à la date d'effet de la pension qui doit être pris en compte pour l'application des deuxième et troisième alinéas de l'article L. 161-22 est égal à la moyenne mensuelle des revenus d'activité perçus au cours de la période définie au III retenus pour le calcul de la contribution sociale généralisée instituée à l'article L. 136-1.
+Pour l'application des dispositions des 1° à 3° du II de l'article L. 161-22 :
 
-Pour les périodes d'activité antérieures au 1er février 1991, le revenu d'activité est égal à la moyenne mensuelle des revenus d'activité perçus au cours de la période définie au III retenus pour le calcul des cotisations affectées à la couverture des charges de prestations familiales.
+ 1° La suspension de la pension de vieillesse servie par un régime de base prend effet à compter du premier jour du mois qui suit celui au cours duquel la reprise ou la poursuite d'activité professionnelle est intervenue ;
 
-Lorsque, dans un ou plusieurs régimes mentionnés au premier alinéa du D. 161-2-5, l'intéressé a relevé, successivement ou simultanément, de plusieurs employeurs au cours de la période définie au III ou a exercé, successivement ou simultanément, plusieurs activités non salariées donnant lieu à affiliation au régime général au cours de cette période, l'ensemble des revenus mentionnés aux deux alinéas précédents et perçus au cours de ladite période est pris en considération.
+ 2° Le service de la pension est rétabli le premier jour du mois qui suit celui au cours duquel l'activité professionnelle a cessé ou l'entrée en jouissance de la totalité des pensions de vieillesse personnelles de l'assuré est intervenue.
 
-La prise en compte des revenus mentionnés aux trois alinéas précédents est subordonnée à la production, par l'assuré, des bulletins de salaires correspondants ou de tout autre moyen de preuve.
-
-II.-En cas d'activité salariée exercée à temps partiel au cours de la période définie au III, le revenu d'activité défini au I ne peut être inférieur à celui correspondant à une activité exercée à temps complet.
-
-Lorsque l'intéressé a exercé au cours de la période définie au III, une activité à temps partiel auprès de plusieurs employeurs relevant des régimes mentionnés au premier alinéa de l'article D. 161-2-5, le total des rémunérations à prendre en compte ne peut être inférieur à la rémunération correspondant à l'activité à temps complet la plus élevée.
-
-L'application des dispositions des deux alinéas précédents est mise en oeuvre à la demande de l'assuré. A l'appui de sa demande, celui-ci doit produire une attestation du ou des employeurs concernés faisant apparaître la durée de travail de l'intéressé durant la période de référence et la durée de travail à temps complet applicable à l'entreprise durant cette même période ou tout autre moyen de preuve.
-
-III.-La période retenue pour la détermination du revenu de l'activité antérieure à la date d'effet de la pension correspond au mois civil au cours duquel est intervenue la cessation d'activité dans l'un des régimes mentionnés au D. 161-2-5 auquel l'intéressé a été affilié en dernier lieu et aux deux mois civils précédents.
-
-En cas d'affiliation simultanée à plusieurs régimes mentionnés au premier alinéa du D. 161-2-5 antérieurement à la date d'effet de la pension, la période définie à l'alinéa précédent est celle justifiée dans au moins un régime.
-
-Lorsque les pensions acquises au titre de plusieurs régimes relevant du premier alinéa de l'article L. 161-22 prennent effet à des dates différentes, les règles définies aux deux alinéas précédents sont mises en oeuvre sur la base de la période d'affiliation au régime dont l'intéressé a relevé en dernier lieu constatée lors de la dernière liquidation.
-
-IV.-Lorsque la dernière période d'activité dans l'un des régimes mentionnés au D. 161-2-5 auquel l'intéressé a été affilié en dernier lieu antérieurement à la date d'effet de la pension est d'une durée inférieure à celle définie au premier alinéa du III, le revenu qui doit être pris en compte pour l'application des deuxième et troisième alinéas de l'article L. 161-22 est déterminé dans les conditions suivantes :
-
-1° Si les revenus d'activité retenus pour le calcul de la contribution ou des cotisations mentionnées aux premier et deuxième alinéas du I ont été perçus au cours d'un seul mois civil, le revenu mentionné à l'alinéa précédent correspond au total desdits revenus ;
-
-2° Si les revenus d'activité retenus pour le calcul de la contribution ou des cotisations mentionnées aux premier et deuxième alinéas du I ont été perçus au cours de deux mois civils, le revenu mentionné au premier alinéa correspond à la moyenne mensuelle desdits revenus.
-
-Les règles définies aux troisième et quatrième alinéas du I, au II et aux deuxième et troisième alinéas du III sont également applicables dans la situation prévue au premier alinéa.
+ Le service d'une pension de retraite personnelle liquidée au titre du régime des non-salariés agricoles est suspendu lorsque l'assuré reprend une activité de mandataire social en qualité de salarié assimilé prévue au 2° du II de l'article L. 161-22 au sein de la société dont l'activité donne lieu à affiliation au régime de protection sociale des non-salariés sur la base de la surface minimale d'assujettissement mentionnée au 1° de l'article L.722-5 du code rural et de la pêche maritime, dans laquelle il exerçait en qualité de non-salarié agricole.
 
 **Notes :**
 
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-8
 
-Pour la période postérieure à celle définie aux III et IV de l'article D. 161-2-7 et antérieure à la date à laquelle sont mises en oeuvre les règles prévues aux deuxième et troisième alinéas de l'article L. 161-22, le revenu défini à l'article D. 161-2-7 est revalorisé, sous réserve des dispositions de l'alinéa suivant, dans les mêmes conditions que les pensions servies par le régime au titre duquel ce revenu a donné lieu à cotisation.
+Le seuil mentionné au 2° du A du III de l'article L. 161-22 s'apprécie sur une année civile. Pour l'année 2027, son montant est fixé à sept mille euros.
 
-Lorsque l'intéressé a relevé, au cours de la période définie aux III et IV de l'article D. 161-2-7, de plusieurs régimes mentionnés au premier alinéa du D. 161-2-5, le revenu est revalorisé sur la base du dispositif de revalorisation des pensions applicable dans le régime de la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
+ Ce montant est revalorisé au 1er janvier de chaque année en fonction de l'évolution du plafond prévu à l'article L. 241-3.
 
 **Notes :**
 
-> Décret 2009-1738 du 30 décembre 2009 article 7 : ces dispositions s'appliquent aux périodes postérieures au 31 décembre 2009, au cours desquelles les assurés, titulaires d'une pension, poursuivent ou reprennent une activité.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-9
 
-Le revenu défini à l'article D. 161-2-7, le cas échéant revalorisé en application de l'article D. 161-2-8, ne peut être inférieur à 160 % du montant mensuel du salaire minimum de croissance déterminé compte tenu de la valeur horaire de ce salaire au 1er janvier de l'année au cours de laquelle sont mises en oeuvre les règles prévues aux deuxième et troisième alinéas de l'article L. 161-22 et sur la base de 1 820 heures par année civile.
+Pour l'application des dispositions de l'article L. 161-22, la caisse nationale mentionnée à l'article L. 222-1, assure :
+
+ 1° La détection de la poursuite ou de la reprise d'une activité professionnelle ainsi que du montant des revenus professionnels et de remplacement des travailleurs salariés et des travailleurs non-salariés mentionnés à l'article L. 613-7, sans tenir compte des revenus professionnels et de remplacement perçus à l'occasion des activités mentionnées à l'article R. 161-19 ;
+
+ 2° Le calcul du montant de la réduction à appliquer à chaque pension de vieillesse de droit propre ainsi que sa répartition entre les régimes mentionnés au premier alinéa du A du III de l'article L. 161-22, conformément aux dispositions de l'article D. 161-2-10 ;
+
+ 3° Le contrôle du respect de la condition prévue au 3° du II de l'article L. 161-22 ;
+
+ 4° La communication aux organismes gestionnaires des régimes mentionnés au premier alinéa du A du III de l'article L. 161-22 des informations relatives aux assurés et aux périodes d'activité concernées, ainsi que les montants des réductions de pensions applicables.
 
 **Notes :**
 
-> Décret 2009-1738 du 30 décembre 2009 article 7 : ces dispositions s'appliquent aux périodes postérieures au 31 décembre 2009, au cours desquelles les assurés, titulaires d'une pension, poursuivent ou reprennent une activité.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-10
 
-Le revenu de l'activité postérieure à la date d'effet de la pension qui doit être pris en compte pour l'application des deuxième et troisième alinéas de l'article L. 161-22 est le revenu servant de base au calcul de la contribution sociale généralisée instituée à l'article L. 136-1.
+I. - Pour l'application des dispositions des 1° et 2° du A du III de l'article L. 161-22, la réduction de pension est calculée en prenant en compte le montant total des revenus professionnels et de remplacement perçus au titre des mêmes périodes que les pensions de vieillesse personnelles de l'assuré, au titre de l'année civile.
 
-Lorsque l'intéressé relève simultanément de plusieurs employeurs ou exerce simultanément plusieurs activités non salariées donnant lieu à affiliation au régime général, l'ensemble des revenus perçus est pris en considération.
+ Le montant de cette réduction ne peut être supérieur au montant total des pensions de vieillesse de droit propre afférent à la période de perception des revenus.
+
+ Le montant total de la réduction est déduit par fractions égales du montant total des arrérages mensuels ou, le cas échéant, trimestriels, de pension de vieillesse personnelle, à compter du premier jour du mois civil suivant la date à laquelle est effectué le calcul prévu à l'article D. 161-2-9, sur les douze mois civils suivants. Cette déduction ne peut avoir pour effet de réduire le montant total des arrérages mensuels, ou le cas échéant, trimestriels des pensions vieillesse personnelles de l'assuré de plus d'un tiers. Lorsque, au terme de ces douze mois, la réduction de pension n'a pu entièrement être déduite, le reliquat est déduit sur les arrérages versés les mois ou trimestres suivants, dans la même limite.
+
+ Pour les assurés exerçant une activité salariée ou pour ceux exerçant une activité de travailleur indépendant relevant du régime micro-social prévu à l'article L. 613-7, si le montant total mensuel des revenus professionnels ou de remplacement pris en compte pour l'application du 1° ou du 2° du A du III de l'article L. 161-22 est supérieur au montant mensuel total des arrérages mensuels de pensions de vieillesse personnelles de l'assuré au titre du même mois, la réduction peut, par dérogation au troisième alinéa du présent article, être appliquée au titre de ce mois en totalité et, par anticipation, au cours de la période de reprise ou de poursuite d'activité, sauf contestation de l'assuré formulée dans un délai d'un mois à compter de son information.
+
+ Pour les assurés exerçant une activité salariée ou pour ceux exerçant une activité de travailleur indépendant relevant du régime micro-social prévu à l'article L. 613-7, lorsque la pension est versée trimestriellement, si le montant total trimestriel des revenus professionnels ou de remplacement pris en compte pour l'application du 1° ou du 2° du A du III de l'article L. 161-22 est supérieur au montant trimestriel total des arrérages mensuels de pensions de vieillesse personnelles de l'assuré au titre du même trimestre, la totalité de la réduction peut, par dérogation au troisième alinéa du présent article, être appliquée au titre de ce trimestre et par anticipation, au cours de la période de reprise ou de poursuite d'activité, sauf contestation de l'assuré formulée dans un délai d'un mois à compter de son information.
+
+ II. - En application du cinquième alinéa du A et du D du III de l'article L. 161-22, la réduction est imputée par priorité sur les pensions de vieillesse de droit propre versées par les régimes de retraite de base en fonction de leurs montants mensuels bruts constatés à la date à laquelle est effectué le calcul prévu à l'article D. 161-2-9, par ordre de montants de pension décroissant.
+
+ Le cas échéant, le reliquat est imputé sur les pensions de vieillesse de droit propre versées par les régimes de retraite complémentaires en fonction de leurs montants mensuels bruts constatés à la date à laquelle est effectué le calcul prévu à l'article D. 161-2-9, par ordre de montants de pension décroissant.
+
+ Les caisses ou organismes chargés du recouvrement des sommes correspondant à la réduction de pension prévue aux 1° et 2° du A du III de l'article L. 161-22 sont ceux relevant des régimes mentionnés au premier alinéa du A du III du même article.
+
+ III. - Pour l'application des dispositions prévues au I et II du présent article, lorsque la pension est versée trimestriellement ou annuellement, le montant des arrérages retenu est égal au produit du montant mensuel de la pension multiplié par respectivement trois ou douze.
+
+ Lorsque la pension est versée trimestriellement ou annuellement, la réduction prévue au même I s'applique à compter du premier jour du trimestre ou de l'année suivant la date à laquelle est effectué le calcul prévu à l'article D. 161-2-9 par la caisse nationale mentionnée à l'article L. 222-1.
+
+ Si la pension servie par les régimes mentionnés au premier alinéa de l'article D. 161-2-6 est versée mensuellement et si une ou plusieurs autres pensions de retraite concernées, servies par un ou plusieurs autres régimes, sont versées trimestriellement ou annuellement, le montant à prendre en considération est déterminé sur une base mensuelle.
 
 **Notes :**
 
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-11
 
-Les pensions qui doivent être prises en compte pour l'application des deuxième et troisième alinéas de l'article L. 161-22 sont les pensions de droit direct liquidées par les régimes visés auxdits alinéas, quelle que soit leur date d'effet. Sont également pris en compte les avantages accessoires de ces pensions qui sont liquidés au titre de ces régimes, à l'exception de la majoration pour aide constante d'une tierce personne. Ces pensions et avantages accessoires sont retenus pour leur montant brut.
+Les revenus professionnels perçus à l'occasion de l'exercice des activités postérieures à la date d'effet de la pension pris en compte pour l'application des 1° et 2° du A du III de l'article L. 161-22, dans les conditions définies à l'article D. 161-2-10, sont ceux qui donnent lieu à affiliation aux régimes mentionnés au premier alinéa du A du III de l'article L. 161-22 ainsi que ceux relevant de l'application des dispositions de l'article R. 161-20.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+ Pour les assurés exerçant une activité salariée, les revenus professionnels perçus correspondent aux revenus d'activité assujettis à la contribution prévue au premier alinéa de l'article L. 136-1.
+
+ Pour les assurés reprenant ou poursuivant une activité non salariée mentionnée à l'article L. 611-1, les revenus professionnels perçus sont ceux inclus dans l'assiette prévue au premier alinéa de l'article L. 131-6 ou, pour ceux relevant du régime micro-social, au chiffre d'affaires ou recettes mentionnés au II de l'article L. 613-7.
+
+ Pour les assurés reprenant ou poursuivant une activité non salariée mentionnée à l'article L. 722-1 du code rural et de la pêche maritime, les revenus professionnels perçus sont ceux inclus dans l'assiette prévue à l'article L. 731-15 en application des premier et deuxième alinéas de l'article L. 731-14 et dans l'assiette déterminée en application des articles L. 731-16, L. 731-22 dans les conditions prévues à l'article L. 731-15.
+
+ Pour les assurés mentionnés à l'article L. 781-9 du même code, les revenus professionnels perçus sont ceux mentionnés au 2° de l'article D. 161-2-22 du code de la sécurité sociale, à l'exclusion des revenus de remplacement mentionnés au sixième alinéa du A du III de l'article L. 161-22 du même code.
+
+ Pour l'application du 1° du A du III de l'article L. 161-22, il n'est pas tenu compte des revenus professionnels perçus par l'assuré à compter du premier jour du mois qui suit celui au cours duquel il remplit les conditions prévues au 2° du A du III du même article.
+
+ Pour l'application du 2° du A du III du même article, il n'est pas tenu compte des revenus professionnels perçus par l'assuré à compter du premier jour du mois qui suit celui au cours duquel il remplit les conditions prévues au 3° du A du III du même article.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-12
 
-Les activités relevant des régimes mentionnés au premier alinéa de l'article D. 161-2-5 antérieures à la date d'effet de la pension qui doivent être prises en considération pour la mise en œuvre des trois premiers alinéas de l'article L. 161-22 sont celles exercées au cours des six mois précédant la date d'effet de la pension.
+Outre les revenus de remplacement mentionnés au sixième alinéa du A du III de l'article L. 161-22, sont pris en considération, pour l'application du 1° et du 2° du A du III du même article :
 
-En cas de reprise, postérieurement à la date d'effet de la pension, soit d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date, soit de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date, la situation de l'intéressé au regard du délai fixé à l'alinéa précédent et du délai de six mois postérieur à la date d'effet de la pension fixé au deuxième alinéa de l'article L. 161-22 est appréciée compte tenu :
+ 1° Les prestations maladies en espèces prévues aux articles L. 622-1 et L. 622-2, ainsi que toutes les prestations ayant le même objet prévu à l'article L. 644-2 au titre du régime d'assurance invalidité-décès ;
 
-1° En cas d'exercice d'une activité salariée antérieurement à la date d'effet de la pension : de la date d'effet de la fin du contrat de travail en vigueur antérieurement à la date d'effet de la pension et, selon la nature de l'activité reprise, soit de la date d'effet du nouveau contrat de travail conclu postérieurement à la date d'effet de la pension avec le même employeur, soit de la date d'effet du début de l'activité non salariée exercée postérieurement à la date d'effet de la pension pour le compte de la même entreprise ;
+ 2° Les indemnités journalières mentionnées à l'article L. 732-4 du code rural et de la pêche maritime ;
 
-2° En cas d'exercice d'une activité non salariée donnant lieu à affiliation au régime général antérieurement à la date d'effet de la pension : de la date d'effet de la cessation de cette activité et, d'autre part, selon la nature de l'activité reprise, soit de la date d'effet du contrat de travail conclu postérieurement à la date d'effet de la pension avec l'employeur de la même entreprise, soit de la date d'effet du début de l'activité non salariée exercée postérieurement à la date d'effet de la pension auprès de la même entreprise.
+ 3° Les prestations ayant le même objet versées par les régimes visés à l'article L. 711-1 ainsi que le régime spécial de retraite des clercs et employés de notaires.
 
 **Notes :**
 
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-13
 
-Le titulaire d'une pension de vieillesse d'un ou plusieurs régimes mentionnés au premier alinéa de l'article D. 161-2-5 prenant effet à compter de l'âge fixé à l'article R. 161-18 qui reprend une ou plusieurs activités donnant lieu à affiliation à l'un ou plusieurs de ces régimes doit, dans le mois suivant la date de la reprise d'activité, déclarer sa situation, par écrit, à l'organisme qui lui sert la pension au titre de son dernier régime d'affiliation relevant dudit alinéa. En cas d'affiliation simultanée à plusieurs de ces régimes lors du départ en retraite, l'organisme auprès duquel l'assuré doit déclarer sa situation est celui qui lui sert la pension correspondant à la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
+Les pensions mentionnées aux 1° et 2° du A du III de l'article L. 161-22 sont les pensions de retraite de droit direct servies par les régimes mentionnés au premier alinéa du A du III de l'article L. 161-22. Sont également pris en compte les avantages accessoires de ces pensions, à l'exception de la majoration pour aide constante d'une tierce personne.
 
-L'intéressé doit produire à l'organisme susmentionné les éléments d'information et pièces justificatives suivants :
-
-a) Les noms et adresses soit du ou des employeurs auprès desquels il exerce une activité salariée, soit du ou des entreprises auprès desquelles il exerce une activité non salariée donnant lieu à affiliation au régime général ;
-
-b) La date de début de cette ou ces activités ;
-
-c) Le montant et la nature des revenus professionnels afférents à cette ou ces activités ainsi que le ou les régimes de sécurité sociale auxquels il est affilié à ce titre ;
-
-d) Les bulletins de salaire afférents à la période définie au III et IV de l'article D. 161-2-7 et, pour les personnes exerçant une activité non salariée, tout document justificatif des revenus perçus durant ladite période ;
-
-e) Les noms et adresses des autres organismes de retraite de salariés, de base et complémentaires, qui lui servent une pension.
-
-f) Le cas échéant, les pièces justificatives prévues au dernier alinéa du II de l'article D. 161-2-7.
-
-Par dérogation au deuxième alinéa, l'assuré qui entend cumuler le bénéfice de sa pension de retraite avec un revenu d'activité dans les conditions prévues aux quatrième, cinquième et sixième alinéas de l'article L. 161-22 produit, auprès du ou des organismes mentionnés au premier alinéa, les éléments prévus aux a et b ci-dessus, lorsqu'ils n'ont pas déjà été communiqués à ces organismes, dans le mois suivant la reprise de l'activité et y joint une attestation sur l'honneur énumérant les différents régimes mentionnés au quatrième alinéa de l'article L. 161-22 dont il a relevé et certifiant qu'il est entré en jouissance de toutes ses pensions de vieillesse personnelles.
+ Pour l'application des 1° et 2° du A du III de l'article L. 161-22, la réduction des pensions mentionnée au précédent alinéa ne peut conduire à réviser le montant des avantages visés à l'article L. 17 du code des pensions civiles et militaires de retraite ou le complément différentiel prévu par le règlement mentionné à l'article L. 635-3 ou ayant le même objet au sein des régimes spéciaux de retraite visés à l'article L. 711-1, aux articles L. 732-54-1 et L. 732-63 du code rural et de la pêche maritime, au premier alinéa de l'article L. 351-10 du présent code et à l'article R. 6527-47 du code des transports.
 
 **Notes :**
 
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-> Conformément au 1° dudit article 6, ces dispositions s'appliquent aux nouvelles pensions mentionnées à l'article L. 161-22-1-1 du code de la sécurité sociale, dans sa rédaction issue de l'article 26 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, prenant effet à compter du 1er septembre 2023.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-14
 
-Les organismes gestionnaires des régimes relevant du premier alinéa de l'article D. 161-2-5 rappellent à leurs ressortissants, lors de la liquidation de la pension puis chaque année, les règles prévues par ce même article ainsi que l'obligation de déclaration définie à l'article D. 161-2-13.
-
-L'instruction du dossier de l'assuré, consécutivement à sa déclaration, incombe à l'organisme mentionné au premier alinéa de l'article D. 161-2-13. Lorsque l'assuré a saisi un autre organisme de sécurité sociale, celui-ci transmet la déclaration de l'assuré à l'organisme compétent.
+Les dispositions prévues au 3° du A du III de l'article L. 161-22 s'appliquent à compter du premier jour du mois qui suit celui au cours duquel l'assuré remplit les conditions prévues à ce même article.
 
 **Notes :**
 
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-15
 
-En cas de reprise, dans les six mois postérieurs à la date d'effet de la pension, d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date ou de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date, la pension n'est pas due :
+La demande d'une nouvelle pension de vieillesse prévue au deuxième alinéa de l'article L. 161-22-1-1 est adressée par l'assuré, au moyen d'un formulaire commun à tous les régimes de base mentionnés au premier alinéa du même article et conforme à un modèle de formulaire homologué, au régime de retraite de base dont il relève au titre de la nouvelle pension qu'il sollicite. La caisse destinataire de la demande est tenue, le cas échéant, de communiquer aux autres régimes dont relève l'assuré la copie de la demande ainsi que les pièces justificatives nécessaires à la liquidation des droits qui leur incombe.
 
-1° Lorsqu'elle est à échéance mensuelle : pour la période comprise entre le premier jour du mois au cours duquel intervient la reprise de l'activité et le dernier jour du mois au cours duquel cesse l'activité et, au plus tard, le dernier jour du sixième mois courant à compter de la date d'effet de la pension ;
-
-2° Lorsqu'elle est à échéance trimestrielle : pour la période comprise entre le premier jour du trimestre au cours duquel intervient la reprise de l'activité et le dernier jour du trimestre au cours duquel cesse l'activité et, au plus tard, le dernier jour du sixième mois courant à compter de la date d'effet de la pension.
-
-Les dispositions ci-dessus sont également applicables lorsque l'assuré n'a pas cessé son activité à la date d'effet de sa pension. Dans ce cas, l'application de ces dispositions court à compter de la date d'effet de la pension.
-
-Les dispositions du présent article ne sont pas applicables aux assurés remplissant, lors de la reprise d'activité, les conditions prévues aux quatrième, cinquième et sixième alinéas de l'article L. 161-22.
+ Il est délivré à l'assuré un récépissé de sa demande et des pièces qui l'accompagnent.
 
 **Notes :**
 
-> Ces dispositions s'appliquent aux assurés dont la première pension prend effet à compter du 1er janvier 2015.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-16
 
-I.-Les dispositions du présent article sont applicables :
+I. - La caisse compétente mentionnée au E du III de l'article L. 161-22 est la caisse nationale mentionnée à l'article L 222-1.
 
-1° En cas de reprise, postérieurement à la date d'effet de la pension, d'une activité salariée pour le compte de l'employeur dont relevait l'assuré avant cette date ou de l'activité non salariée, donnant lieu à affiliation au régime général, qu'exerçait l'assuré pour le compte de la même entreprise avant cette date : à compter du premier jour du septième mois courant de la date d'effet de la pension ;
+II. - L'assuré mentionné au E du III de l'article L. 161-22 adresse à la caisse compétente mentionnée au I, dans le mois suivant la reprise ou la poursuite d'activité, une déclaration qui précise :
 
-2° En cas de reprise, postérieurement à la date d'effet de la pension, d'une activité salariée pour le compte d'un employeur autre que celui mentionné au 1° ou d'une activité non salariée, donnant lieu à affiliation au régime général, pour le compte d'une entreprise autre que celle mentionnée au 1° : à compter de la date d'effet de la pension.
+1° L'exercice, postérieurement à l'entrée en jouissance de sa pension, d'une activité relevant de l'article L. 611-1 ;
 
-Toutefois, les dispositions du présent article ne sont pas applicables aux assurés remplissant les conditions prévues aux quatrième, cinquième et sixième alinéas de l'article L. 161-22.
+2° La date de début de cette activité ;
 
-II.-Le montant de la réduction de chacune des pensions, prévue au troisième alinéa de l'article L. 161-22, est égal au montant du dépassement mentionné au même alinéa. Lorsque le montant de la réduction est supérieur au montant de la pension, cette dernière n'est pas servie.
+3° La nature de l'activité reprise ou poursuivie, en indiquant si celle-ci relève en tout ou partie des activités mentionnées aux articles R. 161-19 et R. 161-19-1, dans les conditions prévues par l‘article D. 161-2-17 ;
 
-III.-Sous réserve des dispositions du IV, selon que l'échéance de pension est mensuelle ou trimestrielle, la réduction s'applique à compter du mois civil ou du trimestre au cours duquel le montant des revenus d'activité tels que définis à l'article D. 161-2-10 et des pensions mentionnées à l'article D. 161-2-11 excède le plafond prévu au deuxième alinéa de l'article L. 161-22.
+Les régimes auprès desquels est affilié l'assuré mentionné au II assurent annuellement le contrôle du respect de l‘obligation déclarative mentionnée au même II.
 
-Elle cesse d'être appliquée à compter du mois civil ou du trimestre au cours duquel ces revenus et pensions sont à nouveau inférieurs au plafond mentionné au deuxième alinéa de l'article L. 161-22.
+Le présent II est également applicable aux assurés relevant des articles L. 722-1 et L. 781-9 du code rural et de la pêche maritime.
 
-Si la pension servie par l'organisme mentionné au premier alinéa de l'article D. 161-2-13 a une échéance mensuelle et si une ou plusieurs autres pensions de retraite concernées ont une échéance trimestrielle, le montant à prendre en considération est déterminé sur une base mensuelle. Si la pension servie par l'organisme mentionné au premier alinéa de l'article D. 161-2-13 a une échéance trimestrielle et si une ou plusieurs autres pensions de retraite concernées ont une échéance mensuelle, le montant à prendre en considération est déterminé sur une base trimestrielle.
+III. - L'assuré mentionné au II adresse à la caisse compétente mentionnée au I une déclaration qui précise la date de la cessation de l'activité reprise ou poursuivie dans le mois suivant l'arrêt de celle-ci.
 
-IV.-Lorsque la déclaration de l'assuré intervient dans le délai fixé au premier alinéa de l'article D. 161-2-13, les dispositions du premier alinéa du III prennent effet à compter du premier jour du mois ou du trimestre suivant celui au cours duquel l'organisme compétent notifie sa décision à l'assuré.
-
-V.-Pour apprécier la situation de l'assuré au regard de la règle de réduction de la pension prévue au troisième alinéa de l'article L. 161-22, sont pris en compte les revenus définis à l'article D. 161-2-10 et les pensions mentionnées à l'article D. 161-2-11 afférents à la période correspondant à la dernière échéance de la pension concernée par cette règle. Lorsqu'une ou plusieurs pensions à prendre en compte ont une échéance différente de celle de la pension faisant l'objet de la règle précitée, le montant à retenir est déterminé sur la base de l'échéance correspondant à cette dernière pension.
-
-L'assuré est tenu de signaler tout changement de ses revenus d'activité. Le nouveau montant de la pension prend effet dans ce cas au premier jour du mois ou du trimestre au cours duquel ces revenus ont changé.
+IV. - Les caisses gérant les régimes d'assurance vieillesse des assurés relevant de l'article L. 611-1 du présent code et des articles L. 722-1 et L. 781-9 du code rural et de la pêche maritime rappellent, lors de la liquidation de la pension, puis, chaque année civile, aux assurés l'obligation de déclaration en cas de reprise ou de poursuite d'activité ainsi que les règles prévues par l'article L. 161-22 du présent code.
 
 **Notes :**
 
-> Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
-###### Article D161-2-16-1
-
-L'assuré bénéficie des dispositions des quatrième, cinquième et sixième alinéas de l'article L. 161-22 à compter du premier jour du mois qui suit celui au cours duquel il remplit les conditions prévues à ce même article.
-
-**Notes :**
-
-> Décret 2009-1738 du 30 décembre 2009 article 7 : ces dispositions s'appliquent aux périodes postérieures au 31 décembre 2009, au cours desquelles les assurés, titulaires d'une pension, poursuivent ou reprennent une activité.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-17
 
-Pour l'application des règles issues de l'article L. 161-22, les organismes gestionnaires des régimes mentionnés au premier alinéa de l'article D. 161-2-5 mettent en oeuvre des procédures de contrôle a posteriori.
+Pour l'application des dispositions du B du III de l'article L. 161-22 aux assurés mentionnés au II de l'article D. 161-2-16, le ministre chargé de la sécurité sociale arrête la liste des pièces justificatives permettant d'attester de la reprise ou de la poursuite de l'exercice de chacune des activités mentionnées aux articles R. 161-19 et R. 161-19-1.
 
-Le contrôle a posteriori est réalisé par l'organisme qui sert la pension au titre du dernier régime d'affiliation relevant du premier alinéa de l'article D. 161-2-5. En cas d'affiliation simultanée à plusieurs régimes relevant de ces dispositions, l'organisme compétent est celui qui sert la pension rémunérant la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
-
-Dans le cadre d'un contrôle a posteriori, les règles définies à l'article D. 161-2-15 et au III et au second alinéa du V de l'article D. 161-2-16 sont mises en oeuvre pour chaque échéance de pension antérieure au contrôle.
+ L'assuré communique les pièces justificatives au régime auquel il est affilié au titre de l'exercice de l'une de ces activités. Ce régime informe la caisse mentionnée au premier alinéa de l'article D. 161-2-9 et l'assuré du résultat du contrôle de ces pièces.
 
 **Notes :**
 
-> Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-18
 
-La décision prise par l'organisme compétent, en application des articles D. 161-2-15 à D. 161-2-17, est transmise par ce dernier et s'impose aux autres organismes gestionnaires des régimes visés au premier alinéa de l'article L. 161-22 dont le service des pensions relève de l'article D. 161-2-5, dès lors que l'échéance de paiement des pensions en cause est identique.
+A défaut de déclaration de reprise ou de poursuite d'activité prévue au II de l'article D. 161-2-16, le service de la pension de retraite de base et complémentaire est suspendu, à titre conservatoire, jusqu'à ce que la déclaration soit effectuée par l'assuré. La suspension du service de la pension prend effet à compter du premier jour du mois suivant le contrôle effectué par les régimes concernés par l'affiliation des assurés exerçant les activités mentionnées au même II.
+
+Le service de la pension est rétabli le premier jour du mois qui suit la réception de la déclaration par la caisse compétente mentionnée au I de l'article D. 161-2-16. Ce service comprend les versements de pension suspendus à titre conservatoire au titre du précédent alinéa, ainsi que les réductions de pensions prévues à l'article D. 161-2-10.
 
 **Notes :**
 
-> Conformément aux dispositions de l'article 3 du décret n° 2017-416 du 27 mars 2017, ces dispositions entrent en vigueur le 1er avril 2017 et s'appliquent aux activités exercées à compter de cette date.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-19
 
-Les retraités exerçant une activité mentionnée au 7° de l'article L. 161-22 communiquent aux établissements de santé et aux établissements ou services sociaux et médico-sociaux auprès desquels ils exercent cette activité le nom et l'adresse de l'organisme qui leur sert une pension au titre d'un régime de base mentionnés au premier alinéa de l'article D. 161-2-5 ainsi que la date d'effet de cette pension.
+I. - Pour l'application du septième alinéa du A du III de l'article L. 161-22, sont pris en compte les revenus perçus à compter du premier jour du mois qui suit la date d'effet de la pension.
 
-Lorsque les intéressés sont titulaires de pensions au titre de plusieurs régimes de base mentionnés au premier alinéa de l'article D. 161-2-5, les informations prévues ci-dessus sont fournies pour l'ensemble des organismes concernés, en précisant celui d'entre eux qui sert la pension correspondant à la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
+ II. - Lorsque la durée pendant laquelle l'assuré poursuit ou reprend son activité est inférieure à l'année civile, les revenus pris en compte au titre de cette année sont multipliés par le rapport entre le nombre de mois d'affiliation et douze.
 
-Pour l'application de l'alinéa précédent, lorsque la pension relève des dispositions de l'article L. 173-1-2, la durée d'assurance au titre du régime compétent en application de l'article R. 173-4-4 est celle prise en compte pour la détermination du droit à pension en application du I de l'article L. 173-1-2.
+ III. - Pour l'application respective des 1° et 2° du A du III de l'article L. 161-22, les revenus pris en compte sont multipliés par le rapport entre le nombre de mois d'affiliation précédant le premier jour du mois qui suit celui au cours duquel l'assuré remplit les conditions respectivement prévues aux 2° et 3° du A du III de l'article L. 161-22, et douze.
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-20
 
-Pour les activités relevant du 7° de l'article L. 161-22, les établissements de santé et les établissements ou services sociaux et médico-sociaux concernés communiquent à l'organisme mentionné au premier alinéa de l'article D. 161-2-19 les informations suivantes :
+La réduction de la pension prévue aux 1° et 2° du A du III de l'article L. 161-22 s'applique, pour les assurés exerçant une activité relevant des articles L. 611-1, L. 722-1 et L. 781-9 du code rural et de la pêche maritime, dans les conditions prévues par l'article D. 161-2-10 du présent code, à l'exclusion de ses quatrième et cinquième alinéas, sous les réserves suivantes :
 
-1° En cas d'exercice d'activités, entre la date d'effet de la pension et le dernier jour du sixième mois courant à compter de cette date, pour le compte de l'établissement ou du service dont relevait l'assuré au cours des six mois précédant la date d'effet de sa pension : la durée totale des activités en cause afférente à la période postérieure à la date d'effet de la pension.
+ 1° La réduction de la pension de l'assuré mentionnée au I du même article intervient après la transmission par l'assuré de la déclaration prévue à l'article R. 613-1-1 ou à l'article R. 731-17-2 du code rural et de la pêche maritime se rapportant à l'année considérée. Pour l'application du 2° du A du III de l'article L. 161-22 du présent code, la caisse nationale mentionnée à l'article L. 222-1 vérifie dans quelle mesure les revenus de l'assuré excèdent le seuil fixé par l'article D. 161-2-8 ainsi que, le cas échéant, le montant du dépassement. En cas d'absence de déclaration, les revenus à prendre en considération pour apprécier le dépassement du seuil sont ceux mentionnés à l'article R. 613-1-2 ou à l'article R. 731-20 du code rural et de la pêche maritime.
 
-2° Les revenus perçus au titre des activités en cause au cours de chaque année civile, tels qu'ils sont définis au 2° de l'article R. 161-19.
+ 2° Pour les assurés mentionnés à l'article L. 781-9 du code rural et de la pêche maritime, la réduction de la pension intervient après la transmission des revenus soumis à l'impôt sur le revenu dans la catégorie des bénéfices agricoles mentionnés à l'article 63 du code général des impôts, des revenus provenant des activités non salariées agricoles et soumis à l'impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux mentionnés à l'article 34 du même code ou des bénéfices non commerciaux mentionnés à l'article 92 du même code, des bénéfices déterminés aux articles 50-0, 64 bis, 76 et 102 ter du même code et des rémunérations allouées aux gérants et associés de certaines sociétés provenant des activités non salariées agricoles et soumises à l'impôt sur le revenu dans la catégorie visée à l'article 62 du même code.
 
-Lorsque les intéressés sont titulaires de pensions au titre de plusieurs régimes de base mentionnés au premier alinéa de l'article D. 161-2-5, les informations prévues aux 1° et 2° sont fournies à l'organisme qui sert la pension correspondant à la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4, en lui précisant le nom et l'adresse des autres organismes concernés.
+**Notes :**
 
-Pour l'application de l'alinéa précédent, lorsque la pension relève des dispositions de l'article L. 173-1-2, la durée d'assurance au titre du régime compétent en application de l'article R. 173-4-4 est celle prise en compte pour la détermination du droit à pension en application du I de l'article L. 173-1-2.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
 
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Article D161-2-21
 
-I.-Dans le cas prévu au 1° de l'article D. 161-2-20 et lorsque la durée totale des activités en cause afférente à la période postérieure à la date d'effet de la pension est supérieure à la moitié de celle définie au 1° de l'article R. 161-19, les arrérages de pension correspondant à la période d'exercice desdites activités ne sont pas dus.
-
-Lorsque les intéressés sont titulaires de pensions au titre de plusieurs régimes de base mentionnés au premier alinéa de l'article D. 161-2-5, les dispositions de l'alinéa précédent s'appliquent à l'ensemble de ces pensions. La situation des intéressés au regard de ces dispositions est appréciée par l'organisme défini au dernier alinéa de l'article D. 161-2-20, lequel en informe ensuite les autres organismes concernés.
-
-II.-Sous réserve des dispositions du I, la réduction de la pension de retraite prévue au 7° de l'article L. 161-22 est applicable lorsque les revenus mentionnés au 2° de l'article D. 161-2-20 sont supérieurs au plafond défini au 2° de l'article R. 161-19. Cette réduction est égale à la différence entre le montant de ces revenus et ce plafond.
-
-Lorsque les intéressés sont titulaires de pensions au titre de plusieurs régimes de base mentionnés au premier alinéa de l'article D. 161-2-5, les dispositions de l'alinéa précédent s'appliquent au regard de la pension correspondant à la plus longue durée d'assurance et de périodes reconnues équivalentes au sens des articles R. 351-3 et R. 351-4.
-
-Pour l'application de l'alinéa précédent, lorsque la pension relève des dispositions de l'article L. 173-1-2, la durée d'assurance au titre du régime compétent en application de l'article R. 173-4-4 est celle prise en compte pour la détermination du droit à pension en application du I de l'article L. 173-1-2.
-
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
-
-###### Article D161-2-22
-
-Les arrérages non dus en application des articles D. 161-2-15 à D. 161-2-17 et de l'article D. 161-2-21 donnent lieu à remboursement.
-
-> Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-753 du 10 août 2023 - art. 3
-
-###### Article D161-2-22-1
-
-Le montant du plafond annuel prévu au dernier alinéa de l'article L. 161-22-1-1 est égal à 5 % du montant annuel du plafond prévu au premier alinéa de l'article L. 241-3.
+Les assurés qui réalisent les missions mentionnées au 6° de l'article R. 161-19 déclarent chaque année, au plus tard le 30 avril de l'année suivant celle au titre de laquelle les revenus ont été perçus, aux régimes auprès desquels est affilié l'assuré au titre de cette activité, ainsi qu'à la caisse compétente mentionnée au I de l'article D. 161-2-16, le montant des revenus afférents à cette activité au cours de l'année civile précédente.
 
 **Notes :**
 
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-> Conformément au 1° dudit article 6, ces dispositions s'appliquent aux nouvelles pensions mentionnées à l'article L. 161-22-1-1 du code de la sécurité sociale, dans sa rédaction issue de l'article 26 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, prenant effet à compter du 1er septembre 2023.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret n°2023-753 du 10 août 2023 - art. 3
-
-###### Article D161-2-23
-
-Les dispositions du présent sous-paragraphe afférentes au régime général ne sont pas applicables à l'assurance vieillesse des travailleurs indépendants relevant du champ de l'article L. 631-1, à l'exception de l'article D. 161-2-22-1.
-
-**Notes :**
-
-> Conformément à l’article 6 du décret n° 2023-753 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-> Conformément au 1° dudit article 6, ces dispositions s'appliquent aux nouvelles pensions mentionnées à l'article L. 161-22-1-1 du code de la sécurité sociale, dans sa rédaction issue de l'article 26 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023, prenant effet à compter du 1er septembre 2023.
->
-
-> Décret n°2023-753 du 10 août 2023 - art. 3
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°2026-1017 du 2 novembre 2026 - art. 3
 
 ###### Sous-Paragraphe 2 : Retraite progressive
 
