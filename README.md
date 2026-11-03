@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 315 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-02T22:57:02+00:00
+- **Volume** : 76 codes, ~159 300 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-03T22:57:16+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -17,7 +17,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 
 | Code | Version du | À venir | Articles | Dossier |
 |---|---|---|---|---|
-| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2897 | [`code-civil`](codes/code-civil/) |
+| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2896 | [`code-civil`](codes/code-civil/) |
 | [Code de commerce](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/) | 2026-10-01 | 2027-01-01, 2027-01-06, 2029-01-01 | 7247 | [`code-de-commerce`](codes/code-de-commerce/) |
 | [Code de déontologie des architectes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/) | 1992-09-23 | — | 48 | [`code-de-d-ontologie-des-architectes`](codes/code-de-d-ontologie-des-architectes/) |
 | [Code de justice administrative](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/) | 2026-09-01 | — | 1279 | [`code-de-justice-administrative`](codes/code-de-justice-administrative/) |
@@ -45,7 +45,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de la route](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/) | 2026-05-01 | 2027-01-01, 2029-01-01 | 1141 | [`code-de-la-route`](codes/code-de-la-route/) |
 | [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-11-01 | 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2030-01-01, 2222-02-22 | 13531 | [`code-de-la-sant-publique`](codes/code-de-la-sant-publique/) |
 | [Code de la sécurité intérieure](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-01-01, 2222-02-22 | 2890 | [`code-de-la-s-curit-int-rieure`](codes/code-de-la-s-curit-int-rieure/) |
-| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7289 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
+| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7273 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
 | [Code de la voirie routière](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070667/) | 2026-01-01 | 2029-01-01 | 444 | [`code-de-la-voirie-routi-re`](codes/code-de-la-voirie-routi-re/) |
 | [Code de procédure civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-06-30 | 2027 | [`code-de-proc-dure-civile`](codes/code-de-proc-dure-civile/) |
 | [Code de procédure pénale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/) | 2026-10-23 | 2027-01-01, 2028-01-01, 2029-01-01, 2222-02-22 | 1966 | [`code-de-proc-dure-p-nale`](codes/code-de-proc-dure-p-nale/) |
@@ -56,14 +56,14 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code des impositions sur les biens et services](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/) | 2026-09-01 | 2027-01-01, 2027-02-01, 2027-03-26, 2027-07-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2032-01-01, 2035-01-01, 2222-02-22 | 1295 | [`code-des-impositions-sur-les-biens-et-services`](codes/code-des-impositions-sur-les-biens-et-services/) |
 | [Code des instruments monétaires et des médailles](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070666/) | 2009-05-14 | — | 6 | [`code-des-instruments-mon-taires-et-des-m-dailles`](codes/code-des-instruments-mon-taires-et-des-m-dailles/) |
 | [Code des juridictions financières](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070249/) | 2026-01-01 | 2029-01-01 | 1303 | [`code-des-juridictions-financi-res`](codes/code-des-juridictions-financi-res/) |
-| [Code des pensions civiles et militaires de retraite](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/) | 2026-09-01 | 2027-01-01, 2029-01-01 | 260 | [`code-des-pensions-civiles-et-militaires-de-retraite`](codes/code-des-pensions-civiles-et-militaires-de-retraite/) |
+| [Code des pensions civiles et militaires de retraite](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/) | 2026-09-01 | 2027-01-01, 2029-01-01 | 261 | [`code-des-pensions-civiles-et-militaires-de-retraite`](codes/code-des-pensions-civiles-et-militaires-de-retraite/) |
 | [Code des pensions de retraite des marins français du commerce, de pêche ou de plaisance](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074066/) | 2022-01-31 | — | 31 | [`code-des-pensions-de-retraite-des-marins-fran-ais-du-commerce-de-p-che`](codes/code-des-pensions-de-retraite-des-marins-fran-ais-du-commerce-de-p-che/) |
 | [Code des pensions militaires d'invalidité et des victimes de la guerre](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074068/) | 2025-12-15 | — | 1180 | [`code-des-pensions-militaires-d-invalidit-et-des-victimes-de-la-guerre`](codes/code-des-pensions-militaires-d-invalidit-et-des-victimes-de-la-guerre/) |
 | [Code des ports maritimes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074233/) | 2021-09-10 | — | 30 | [`code-des-ports-maritimes`](codes/code-des-ports-maritimes/) |
 | [Code des postes et des communications électroniques](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070987/) | 2026-08-19 | 2027-01-01, 2029-01-01 | 733 | [`code-des-postes-et-des-communications-lectroniques`](codes/code-des-postes-et-des-communications-lectroniques/) |
 | [Code des procédures civiles d'exécution](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025024948/) | 2026-08-19 | 2026-12-31 | 754 | [`code-des-proc-dures-civiles-d-ex-cution`](codes/code-des-proc-dures-civiles-d-ex-cution/) |
 | [Code des relations entre le public et l'administration](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000031366350/) | 2026-01-01 | 2029-01-01 | 475 | [`code-des-relations-entre-le-public-et-l-administration`](codes/code-des-relations-entre-le-public-et-l-administration/) |
-| [Code des transports](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/) | 2026-09-22 | 2027-01-01, 2027-03-26, 2027-12-01, 2028-01-01, 2029-01-01, 2030-01-01, 2035-01-01, 2222-02-22 | 9174 | [`code-des-transports`](codes/code-des-transports/) |
+| [Code des transports](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/) | 2026-09-22 | 2027-01-01, 2027-03-26, 2027-12-01, 2028-01-01, 2029-01-01, 2030-01-01, 2035-01-01, 2222-02-22 | 9175 | [`code-des-transports`](codes/code-des-transports/) |
 | [Code disciplinaire et pénal de la marine marchande](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071188/) | 2018-01-01 | — | 1 | [`code-disciplinaire-et-p-nal-de-la-marine-marchande`](codes/code-disciplinaire-et-p-nal-de-la-marine-marchande/) |
 | [Code du cinéma et de l'image animée](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000020908868/) | 2026-09-01 | 2027-01-01, 2029-01-01, 2030-01-01 | 2056 | [`code-du-cin-ma-et-de-l-image-anim-e`](codes/code-du-cin-ma-et-de-l-image-anim-e/) |
 | [Code du domaine de l'Etat](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070208/) | 2023-05-26 | — | 472 | [`code-du-domaine-de-l-etat`](codes/code-du-domaine-de-l-etat/) |
