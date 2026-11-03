@@ -2594,16 +2594,16 @@ La pension de l'assuré est suspendue à compter du premier jour du mois suivant
 
 ###### Article D732-71
 
-Pour l'application du premier alinéa du I de l'article L. 732-39, le service d'une pension de retraite est assuré à compter du premier jour du mois suivant celui au cours duquel l'assuré a cessé définitivement son activité professionnelle non salariée agricole. L'assuré doit établir qu'il se trouve dans cette situation par tout mode de preuve, et notamment par la production d'une attestation de résiliation du bail des terres exploitées, de la copie de l'acte de cession des terres en pleine propriété ou selon les modalités prévues en matière de baux ruraux, d'une attestation sur l'honneur par laquelle l'assuré s'engage à ne plus exercer d'activité professionnelle sur l'exploitation agricole mise en valeur à la date d'effet de sa pension, lorsqu'il continue à résider sur l'exploitation.
+Pour l'application du premier alinéa de l'article L. 732-39, le service d'une pension de retraite est assuré à compter du premier jour du mois suivant celui au cours duquel l'assuré a cessé définitivement son activité professionnelle non salariée agricole. L'assuré doit établir qu'il se trouve dans cette situation par tout mode de preuve, et notamment par la production d'une attestation de résiliation du bail des terres exploitées, de la copie de l'acte de cession des terres en pleine propriété ou selon les modalités prévues en matière de baux ruraux, d'une attestation sur l'honneur par laquelle l'assuré s'engage à ne plus exercer d'activité professionnelle sur l'exploitation agricole mise en valeur à la date d'effet de sa pension, lorsqu'il continue à résider sur l'exploitation.
 
 Par dérogation au premier alinéa, la pension peut prendre effet avant la cessation définitive d'activité professionnelle. Toutefois, si l'assuré n'a pas cessé définitivement son activité professionnelle dans un délai de deux mois, le versement de la pension est suspendu. Il reprend le premier jour du mois suivant celui au cours duquel l'assuré a cessé définitivement son activité professionnelle.
 
 **Notes :**
 
-> Conformément au II de l’article 1 du décret n° 2025-1410 du 30 décembre 2025, ces dispositions, dans leur rédaction issue dudit décret, s'appliquent aux demandes présentées à compter du 1er janvier 2026.
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
 >
 
-> Décret 80-808 1980-10-14 art. 8-1, al. 7 à 20 · Décret n°80-808 du 14 octobre 1980 - art. 8-1 (M) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2025-1409 du 30 décembre 2025 - art. 1 · Décret n°2025-1410 du 30 décembre 2025 - art. 1 (V) · Code rural et de la pêche maritime - art. D732-57 (T)
+> Décret 80-808 1980-10-14 art. 8-1, al. 7 à 20 · Décret n°80-808 du 14 octobre 1980 - art. 8-1 (M) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-1017 du 2 novembre 2026 - art. 2 · Code rural et de la pêche maritime - art. D732-57 (T)
 
 ###### Article D732-72
 
