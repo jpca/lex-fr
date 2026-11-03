@@ -3,7 +3,7 @@ code: "Code des pensions civiles et militaires de retraite"
 cid_texte: LEGITEXT000006070302
 section: "partie-r-glementaire-d-crets-en-conseil — livre-ii-dispositions-particuli-res-du-r — titre-iii-cumul-de-pensions-avec-des-r-mun-rations-d-activit"
 version_du: 2026-09-01
-articles: 18
+articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -22,24 +22,23 @@ Elles ne sont également pas applicables aux traitements des membres de l'Instit
 
 > Décret n°66-809 du 28 octobre 1966 · Décret n°2023-534 du 29 juin 2023 - art. 10
 
-### Article R91
-
-Toute collectivité ou organisme mentionné à l'article L. 86-1 qui rémunère à un titre quelconque un pensionné de l'Etat doit, annuellement, faire la déclaration des revenus d'activité de l'année précédente au service des pensions du ministère du budget.
-
-> Décret 66-809 1966-10-28 · Décret n°2003-1305 du 26 décembre 2003 - art. 36 () JORF 30 décembre 2003 en vigueur le 1er janvier 2004
-
 ## Chapitre II : Cumul de pensions et de rémunérations d'activité
 
 
 ### Article R92
 
-Pour l'application des règles prévues à l'article L. 84, sont considérées comme revenus d'activité par année civile :
+Pour l'application des règles prévues à l'article L. 86, sont considérées comme revenus d'activité par année civile :
 
 1° S'agissant des activités salariées : les sommes allouées pour leur montant brut, sous quelque dénomination que ce soit, à raison de services rémunérés à la journée, au mois ou à l'année ou forfaitairement, sous la forme d'une indemnité ou d'une allocation quelconque, à l'exception de l'indemnité de résidence, des prestations à caractère familial, des indemnités représentatives de frais correspondant à des dépenses réelles et des indemnités perçues en qualité d'élu, quelle que soit la nature du mandat électif ;
 
 2° S'agissant des activités non salariés : les sommes encaissées diminuées des dépenses payées pendant la même année pour l'accomplissement des prestations.
 
-> Décret 66-809 1966-10-28 · Décret n°2003-1305 du 26 décembre 2003 - art. 37 () JORF 30 décembre 2003 en vigueur le 1er janvier 2004
+**Notes :**
+
+> Conformément à l'article 5 du décret n° 2026-1016 du 2 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur dans les conditions prévues au XI de l'article 102 de la loi n° 2025-1403 du 30 décembre 2025.
+>
+
+> Décret n°66-809 du 28 octobre 1966 · Décret n°2026-1016 du 2 novembre 2026 - art. 1
 
 ### Article R*93
 

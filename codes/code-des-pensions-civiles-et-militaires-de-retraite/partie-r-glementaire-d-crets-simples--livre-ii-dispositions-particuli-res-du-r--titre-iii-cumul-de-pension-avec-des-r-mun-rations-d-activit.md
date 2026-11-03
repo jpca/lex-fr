@@ -3,7 +3,7 @@ code: "Code des pensions civiles et militaires de retraite"
 cid_texte: LEGITEXT000006070302
 section: "partie-r-glementaire-d-crets-simples — livre-ii-dispositions-particuli-res-du-r — titre-iii-cumul-de-pension-avec-des-r-mun-rations-d-activit"
 version_du: 2026-09-01
-articles: 14
+articles: 16
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -11,7 +11,32 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 # Titre III : Cumul de pension avec des rémunérations d'activité ou d'autres pensions
 
 
-## Chapitre Ier : Retraite progressive
+## Chapitre Ier : Cumul de pensions et de rémunérations d'activité
+
+
+### Article D37
+
+Les dispositions de l'article D. 161-2-9 du code de la sécurité sociale ne s'appliquent pas aux pensions mentionnées au premier alinéa de l'article L. 86, pour lesquelles la détection de la poursuite ou de la reprise d'activité professionnelle et le calcul du montant de la réduction de pension relèvent du service des retraites de l'Etat.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1017 du 2 novembre 2026 - art. 1
+
+### Article D37 bis
+
+Pour l'application des règles prévues à l'article L. 86, sont considérés comme revenus de remplacement par année civile les revenus mentionnés au sixième alinéa du A du III de l'article L. 161-22 du code de la sécurité sociale.
+
+**Notes :**
+
+> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1017 du 2 novembre 2026 - art. 1
+
+## Chapitre II : Retraite progressive
 
 
 ### Article D37-1
@@ -87,7 +112,7 @@ La pension complète est liquidée dans les conditions et selon les modalités d
 
 > Décret n°2023-753 du 10 août 2023 - art. 1
 
-## Chapitre II : Accessoires de pension
+## Chapitre III : Accessoires de pension
 
 
 ### Article D37-4
