@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-en-conseil — livre-iii-dispositions-relatives-aux-ass — titre-viii-dispositions-relatives-diverses-cat-gories-de-per"
 version_du: 2026-11-01
-articles: 155
+articles: 160
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -136,6 +136,75 @@ Les modalités de versement des cotisations d'assurance vieillesse, calculées c
 
 ### Section 2 : Parents d'enfants malades ou en situation de handicap-Aidants de personnes en situation de handicap ou en perte d'autonomie
 
+
+#### Article R381-5
+
+Les personnes mentionnées à l'article L. 381-2 sont affiliées par la caisse d'allocations familiales ou de la mutualité sociale agricole territorialement compétente. Toutefois :
+
+ 1° La personne ayant la charge d'un enfant handicapé est affiliée soit à sa demande, soit par l'organisme ou le service chargé de la liquidation de l'allocation d'éducation de l'enfant handicapé ;
+
+ 2° La personne apportant son aide à un adulte handicapé est affiliée à sa demande par la caisse mentionnée au premier alinéa, y compris lorsque la personne handicapée aidée bénéficie d'une prise en charge partielle dans un établissement ou un service médico-social, au vu de toute décision de la commission des droits et de l'autonomie des personnes handicapées mentionnée à l'article L. 146-9 du code de l'action sociale et des familles, notamment d'octroi d'une prestation de compensation, ayant reconnu la nécessité pour la personne handicapée de bénéficier à domicile de l'assistance ou de la présence d'un aidant.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-752 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d’application prévues au III dudit article.
+>
+
+> Décret n°51-318 du 28 février 1951 - art. 4 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-752 du 10 août 2023 - art. 3 · Code de la sécurité sociale L566 ELEMENTS REGLEMENTAIRES
+
+#### Article R381-6
+
+L'affiliation est effectuée par la caisse d'assurance retraite et de la santé au travail dans le ressort de laquelle est situé le domicile des intéressés. Lorsque le domicile se situe dans la région Ile-de-France, la Caisse nationale d'assurance vieillesse est compétente.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-752 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d’application prévues au III dudit article.
+>
+
+> Décret n°51-318 du 28 février 1951 - art. 5 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-752 du 10 août 2023 - art. 3 · Code de la sécurité sociale L567 ELEMENTS REGLEMENTAIRES
+
+#### Article R381-7
+
+Est considérée comme exerçant une activité à temps partiel pour l'application du cinquième alinéa de l'article L. 381-2 la personne dont les revenus professionnels perçus au cours de l'année d'affiliation sont inférieurs à 63 % du plafond annuel de la sécurité sociale en vigueur au 1er janvier de l'année considérée. Sont pris en compte les revenus d'origine professionnelle compris dans les ressources définies à l'article R. 532-3.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-752 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d’application prévues au III dudit article.
+>
+
+> Décret n°48-2006 du 31 décembre 1948 - art. 1 (Ab) · Décret n°51-318 du 28 février 1951 - art. 6 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-752 du 10 août 2023 - art. 3
+
+#### Article R381-8
+
+La cotisation due au titre des personnes bénéficiaires de l'allocation journalière de présence parentale mentionnées à l'article L. 381-2 est égale au taux cumulé de la cotisation employeur et salarié dans le régime général de sécurité sociale, pour la couverture du risque vieillesse. Il en est de même pour les personnes ayant la charge d'un enfant handicapé ou apportant leur aide à un adulte handicapé, pour les personnes mentionnées au troisième alinéa du L. 381-2 et pour les bénéficiaires du congé de proche aidant.
+
+ Pour les bénéficiaires de l'allocation journalière de présence parentale, les personnes mentionnées au troisième alinéa du L. 381-2 et les bénéficiaires du congé de proche aidant, cette cotisation est assise sur une assiette forfaitaire égale, par demi-journée, à la moitié d'un vingt-deuxième de 169 fois le salaire horaire minimum de croissance. Le salaire horaire minimum de croissance est celui en vigueur au 1er juillet de l'année civile précédente ;
+
+ Pour les personnes ayant la charge d'un enfant handicapé ou apportant leur aide à un adulte handicapé, cette cotisation est assise sur une assiette forfaitaire égale, par mois, à :
+
+ 1° 169 fois le salaire horaire minimum de croissance lorsque leurs revenus professionnels perçus au cours de l'année d'affiliation sont inférieurs à 13,6 % du plafond annuel de la sécurité sociale en vigueur au 1er janvier de l'année considérée ;
+
+ 2° la moitié du montant mentionné à l'alinéa précédent lorsque leurs revenus professionnels perçus au cours de l'année d'affiliation sont compris entre 13,6 % et 63 % du plafond annuel de la sécurité sociale en vigueur au 1er janvier de l'année considérée.
+
+ Les revenus professionnels pris en compte pour l'application des deux alinéas précédents sont ceux compris dans les ressources définies à l'article R. 532-3.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-752 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d’application prévues au III dudit article.
+>
+
+> Décret 62-456 1962-04-13 art. 1 · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-752 du 10 août 2023 - art. 3
+
+#### Article R381-9
+
+Les modalités de versement des cotisations d'assurance vieillesse, calculées conformément aux dispositions de l'article précédent, ainsi que les documents à produire à l'appui de ce versement, sont fixés par un arrêté des ministres chargés de la sécurité sociale, de l'agriculture et du budget.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-752 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023. Se reporter aux conditions d’application prévues au III dudit article.
+>
+
+> Décret n°48-2006 du 31 décembre 1948 - art. 1-1 (Ab) · Décret n° 85-1353 du 17 décembre 1985 · Décret n°2023-752 du 10 août 2023 - art. 3 · Code de la sécurité sociale. - art. R381-10 (Ab)
 
 ### Section 5 : Invalides de guerre
 
