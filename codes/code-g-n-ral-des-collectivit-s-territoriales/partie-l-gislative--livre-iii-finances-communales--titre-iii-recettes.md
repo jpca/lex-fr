@@ -186,7 +186,7 @@ Les recettes non fiscales de la section d'investissement comprennent :
 
 5° Les attributions du Fonds de compensation pour la taxe sur la valeur ajoutée ;
 
-6° Le montant de la participation instituée dans les secteurs d'aménagement en vertu des dispositions de l'article L. 332-9 du code de l'urbanisme ;
+6° (Abrogé) ;
 
 7° Le montant des contributions aux dépenses d'équipements publics prévues au 2° de l'article L. 332-6-1 du code de l'urbanisme ;
 

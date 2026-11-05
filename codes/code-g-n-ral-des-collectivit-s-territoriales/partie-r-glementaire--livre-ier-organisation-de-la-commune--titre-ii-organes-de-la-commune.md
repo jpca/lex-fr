@@ -746,7 +746,7 @@ Le remboursement de ces frais est cumulable avec les remboursements prévus aux 
 
 ###### Article D2123-22-4-A
 
-A.-Pour l'application du second alinéa de l'article L. 2123-18-2, la délibération du conseil municipal détermine les pièces que doivent fournir les membres du conseil municipal pour le remboursement de leurs frais. Cette délibération doit permettre à la commune d'exercer un contrôle, notamment vérifier que la somme de toutes les aides financières et de tout crédit ou réduction d'impôt dont l'élu bénéficie par ailleurs, ainsi que du remboursement de la commune, n'excède pas le montant de la prestation effectuée.
+Pour l'application du second alinéa de l'article L. 2123-18-2, la délibération du conseil municipal détermine les pièces que doivent fournir les membres du conseil municipal pour le remboursement de leurs frais. Cette délibération doit permettre à la commune d'exercer un contrôle, notamment vérifier que la somme de toutes les aides financières et de tout crédit ou réduction d'impôt dont l'élu bénéficie par ailleurs, ainsi que du remboursement de la commune, n'excède pas le montant de la prestation effectuée.
 
 La délibération établit les conditions permettant à la commune :
 
