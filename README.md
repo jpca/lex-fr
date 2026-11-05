@@ -4,7 +4,7 @@
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
 - **Volume** : 76 codes, ~159 305 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-04T22:56:50+00:00
+- **Dernière synchronisation** : 2026-11-05T22:57:12+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -17,7 +17,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 
 | Code | Version du | À venir | Articles | Dossier |
 |---|---|---|---|---|
-| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2896 | [`code-civil`](codes/code-civil/) |
+| [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2897 | [`code-civil`](codes/code-civil/) |
 | [Code de commerce](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/) | 2026-10-01 | 2027-01-01, 2027-01-06, 2029-01-01 | 7247 | [`code-de-commerce`](codes/code-de-commerce/) |
 | [Code de déontologie des architectes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/) | 1992-09-23 | — | 48 | [`code-de-d-ontologie-des-architectes`](codes/code-de-d-ontologie-des-architectes/) |
 | [Code de justice administrative](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/) | 2026-09-01 | — | 1279 | [`code-de-justice-administrative`](codes/code-de-justice-administrative/) |
@@ -45,7 +45,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de la route](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/) | 2026-05-01 | 2027-01-01, 2029-01-01 | 1141 | [`code-de-la-route`](codes/code-de-la-route/) |
 | [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-11-01 | 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2030-01-01, 2222-02-22 | 13531 | [`code-de-la-sant-publique`](codes/code-de-la-sant-publique/) |
 | [Code de la sécurité intérieure](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-01-01, 2222-02-22 | 2890 | [`code-de-la-s-curit-int-rieure`](codes/code-de-la-s-curit-int-rieure/) |
-| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7278 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
+| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7279 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
 | [Code de la voirie routière](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070667/) | 2026-01-01 | 2029-01-01 | 444 | [`code-de-la-voirie-routi-re`](codes/code-de-la-voirie-routi-re/) |
 | [Code de procédure civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-06-30 | 2027 | [`code-de-proc-dure-civile`](codes/code-de-proc-dure-civile/) |
 | [Code de procédure pénale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/) | 2026-10-23 | 2027-01-01, 2028-01-01, 2029-01-01, 2222-02-22 | 1966 | [`code-de-proc-dure-p-nale`](codes/code-de-proc-dure-p-nale/) |
@@ -73,7 +73,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code du service national](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071335/) | 2026-08-19 | 2029-01-01 | 620 | [`code-du-service-national`](codes/code-du-service-national/) |
 | [Code du sport](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/) | 2026-10-08 | 2027-01-01, 2028-01-01, 2029-01-01 | 1905 | [`code-du-sport`](codes/code-du-sport/) |
 | [Code du tourisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/) | 2026-09-03 | 2027-01-01, 2029-01-01, 2034-01-01 | 641 | [`code-du-tourisme`](codes/code-du-tourisme/) |
-| [Code du travail](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/) | 2026-11-01 | 2026-12-26, 2027-01-01, 2027-01-15, 2027-06-25, 2027-07-01, 2027-12-31, 2028-01-01, 2028-07-01, 2029-01-01, 2029-03-01, 2032-01-01, 2035-01-01, 2036-01-01, 2222-02-22 | 11478 | [`code-du-travail`](codes/code-du-travail/) |
+| [Code du travail](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/) | 2026-11-01 | 2026-12-26, 2027-01-01, 2027-01-15, 2027-06-25, 2027-07-01, 2027-12-31, 2028-01-01, 2028-07-01, 2029-01-01, 2029-03-01, 2032-01-01, 2035-01-01, 2036-01-01, 2222-02-22 | 11476 | [`code-du-travail`](codes/code-du-travail/) |
 | [Code du travail maritime](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072051/) | 2020-09-25 | — | 3 | [`code-du-travail-maritime`](codes/code-du-travail-maritime/) |
 | [Code forestier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/) | 2026-07-01 | 2029-01-01 | 1367 | [`code-forestier-nouveau`](codes/code-forestier-nouveau/) |
 | [Code général de la fonction publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/) | 2026-08-19 | 2027-01-01, 2028-01-01, 2029-01-01 | 4241 | [`code-g-n-ral-de-la-fonction-publique`](codes/code-g-n-ral-de-la-fonction-publique/) |
