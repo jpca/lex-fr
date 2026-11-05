@@ -2651,7 +2651,7 @@ Au cas où un établissement ou une société affilié prendrait des décisions 
 
 Les établissements de crédit spécialisés mentionnés à l'article L. 511-9 ne peuvent effectuer que les opérations de banque résultant des dispositions législatives et réglementaires qui leur sont propres ou de la décision d'agrément qui les concerne.
 
-> Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2013-544 du 27 juin 2013 - art. 4 · Code monétaire et financier art. L515-34
+> Code monétaire et financier art. L515-34 · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2013-544 du 27 juin 2013 - art. 4
 
 ### Section 2 : Les sociétés de crédit foncier
 
