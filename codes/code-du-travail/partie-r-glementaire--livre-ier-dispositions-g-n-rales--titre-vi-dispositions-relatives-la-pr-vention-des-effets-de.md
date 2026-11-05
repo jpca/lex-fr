@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-r-glementaire — livre-ier-dispositions-g-n-rales — titre-vi-dispositions-relatives-la-pr-vention-des-effets-de"
 version_du: 2026-11-01
-articles: 60
+articles: 59
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -657,27 +657,6 @@ Sont applicables aux demandes de projet de reconversion professionnelle les disp
 I.-Si le salarié souhaite réaliser un bilan de compétences mentionné au 2° de l'article L. 6313-1 dans le cadre de son projet, il transmet à la commission paritaire interprofessionnelle régionale une demande de financement spécifique préalable à toute autre demande. Si une demande de financement d'une action de formation suit la réalisation d'un bilan de compétences, le positionnement préalable relatif à cette action de formation ne peut intervenir qu'après la réalisation de ce bilan de compétences et doit en tenir compte.
 
 II.-Si le projet de reconversion professionnelle inclut une ou des actions permettant de faire valider les acquis de l'expérience mentionnées au 3° de l'article L. 6313-1, ces actions sont réalisées avant toute action de formation mentionnée au 1° du même article. Le financement de ces actions de formation est conditionné à la validation de l'action préalable de valorisation des acquis de l'expérience.
-
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2023-760 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-760 du 10 août 2023 - art. 3
-
-##### Article D4163-30-3
-
-I.-Les demandes de prise en charge d'un projet de reconversion professionnelle sont satisfaites dans l'ordre de leur réception.
-
-La commission paritaire interprofessionnelle régionale procède à l'examen du dossier du salarié.
-
-Elle s'assure que la demande de prise en charge respecte les conditions d'accès prévues à l'article D. 4163-30-1 et que le prestataire de la formation est certifié dans les conditions prévues à l'article L. 6316-1.
-
-II.-La commission paritaire interprofessionnelle régionale mobilise prioritairement les droits inscrits sur le compte professionnel de prévention du salarié ayant fait l'objet d'une décision de prise en charge de son projet de transition professionnelle. Si ces droits ne permettent qu'une prise en charge partielle des dépenses relatives au projet de reconversion professionnelle, le solde peut être pris en charge :
-
-1° En tout ou partie par les fonds versés pour le financement de projets de transition professionnelle mentionnés au 3° de l'article R. 6123-25, dans les conditions de mise en œuvre prévues dans le cadre du projet de transition professionnelle mentionné à l'article L. 6323-17-1, à l'exception du référentiel de priorités mentionné à l'article R. 6323-14-2, ainsi que dans des conditions fixées par France compétences ;
-
-2° Par un ou des financeurs mentionnés au II de l'article L 6323-4.
 
 **Notes :**
 

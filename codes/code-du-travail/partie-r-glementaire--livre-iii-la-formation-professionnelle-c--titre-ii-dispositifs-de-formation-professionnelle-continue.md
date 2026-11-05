@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-r-glementaire — livre-iii-la-formation-professionnelle-c — titre-ii-dispositifs-de-formation-professionnelle-continue"
 version_du: 2026-11-01
-articles: 170
+articles: 173
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -641,7 +641,7 @@ Dans le cadre d'une demande de prise en charge d'un projet de transition profess
 
 I.-Les demandes de prise en charge d'un projet de transition professionnelle sont satisfaites dans l'ordre de leur réception. Toutefois, les commissions paritaires interprofessionnelles régionales sont admises à déterminer certaines catégories d'actions et de publics prioritaires lorsque les demandes de prise en charge d'un projet de transition professionnelle qui leur sont présentées ne peuvent être toutes satisfaites simultanément.
 
-L'ordre de priorité est fixé par chaque commission au regard des spécificités de son territoire. Il tient compte notamment des analyses effectuées dans le cadre du contrat de plan régional de développement des formations et de l'orientation professionnelle élaboré par la région en application de l'article L. 6121-1, d'une part, et du référentiel de priorités dans la satisfaction des demandes de prise en charge établi par France compétences en application du 10° de l'article L. 6123-5, d'autre part.
+L'ordre de priorité est fixé par chaque commission au regard des spécificités de son territoire. Il tient compte notamment des analyses effectuées dans le cadre du contrat de plan régional de développement des formations et de l'orientation professionnelle élaboré par la région en application de l'article L. 6121-1, d'une part, et du référentiel de priorités dans la satisfaction des demandes de prise en charge établi par l'instance paritaire nationale en application du 2° de l'article L. 6323-17-5-1, d'autre part.
 
 Ce référentiel tient notamment compte du niveau de qualification et de la catégorie socioprofessionnelle des demandeurs ainsi que de leur éventuelle inaptitude à leur emploi, de la taille des entreprises qui les emploient et de l'objectif d'assurer l'égalité professionnelle entre les femmes et les hommes.
 
@@ -649,7 +649,7 @@ II.-La commission paritaire interprofessionnelle régionale planifie la réparti
 
 III.-L'ordre de priorité et la répartition prévus au I et II sont définis et publiés chaque année dans des rubriques dédiées du système d'information national commun aux commissions paritaires interprofessionnelles régionales prévu au II de l'article L. 6323-17-2.
 
-> Décret n°2018-1332 du 28 décembre 2018 - art. 1
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
 
 ###### Article R6323-14-3
 
@@ -735,14 +735,9 @@ Le salarié peut bénéficier de compléments de financement versés à la commi
 
 ###### Article D6323-14-5
 
-Lorsque le financement de la dotation mentionnée au I de l'article D. 6123-26-1 ne suffit pas à la prise en charge d'une demande de projet de transition professionnelle, la commission paritaire interprofessionnelle régionale peut, dans les conditions prévues au troisième alinéa de l'article L. 6323-17-1, mobiliser la dotation mentionnée à l'article R. 6123-25 pour en assurer le financement complémentaire.
+Lorsque le financement de la dotation mentionnée au I de l'article D. 6123-26-1 ne suffit pas à la prise en charge d'une demande de projet de transition professionnelle, la commission paritaire interprofessionnelle régionale peut, dans les conditions prévues au troisième alinéa de l'article L. 6323-17-1, mobiliser les autres fonds de la dotation mentionnée au 5° de l'article L. 6123-5 pour en assurer le financement complémentaire.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2023-760 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
->
-
-> Décret n°2023-760 du 10 août 2023 - art. 3
+> Décret n°2026-1028 du 4 novembre 2026 - art. 3
 
 ##### Paragraphe 5 : Le refus de prise en charge d'un projet de transition professionnelle
 
@@ -985,8 +980,22 @@ Lorsque le commissaire du Gouvernement estime qu'une délibération du conseil d
 
 > Décret n°2026-378 du 13 mai 2026 - art. 1
 
+###### Article R6323-18-11-4
+
+Les délibérations du conseil d'administration de l'instance paritaire nationale prévues au 1°, 2° et 3° de l'article R. 6323-18-11-1 sont publiées sur son site internet et transmises au ministre chargé de la formation professionnelle, à France compétences, et aux présidents des commissions paritaires interprofessionnelles régionales.
+
+Les orientations nationales mentionnées au 3° du même article sont applicables à l'expiration d'un délai de trois mois suivant leur communication aux commissions paritaires interprofessionnelles régionales.
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
 ##### Paragraphe 5 : Gestion des fonds et frais de gestion de l'instance paritaire nationale
 
+
+###### Article R6323-18-13-1
+
+Les règles prévues aux articles R. 6332-27 à R. 6332-29 s'appliquent à la gestion des excédents financiers issus des fonds mentionnés au 5° de l'article L. 6123-5 constatés par l'instance paritaire nationale au 31 décembre de chaque année, à l'exception des fonds relatifs au système d'information commun.
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
 
 ###### Article R6323-18-14
 
@@ -1046,6 +1055,16 @@ L'instance paritaire nationale informe le ministre chargé de la formation profe
 Elle lui communique chaque année le nombre et la composition de son conseil d'administration et de ses autres organes de décision.
 
 > Décret n°2026-378 du 13 mai 2026 - art. 1
+
+###### Article R6323-18-19-1
+
+L'instance paritaire nationale transmet chaque année, avant le 31 mai suivant l'année civile considérée, au ministre chargé de la formation professionnelle et à France compétences un état statistique et financier permettant d'apprécier l'emploi des fonds reçus, ainsi que ses comptes de résultat et bilans.
+
+Les renseignements de l'état statistique et financier qui peuvent être rendus publics sont définis par arrêté du ministre chargé de la formation professionnelle.
+
+Le commissaire aux comptes de l'instance paritaire nationale, mentionné à l'article R. 6323-18-22, atteste de la sincérité de l'état financier mentionné au premier alinéa.
+
+> Décret n°2026-1027 du 4 novembre 2026 - art. 1
 
 ###### Article R6323-18-20
 
@@ -1264,15 +1283,15 @@ Les articles R. 6332-30 à R. 6332-32 sont applicables aux commissions paritaire
 
 ###### Article D6323-21-3
 
-I.-Une convention d'objectifs et de moyens triennale est conclue entre la commission paritaire interprofessionnelle régionale et le préfet de région.
+I. - Une convention d'objectifs et de moyens triennale est conclue entre la commission paritaire interprofessionnelle régionale et le préfet de région sur la base d'un modèle national établi tous les trois ans par le ministre chargé de la formation professionnelle et à l'élaboration duquel est associée l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1.
 
- Lors de la procédure préalable à cette convention, la commission paritaire interprofessionnelle régionale transmet au préfet de région un état des orientations de son activité et de l'évolution prévisionnelle des charges qui en résultent.
+Lors de la procédure préalable à cette convention, la commission paritaire interprofessionnelle régionale transmet au préfet de région un état des orientations de son activité et de l'évolution prévisionnelle des charges qui en résultent.
 
- II.-Les parties procèdent annuellement à l'évaluation de suivi de la convention d'objectifs et de moyens. Elles apprécient le niveau de réalisation des objectifs fixés.
+II. - Les parties procèdent annuellement à l'évaluation de suivi de la convention d'objectifs et de moyens. Elles apprécient le niveau de réalisation des objectifs fixés.
 
- III.-Une copie de la convention et de l'évaluation annuelle est transmise à France compétences et au ministre chargé de la formation professionnelle par le préfet de région.
+III. - Une copie de la convention et de l'évaluation annuelle est transmise à France compétences et au ministre chargé de la formation professionnelle par le préfet de région.
 
-> Décret n°2018-1339 du 28 décembre 2018 - art. 2
+> Décret n°2026-1028 du 4 novembre 2026 - art. 4
 
 ###### Article D6323-21-4
 

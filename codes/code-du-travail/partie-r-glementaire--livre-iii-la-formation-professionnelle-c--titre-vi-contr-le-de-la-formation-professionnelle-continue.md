@@ -11,7 +11,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 # Titre VI : Contrôle de la formation professionnelle continue
 
 
-## Chapitre Ier : Objet du contrôle et fonctionnaires de contrôle
+## Chapitre Ier : Objet du contrôle et agents de contrôle
 
 
 ### Article R6361-1
@@ -37,11 +37,11 @@ Les agents de contrôle mentionnés au premier alinéa de l'article L. 6361-5 so
 
 ### Article D6361-3
 
-Les agents de la fonction publique de l'Etat placés sous l'autorité du ministre chargé de la formation professionnelle mentionnés au premier alinéa de l'article L. 6361-5 suivent une formation pratique de six mois dans les services en charge des contrôles.
+Les agents de l'Etat placés sous l'autorité du ministre chargé de la formation professionnelle mentionnés au premier alinéa de l'article L. 6361-5 suivent une formation pratique de six mois dans les services en charge des contrôles.
 
 Durant ce stage, ils participent aux contrôles en qualité d'assistant.
 
-> Décret n°2010-530 du 20 mai 2010 - art. 8
+> Décret n°2026-1029 du 4 novembre 2026 - art. 1
 
 ### Article D6361-4
 
