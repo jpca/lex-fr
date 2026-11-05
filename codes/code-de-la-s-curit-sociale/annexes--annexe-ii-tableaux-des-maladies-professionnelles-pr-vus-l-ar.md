@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "annexes — annexe-ii-tableaux-des-maladies-professionnelles-pr-vus-l-ar"
 version_du: 2026-11-01
-articles: 120
+articles: 121
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2125,7 +2125,7 @@ Les manifestations chroniques de la brucellose doivent être associées à une i
 
 ## Article Annexe II : Tableau n° 25
 
-**AFFECTIONS CONSECUTIVES A L'INHALATION DE POUSSIERES MINERALES RENFERMANT DE LA SILICE CRISTALLINE (QUARTZ, CRISTOBALITE, TRIDYMITE), DES SILICATES CRISTALLINS (KAOLIN, TALC), DU GRAPHITE OU DE LA HOUILLE**
+**AFFECTIONS CONSECUTIVES A L'INHALATION DE POUSSIERES RENFERMANT DE LA SILICE CRISTALLINE (QUARTZ, CRISTOBALITE, TRIDYMITE), DES SILICATES CRISTALLINS (KAOLIN, TALC), DU GRAPHITE OU DE LA HOUILLE**
 
  |
 
@@ -2180,7 +2180,7 @@ A2. - 35 ans (sous réserve d'une durée minimale d'exposition de 5 ans)
 
  |
 
-A3. - Sclérodermie systémique progressive.
+A3. - Sclérodermie systémique progressive - Lupus érythémateux systémique.
 
  |
 
@@ -2200,7 +2200,7 @@ A3. - 15 ans (sous réserve d'une durée minimale d'exposition de 10 ans)
 
  |
 
-Affections dues à l'inhalation de poussières minérales renfermant des silicates cristallins (kaolin, talc) ou du graphite :
+Affections dues à l'inhalation de poussières renfermant des silicates cristallins (kaolin, talc) ou du graphite :
 
  |
 
@@ -2208,7 +2208,7 @@ Affections dues à l'inhalation de poussières minérales renfermant des silicat
 
  |
 
-Travaux exposant à l'inhalation de poussières minérales renfermant des silicates cristallins (kaolin, talc) ou du graphite, notamment :
+Travaux exposant à l'inhalation de poussières renfermant des silicates cristallins (kaolin, talc) ou du graphite, notamment :
 
  |
 
@@ -2293,7 +2293,67 @@ Complications de cette affection : - insuffisance respiratoire chronique caract�
 > Conformément à l'article 3 du décret n° 2026-901 du 24 septembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur à compter du 30 septembre 2026. Elles sont applicables aux procédures de reconnaissance de maladies professionnelles pour lesquelles le certificat médical initial est établi à compter de leur entrée en vigueur.
 >
 
-> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-901 du 24 septembre 2026 - art. 2
+> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2026-1026 du 3 novembre 2026 - art. 1
+
+## Article Annexe II : Tableau n° 25 ter
+
+Cancer broncho-pulmonaire primitif, provoqué par l'inhalation de poussières de silice cristalline
+
+ |
+
+ DESIGNATION DE LA MALADIE
+ |
+
+ DELAI
+
+ de prise en charge
+ |
+
+ LISTE LIMITATIVE DES TRAVAUX
+
+ susceptibles de provoquer cette maladie
+
+ |
+
+ Cancer broncho-pulmonaire primitif
+ |
+
+ 40 ans
+
+ (sous réserve d'une durée d'exposition de 10 ans)
+ |
+
+ Travaux dans les chantiers et installations de forage, d'abattage, d'extraction et de transport de minerais ou de roches renfermant de la silice cristalline ;
+
+ Travaux en chantiers de creusement de galeries et fonçage de puits ou de bures dans les mines ;
+
+ Concassage, broyage, tamisage et manipulation de minerais ou de roches renfermant de la silice cristalline ;
+
+ Taille et polissage de roches renfermant de la silice cristalline ;
+
+ Fabrication et manutention de produits abrasifs, de poudres à nettoyer ou autres produits renfermant de la silice cristalline ;
+
+ Travaux de ponçage et sciage de matériaux renfermant de la silice cristalline ;
+
+ Extraction, refente, taillage ; lissage et polissage de l'ardoise ;
+
+ Utilisation de poudre d'ardoise (schiste en poudre) comme charge en caoutchouterie ou dans la préparation de mastic ou aggloméré ;
+
+ Fabrication de carborundum, de verre, de porcelaine, de faïence et autres produits céramiques et de produits réfractaires ;
+
+ Travaux de fonderie exposant aux poussières de sables renfermant de la silice cristalline : décochage, ébarbage et dessablage ;
+
+ Travaux de meulages, polissage, aiguisage effectués au moyen de meules renfermant de la silice cristalline ;
+
+ Travaux de décapage ou de polissage réalisés au jet de sable contenant de la silice cristalline ;
+
+ Travaux de construction, d'entretien et de démolition exposant à l'inhalation de poussières renfermant de la silice cristalline ;
+
+ Travaux de calcination de terres à diatomées et utilisations des produits de cette calcination ;
+
+ Travaux de polissage de prothèses dentaires.
+
+> Décret n°2026-1026 du 3 novembre 2026 - art. 1
 
 ## Article Annexe II : Tableau n° 26
 
