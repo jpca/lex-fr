@@ -19,9 +19,9 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 #### Article L5121-1
 
-L'Etat peut apporter une aide technique et financière à des organisations professionnelles de branche ou à des organisations interprofessionnelles par le moyen de conventions, dénommées " engagements de développement de l'emploi et des compétences ", qui ont pour objet d'anticiper et d'accompagner l'évolution des emplois et des qualifications des actifs occupés.
+L'Etat peut apporter une aide technique et financière à des organisations professionnelles de branche ou à des organisations interprofessionnelles par le moyen de conventions, dénommées "engagements de développement de l'emploi et des compétences", qui ont pour objet d'anticiper et d'accompagner l'évolution des emplois et des qualifications des actifs occupés.
 
- Ces engagements sont annuels ou pluriannuels.
+Ces engagements sont annuels ou pluriannuels.
 
 > Ordonnance 2007-329 2007-03-12 JORF 13 mars 2007 · Code du travail - art. L322-10 (AbD) · Code du travail L322-10 alinéa 1 et alinéa 2 phrase 1
 
