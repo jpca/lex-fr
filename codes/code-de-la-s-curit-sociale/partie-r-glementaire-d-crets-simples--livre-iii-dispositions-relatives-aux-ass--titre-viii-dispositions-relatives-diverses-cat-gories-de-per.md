@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-iii-dispositions-relatives-aux-ass — titre-viii-dispositions-relatives-diverses-cat-gories-de-per"
 version_du: 2026-11-01
-articles: 36
+articles: 38
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -130,6 +130,48 @@ L'affiliation de la personne bénéficiaire de l'allocation journalière de pré
 >
 
 > Décret n°78-269 du 8 mars 1978 - art. 1 (Ab) · Décret n°79-535 du 3 juillet 1979 - art. 1 (Ab) · Décret n°85-1354 du 17 décembre 1985 · Décret n°2023-754 du 10 août 2023 - art. 2
+
+#### Article D381-4
+
+L'affiliation du salarié bénéficiaire du congé de proche aidant est faite à sa demande par l'organisme débiteur des prestations familiales et sous réserve de la présentation d'une attestation de son employeur indiquant les dates de la prise du congé.
+
+ L'affiliation du travailleur non salarié est faite à sa demande par l'organisme débiteur des prestations familiales et sous réserve de la production des justificatifs suivants :
+
+ 1° Une déclaration sur l'honneur de son lien familial avec la personne aidée, tel qu'énoncé à l'article L. 381-2, ou de l'aide apportée à une personne âgée ou handicapée avec laquelle il réside ou entretient des liens étroits et stables, telle qu'énoncée au 9° de l'article L. 3142-16 du code du travail ;
+
+ 2° L'un des justificatifs mentionnés aux 2°, 3° 4° et 5° de l'article D. 3142-8 du code du travail ;
+
+ 3° Le ou les justificatifs requis pour la catégorie professionnelle concernée :
+
+ a) Pour la personne exerçant une activité industrielle ou commerciale, le numéro unique d'identification ;
+
+ b) Pour la personne exerçant une activité artisanale, le numéro unique d'identification ;
+
+ c) Pour la personne exerçant une activité non salariée agricole, une attestation établie par la caisse de mutualité sociale agricole dont elle relève ou, pour les départements d'outre-mer, par la caisse générale de sécurité sociale, mentionnant la date de cessation temporaire de l'activité agricole, suivie d'une attestation précisant la date de la reprise de l'activité agricole, ou un extrait d'immatriculation au registre prévu à l'article L. 123-36 du code de commerce, délivré par l'organisme unique prévu au deuxième alinéa de l'article L. 123-33 du même code, mentionnant ces mêmes dates ;
+
+ d) Pour la personne physique exerçant une profession libérale et le dirigeant d'une société d'exercice libéral, une attestation de l'organisme de recouvrement des cotisations du régime général de sécurité sociale mentionnant la date de la cessation temporaire d'activité et la date de reprise d'activité, ou un extrait d'immatriculation au registre prévu à l'article L. 123-36 du code de commerce, délivré par l'organisme unique prévu au deuxième alinéa de l'article L. 123-33 du même code, mentionnant ces mêmes dates.
+
+ L'affiliation des personnes mentionnées aux alinéas précédents prend effet au premier jour de la prise du congé de proche aidant et cesse à l'issue du dernier jour du congé.
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-754 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
+>
+
+> Décret n°78-269 du 8 mars 1978 - art. 2 (Ab) · Décret n°79-535 du 3 juillet 1979 - art. 2 (Ab) · Décret n°2023-754 du 10 août 2023 - art. 2
+
+#### Article D381-5
+
+Pour l'application des dispositions du cinquième alinéa de l'article L. 381-2, le taux d'incapacité permanente des personnes mentionnées aux 1° et 3° du même article est au moins égal à 80 %.
+
+ Ce taux est apprécié d'après le guide-barème pour l'évaluation des déficiences et incapacités des personnes handicapées figurant à l'annexe 2-4 du code de l'action sociale et des familles (partie réglementaire).
+
+**Notes :**
+
+> Conformément au I de l’article 6 du décret n° 2023-754 du 10 août 2023, ces dispositions entrent en vigueur le 1er septembre 2023.
+>
+
+> Décret n°78-269 du 8 mars 1978 - art. 4 (M) · Décret n°78-269 du 8 mars 1978 - art. 4 (Ab) · Décret n°2023-754 du 10 août 2023 - art. 2
 
 #### Article D381-6
 

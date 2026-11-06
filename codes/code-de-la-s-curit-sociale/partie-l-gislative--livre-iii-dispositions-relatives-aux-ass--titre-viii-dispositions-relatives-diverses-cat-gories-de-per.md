@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-l-gislative — livre-iii-dispositions-relatives-aux-ass — titre-viii-dispositions-relatives-diverses-cat-gories-de-per"
 version_du: 2026-11-01
-articles: 60
+articles: 61
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -190,6 +190,17 @@ Pour l'application du présent article la cotisation prévue au deuxième aliné
 
 ### Section 10 : Membres du Conseil économique, social et environnemental
 
+
+#### Article L381-32
+
+Les membres du Conseil économique, social et environnemental sont affiliés à l'assurance vieillesse du régime général de sécurité sociale.
+
+**Notes :**
+
+> Conformément au IX de l’article 1er de la loi n° 2023-270 du 14 avril 2023, ces dispositions s'appliquent aux membres du Conseil économique, social et environnemental entrant en fonction à compter du 1er septembre 2023.
+>
+
+> LOI n°2023-270 du 14 avril 2023 - art. 1 (V)
 
 ## Chapitre 2 : Personnes rattachées au régime général pour l'ensemble des risques
 

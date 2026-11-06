@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-vi-dispositions-applicables-aux-tr — titre-iv-dispositions-applicables-aux-professions-lib-rales"
 version_du: 2026-11-01
-articles: 47
+articles: 48
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -666,6 +666,17 @@ Les conditions d'âge, d'incapacité, de durée d'assurance et les pièces justi
 La pension de retraite des assurés handicapés mentionnée au III de l'article L. 643-3 est majorée dans les conditions prévues aux premier et deuxième alinéas du II de l'article D. 351-1-5. La majoration s'ajoute, le cas échéant, au montant mentionné au deuxième alinéa de l'article D. 643-9.
 
 > Décret n°2009-305 du 18 mars 2009 - art. 1
+
+#### Article D643-14
+
+L'âge prévu au IV de l'article L. 643-3 est celui prévu à l'article D. 351-1-14.
+
+**Notes :**
+
+> Conformément à l'article 9 du décret n° 2023-436 du 3 juin 2023, ces dispositions s'appliquent aux pensions prenant effet à compter du 1er septembre 2023.
+>
+
+> Décret n°2023-436 du 3 juin 2023 - art. 6
 
 #### Article D643-16
 
