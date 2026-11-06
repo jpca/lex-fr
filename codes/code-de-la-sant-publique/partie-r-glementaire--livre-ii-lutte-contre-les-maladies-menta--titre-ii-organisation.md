@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-r-glementaire — livre-ii-lutte-contre-les-maladies-menta — titre-ii-organisation"
 version_du: 2026-11-01
-articles: 41
+articles: 42
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -79,6 +79,17 @@ Un règlement intérieur type, arrêté par les ministres chargés de la justice
 Les unités pour malades difficiles prévues à l'article L. 3222-3 sont implantées dans un établissement mentionné à l'article L. 3222-1. Elles ont une vocation interrégionale et ne font pas partie des secteurs définis à l'article R. 3221-1.
 
 > Décret n°86-602 du 14 mars 1986 - art. 11 (M) · Décret n°86-602 du 14 mars 1986 - art. 11 (Ab) · Décret n°2003-462 du 21 mai 2003 · Décret n°2011-847 du 18 juillet 2011 - art. 5 · Code de la santé publique - art. R3221-5 (T) · Code de la santé publique - art. R3221-5 (V)
+
+#### Article R3221-7
+
+Si les objectifs quantifiés de l'offre de soins mentionnés au 2° du I de l'article L. 1434-3 pour la mention “ soins sans consentement ” de l'autorisation de psychiatrie mentionnée à l'article R. 6122-25 ne sont pas atteints, le directeur général de l'agence régionale de santé désigne, parmi les établissements assurant la mission de psychiatrie de secteur au titre de l'article L. 3221-4, ceux qui doivent demander l'autorisation pour la mention “ soins sans consentement ” conformément au 3° du I de l'article L. 3221-3.
+
+**Notes :**
+
+> Conformément au I de l’article 4 du décret n° 2022-1263 du 28 septembre 2022, ces dispositions entrent en vigueur le 1er juin 2023. Se reporter aux conditions d’application prévues au II de de l’article 3 du décret n° 2022-1263 du 28 septembre 2022.
+>
+
+> Décret n°86-602 du 14 mars 1986 - art. 12 (Ab) · Décret n°2003-462 du 21 mai 2003 · Décret n°2022-1263 du 28 septembre 2022 - art. 3 · Code de la santé publique - art. R3221-6 (T) · Code de la santé publique - art. R3221-6 (V)
 
 ### Section 3 : Mise à la disposition des établissements mentionnés à l'article L. 3221-4 des biens affectés au service public de lutte contre les maladies mentales
 
