@@ -2,7 +2,7 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-r-glementaire — livre-vi-intervention-de-l-administratio — titre-iii-ex-cution-de-mesures-judiciaires-de-surveillance"
-version_du: 2026-07-13
+version_du: 2026-08-19
 articles: 23
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

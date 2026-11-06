@@ -2,7 +2,7 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-l-gislative — livre-iii-droits-et-obligations-des-pers — titre-viii-protection-de-l-image-de-la-voix-et-des-publicati"
-version_du: 2026-07-13
+version_du: 2026-08-19
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

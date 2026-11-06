@@ -2,8 +2,8 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-r-glementaire — livre-vii-dispositions-relatives-l-outre — titre-vi-dispositions-applicables-en-polyn-sie-fran-aise"
-version_du: 2026-07-13
-articles: 81
+version_du: 2026-08-19
+articles: 80
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -639,90 +639,6 @@ Pour leur application en Polynésie française, aux articles R. 213-21, R. 234-1
 Pour son application en Polynésie française, à l'article R. 234-29, le président du tribunal de première instance exerce les fonctions dévolues au juge de l'application des peines, au tribunal de l'application des peines ou à la juridiction de l'application des peines du premier degré.
 
 > Décret n°2022-479 du 30 mars 2022 - art · Code pénitentiaire - art. R763-10 (T) · Code pénitentiaire - art. R763-8 (V) · Décret n°2022-1287 du 4 octobre 2022 - art. 7 · Code de procédure pénale - art. R288-3 (Ab), (II)
-
-### Article D763-10
-
-Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables en Polynésie française dans leur rédaction résultant du décret n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :
-
- |
-
-Articles applicables
-
- | Dans leur rédaction résultant du décret
-
- | D. 211-2 et D. 211-3
- |
-
- | D. 211-4
- |
-Décret n° 2025-620 du 8 juillet 2025
-
- | D. 211-5 à D. 212-4
- |
-
- |
-
-D. 212-5
-
- | Décret n° 2022-1261 du 28 septembre 2022
-
- |
-
-D. 212-6 à D. 214-2
-
- |
-
- | D. 214-3
- |
-
-Décret n° 2024-852 du 25 juillet 2024
-
- |
-
-D. 214-4 à D. 214-17
-
- |
-
- |
-
-D. 214-20 à D. 214-23-1
-
- |
-Décret n° 2022-1261 du 28 septembre 2022
-
- |
-
-D. 214-25 à D. 215-16
-
- |
-
- |
-
-D. 215-17
-
- |
-Décret n° 2024-852 du 25 juillet 2024
-
- |
-
-D. 215-18 à D. 216-21
-
- |
-
- |
-
-D. 216-22 à D. 216-23
-
- |
-Décret n° 2023-1044 du 16 novembre 2023
-
- |
-
-D. 216-24 à D. 234-11
-
- |
-
-> Code pénitentiaire - art. D763-11 (T) · Décret n°2025-620 du 8 juillet 2025 - art. 5
 
 ### Article D763-11
 

@@ -1,5 +1,5 @@
 {
- "articles": 1789,
+ "articles": 1786,
  "cid": "LEGITEXT000045476241",
  "etat": "VIGUEUR",
  "fichiers": 67,
@@ -8,8 +8,9 @@
  "nature": "CODE",
  "titre": "Code pénitentiaire",
  "titrefull": "Code pénitentiaire",
- "version_du": "2026-07-13",
+ "version_du": "2026-08-19",
  "versions_a_venir": [
+  "2026-12-01",
   "2027-12-31",
   "2028-01-01",
   "2029-01-01"

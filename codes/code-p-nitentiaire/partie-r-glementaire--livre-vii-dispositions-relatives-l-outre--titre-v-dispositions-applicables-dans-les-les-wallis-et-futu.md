@@ -2,8 +2,8 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-r-glementaire — livre-vii-dispositions-relatives-l-outre — titre-v-dispositions-applicables-dans-les-les-wallis-et-futu"
-version_du: 2026-07-13
-articles: 53
+version_du: 2026-08-19
+articles: 52
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -712,78 +712,17 @@ Dans la mesure du possible, les auteurs du compte rendu d'incident et du rapport
 
 > Décret n°2022-479 du 30 mars 2022 - art · Code pénitentiaire - art. R753-10 (V) · Code pénitentiaire - art. R753-6 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 2 · Code de procédure pénale - art. R288-3 (Ab), (I)
 
-### Article D753-9
+### Article R753-9
 
-Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :
+Pour leur application dans les îles Wallis et Futuna, aux articles R. 234-15, R. 234-16, R. 234-17, R. 234-26 et R. 235-10, les dispositions applicables aux avocats sont également applicables aux personnes agréées qui assistent une personne détenue en application de l'article 23-4 de l'ordonnance n° 92-1147 du 12 octobre 1992.
 
- | Articles applicables
- | Dans leur rédaction résultant du décret
-
- |
-D. 211-2 à D. 212-4
-
- |
-
- |
-D. 212-5
-
- |
-Décret n° 2022-1261 du 28 septembre 2022
-
- |
-D. 212-6 à D. 214-17
-
- |
-
- |
-D. 214-20 à D. 214-23-1
-
- |
-Décret n° 2022-1261 du 28 septembre 2022
-
- |
-D. 214-25 à D. 234-11
-
- |
-
-**Notes :**
-
-> Se reporter aux conditions d'application prévues à l'article 13 du décret n° 2022-1261 du 28 septembre 2022.
->
-
-> Code pénitentiaire - art. D753-11 (M) · Code pénitentiaire - art. R753-7 (T) · Décret n°2022-1261 du 28 septembre 2022 - art. 12
-
-### Article D753-11
-
-Pour son application dans les îles Wallis et Futuna, à l'alinéa 12 de l'article D. 211-34, les mots : " 3° Un représentant des équipes soignantes de l'unité sanitaire en milieu pénitentiaire ou du service médico-psychologique régional désigné par l'établissement de santé de rattachement " sont remplacés par les mots : " 3° Un membre des équipes hospitalières intervenant dans l'établissement ".
-
-> Code pénitentiaire - art. D753-14 (T) · Code pénitentiaire - art. D753-9 (T) · Décret n°2022-1288 du 4 octobre 2022 - art. 1
-
-### Article D753-12
-
-Pour son application dans les îles Wallis et Futuna, l'article D. 212-4 est ainsi rédigé :
-
-" Art. D. 212-4.-Le chef de l'établissement pénitentiaire informe chaque mois l'administrateur supérieur des îles Wallis et Futuna, le premier président et le procureur général près la cour d'appel, le président du tribunal de première instance, le procureur de la République près ledit tribunal, le ou les juges de l'application des peines, ainsi que le directeur des services pénitentiaires d'outre-mer, mentionnée aux R. 112-8 et R. 112-9, de l'état des effectifs au regard des capacités d'accueil des établissements. "
-
-> Code pénitentiaire - art. D753-15 (T) · Décret n°2023-200 du 24 mars 2023 - art. 1
-
-### Article D753-13
-
-Pour son application dans les îles Wallis et Futuna, le premier alinéa de l'article D. 214-6 est complété par une phrase ainsi rédigée : " Ce dossier contient également les informations relatives à l'inscription de la personne détenue sur les listes électorales et à l'exercice de son droit de vote. "
-
-> Code pénitentiaire - art. D753-16 (T) · Décret n°2022-1288 du 4 octobre 2022 - art. 1
+> Code pénitentiaire - art. R753-7 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 2
 
 ### Article R753-10
 
 Pour son application dans les îles Wallis et Futuna, à l'article R. 234-29, le président du tribunal de première instance exerce les fonctions dévolues au juge de l'application des peines, au tribunal de l'application des peines ou à la juridiction de l'application des peines du premier degré.
 
 > Code pénitentiaire - art. R753-8 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 2
-
-### Article R753-9
-
-Pour leur application dans les îles Wallis et Futuna, aux articles R. 234-15, R. 234-16, R. 234-17, R. 234-26 et R. 235-10, les dispositions applicables aux avocats sont également applicables aux personnes agréées qui assistent une personne détenue en application de l'article 23-4 de l'ordonnance n° 92-1147 du 12 octobre 1992.
-
-> Code pénitentiaire - art. R753-7 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 2
 
 ### Article D753-10-1
 
@@ -870,6 +809,26 @@ Décret n° 2023-1044 du 16 novembre 2023
  |
 
 > Décret n°2025-620 du 8 juillet 2025 - art. 5
+
+### Article D753-11
+
+Pour son application dans les îles Wallis et Futuna, à l'alinéa 12 de l'article D. 211-34, les mots : " 3° Un représentant des équipes soignantes de l'unité sanitaire en milieu pénitentiaire ou du service médico-psychologique régional désigné par l'établissement de santé de rattachement " sont remplacés par les mots : " 3° Un membre des équipes hospitalières intervenant dans l'établissement ".
+
+> Code pénitentiaire - art. D753-14 (T) · Code pénitentiaire - art. D753-9 (T) · Décret n°2022-1288 du 4 octobre 2022 - art. 1
+
+### Article D753-12
+
+Pour son application dans les îles Wallis et Futuna, l'article D. 212-4 est ainsi rédigé :
+
+" Art. D. 212-4.-Le chef de l'établissement pénitentiaire informe chaque mois l'administrateur supérieur des îles Wallis et Futuna, le premier président et le procureur général près la cour d'appel, le président du tribunal de première instance, le procureur de la République près ledit tribunal, le ou les juges de l'application des peines, ainsi que le directeur des services pénitentiaires d'outre-mer, mentionnée aux R. 112-8 et R. 112-9, de l'état des effectifs au regard des capacités d'accueil des établissements. "
+
+> Code pénitentiaire - art. D753-15 (T) · Décret n°2023-200 du 24 mars 2023 - art. 1
+
+### Article D753-13
+
+Pour son application dans les îles Wallis et Futuna, le premier alinéa de l'article D. 214-6 est complété par une phrase ainsi rédigée : " Ce dossier contient également les informations relatives à l'inscription de la personne détenue sur les listes électorales et à l'exercice de son droit de vote. "
+
+> Code pénitentiaire - art. D753-16 (T) · Décret n°2022-1288 du 4 octobre 2022 - art. 1
 
 ## Chapitre IV : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE III
 

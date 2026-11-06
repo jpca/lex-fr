@@ -2,7 +2,7 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-r-glementaire — livre-v-lib-ration-des-personnes-d-tenue — titre-ier-gestion-administrative-de-la-lib-ration"
-version_du: 2026-07-13
+version_du: 2026-08-19
 articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
