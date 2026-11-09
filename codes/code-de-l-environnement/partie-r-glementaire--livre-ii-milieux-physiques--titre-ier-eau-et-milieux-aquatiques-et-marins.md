@@ -10161,7 +10161,7 @@ c) Essais visés au 4° de l'article 4 (D).
 
 5.2.4.0. Travaux d'exploitation de mines effectués dans le cadre de l'autorisation mentionnée à l'article L. 621-4-1 du code minier (D).
 
-> Décret 93-743 1993-03-29 art. 1 · Décret n°93-743 du 29 mars 1993 - art. 1 (Ab) · Décret n°2025-853 du 27 août 2025 - art. 88 · Code rural - art. R214-1 (Ab) · Code rural R214-1
+> Décret 93-743 1993-03-29 art. 1 · Décret n°93-743 du 29 mars 1993 - art. 1 (Ab) · Code rural R214-1 · Décret n°2025-853 du 27 août 2025 - art. 88 · Code rural - art. R214-1 (Ab)
 
 ##### Article R214-2
 
