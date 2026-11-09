@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 308 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-06T22:56:53+00:00
+- **Volume** : 76 codes, ~159 307 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-09T22:57:15+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -53,7 +53,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code des communes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070162/) | 2025-10-01 | 2027-01-01 | 177 | [`code-des-communes`](codes/code-des-communes/) |
 | [Code des communes de la Nouvelle-Calédonie](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/) | 2026-06-21 | 2027-01-01, 2029-01-01, 2222-02-22 | 807 | [`code-des-communes-de-la-nouvelle-cal-donie`](codes/code-des-communes-de-la-nouvelle-cal-donie/) |
 | [Code des douanes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/) | 2026-08-01 | 2027-01-01, 2029-01-01 | 1281 | [`code-des-douanes`](codes/code-des-douanes/) |
-| [Code des impositions sur les biens et services](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/) | 2026-09-01 | 2027-01-01, 2027-02-01, 2027-03-26, 2027-07-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2032-01-01, 2035-01-01, 2222-02-22 | 1295 | [`code-des-impositions-sur-les-biens-et-services`](codes/code-des-impositions-sur-les-biens-et-services/) |
+| [Code des impositions sur les biens et services](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/) | 2026-09-01 | 2027-01-01, 2027-02-01, 2027-03-26, 2027-07-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2032-01-01, 2035-01-01, 2222-02-22 | 1294 | [`code-des-impositions-sur-les-biens-et-services`](codes/code-des-impositions-sur-les-biens-et-services/) |
 | [Code des instruments monétaires et des médailles](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070666/) | 2009-05-14 | — | 6 | [`code-des-instruments-mon-taires-et-des-m-dailles`](codes/code-des-instruments-mon-taires-et-des-m-dailles/) |
 | [Code des juridictions financières](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070249/) | 2026-01-01 | 2029-01-01 | 1303 | [`code-des-juridictions-financi-res`](codes/code-des-juridictions-financi-res/) |
 | [Code des pensions civiles et militaires de retraite](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/) | 2026-09-01 | 2027-01-01, 2029-01-01 | 261 | [`code-des-pensions-civiles-et-militaires-de-retraite`](codes/code-des-pensions-civiles-et-militaires-de-retraite/) |
