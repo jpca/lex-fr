@@ -116,7 +116,7 @@ Par dérogation aux dispositions législatives en vigueur et notamment aux artic
 
 Pour l'application du présent article, est considéré comme assistant celui qui, en dehors de la présence mais sous l'autorité d'un vétérinaire, intervient, à titre médical ou chirurgical, sur les animaux habituellement soignés par celui-ci, lequel, s'il exerce à titre libéral, continue à assurer la gestion de son cabinet.
 
-> Code rural L941-6 · Loi n°60-708 du 22 juillet 1960 - art. 4 (Ab) · LOI n°2020-1674 du 24 décembre 2020 - art. 45 · Code de l'environnement - art. L331-9 (M) · Ordonnance 2000-550 2000-06-22
+> Loi n°60-708 du 22 juillet 1960 - art. 4 (Ab) · LOI n°2020-1674 du 24 décembre 2020 - art. 45 · Code rural L941-6 · Code de l'environnement - art. L331-9 (M) · Ordonnance 2000-550 2000-06-22
 
 ### Article L241-8
 
