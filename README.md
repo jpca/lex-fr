@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 307 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-09T22:57:15+00:00
+- **Volume** : 76 codes, ~159 308 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-10T22:56:55+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -45,7 +45,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de la route](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/) | 2026-05-01 | 2027-01-01, 2029-01-01 | 1141 | [`code-de-la-route`](codes/code-de-la-route/) |
 | [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-11-01 | 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2030-01-01, 2222-02-22 | 13532 | [`code-de-la-sant-publique`](codes/code-de-la-sant-publique/) |
 | [Code de la sécurité intérieure](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-01-01, 2222-02-22 | 2890 | [`code-de-la-s-curit-int-rieure`](codes/code-de-la-s-curit-int-rieure/) |
-| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7283 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
+| [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7284 | [`code-de-la-s-curit-sociale`](codes/code-de-la-s-curit-sociale/) |
 | [Code de la voirie routière](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070667/) | 2026-01-01 | 2029-01-01 | 444 | [`code-de-la-voirie-routi-re`](codes/code-de-la-voirie-routi-re/) |
 | [Code de procédure civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-06-30 | 2027 | [`code-de-proc-dure-civile`](codes/code-de-proc-dure-civile/) |
 | [Code de procédure pénale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/) | 2026-10-23 | 2027-01-01, 2028-01-01, 2029-01-01, 2222-02-22 | 1966 | [`code-de-proc-dure-p-nale`](codes/code-de-proc-dure-p-nale/) |
