@@ -3,7 +3,7 @@ code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-r-glementaire-d-crets-simples — livre-ii-organisation-du-r-gime-g-n-ral — titre-iv-ressources"
 version_du: 2026-11-01
-articles: 110
+articles: 111
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -270,6 +270,37 @@ Les organismes servant les prestations mentionnées aux b, c, d et e du I ou au 
 #### Sous-section 4 : Allègement général des cotisations patronales
 
 
+##### Article D241-6
+
+I. - Pour l'application du III bis de l'article L. 241-13 du code de la sécurité sociale, un arrêté conjoint des ministres chargés du travail et de la sécurité sociale fixe chaque année, au plus tard le 31 janvier :
+
+ 1° La liste des branches professionnelle ainsi que, le cas échéant, leur champ territorial d'application, pour lesquelles le montant du salaire minimum national professionnel des salariés sans qualification au sens du 4° du II de l'article L. 2261-22 du code du travail a été inférieur, durant toute l'année civile précédente, au montant du salaire minimum de croissance en vigueur ;
+
+ 2° Le montant à retenir, pour son calcul au titre de l'année en cours, au numérateur du coefficient mentionné au III de l'article L. 241-13 du code de la sécurité sociale, correspondant au montant annuel brut du salaire minimum national professionnel mentionné au 1° divisé par 1 820, pour chacune des branches figurant sur la liste.
+
+ II. - Le salaire minimum national professionnel mentionné au I correspond au montant, du salaire minimum professionnel des salariés sans qualification, au sens du 4° de l'article L. 2261-22 du code du travail, fixé par l'accord collectif de branche en vigueur, conclu au niveau national ou territorial, même s'il n'a pas été étendu.
+
+ Lorsque l'accord collectif de branche conclu au niveau national ou territorial fixe à la fois un montant annuel, mensuel et horaire pour le salaire minimum professionnel, le montant annuel, est pris en compte. Lorsqu'il fixe à la fois un montant mensuel et un montant horaire, le montant mensuel est pris en compte.
+
+ Lorsqu'il fixe plusieurs montants de salaire minimum professionnel pour les salariés sans qualification, le montant le plus élevé est pris en compte.
+
+ Lorsqu'il ne fixe pas de montant de salaire minimum professionnel pour les salariés sans qualification, le montant de salaire minimum fixé pour le niveau de qualification le plus bas existant dans la branche est pris en compte.
+
+ Lorsqu'il fixe des montants de salaire minimum professionnel pour les salariés sans qualification en fonction des champs territoriaux couverts par l'accord, le montant de salaire minimum mentionné au I est apprécié pour chacun des champs territoriaux.
+
+ Le montant du salaire minimum national professionnel défini dans les conditions prévues aux alinéas précédents est rapporté à la durée légale de travail pour vérifier s'il est au moins égal à la valeur du SMIC prise en compte sur la même base.
+
+ III. - Le montant déterminé conformément au II est établi par l'administration sur la base du dernier accord collectif de branche déposé conformément aux dispositions des articles L. 2231-6 et D. 2231-3 du code du travail.
+
+ IV. - L'arrêté mentionné au I fait l'objet d'une rectification au plus tard le 30 novembre de chaque année afin que soient retirées de la liste les branches professionnelle en tenant compte, le cas échéant, de leur champ territorial d'application, pour lesquelles le montant du salaire minimum national professionnel des salariés sans qualification au sens du 4° du II de l'article L. 2261-22 du code du travail aura été revalorisé, entre le 1er janvier et le 31 octobre de l'année, au moins au niveau du salaire minimum interprofessionnel de croissance en vigueur au 1er janvier de l'année précédente.
+
+**Notes :**
+
+> Conformément au I de l'article 3 du décret n° 2026-1037 du 6 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1er du décret précité, entrent en vigueur le lendemain de la publication dudit décret au Journal officiel de la République française et s'appliquent à compter de cette date, à savoir le 11 novembre 2026.
+>
+
+> Décret n°85-1354 du 17 décembre 1985 · Décret n°92-331 du 30 mars 1992 · Décret n°2026-1037 du 6 novembre 2026 - art. 1
+
 ##### Article D241-7
 
 I. - Le montant prévu au dernier alinéa du II de l'article L. 241-13 est fixé à trois fois le montant du salaire minimum de croissance applicable au 1er janvier 2026.
@@ -284,13 +315,19 @@ Où :
 
 - les valeurs “Tmin”et “Tdelta”sont définies dans les conditions fixées au III ;
 
-- le “salaire minimum calculé pour un an” correspond au montant annuel brut applicable au 1er janvier 2026 du salaire minimum de croissance prévu par l'article L. 3231-2 du code du travail ;
+- - sous réserve de l'application des dispositions du II bis, le “salaire minimum calculé pour un an” correspond au montant annuel brut applicable au 1er janvier 2026 du salaire minimum de croissance prévu par l'article L. 3231-2 du code du travail ;
 
 - la “rémunération annuelle brute” correspond au montant annuel de la rémunération définie selon les modalités prévues au III de l'article L. 241-13 ;
 
 - la valeur P est fixée à 1,75.
 
 Le résultat obtenu par application de cette formule est arrondi à quatre décimales, au dix millième le plus proche. Il est pris en compte pour les valeurs maximales mentionnées au III s'il est supérieur à celles-ci.
+
+II bis. - Dans les entreprises relevant d'une ou de plusieurs branches, et le cas échéant implantées dans le champ territorial, figurant sur la liste fixée par l'arrêté mentionné au IV de l'article D. 241-6, et pour lesquelles aucun accord d'entreprise ni aucune décision unilatérale de l'employeur n'a prévu, entre le 1er janvier de l'année civile précédente et le 31 octobre de l'année en cours, que les salaires minimaux soient supérieurs au salaire minimum de croissance en vigueur au 1er janvier de l'année civile précédente, le salaire minimum calculé pour un an mentionné au II est égal au montant du salaire minimum mentionné au III bis de l'article L. 241-13 tel que fixé par l'arrêté prévu à cet article, pour une durée de travail égale à la durée légale. Si l'entreprise relève de plusieurs branches, le montant à retenir est égal au plus élevé des montants fixés par l'arrêté applicable à chacune de ces branches.
+
+ Par dérogation, lorsque l'entreprise adhérente à une organisation professionnelle d'employeurs reconnue représentative au niveau professionnel fait valoir une recommandation patronale émise par cette organisation entre le 1er janvier de l'année civile précédente et le 31 octobre de l'année en cours, fixant un salaire minimum supérieur au montant du salaire minimum de croissance en vigueur au 1er janvier de l'année civile précédente, ou lorsque l'entreprise relève de plusieurs branches dont au moins une ne figure pas sur la liste fixée par l'arrêté mentionné à l'alinéa précédent, le salaire minimum calculé pour un an à retenir demeure celui défini au II.
+
+ Les dispositions du présent II bis ne s'appliquent pas à une entreprise qui ne relève d'aucun accord collectif de branche conclu au niveau national ou territorial en vigueur avant le 31 décembre de la dernière année civile.
 
 III. - Pour les revenus d'activité dus par les employeurs redevables de la contribution mentionnée à l'article L. 813-4 du code de la construction et de l'habitat au taux prévu au 1° de l'article L. 813-5 du même code :
 
@@ -332,10 +369,10 @@ B. - Par exception au A, pour les employeurs des salariés mentionnés au dernie
 
 **Notes :**
 
-> Conformément à l'article 2 du décret n° 2026-509 du 12 juin 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le lendemain de sa publication au Journal officiel et s'appliquent au calcul de la réduction prévue à l'article L. 241-13 du code de la sécurité sociale au titre de l'année 2026.
+> Conformément au II de l'article 3 du décret n° 2026-1037 du 6 novembre 2026, ces dispositions, dans leur rédaction issue du II de l'article 1er du décret précité, entrent en vigueur le lendemain de la publication dudit décret, à savoir le 11 novembre 2026, et s'appliquent aux cotisations et contributions dues au titre des périodes d'emploi courant à compter du 1er janvier 2027.
 >
 
-> Décret n°2026-509 du 12 juin 2026 - art. 1
+> Décret n°2026-1037 du 6 novembre 2026 - art. 1
 
 ##### Article D241-7-1
 
