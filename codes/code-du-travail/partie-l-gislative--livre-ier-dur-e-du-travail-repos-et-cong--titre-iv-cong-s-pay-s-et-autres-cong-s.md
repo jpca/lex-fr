@@ -1266,7 +1266,7 @@ En cas de différend, le refus de l'employeur peut être directement contesté p
 
 *(article sans texte consolidé)*
 
-> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-21 (AbD) · Code du travail - art. L122-21 (M) · Code du travail - art. L3142-74 (V) · Code du travail - art. L3142-87 (V)
+> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-21 (AbD) · Code du travail - art. L122-21 (M) · Code du travail - art. L3142-74 (V) · Code du travail - art. L3142-87 (M)
 
 ##### Paragraphe 2 : Champ de la négociation collective
 
