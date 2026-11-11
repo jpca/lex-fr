@@ -1,0 +1,56 @@
+---
+code: "Code des transports"
+cid_texte: LEGITEXT000023086525
+section: "livre-II-le-transport-routier-de-marchan — titre-Ier-la-profession — annexes"
+version_du: 2026-09-22
+articles: 1
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# Annexes
+
+
+## Article Annexe à l'article A. 3211-40 du code des transports
+
+ANNEXE À L'ARTICLE A. 3211-40 DU CODE DES TRANSPORTS-MODÈLE D'ATTESTATION DE CAPACITÉ PROFESSIONNELLE EN TRANSPORT ROUTIER LÉGER MARCHANDISES
+
+Ministère chargé des transports
+
+Attestation de capacité professionnelle en transport routier léger de marchandises
+
+N°..............................
+
+Nous (autorité ou instance préalablement désignée à cet effet pour délivrer la présente attestation)
+
+Certifions que (nom et prénom)
+
+Né (e) le à
+
+□ A suivi la formation préalable à l'examen et a satisfait aux épreuves de ce dernier conformément au 2e alinéa de l'article R. 3211-40 alinéa 2 du code des transports (1) (2) ;
+
+□ Dispose du diplôme requis pour l'obtention de l'attestation de capacité professionnelle en transport routier de marchandises conformément à l'article R. 3211-40 alinéa 3 du code des transports (1) (2) ;
+
+□ A justifié de l'expérience professionnelle requise pour l'obtention de l'attestation de capacité professionnelle en transport routier léger de marchandises conformément à l'article R. 3211-40 alinéa 4 du code des transports (1).
+
+La présente attestation constitue la preuve suffisante de la capacité professionnelle.
+
+Fait à le
+
+(cachet et signature de l'autorité ou de l'instance accréditée qui délivre l'attestation).
+
+(1) Cocher la case correspondant à la modalité d'obtention de l'attestation.
+
+(2) Possibilité ouverte à partir du 1er juillet 2012.
+
+**Notes :**
+
+> Par décision n° 502496 du 28 octobre 2025 du Conseil d'Etat statuant au contentieux, FR:CECHR:2025:502496.20251028, l’arrêté du 2 août 2024 relatif aux modalités de l’obtention des attestations de capacité professionnelle en transport routier léger est annulé en tant qu’il n’a pas différé de deux mois son entrée en vigueur.
+>
+
+> Arrêté du 2 août 2024 - art
+
+## QUATRIÈME PARTIE : NAVIGATION INTÉRIEURE ET TRANSPORT FLUVIAL
+
+
+### LIVRE II : NAVIGATION INTÉRIEURE

@@ -1,0 +1,11 @@
+---
+code: "Code du domaine de l'Etat"
+cid_texte: LEGITEXT000006070208
+section: "partie-reglementaire-decrets-simples — livre-IV-dispositions-diverses — titre-Ier-dispositions-generales"
+version_du: 2023-05-26
+articles: 0
+source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070208/
+licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
+---
+
+# Titre Ier : Dispositions générales
