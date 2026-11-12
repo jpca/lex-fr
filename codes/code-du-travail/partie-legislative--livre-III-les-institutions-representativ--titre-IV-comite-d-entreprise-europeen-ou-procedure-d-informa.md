@@ -410,7 +410,7 @@ Avant les réunions, les représentants des salariés au comité d'entreprise eu
 
 #### Article L2343-12
 
-La délégation du personnel du comité d'entreprise européen informe les représentants du personnel des établissements ou des entreprises d'un groupe d'entreprises de dimension communautaire ou, à défaut de représentants, l'ensemble des salariés, de la teneur et des résultats de la procédure d'information et de consultation mises en œuvre conformément aux dispositions du présent chapitre , dans le respect des dispositions relatives au secret professionnel et à l'obligation de discrétion.
+La délégation du personnel du comité d'entreprise européen informe les représentants du personnel des établissements ou des entreprises d'un groupe d'entreprises de dimension communautaire ou, à défaut de représentants, l'ensemble des salariés, de la teneur et des résultats de la procédure d'information et de consultation mises en œuvre conformément aux dispositions du présent chapitre, dans le respect des dispositions relatives au secret professionnel et à l'obligation de discrétion.
 
 > Ordonnance n°2007-329 du 12 mars 2007 · Ordonnance n°2011-1328 du 20 octobre 2011 - art. 3 · Code du travail - art. L439-14 (AbD) · Code du travail L439-14 alinéa 4
 
