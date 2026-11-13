@@ -18,7 +18,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 Lorsqu'une personne a cessé de paraître au lieu de son domicile ou de sa résidence sans que l'on en ait eu de nouvelles, le juge des tutelles peut, à la demande des parties intéressées ou du ministère public, constater qu'il y a présomption d'absence.
 
-> Loi n°77-1447 du 28 décembre 1977 - art. 1 () JORF 29 décembre 1977 en vigueur le 31 mars 1978 · Loi n°77-1447 du 28 décembre 1977 - art. 10 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 7 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 8 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 9 (V) · Loi 2001-1135 2001-12-03 art. 26 I (application à Mayotte)
+> Loi 1803-03-14 · Loi n°77-1447 du 28 décembre 1977 - art. 1 () JORF 29 décembre 1977 en vigueur le 31 mars 1978 · Loi n°77-1447 du 28 décembre 1977 - art. 10 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 7 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 8 (V) · Loi n°77-1447 du 28 décembre 1977 - art. 9 (V)
 
 ### Article 113
 
