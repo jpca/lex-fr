@@ -1154,7 +1154,7 @@ I. - Lorsque la consultation du public est réalisée dans les conditions prévu
 
 2° Cet avis est en outre publié et affiché dans les conditions prévues aux 2°, 3° et 4° du I de l'article R. 123-46-1. Pour les projets relevant du 2° de l'article L. 181-1, les communes dont le territoire est susceptible d'être affecté par le projet et où l'avis doit être publié par voie d'affichage sont celles dont une partie du territoire est située à une distance, prise à partir du périmètre de l'installation, inférieure au rayon d'affichage fixé dans la nomenclature des installations classées pour la rubrique dont l'installation relève, auxquelles le préfet peut adjoindre d'autres communes par décision motivée. Pour les travaux mentionnés au 10° de l'article 3 du décret n° 2006-649 du 2 juin 2006 relatif aux travaux miniers, aux travaux de stockage souterrain et à la police des mines et des stockages souterrains, sont également désignées les communes, concernées par les risques et inconvénients dont les travaux projetés peuvent être la source, mentionnées dans le dossier de demande.
 
-Un arrêté du ministre chargé de l'environnement précise les caractéristiques techniques du site internet dédié à la consultation mentionné au 1°.
+Un arrêté du ministre chargé de l'environnement précise les caractéristiques techniques du site internet dédié à la consultation mentionné au 1° et définit le dispositif de transfert des dossiers de consultation auquel il est raccordé.
 
 II. - L'avis de consultation mentionne, outre les éléments prévus au II de l'article L. 123-19 :
 
@@ -1166,7 +1166,7 @@ II. - L'avis de consultation mentionne, outre les éléments prévus au II de l'
 
 III. - Le cas échéant, l'avis indique que la consultation tient lieu de la participation du public au titre de l'autorisation d'urbanisme en application des dispositions du deuxième alinéa du I de l'article L. 181-10, à condition que la demande d'autorisation d'urbanisme relative au même projet ait été préalablement déposée.
 
-> Décret n°2026-45 du 2 février 2026 - art. 1 · Décret n°2026-45 du 2 février 2026 - art. 2
+> Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ###### Article R181-36-1
 
@@ -1227,7 +1227,9 @@ Le commissaire enquêteur ou le président de la commission d'enquête rend publ
 
 Ces documents sont adressés au pétitionnaire par le préfet.
 
-> Décret n°2026-45 du 2 février 2026 - art. 1 · Décret n°2026-45 du 2 février 2026 - art. 2
+ Lorsque la réponse du pétitionnaire à l'avis de l'autorité environnementale est apportée après la réunion de clôture de la consultation ou le premier jour de la permanence qui lui est substituée, elle est rendue publique sur le site internet mentionné au I dès sa réception, avant que le préfet ne statue sur la demande d'autorisation.
+
+> Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ###### Article R181-38
 

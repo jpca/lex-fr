@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-Ier-dispositions-communes — titre-II-information-et-participation-des-citoyens"
 version_du: 2026-09-01
-articles: 242
+articles: 243
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -715,17 +715,17 @@ II.-Les dispositions du I s'appliquent sous réserve de celles du deuxième alin
 
 ##### Article R122-3-1
 
-I.-Pour les projets relevant d'un examen au cas par cas en application de l'article R. 122-2, le maître d'ouvrage décrit les caractéristiques de l'ensemble du projet, y compris les éventuels travaux de démolition, les incidences notables que son projet est susceptible d'avoir sur l'environnement et la santé humaine ainsi que, le cas échéant, les mesures et les caractéristiques du projet destinées à éviter ou réduire ses probables effets négatifs notables. Il mentionne, le cas échéant, les termes des plans ou programmes pertinents relatifs aux mesures et caractéristiques des projets susceptibles d'être retenues ou mises en œuvre pour éviter ou réduire les effets négatifs de projets sur l'environnement ou la santé humaine.
+I. - Pour les projets relevant d'un examen au cas par cas en application de l'article R. 122-2, le maître d'ouvrage décrit les caractéristiques de l'ensemble du projet, y compris les éventuels travaux de démolition, les incidences notables que son projet est susceptible d'avoir sur l'environnement et la santé humaine ainsi que, le cas échéant, les mesures et les caractéristiques du projet destinées à éviter ou réduire ses probables effets négatifs notables. Il mentionne, le cas échéant, les termes des plans ou programmes pertinents relatifs aux mesures et caractéristiques des projets susceptibles d'être retenues ou mises en œuvre pour éviter ou réduire les effets négatifs de projets sur l'environnement ou la santé humaine.
 
 Le maître d'ouvrage tient compte, le cas échéant, des résultats disponibles d'autres évaluations pertinentes des incidences sur l'environnement requises au titre d'autres législations applicables.
 
-II.-Ces informations sont renseignées dans un formulaire, adressé par le maître d'ouvrage par voie électronique ou par pli recommandé à l'autorité chargée de l'examen au cas par cas, qui en accuse réception. Un arrêté du ministre chargé de l'environnement précise, en tant que de besoin, les modalités de dépôt de la demande d'examen. A compter de la réception de ce formulaire, cette autorité dispose d'un délai de quinze jours pour demander au maître d'ouvrage de le compléter. A défaut d'une telle demande, le formulaire est réputé complet à l'expiration de ce même délai.
+II. - Ces informations sont renseignées dans un formulaire, adressé par le maître d'ouvrage par voie électronique ou par pli recommandé à l'autorité chargée de l'examen au cas par cas, qui en accuse réception. Un arrêté du ministre chargé de l'environnement précise, en tant que de besoin, les modalités de dépôt de la demande d'examen. A compter de la réception de ce formulaire, cette autorité dispose d'un délai de quinze jours pour demander au maître d'ouvrage de le compléter. A défaut d'une telle demande, le formulaire est réputé complet à l'expiration de ce même délai.
 
-III.-L'autorité chargée de l'examen au cas par cas met en ligne le formulaire mentionné au II dès qu'il est complet.
+III. - L'autorité chargée de l'examen au cas par cas met en ligne le formulaire mentionné au II dès qu'il est complet.
 
-IV.-L'autorité chargée de l'examen au cas par cas apprécie, dans un délai de trente-cinq jours à compter de la date de réception du formulaire complet, sur la base des informations fournies par le maître d'ouvrage, si les incidences du projet sur l'environnement et la santé humaine sont notables au regard des critères pertinents énumérés à l'annexe du présent article. Le cas échéant, elle tient compte des résultats disponibles d'autres évaluations pertinentes des incidences sur l'environnement requises au titre d'autres législations applicables.
+IV. - L'autorité chargée de l'examen au cas par cas apprécie, dans un délai de trente-cinq jours à compter de la date de réception du formulaire complet, sur la base des informations fournies par le maître d'ouvrage, si les incidences du projet sur l'environnement et la santé humaine sont notables au regard des critères pertinents énumérés à l'annexe du présent article. Le cas échéant, elle tient compte des résultats disponibles d'autres évaluations pertinentes des incidences sur l'environnement requises au titre d'autres législations applicables.
 
-L'autorité chargée de l'examen au cas par cas peut solliciter un avis du directeur général de l'agence régionale de santé concerné par le projet. Lorsqu'un projet est susceptible d'avoir des incidences dans plusieurs régions, les directeurs généraux concernés désignent l'un d'entre eux pour coordonner l'élaboration d'un avis commun.
+L'autorité chargée de l'examen au cas par cas peut solliciter un avis du ou des directeurs généraux de l'agence régionale de santé concernés par le projet.
 
 L'autorité chargée de l'examen au cas par cas indique les motifs qui fondent sa décision au regard des critères pertinents énumérés à l'annexe du présent article, ainsi que des mesures et caractéristiques du projet présentées par le maître d'ouvrage et destinées à éviter ou réduire les effets négatifs notables de celui-ci sur l'environnement et la santé humaine.
 
@@ -733,18 +733,13 @@ L'absence de réponse dans le délai mentionné au premier alinéa du présent I
 
 La décision mentionnée au troisième alinéa du présent IV ou, en l'absence d'une telle décision, le formulaire mentionné au II, après apposition de la mention qu'une décision implicite a été prise au titre du présent article, sont publiés sur le site internet de l'autorité chargée de l'examen au cas par cas.
 
-V.-Lorsque l'autorité chargée de l'examen au cas par cas décide qu'un projet ne nécessite pas la réalisation d'une évaluation environnementale, l'autorité compétente vérifie au stade de l'autorisation que le projet présenté correspond aux caractéristiques et mesures qui ont justifié cette décision.
+V. - Lorsque l'autorité chargée de l'examen au cas par cas décide qu'un projet ne nécessite pas la réalisation d'une évaluation environnementale, l'autorité compétente vérifie au stade de l'autorisation que le projet présenté correspond aux caractéristiques et mesures qui ont justifié cette décision.
 
-VI.-Doit, à peine d'irrecevabilité, être précédé d'un recours administratif préalable devant l'autorité chargée de l'examen au cas par cas tout recours contentieux contre la décision imposant la réalisation d'une évaluation environnementale.
+VI. - Doit, à peine d'irrecevabilité, être précédé d'un recours administratif préalable devant l'autorité chargée de l'examen au cas par cas tout recours contentieux contre la décision imposant la réalisation d'une évaluation environnementale.
 
-VII.-Les alinéas précédents s'appliquent sous réserve des dispositions du titre Ier du livre V.
+VII. - Les alinéas précédents s'appliquent sous réserve des dispositions du titre Ier du livre V.
 
-**Notes :**
-
-> Conformément au troisième alinéa de l'article 9 du décret n° 2026-146 du 2 mars 2026, ces dispositions, dans leur rédaction issue de l'article 4 du décret précité, s'appliquent aux demandes d'examen au cas par cas et aux demandes d'avis auprès de l'autorité environnementale déposées à compter du 1er mai 2026.
->
-
-> Décret n°2026-146 du 2 mars 2026 - art. 4
+> Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 #### Sous-section 3 : Contenu de l'étude d'impact
 
@@ -759,18 +754,13 @@ Dans sa demande, le maître d'ouvrage fournit au minimum les éléments dont il 
 
 – ses principaux impacts.
 
-L'autorité compétente consulte sans délai les autorités mentionnées au V de l'article L. 122-1 et, pour ce qui concerne les aspects liés à la santé humaine, le ministre chargé de la santé pour les projets susceptibles d'avoir des incidences notables sur l'environnement et la santé humaine au-delà du territoire d'une seule région et le directeur général de l'agence régionale de santé pour les autres projets. Pour les projets miniers portant sur le fond de la mer et son sous-sol, elle consulte l'Institut Français de Recherche pour l'Exploitation de la Mer (IFREMER). Outre la ou les communes d'implantation du projet, l'autorité compétente peut également consulter les collectivités territoriales et leurs groupements qu'elle estime intéressés au regard des incidences environnementales notables du projet sur leur territoire.
+L'autorité compétente consulte sans délai les autorités mentionnées au V de l'article L. 122-1 et, pour ce qui concerne les aspects liés à la santé humaine, le ou les directeurs généraux de l'agence régionale de santé concernés. Pour les projets miniers portant sur le fond de la mer et son sous-sol, elle consulte l'Institut Français de Recherche pour l'Exploitation de la Mer (IFREMER). Outre la ou les communes d'implantation du projet, l'autorité compétente peut également consulter les collectivités territoriales et leurs groupements qu'elle estime intéressés au regard des incidences environnementales notables du projet sur leur territoire.
 
 Dans son avis, l'autorité compétente précise les éléments permettant au maître d'ouvrage d'ajuster le contenu de l'étude d'impact à la sensibilité des milieux et aux impacts potentiels du projet sur l'environnement ou la santé humaine, notamment le degré de précision des différentes thématiques abordées dans l'étude d'impact. Cet avis comporte tout autre renseignement ou élément qu'elle juge utile de porter à la connaissance du maître d'ouvrage, notamment sur les zonages applicables au projet, et peut également préciser le périmètre approprié pour l'étude de chacun des impacts du projet.
 
 Elle indique notamment la nécessité d'étudier, le cas échéant, les incidences notables du projet sur l'environnement d'un autre Etat, membre de l'Union européenne ou partie à la convention du 25 février 1991 sur l'évaluation de l'impact sur l'environnement dans un contexte transfrontière.
 
-**Notes :**
-
-> Conformément à l’article 10 du décret n° 2023-13 du 11 janvier 2023, ces dispositions entrent en vigueur le 1er juillet 2023. Se reporter aux modalités d’application prévues audit article.
->
-
-> Décret 77-1141 1977-10-12 art. 3 A · Décret n°2005-935 du 2 août 2005 · Décret n°2023-13 du 11 janvier 2023 - art. 1
+> Décret 77-1141 1977-10-12 art. 3 A · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ##### Article R122-5
 
@@ -929,36 +919,31 @@ La formation d'autorité environnementale de l'inspection générale de l'enviro
 
 ##### Article R122-7
 
-I. – L'autorité compétente pour prendre la décision d'autorisation du projet transmet pour avis le dossier comprenant l'étude d'impact et le dossier de demande d'autorisation aux autorités mentionnées au V de l'article L. 122-1. Outre la ou les communes d'implantation du projet, l'autorité compétente consulte les collectivités territoriales et leurs groupements intéressés au regard des incidences environnementales notables du projet sur leur territoire.
+I. - L'autorité compétente pour prendre la décision d'autorisation du projet transmet pour avis le dossier comprenant l'étude d'impact et le dossier de demande d'autorisation aux autorités mentionnées au V de l'article L. 122-1. Outre la ou les communes d'implantation du projet, l'autorité compétente consulte les collectivités territoriales et leurs groupements intéressés au regard des incidences environnementales notables du projet sur leur territoire.
 
 Lorsque l'autorité environnementale est la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable, la demande d'avis est adressée au service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), qui prépare et met en forme, dans les conditions prévues à l'article R. 122-24, toutes les informations nécessaires pour que la mission régionale puisse rendre son avis.
 
-II. – L'autorité environnementale se prononce dans les deux mois suivant la date de réception du dossier mentionné au premier alinéa du I.
+II. - L'autorité environnementale se prononce dans les deux mois suivant la date de réception du dossier mentionné au premier alinéa du I.
 
 Les collectivités territoriales et leurs groupements mentionnés au I se prononcent dans le délai de deux mois.
 
 L'autorité compétente transmet, dès sa réception, les avis des autorités mentionnées au V de l'article L. 122-1 au maître d'ouvrage. Les avis ou l'information relative à l'absence d'observations émises dans le délai sont joints au dossier d'enquête publique, de la procédure de participation du public par voie électronique prévue à l'article L. 123-19 ou de la consultation du public prévue à l'article L. 181-10-1.
 
-III. – Les autorités environnementales mentionnées à l'article R. 122-6 rendent leur avis après avoir consulté :
+III. - Les autorités environnementales mentionnées à l'article R. 122-6 rendent leur avis après avoir consulté :
 
-– le ou les préfets de département sur le territoire desquels est situé le projet, au titre de leurs attributions dans le domaine de l'environnement ;
+- le ou les préfets de département sur le territoire desquels est situé le projet, au titre de leurs attributions dans le domaine de l'environnement ;
 
-– le ministre chargé de la santé si le projet est susceptible d'avoir des incidences notables sur l'environnement et la santé humaine au-delà du territoire d'une seule région et le directeur général de l'agence régionale de santé pour les autres projets ;
+- le ou les directeurs généraux de l'agence régionale de santé concernés ;
 
-– le cas échéant, le préfet maritime au titre des compétences en matière de protection de l'environnement qu'il tient du décret n° 2004-112 du 6 février 2004 relatif à l'organisation de l'action de l'Etat en mer ; le cas échéant, outre-mer, le représentant de l'Etat en mer mentionné par le décret n° 2005-1514 du 6 décembre 2005 susvisé relatif à l'organisation outre-mer de l'action de l'Etat en mer.
+- le cas échéant, le préfet maritime au titre des compétences en matière de protection de l'environnement qu'il tient du décret n° 2004-112 du 6 février 2004 relatif à l'organisation de l'action de l'Etat en mer ; le cas échéant, outre-mer, le représentant de l'Etat en mer mentionné par le décret n° 2005-1514 du 6 décembre 2005 susvisé relatif à l'organisation outre-mer de l'action de l'Etat en mer.
 
 Les autorités consultées en application des trois alinéas précédents disposent d'un délai d'un mois à compter de la réception du dossier pour émettre leur avis. En cas d'urgence, l'autorité environnementale peut réduire ce délai sans que celui-ci ne puisse être inférieur à dix jours. En l'absence de réponse dans ce délai, les autorités consultées sont réputées n'avoir aucune observation à formuler.
 
-V. – Lorsqu'il est fait application des dispositions du II de l'article R. 122-6, la formation d'autorité environnementale ou la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable se prononce dans un délai de deux mois à compter de la date à laquelle elle reçoit le dossier. Elle notifie à l'autorité compétente pour autoriser le projet le délai dans lequel son avis sera rendu.
+V. - Lorsqu'il est fait application des dispositions du II de l'article R. 122-6, la formation d'autorité environnementale ou la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable se prononce dans un délai de deux mois à compter de la date à laquelle elle reçoit le dossier. Elle notifie à l'autorité compétente pour autoriser le projet le délai dans lequel son avis sera rendu.
 
 Sauf disposition spécifique contraire, les délais d'instruction de l'autorisation du projet peuvent être prolongés de trois mois au maximum.
 
-**Notes :**
-
-> Conformément au troisième alinéa de l'article 9 du décret n° 2026-146 du 2 mars 2026, ces dispositions, dans leur rédaction issue de l'article 6 du décret précité, s'appliquent aux demandes d'examen au cas par cas et aux demandes d'avis auprès de l'autorité environnementale déposées à compter du 1er mai 2026.
->
-
-> Décret 77-1141 1977-10-12 art. 3 B alinéa 2 (dernier) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-146 du 2 mars 2026 - art. 6
+> Décret 77-1141 1977-10-12 art. 3 B alinéa 2 (dernier) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ##### Article R122-8
 
@@ -1084,6 +1069,12 @@ Les projets ou parties de projets mentionnés au I de l'article L. 122-3-4 sont 
 A l'exception des situations d'urgence à caractère civil affectant l'ensemble du territoire métropolitain ou du territoire national, le ministre de l'intérieur peut déléguer son pouvoir de décision au préfet de département, selon des modalités fixées par arrêté de ce ministre.
 
 > Décret n°77-1141 du 12 octobre 1977 - art. 8 (M) · Décret n°77-1141 du 12 octobre 1977 - art. 8 (Ab) · Décret n°2022-985 du 4 juillet 2022 - art. 1
+
+##### Article R122-15
+
+L'autorité compétente mentionnée au I de l'article L. 122-1-1 s'assure, à la date de sa décision, que les informations présentées dans l'étude d'impact demeurent pertinentes pour apprécier les incidences sur l'environnement du projet envisagé.
+
+> Décret n°77-1141 du 12 octobre 1977 - art. 8-1 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ### Section 2 : Evaluation de certains plans et programmes ayant une incidence notable sur l'environnement
 
@@ -1303,7 +1294,7 @@ a) En accuse réception, en indiquant la date à laquelle est susceptible de na�
 
 b) Les met en ligne en indiquant la date à laquelle est susceptible de naître la décision implicite mentionnée au III ;
 
-c) Si l'autorité environnementale décide de consulter les autorités de santé, elle les transmet pour avis soit au ministre chargé de la santé lorsqu'il s'agit d'un plan, schéma, programme ou document de planification pour lequel la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, soit au directeur général de l'agence régionale de santé lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente.
+c) Si l'autorité environnementale décide de consulter les autorités de santé, elle les transmet pour avis au ou aux directeurs généraux de l'agence régionale de santé concernés.
 
 La consultation des autorités mentionnées au c porte sur la nécessité de réaliser ou non l'évaluation environnementale du plan, schéma, programme ou document de planification. Elle est réputée réalisée en l'absence de réponse dans le délai d'un mois à compter de la réception de la transmission des informations mentionnées au I. En cas d'urgence, l'autorité environnementale peut réduire ce délai sans que celui-ci puisse être inférieur à dix jours ouvrés.
 
@@ -1315,12 +1306,7 @@ Lorsque la décision est rendue par la mission régionale d'autorité environnem
 
 IV. - Tout recours contentieux contre la décision imposant la réalisation d'une évaluation environnementale doit, à peine d'irrecevabilité, être précédé d'un recours administratif préalable devant l'autorité environnementale qui a pris la décision.
 
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
->
-
-> Décret n°2005-613 du 27 mai 2005 - art. 2, v. init · Décret n°2005-613 du 27 mai 2005 - art. 2 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2022-1025 du 20 juillet 2022 - art. 3
+> Décret n°2005-613 du 27 mai 2005 - art. 2, v. init · Décret n°2005-613 du 27 mai 2005 - art. 2 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 #### Sous-section 3 : Cadrage préalable et rapport environnemental
 
@@ -1402,7 +1388,7 @@ b) Pour identifier, après l'adoption du plan, schéma, programme ou document de
 
 I. - La personne publique responsable de l'élaboration ou de l'adoption du plan, schéma, programme ou document de planification transmet pour avis à l'autorité définie au IV de l'article R. 122-17 le dossier comprenant le projet de plan, schéma, programme ou document de planification, le rapport sur les incidences environnementales ainsi que les pièces et avis exigés par les législations et réglementations applicables et qui ont été rendus à la date de la saisine. Lorsque l'autorité environnementale est la mission régionale d'autorité environnementale, ces éléments sont transmis au service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) qui prépare et met en forme toutes les informations nécessaires pour que la mission régionale puisse rendre son avis.
 
-II. - L'autorité environnementale, ou lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) consulte le ministre chargé de la santé pour les plans et programmes dépassant le cadre régional. Pour les autres plans et programmes, l'autorité environnementale ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) consulte le directeur général de l'agence régionale de santé.
+II. - L'autorité environnementale, ou lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) consulte le ou les directeurs généraux de l'agence régionale de santé concernés.
 
 Sont également consultés le ou les préfets territorialement concernés au titre de leurs attributions dans le domaine de l'environnement, le ou les préfets maritimes éventuellement concernés au titre des compétences en matière de protection de l'environnement qu'ils tiennent du décret n° 2004-112 du 6 février 2004 relatif à l'organisation de l'action de l'Etat en mer ou, le cas échéant, le ou les représentants de l'Etat en mer mentionnés par le décret n° 2005-1514 du 6 décembre 2005 relatif à l'organisation outre-mer de l'action de l'Etat en mer.
 
@@ -1414,12 +1400,7 @@ Lorsque l'avis est rendu par la mission régionale d'autorité environnementale 
 
 A défaut de s'être prononcée dans le délai indiqué au premier alinéa, l'autorité environnementale est réputée n'avoir aucune observation à formuler. Une information sur cette absence d'avis figure sur son site internet.
 
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
->
-
-> Décret n°2005-613 du 27 mai 2005 - art. 5, v. init · Décret n°2005-613 du 27 mai 2005 - art. 5 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2022-1025 du 20 juillet 2022 - art. 3
+> Décret n°2005-613 du 27 mai 2005 - art. 5, v. init · Décret n°2005-613 du 27 mai 2005 - art. 5 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 #### Sous-section 5 : Information et participation du public
 
@@ -1447,30 +1428,19 @@ II. – Lorsqu'un Etat membre de l'Union européenne saisit pour avis une autori
 
 ##### Article R122-23
 
-I.-Dès l'adoption du plan, schéma, programme ou document de planification, la personne publique responsable informe sans délai le public des lieux, jours et heures où il peut en prendre connaissance ainsi que de la déclaration mentionnée au 2° du I de l'article L. 122-9 et des modalités par lesquelles toute personne peut obtenir, à ses frais, une copie de ces documents. Cette information indique l'adresse du site internet sur lequel ces documents sont consultables en ligne.
+I. - Dès l'adoption du plan, schéma, programme ou document de planification, la personne publique responsable informe sans délai le public des lieux, jours et heures où il peut en prendre connaissance ainsi que de la déclaration mentionnée au 2° du I de l'article L. 122-9 et des modalités par lesquelles toute personne peut obtenir, à ses frais, une copie de ces documents. Cette information indique l'adresse du site internet sur lequel ces documents sont consultables en ligne.
 
 Cette information :
 
--fait l'objet d'une mention dans au moins un journal diffusé dans le territoire concerné par le plan, schéma, programme ou document de planification ;
+- fait l'objet d'une mention dans au moins un journal diffusé dans le territoire concerné par le plan, schéma, programme ou document de planification ;
 
--est transmise à l'autorité environnementale ainsi que, le cas échéant, aux Etats consultés en application de l'article R. 122-24 ;
+- est transmise à l'autorité environnementale ainsi que, le cas échéant, aux Etats consultés en application de l'article R. 122-24 ;
 
--est publiée sur le site internet de la personne publique responsable ou, à défaut, sur celui de l'autorité environnementale saisie à cet effet.
+- est publiée sur le site internet de la personne publique responsable ou, à défaut, sur celui de l'autorité environnementale saisie à cet effet.
 
-II.-Les résultats du suivi prévu au 7° de l'article R. 122-20 donnent lieu à une actualisation de la déclaration prévue au 2° du I de l'article L. 122-10. Elle fait l'objet, dans les mêmes formes, de l'information et de la mise à disposition prévues au I.
+II. - Les résultats du suivi prévu au 7° de l'article R. 122-20 donnent lieu à une actualisation de la déclaration prévue au 2° du I de l'article L. 122-9. Elle fait l'objet, dans les mêmes formes, de l'information et de la mise à disposition prévues au I.
 
-**Notes :**
-
-> Le décret n° 2016-1110 a été pris pour l’application de l’ordonnance n° 2016-1058 dont l’article 6 prévoit que « Les dispositions de la présente ordonnance s'appliquent :
->
-> - aux projets relevant d'un examen au cas par cas pour lesquels la demande d'examen au cas par cas est déposée à compter du 1er janvier 2017 ;
->
-> - aux projets faisant l'objet d'une évaluation environnementale systématique pour lesquels la première demande d'autorisation est déposée à compter du 16 mai 2017. Pour les projets pour lesquels l'autorité compétente est le maître d'ouvrage, ces dispositions s'appliquent aux projets dont l'enquête publique est ouverte à compter du premier jour du sixième mois suivant la publication de la présente ordonnance ;
->
-> - aux plans et programmes pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique ou l'avis sur la mise à disposition du public est publié après le premier jour du mois suivant la publication de la présente ordonnance. »
->
-
-> Décret n°2005-613 du 27 mai 2005 - art. 7, v. init · Décret n°2005-613 du 27 mai 2005 - art. 7 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2017-626 du 25 avril 2017 - art. 3 · Code de l'environnement - art. R122-22 (V) · Code de l'environnement - art. R122-24 (T)
+> Décret n°2005-613 du 27 mai 2005 - art. 7, v. init · Décret n°2005-613 du 27 mai 2005 - art. 7 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1 · Code de l'environnement - art. R122-22 (V) · Code de l'environnement - art. R122-24 (T)
 
 ### Section 3 : Dispositions communes
 
@@ -1586,18 +1556,13 @@ Une procédure commune de participation du public est réalisée. Conformément 
 
 Une évaluation environnementale commune à plusieurs projets faisant l'objet de procédures d'autorisations concomitantes peut être mise en œuvre, à l'initiative des maîtres d'ouvrage concernés, lorsque l'étude d'impact contient les éléments mentionnés à l'article R. 122-5 au titre de l'ensemble des projets.
 
-Lorsque la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente pour l'un des projets, cette dernière est l'autorité environnementale unique. Dans les autres cas, lorsque le ministre chargé de l'environnement est compétent pour un des projets, ce dernier est l'autorité environnementale unique. Dans les cas restants, lorsque les projets relèvent de plusieurs missions régionales d'autorité environnementale, l'autorité environnementale unique est la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable.
+Lorsque les projets relèvent de plusieurs missions régionales d'autorité environnementale ou lorsque la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente pour l'un des projets, cette dernière est l'autorité environnementale unique. Dans les autres cas, la mission régionale d'autorité environnementale de la région sur le territoire de laquelle les projets doivent être réalisés est compétente. Dans les cas restants, lorsque les projets relèvent de plusieurs missions régionales d'autorité environnementale, l'autorité environnementale unique est la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable.
 
 L'autorité environnementale unique est consultée sur l'étude d'impact commune à l'ensemble des projets. Elle procède aux consultations prévues au III de l'article R. 122-7 et rend un avis dans le délai de deux mois.
 
 Une procédure commune de participation du public est réalisée. Conformément à l'article L. 123-6, lorsqu'un des projets est soumis à enquête publique, une enquête publique unique est réalisée.
 
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
->
-
-> Décret n°2022-1025 du 20 juillet 2022 - art. 3
+> Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 ##### Article R122-27
 
@@ -1718,13 +1683,13 @@ Le dossier soumis à l'enquête publique comprend les pièces et avis exigés pa
 
 Le dossier comprend au moins :
 
-1° Lorsque le projet fait l'objet d'une évaluation environnementale :
+1° Lorsque le projet, plan ou programme fait l'objet d'une évaluation environnementale :
 
 a) L'étude d'impact et son résumé non technique, ou l'étude d'impact actualisée dans les conditions prévues par le III de l'article L. 122-1-1, ou le rapport sur les incidences environnementales et son résumé non technique ;
 
 b) Le cas échéant, la décision prise après un examen au cas par cas par l'autorité mentionnée au IV de l'article L. 122-1 ou à l'article L. 122-4 ou, en l'absence d'une telle décision, la mention qu'une décision implicite a été prise, accompagnée pour les projets du formulaire mentionné au II de l'article R. 122-3-1 ;
 
-c) L'avis de l'autorité environnementale mentionné au III de l'article L. 122-1, le cas échéant, au III de l'article L. 122-1-1, à l'article L. 122-7 du présent code ou à l'article L. 104-6 du code de l'urbanisme, ainsi que la réponse écrite du maître d'ouvrage à l'avis de l'autorité environnementale ;
+c) L'avis de l'autorité environnementale mentionné au III de l'article L. 122-1, le cas échéant, au III de l'article L. 122-1-1, à l'article L. 122-7 du présent code ou à l'article L. 104-6 du code de l'urbanisme, ainsi que, pour les projets, la réponse écrite du maître d'ouvrage à l'avis de l'autorité environnementale ;
 
 2° En l'absence d'évaluation environnementale le cas échéant, la décision prise après un examen au cas par cas ne soumettant pas le projet, plan ou programme à évaluation environnementale et, lorsqu'elle est requise, l'étude d'incidence environnementale mentionnée à l'article L. 181-8 et son résumé non technique, une note de présentation précisant les coordonnées du maître d'ouvrage ou de la personne publique responsable du projet, plan ou programme, l'objet de l'enquête, les caractéristiques les plus importantes du projet, plan ou programme et présentant un résumé des principales raisons pour lesquelles, notamment du point de vue de l'environnement, le projet, plan ou programme soumis à enquête a été retenu ;
 
@@ -1740,12 +1705,7 @@ c) L'avis de l'autorité environnementale mentionné au III de l'article L. 122-
 
 L'autorité administrative compétente disjoint du dossier soumis à l'enquête et aux consultations prévues ci-après les informations dont la divulgation est susceptible de porter atteinte aux intérêts mentionnés au I de l'article L. 124-4 et au II de l'article L. 124-5.
 
-**Notes :**
-
-> Conformément au I de l'article 30 du décret n° 2021-837 du 29 juin 2021, ces dispositions entrent en vigueur le 1er août 2021.
->
-
-> Décret n°85-453 du 23 avril 1985 - art. 8 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2024-742 du 6 juillet 2024 - art. 8
+> Décret n°85-453 du 23 avril 1985 - art. 8 (Ab) · Décret n°2005-935 du 2 août 2005 · Décret n°2026-1039 du 10 novembre 2026 - art. 1
 
 #### Sous-section 7 : Organisation de l'enquête
 
