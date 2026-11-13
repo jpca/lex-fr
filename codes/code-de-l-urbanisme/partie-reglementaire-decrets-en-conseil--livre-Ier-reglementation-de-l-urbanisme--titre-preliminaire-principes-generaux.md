@@ -644,20 +644,13 @@ Lorsque la mission régionale d'autorité environnementale de l'inspection gén�
 
 ##### Article R104-24
 
-Dès réception des documents qui lui sont soumis, la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) consulte :
+Dès réception des documents qui lui sont soumis, la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) consulte le ou les directeurs généraux de l'agence régionale de santé concernés.
 
-1° Le ministre chargé de la santé pour les directives territoriales d'aménagement et de développement durables, le schéma directeur de la région d'Ile-de-France et les schémas d'aménagement régionaux des régions d'outre-mer ;
-
-2° Le directeur général de l'agence régionale de santé pour les autres documents. Cette consultation est réputée réalisée en l'absence de réponse du directeur général de cette agence dans le délai d'un mois à compter de la réception par l'agence de la demande de la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, du service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale). En cas d'urgence, cette autorité peut réduire ce délai sans que celui-ci puisse être inférieur à dix jours ouvrés.
+Cette consultation est réputée réalisée en l'absence de réponse du directeur général de cette agence dans le délai d'un mois à compter de la réception par l'agence de la demande de la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, du service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale). En cas d'urgence, cette autorité peut réduire ce délai sans que celui-ci puisse être inférieur à dix jours ouvrés.
 
 Pour l'évaluation environnementale du plan d'aménagement et de développement durable de Corse, le conseil des sites de Corse est également consulté.
 
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
->
-
-> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2022-1025 du 20 juillet 2022 - art. 3 · Code de l'urbanisme - art. R*121-15, alinéas 9 et 10 (Ab)
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1039 du 10 novembre 2026 - art. 2 · Code de l'urbanisme - art. R*121-15, alinéas 9 et 10 (Ab)
 
 ##### Article R104-25
 
@@ -733,16 +726,11 @@ Ce dossier est transmis à un stade précoce et avant la réunion d'examen conjo
 
 ###### Article R104-30
 
-Dès réception de ce dossier, la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), en accuse réception, en indiquant la date à laquelle est susceptible de naître la décision implicite mentionnée à l'article R. 104-32 et consulte sans délai les autorités mentionnées à l'article R. 104-24. Le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) informe sans délai la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable des demandes qui lui sont présentées.
+Dès réception de ce dossier, la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), en accuse réception, en indiquant la date à laquelle est susceptible de naître la décision implicite mentionnée à l'article R. 104-32 , met en ligne le dossier sur son site internet et consulte sans délai les autorités mentionnées à l'article R. 104-24. Le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale) informe sans délai la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable des demandes qui lui sont présentées.
 
 La consultation des autorités mentionnées à l'article R. 104-24 est réputée réalisée en l'absence de réponse de l'autorité consultée dans un délai d'un mois à compter de sa saisine par la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale). En cas d'urgence, le délai peut être réduit par la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable ou, lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, par le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), sans pouvoir être inférieur à dix jours ouvrés.
 
-**Notes :**
-
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
->
-
-> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2022-1025 du 20 juillet 2022 - art. 3 · Code de l'urbanisme - art. R*121-14-1, alinéas 6 à 9 (Ab) · Code de l'urbanisme - art. R104-29 (V) · Code de l'urbanisme - art. R104-31 (T)
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1039 du 10 novembre 2026 - art. 2 · Code de l'urbanisme - art. R*121-14-1, alinéas 6 à 9 (Ab) · Code de l'urbanisme - art. R104-29 (V) · Code de l'urbanisme - art. R104-31 (T)
 
 ###### Article R104-31
 
@@ -809,11 +797,13 @@ Le dossier mentionné à l'article R. 104-34 est transmis à un stade précoce e
 
 Le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, ou la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable lorsqu'elle est compétente en application de l'article R. 104-21, dispose d'un délai de quinze jours à compter de la réception du dossier pour demander à la personne publique responsable de compléter le dossier. A défaut d'une telle demande dans ce délai, le dossier est réputé complet.
 
+ Le service compétent d'autorité environnementale met le dossier en ligne sur son site internet dès qu'il est complet.
+
 Le service régional chargé de l'environnement (appui à la mission régionale d'autorité environnementale), lorsque la mission régionale d'autorité environnementale de l'inspection générale de l'environnement et du développement durable est compétente, ou la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable, peut consulter le directeur général de l'agence régionale de santé en précisant le délai, qui ne peut être inférieur à dix jours ouvrés, au-delà duquel cette consultation est réputée réalisée en l'absence de réponse de sa part.
 
-Au regard du dossier mentionné à l'article R. 104-34, l'autorité environnementale rend un avis conforme, dans un délai de deux mois à compter de la réception initiale du dossier, sur l'absence de nécessité de réaliser une évaluation environnementale et le transmet à la personne publique responsable. En l'absence de réponse dans ce délai, l'avis de l'autorité environnementale est réputé favorable à l'exposé mentionné au 2° de l'article R. 104-34. L'avis ou la mention de son caractère tacite, ainsi que, dans ce dernier cas, le formulaire mentionné à l'article R. 104-34 sont mis en ligne sur le site internet de l'autorité environnementale et joints au dossier d'enquête publique, de participation du public par voie électronique ou de mise à disposition du public.
+Au regard du dossier mentionné à l'article R. 104-34, l'autorité environnementale rend un avis conforme, dans un délai de deux mois à compter de la réception initiale du dossier, sur l'absence de nécessité de réaliser une évaluation environnementale et le transmet à la personne publique responsable. En l'absence de réponse dans ce délai, l'avis de l'autorité environnementale est réputé favorable à l'exposé mentionné au 2° de l'article R. 104-34. L'avis ou la mention de son caractère tacite est mis en ligne et joint au dossier d'enquête publique, de participation du public par voie électronique ou de mise à disposition du public.
 
-> Décret n°2026-733 du 1er août 2026 - art. 1
+> Décret n°2026-1039 du 10 novembre 2026 - art. 2
 
 ###### Article R104-36
 
