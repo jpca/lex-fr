@@ -404,9 +404,11 @@ I. – Les titres de créances négociables définis à l'article L. 213-1 compr
 
 2° Les titres négociables à moyen terme, d'une durée initiale supérieure à un an, émis par l'ensemble des émetteurs mentionnés à l'article L. 213-3.
 
-II. – La rémunération des titres de créances négociables est libre. Lorsque la rémunération varie en application d'une clause d'indexation qui ne porte pas sur un taux usuel du marché interbancaire, du marché monétaire ou du marché obligataire, cette clause est portée à la connaissance de la Banque de France.
+II. – La rémunération des titres de créances négociables est libre. Lorsque la rémunération varie en application d'une clause d'indexation qui ne porte pas sur un taux usuel du marché interbancaire, du marché monétaire ou du marché obligataire, cette clause est portée à la connaissance de la Banque de France par l'émetteur, directement ou par l'intermédiaire d'un tiers de son choix.
 
-> Décret 92-137 1992-02-13 art 1 (I et II) · Décret n°92-137 du 13 février 1992 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2025-275 du 24 mars 2025 - art. 1
+III. - Un arrêté du ministre chargé de l'économie fixe le montant unitaire minimum des titres de créances négociables.
+
+> Décret 92-137 1992-02-13 art 1 (I et II) · Décret n°92-137 du 13 février 1992 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 1
 
 ##### Article D213-2
 
@@ -414,32 +416,29 @@ La Banque de France veille au respect par les émetteurs de titres de créances 
 
 Pour l'exercice de cette mission, les nouveaux émetteurs informent la Banque de France, dans un délai déterminé par celle-ci avant leur première émission, de leur intention d'entrer sur ce marché, par l'envoi de la documentation financière établie selon les modalités définies aux articles D. 213-9 à D. 213-12.
 
-Elle reçoit communication immédiate par l'ensemble des émetteurs des documents établis en application de leurs obligations d'information conformément à l'article L. 213-4 et prévus par les articles D. 213-1-A et D. 213-9 à D. 213-12.
+Elle reçoit communication immédiate par l'ensemble des émetteurs des documents établis en application de leurs obligations d'information conformément à l'article L. 213-4 et prévus par les articles D. 213-0-1 et D. 213-9 à D. 213-13.
 
 La Banque de France peut suspendre ou interdire d'émission un émetteur qui manque au respect de ces dispositions.
 
-**Notes :**
-
-> (1) Article D. 213-1-A devenu D. 213-0-1 par l'article 10 du décret n° 2017-1165 du 12 juillet 2017 tendant à favoriser le développement des émissions obligataires.
->
-
-> Décret 92-137 1992-02-13 art 4 · Décret n°92-137 du 13 février 1992 - art. 4 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2025-275 du 24 mars 2025 - art. 1
+> Décret 92-137 1992-02-13 art 4 · Décret n°92-137 du 13 février 1992 - art. 4 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 2
 
 ##### Article D213-3
 
-Les émetteurs rendent publique une notation de leur programme d'émission, obtenue auprès d'une agence spécialisée qui répond aux conditions arrêtées par l'autorité administrative compétente ou, le cas échéant, disposent d'un garant remplissant les conditions fixées par arrêté et bénéficiant d'une telle notation.
+Les émetteurs rendent publiques une notation de crédit au sens du a du 1 de l'article 3 du règlement (CE) n° 1060/2009 du Parlement européen et du Conseil du 16 septembre 2009 ou une notation de crédit les concernant, obtenue auprès d'une agence de notation de crédit, qui répond aux conditions arrêtées par l'autorité administrative compétente.
 
- Sont exemptés de cette obligation :
+Sont exemptés de cette obligation :
 
- 1° Les établissements de crédit et les entreprises d'investissement établis dans l'Espace économique européen ;
+1° Les établissements de crédit et les entreprises d'investissement établis dans l'Espace économique européen ;
 
- 2° La Caisse des dépôts et consignations ;
+2° La Caisse des dépôts et consignations ;
 
- 3° Les émetteurs dont des titres sont admis aux négociations sur un marché réglementé de l'Espace économique européen, ou sur un marché hors de l'Espace économique européen reconnu comme équivalent par la Commission européenne ;
+3° Les émetteurs dont des titres sont admis aux négociations sur un marché réglementé de l'Espace économique européen, ou sur un marché hors de l'Espace économique européen reconnu comme équivalent par la Commission européenne ;
 
- 4° Les organismes de titrisation qui émettent des titres de créances conférant tous des droits de même rang. Ces titres sont intégralement adossés à des créances éligibles de manière non temporaire au refinancement octroyé par l'Eurosystème dans le cadre de sa politique monétaire, à l'exclusion de tout critère de montant nominal minimum. Lorsqu'un organisme de titrisation comporte plusieurs compartiments, l'ensemble des compartiments est soumis aux critères précédemment définis, l'absence de subordination des droits entre les titres émis étant appréciée au sein de chaque compartiment. Ces organismes figurent sur une liste fixée par arrêté du ministre chargé de l'économie, sur avis conforme de la Banque de France.
+3° bis Les émetteurs dont des titres de créances négociables sont assortis d'une sûreté ;
 
-> Décret 92-137 1992-02-13 art 6 (sauf ecqc la décision du ministre) · Décret n°92-137 du 13 février 1992 - art. 6 (V) · Décret n°2005-1007 du 2 août 2005 · Décret n°2016-707 du 30 mai 2016 - art. 1
+4° Les organismes de titrisation qui émettent des titres de créances conférant tous des droits de même rang. Ces titres sont intégralement adossés à des créances éligibles de manière non temporaire au refinancement octroyé par l'Eurosystème dans le cadre de sa politique monétaire, à l'exclusion de tout critère de montant nominal minimum. Lorsqu'un organisme de titrisation comporte plusieurs compartiments, l'ensemble des compartiments est soumis aux critères précédemment définis, l'absence de subordination des droits entre les titres émis étant appréciée au sein de chaque compartiment. Ces organismes figurent sur une liste fixée par arrêté du ministre chargé de l'économie, sur avis conforme de la Banque de France.
+
+> Décret 92-137 1992-02-13 art 6 (sauf ecqc la décision du ministre) · Décret n°92-137 du 13 février 1992 - art. 6 (V) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 3
 
 ##### Article D*213-4
 
@@ -449,11 +448,11 @@ L'autorité administrative compétente mentionnée à l'article D. 213-3 est le 
 
 ##### Article D213-5
 
-L'ensemble des titres de créances négociables émis dans le cadre d'un même programme peut bénéficier d'une garantie à première demande dans les conditions fixées par arrêté du ministre chargé de l'économie.
+L'ensemble des titres de créances négociables émis dans le cadre d'un même programme peut bénéficier d'une sûreté.
 
- Lorsque les titres de créances négociables bénéficient d'une telle garantie, la documentation financière en fait mention et fournit, pour le garant, les mêmes renseignements que pour l'émetteur.
+Lorsque les titres de créances négociables bénéficient d'une telle sûreté, la documentation financière en fait mention et en cas de sûreté personnelle, fournit, pour le garant, les mêmes renseignements que pour l'émetteur.
 
-> Décret 92-137 1992-02-13 art 10 · Décret n°92-137 du 13 février 1992 - art. 10 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2016-707 du 30 mai 2016 - art. 1
+> Décret 92-137 1992-02-13 art 10 · Décret n°92-137 du 13 février 1992 - art. 10 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 4
 
 ##### Article D213-6
 
@@ -465,14 +464,9 @@ Les titres de créances négociables peuvent être émis en euros ou en toute de
 
 ##### Article D213-7
 
-Les conditions d'émission des titres de créances négociables prévues aux articles L. 213-1 A à L. 213-4-1 et à la présente sous-section sont précisées par arrêté du ministre chargé de l'économie.
+Les conditions de domiciliation des titres de créances négociables sont fixées par arrêté du ministre chargé de l'économie.
 
-**Notes :**
-
-> (1) Article L. 213-1 A devenu L. 213-0-1 par l'article 19 de l'ordonnance n° 2017-970 du 10 mai 2017.
->
-
-> Décret 92-137 1992-02-13 art 1 (III et IV) · Décret n°92-137 du 13 février 1992 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2016-707 du 30 mai 2016 - art. 1
+> Décret 92-137 1992-02-13 art 1 (III et IV) · Décret n°92-137 du 13 février 1992 - art. 1 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 5
 
 #### Sous-section 2 : Règles applicables à certains émetteurs
 
@@ -481,17 +475,17 @@ Les conditions d'émission des titres de créances négociables prévues aux art
 
 Pour être habilitées à émettre des titres de créances négociables, les entreprises mentionnées au 2 de l'article L. 213-3 doivent appartenir à l'une des catégories suivantes :
 
-1° Les entreprises revêtant la forme de sociétés par actions ou, pour celles dont le siège social est situé à l'étranger, une forme reconnue comme équivalente par l'autorité mentionnée à l'article D. 213-2, et disposant d'un capital social dont la partie libérée est au moins égale à 37 000 euros ou la contre-valeur de ce montant en devises ;
+1° Les entreprises revêtant la forme de sociétés par actions ou, pour celles dont le siège social est situé à l'étranger, une forme reconnue comme équivalente par l'autorité mentionnée à l'article D. 213-2 ;
 
 2° Les entreprises du secteur public dès lors qu'elles remplissent les conditions fixées au 1° ;
 
 3° Les entreprises du secteur public qui ne disposent pas de capital social mais qui ont été autorisées à procéder à des offres au public de titres financiers autres que celles mentionnées au 1° ou au 2° de l'article L. 411-2 ou à l'article L. 411-2-1 ;
 
-4° Les sociétés coopératives agricoles et leurs unions disposant d'un capital social dont la partie libérée est au moins égale à 37 000 euros ;
+4° Les sociétés coopératives agricoles et leurs unions disposant d'un capital social ;
 
-5° Les sociétés coopératives par actions disposant d'un capital social dont la partie libérée est au moins égale à 37 000 euros.
+5° Les sociétés coopératives par actions.
 
-> Décret 92-137 1992-02-13 art 2 · Décret n°92-137 du 13 février 1992 - art. 2 (Ab) · Décret n°2019-1097 du 28 octobre 2019 - art. 7
+> Décret 92-137 1992-02-13 art 2 · Décret n°92-137 du 13 février 1992 - art. 2 (Ab) · Décret n°2026-1040 du 10 novembre 2026 - art. 6
 
 #### Sous-section 3 : Documentation financière et informations statistiques
 
@@ -500,38 +494,29 @@ Pour être habilitées à émettre des titres de créances négociables, les ent
 
 Préalablement à l'émission, l'émetteur de titres de créances négociables dépose auprès de la Banque de France une documentation financière qui comprend :
 
- 1° Une présentation du ou des programmes d'émission contenant les éléments fixés par arrêté du ministre chargé de l'économie ;
+1° Une présentation du ou des programmes d'émission contenant les éléments fixés par arrêté du ministre chargé de l'économie ;
 
- 2° Une présentation de la situation juridique et financière de l'émetteur ;
+2° Une présentation de la situation juridique et financière de l'émetteur ;
 
- 3° Les documents mis à disposition de l'assemblée générale des actionnaires, ou de l'organe qui en tient lieu, relatifs aux deux derniers exercices, incluant notamment les comptes annuels et, le cas échéant, les comptes consolidés, les rapports du conseil d'administration ou du directoire et du conseil de surveillance, selon le cas, et les rapports des commissaires aux comptes, ou des personnes qui en tiennent lieu, sur la sincérité des informations comptables données. Ces documents sont incorporés par référence ou sont insérés directement dans la documentation financière.
+3° Les documents mis à disposition de l'assemblée générale des actionnaires, ou de l'organe qui en tient lieu, relatifs aux deux derniers exercices, incluant notamment les comptes annuels et, le cas échéant, les comptes consolidés, les rapports du conseil d'administration ou du directoire et du conseil de surveillance, selon le cas, et les rapports des commissaires aux comptes, ou des personnes qui en tiennent lieu, sur la sincérité des informations comptables données. Ces documents sont incorporés par référence ou sont insérés directement dans la documentation financière.
 
- Les données comptables, consolidées, ou à défaut, sociales, sont établies selon les normes internationales d'information financière, selon des normes comptables reconnues comme équivalentes par la Commission européenne, selon les normes comptables locales des pays de l'Espace économique européen ou selon les normes comptables françaises.
+Les données comptables, consolidées, ou à défaut, sociales, sont établies selon les normes internationales d'information financière, selon des normes comptables reconnues comme équivalentes par la Commission européenne, selon les normes comptables locales des pays de l'Espace économique européen ou selon les normes comptables françaises.
 
- En outre, lorsque l'émetteur a son siège social en dehors de l'Espace économique européen, il dispose de données comptables faisant l'objet d'un contrôle légal dont le système de supervision publique est reconnu comme équivalent par la Commission européenne.
+En outre, lorsque l'émetteur a son siège social en dehors de l'Espace économique européen, il dispose de données comptables faisant l'objet d'un contrôle légal dont le système de supervision publique est reconnu comme équivalent par la Commission européenne.
 
- Lorsque l'émetteur est une société chargée, au sein d'un groupe, de gérer la trésorerie, ces mêmes renseignements sont fournis pour l'ensemble du groupe sur la base des comptes consolidés de la société consolidante ;
+Lorsque l'émetteur est une société chargée, au sein d'un groupe, de gérer la trésorerie, ces mêmes renseignements sont fournis pour l'ensemble du groupe sur la base des comptes consolidés de la société consolidante ;
 
- 4° Une attestation des personnes physiques, avec indication de leur identité et de leur fonction dans la société, ou des personnes morales, avec indication de leur dénomination et de leur siège, qui assurent la responsabilité de la documentation financière et certifient qu'à leur connaissance l'information donnée par l'émetteur est exacte, précise et qu'elle ne comporte pas d'omissions de nature à en altérer la portée ni d'indications fausses ou de nature à induire en erreur.
+4° Une attestation des personnes physiques, avec indication de leur identité et de leur fonction dans la société, ou des personnes morales, avec indication de leur dénomination et de leur siège, qui assurent la responsabilité de la documentation financière et certifient qu'à leur connaissance l'information donnée par l'émetteur est exacte, précise et qu'elle ne comporte pas d'omissions de nature à en altérer la portée ni d'indications fausses ou de nature à induire en erreur.
 
- La Banque de France peut demander toute information complémentaire à l'émetteur.
+La Banque de France vérifie la complétude des informations mentionnées dans la documentation financière et lorsque les informations transmises sont incomplètes, insuffisamment claires ou incohérentes, en informe l'émetteur. Celui-ci communique les compléments d'information nécessaires.
 
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2016-707 du 30 mai 2016, par dérogation à l'article D. 213-12 du code monétaire et financier, l'émetteur met à jour sa documentation financière dans un délai de trois mois à compter de la tenue de l'assemblée générale des actionnaires qui suit l'entrée en vigueur dudit décret, ou de l'organe qui en tient lieu, statuant sur les comptes du dernier exercice.
->
-> A compter de la mise à jour de la documentation financière, les émetteurs disposent d'un an pour se conformer aux dispositions des cinquième et sixième alinéas de l'article D. 213-9 du code monétaire et financier.
->
-> Les dispositions du présent article sont applicables en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna.
->
-
-> Décret 92-137 1992-02-13 art 8 · Décret n°92-137 du 13 février 1992 - art. 8 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2016-707 du 30 mai 2016 - art. 1
+> Décret 92-137 1992-02-13 art 8 · Décret n°92-137 du 13 février 1992 - art. 8 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 7
 
 ##### Article D213-10
 
-Un arrêté du ministre chargé de l'économie précise les mentions obligatoires du dossier de présentation financière. Il peut prévoir des modalités spécifiques adaptées aux différentes catégories d'émetteurs.
+Un arrêté du ministre chargé de l'économie précise les mentions obligatoires de la documentation financière. Il peut prévoir des modalités spécifiques adaptées aux différentes catégories d'émetteurs.
 
-> Décret 92-137 1992-02-13 art 11 · Décret n°92-137 du 13 février 1992 - art. 11 (Ab) · Décret 2005-1007 2005-08-02 JORF 25 août 2005
+> Décret 92-137 1992-02-13 art 11 · Décret n°92-137 du 13 février 1992 - art. 11 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 8
 
 ##### Article D213-11
 
@@ -543,18 +528,9 @@ La documentation financière remise à la Banque de France est rédigée en fran
 
 L'émetteur communique chaque année à la Banque de France la documentation financière actualisée du programme dans un délai de quarante-cinq jours après la tenue de l'assemblée générale des actionnaires, ou de l'organe qui en tient lieu, statuant sur les comptes du dernier exercice.
 
- Toutefois, l'émetteur met à jour sans délai la documentation financière sur toute modification relative au plafond de son encours, à l'identité des agences spécialisées attribuant une notation au programme d'émission lorsqu'une telle notation est requise, à la notation du programme d'émission si elle figure expressément dans sa documentation financière, à l'identité du garant ou aux termes et modalités de la garantie, ainsi que sur tout fait nouveau rendu public susceptible d'avoir une incidence significative sur l'évaluation des titres émis ou sur la bonne fin du programme d'émission.
+Toutefois, l'émetteur met à jour sans délai la documentation financière sur toute modification relative au plafond de son encours, à l'identité des agences lui attribuant à lui-même ou à son programme d'émission une notation de crédit, à sa notation ou à celle de son programme d'émission si l'information figure expressément dans la documentation financière, aux termes et modalités de la sûreté, à l'identité du constituant en cas de sûreté personnelle et à l'identification du bien nanti ou gagé en cas de sûreté réelle, ainsi que sur tout fait nouveau rendu public susceptible d'avoir une incidence significative sur l'évaluation des titres émis ou sur la bonne fin du programme d'émission.
 
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2016-707 du 30 mai 2016, par dérogation à l'article D. 213-12 du code monétaire et financier, l'émetteur met à jour sa documentation financière dans un délai de trois mois à compter de la tenue de l'assemblée générale des actionnaires qui suit l'entrée en vigueur dudit décret, ou de l'organe qui en tient lieu, statuant sur les comptes du dernier exercice.
->
-> A compter de la mise à jour de la documentation financière, les émetteurs disposent d'un an pour se conformer aux dispositions des cinquième et sixième alinéas de l'article D. 213-9 du code monétaire et financier.
->
-> Les dispositions du présent article sont applicables en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna.
->
-
-> Décret 92-137 1992-02-13 art 13 · Décret n°92-137 du 13 février 1992 - art. 13 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2016-707 du 30 mai 2016 - art. 1
+> Décret 92-137 1992-02-13 art 13 · Décret n°92-137 du 13 février 1992 - art. 13 (Ab) · Décret n°2005-1007 du 2 août 2005 · Décret n°2026-1040 du 10 novembre 2026 - art. 9
 
 ##### Article D213-13
 
