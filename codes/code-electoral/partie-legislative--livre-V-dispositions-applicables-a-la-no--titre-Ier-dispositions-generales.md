@@ -254,8 +254,7 @@ Pour l'application des dispositions du chapitre V bis du titre Ier du livre Ier 
  |
 
 Fraction de la population
-
- de la circonscription
+de la circonscription
 
  |
 
@@ -272,14 +271,12 @@ Election des membres du congrès et des assemblées de province de la Nouvelle-C
  |
 
 Listes présentes
-
- au premier tour
+au premier tour
 
  |
 
 Listes présentes
-
- au second tour
+au second tour
 
  |
 
@@ -350,8 +347,7 @@ Plus de 60 000 habitants
  |
 
 FRACTION DE LA POPULATION
-
- DE LA CIRCONSCRIPTION
+DE LA CIRCONSCRIPTION
 
  |
 
@@ -364,32 +360,27 @@ Election des conseillers municipaux
  |
 
 Election des membres
-
- de l'assemblée de la Polynésie française
-
- |
-
-Listes présentes
-
- au premier tour
+de l'assemblée de la Polynésie française
 
  |
 
 Listes présentes
-
- au second tour
-
- |
-
-Listes présentes
-
- au premier tour
+au premier tour
 
  |
 
 Listes présentes
+au second tour
 
- au second tour
+ |
+
+Listes présentes
+au premier tour
+
+ |
+
+Listes présentes
+au second tour
 
  |
 
@@ -397,16 +388,16 @@ N'excédant pas 15 000 habitants
 
  |
 
- 156
+156
  |
 
- 214
+214
  |
 
- 136
+136
  |
 
- 186
+186
 
  |
 
@@ -414,16 +405,16 @@ De 15 001 à 30 000 habitants
 
  |
 
- 137
+137
  |
 
- 195
+195
  |
 
- 107
+107
  |
 
- 152
+152
 
  |
 
@@ -431,16 +422,16 @@ De 30 001 à 60 000 habitants
 
  |
 
- 118
+118
  |
 
- 156
+156
  |
 
- 97
+97
  |
 
- 129
+129
 
  |
 
@@ -448,16 +439,16 @@ De plus de 60 000 habitants
 
  |
 
- 107
+107
  |
 
- 147
+147
  |
 
- 68
+68
  |
 
- 94
+94
 
 5° Le plafond des dépenses pour l'élection des députés mentionné au troisième alinéa de l'article L. 52-11 est de 4 545 000 francs CFP ; il est majoré de 20 francs CFP par habitant de la circonscription.
 

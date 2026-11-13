@@ -77,7 +77,7 @@ Le maire transmet au préfet la liste des conseillers municipaux prêts à parti
 
 Dans chaque commune, les membres de la commission prévue à l'article L. 19 sont nommés par arrêté du préfet, pour une durée de six ans, et après chaque renouvellement intégral du conseil municipal.
 
-A Paris, Marseille et Lyon, les dispositions de l'article L. 19 et des articles R. 7, R. 8 et R. 10 s'entendent par secteur tel que prévu par les tableaux n° 2, n° 3 et n° 4 annexés au code électoral . Pour les secteurs dans lesquels deux listes ont obtenu des sièges au conseil lors de son dernier renouvellement, la commission de contrôle est composée dans les conditions prévues au VI de l'article L. 19.
+A Paris, Marseille et Lyon, les dispositions de l'article L. 19 et des articles R. 7, R. 8 et R. 10 s'entendent par secteur tel que prévu par les tableaux n° 2, n° 3 et n° 4 annexés au code électoral. Pour les secteurs dans lesquels deux listes ont obtenu des sièges au conseil lors de son dernier renouvellement, la commission de contrôle est composée dans les conditions prévues au VI de l'article L. 19.
 
 Sa composition est rendue publique par affichage sur les panneaux officiels d'informations municipales et mise en ligne sur le site internet de la commune lorsqu'il existe.
 
@@ -163,7 +163,7 @@ Au plus tard cinq jours avant le scrutin et jusqu'à celui-ci, le tableau des in
 
 ##### Article R15
 
-Pour l'exercice de ses missions, le préfet a accès aux listes électorales des communes du département par l'intermédiaire du système de gestion du répertoire électoral unique mentionné au décret n° 2018-343 du 9 mai 2018 (NOR : INTA1801348D).
+Pour l'exercice de ses missions, le préfet a accès aux listes électorales des communes du département par l'intermédiaire du système de gestion du répertoire électoral unique mentionné au décret n° 2018-343 du 9 mai 2018(NOR : INTA1801348D).
 
 > Décret n°64-1087 du 27 octobre 1964 · Décret n°2018-350 du 14 mai 2018 - art. 1
 
@@ -210,7 +210,7 @@ III.-En cas de contestation de la décision rendue à l'issue du recours adminis
 
 Le tribunal statue, sans forme et sur simple avertissement donné trois jours à l'avance à toutes les parties intéressées, dans les huit jours du recours. Trois jours également à l'avance, le greffe du tribunal avise du recours le préfet, qui peut présenter des observations. Le tribunal se prononce après avoir vérifié notamment la validité des justifications produites par l'électeur à l'appui de sa demande d'inscription.
 
-Toutefois, si la demande portée devant lui implique la solution préjudicielle d'une question d'état, le tribunal judiciaire renvoie préalablement les parties à se pourvoir devant le juge compétent et fixe un bref délai dans lequel la partie qui aura élevé la question préjudicielle devra justifier de ses diligences. Il est procédé, en ce cas, conformément aux articles 855,856 et 858 du code de procédure civile.
+Toutefois, si la demande portée devant lui implique la solution préjudicielle d'une question d'état, le tribunal judiciaire renvoie préalablement les parties à se pourvoir devant le juge compétent et fixe un bref délai dans lequel la partie qui aura élevé la question préjudicielle devra justifier de ses diligences. Il est procédé, en ce cas, conformément aux articles 855, 856 et 858 du code de procédure civile.
 
 **Notes :**
 
@@ -330,7 +330,7 @@ Elles doivent obligatoirement comporter :
 
 1° Les nom, prénoms, domicile ou résidence et date de naissance de l'électeur ;
 
-2° L'identifiant national d'électeur prévu à l' article 2 du décret n° 2018-343 du 9 mai 2018 (NOR INTA1801348D) ;
+2° L'identifiant national d'électeur prévu à l'article 2 du décret n° 2018-343 du 9 mai 2018(NOR INTA1801348D) ;
 
 3° L'indication du lieu du bureau de vote où doit se présenter l'électeur.
 
@@ -558,7 +558,7 @@ Lorsque la circonscription excède les limites du département, le contrôle de 
 
 Chaque candidat, binôme de candidats ou liste de candidats remet une version numérique de la circulaire visée à l'article R. 38 auprès de la commission de propagande. Dès la date de l'ouverture de la campagne définie à l'article L. 47 A et après vérification par la commission de propagande de la conformité de la version numérique de la circulaire au texte imprimé, les circulaires sont mises en ligne sur un site internet dédié. Si la commission de propagande constate une différence manifeste entre la version imprimée de la circulaire et sa version numérique, elle ne met pas en ligne cette dernière.
 
-Par dérogation, pour les élections visées au titre III bis et au titre IV du livre I er du présent code, les circulaires sont mises en ligne sur un site internet dédié sur décision de la commission de propagande et si les circonstances locales l'exigent.
+Par dérogation, pour les élections visées au titre III bis et au titre IV du livre Ier du présent code, les circulaires sont mises en ligne sur un site internet dédié sur décision de la commission de propagande et si les circonstances locales l'exigent.
 
 Pour les élections visées au titre II du livre Ier, au livre III, au titre Ier du livre IV et au livre VI bis du présent code, chaque candidat ou liste de candidats remet à la préfecture de département une version du texte visé au 1er alinéa du présent article, rédigée dans un langage à destination des personnes en situation de handicap ou ayant des difficultés de compréhension. Ce langage privilégie l'usage des mots courants et l'emploi de phrases courtes associant des pictogrammes au texte. Ces textes transmis par voie électronique sont mis en ligne et accessibles à tous.
 
@@ -679,11 +679,11 @@ Le montant mentionné au 2° du III de l'article L. 52-12 est fixé à 4 000 eur
 
 ### Article R39-2-1
 
-I.-Les candidats auxquels sont applicables les dispositions de l'article L. 52-7-1 du code électoral peuvent emprunter auprès de personnes physiques à un taux d'intérêt compris entre zéro et le taux d'intérêt légal en vigueur au moment du consentement des prêts. Le taux d'intérêt légal est celui applicable aux créances des personnes physiques n'agissant pas pour des besoins professionnels. Ces prêts sont consentis aux conditions suivantes :
+I.-Les candidats auxquels sont applicables les dispositions de l'article L. 52-7-1 du code électoralpeuvent emprunter auprès de personnes physiques à un taux d'intérêt compris entre zéro et le taux d'intérêt légal en vigueur au moment du consentement des prêts. Le taux d'intérêt légal est celui applicable aux créances des personnes physiques n'agissant pas pour des besoins professionnels. Ces prêts sont consentis aux conditions suivantes :
 
 1° La durée de chaque prêt est inférieure ou égale à 18 mois ;
 
-2° Le montant total dû par le candidat à des personnes physiques est inférieur ou égal au plafond de remboursement forfaitaire des dépenses de campagne mentionné à l' article L. 52-11-1 du code électoral ;
+2° Le montant total dû par le candidat à des personnes physiques est inférieur ou égal au plafond de remboursement forfaitaire des dépenses de campagne mentionné à l'article L. 52-11-1 du code électoral ;
 
 II.-Les dispositions du présent article sont applicables :
 
