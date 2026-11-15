@@ -63,7 +63,7 @@ L'exercice de fonctions de direction ou d'administration d'un organisme de forma
 > Conformément à l'article 21 du décret n° 2021-596 du 14 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
 >
 
-> Décret n°2021-596 du 14 mai 2021 - art. 1 · Décret 924-1206 1992-11-16 art. 1
+> Décret 924-1206 1992-11-16 art. 1 · Décret n°2021-596 du 14 mai 2021 - art. 1
 
 ##### Article R1221-2
 
