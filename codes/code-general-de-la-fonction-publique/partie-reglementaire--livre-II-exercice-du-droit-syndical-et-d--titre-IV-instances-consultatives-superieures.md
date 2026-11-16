@@ -3,7 +3,7 @@ code: "Code général de la fonction publique"
 cid_texte: LEGITEXT000044416551
 section: "partie-reglementaire — livre-II-exercice-du-droit-syndical-et-d — titre-IV-instances-consultatives-superieures"
 version_du: 2026-08-19
-articles: 211
+articles: 212
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1747,6 +1747,14 @@ Les réclamations et protestations relatives à la désignation des représentan
 >
 
 > Décret n°84-346 du 10 mai 1984 - art. 7, al. 09 (V) · Décret n°2024-1038 du 6 novembre 2024 - art
+
+###### Article R244-12-1
+
+L'organisation du scrutin mentionné à l'article R. 244-9 n'est pas requise si une seule liste de candidature, conforme aux dispositions des articles R. 244-8 et R. 244-10, est déposée au ministère chargé des collectivités territoriales.
+
+La commission nationale mentionnée au second alinéa de l'article R. 244-11 vérifie que la liste est conforme aux dispositions applicables et décide s'il y a lieu ou non d'organiser le scrutin.
+
+> Décret n°2026-1051 du 14 novembre 2026 - art. 1
 
 ##### Paragraphe 3 : Membres suppléants
 
