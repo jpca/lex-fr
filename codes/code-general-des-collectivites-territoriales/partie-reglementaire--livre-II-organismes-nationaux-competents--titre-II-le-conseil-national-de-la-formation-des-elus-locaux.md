@@ -28,7 +28,7 @@ Les membres sont nommés par arrêté du ministre chargé des collectivités ter
 
 1° Dix élus locaux, à savoir :
 
-a) Cinq élus représentant les communes de moins de 20 000 habitants ;
+a) Cinq élus représentant les communes de moins de 20 000 habitants, dont au moins un élu représentant les communes de moins de 500 habitants ;
 
 b) Deux élus représentant les communes de 20 000 à 99 999 habitants ;
 
@@ -60,10 +60,10 @@ L'exercice de fonctions de direction ou d'administration d'un organisme de forma
 
 **Notes :**
 
-> Conformément à l'article 21 du décret n° 2021-596 du 14 mai 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
+> Conformément à l'article 5 du décret n° 2026-1051 du 14 novembre 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur en vue du prochain renouvellement général de la composition du Conseil national de la formation des élus locaux.
 >
 
-> Décret 924-1206 1992-11-16 art. 1 · Décret n°2021-596 du 14 mai 2021 - art. 1
+> Décret 924-1206 1992-11-16 art. 1 · Décret n°2026-1051 du 14 novembre 2026 - art. 4
 
 ##### Article R1221-2
 

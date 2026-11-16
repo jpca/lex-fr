@@ -3,7 +3,7 @@ code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-III-finances-du-departement — titre-III-recettes"
 version_du: 2026-10-01
-articles: 40
+articles: 51
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -240,6 +240,162 @@ L'autorité compétente fait connaître sa décision au prestataire dans un dél
 Le prestataire fait connaître à l'auteur de la réclamation la décision de l'autorité compétente dans un délai de dix jours à compter de sa réception et lui restitue les sommes versées en excès ou lui transmet le justificatif des sommes complémentaires à acquitter dans le même délai.
 
 > Décret n°2026-693 du 27 juillet 2026 - art. 1
+
+#### Sous-section 3 : Agrément des personnels des prestataires mentionnés à l'article L. 3333-12
+
+
+##### Article R3333-24
+
+Le prestataire mentionné à l'article L. 3333-12 présente une demande d'agrément au nom et pour le compte de chacune des personnes physiques qu'il emploie et qu'il entend affecter à l'exercice d'une ou plusieurs des missions mentionnées au premier alinéa de l'article L. 3333-14.
+
+Il adresse la demande d'agrément au représentant de l'Etat dans le département où se situe le siège de la collectivité qui lui a confié les missions au titre desquelles la personne employée sera amenée à intervenir.
+
+Pour être recevable, la demande doit être accompagnée des documents dont la liste est fixée par arrêté conjoint des ministres chargés de l'intérieur, des collectivités territoriales et des transports.
+
+> Décret n°2026-1045 du 13 novembre 2026 - art. 1
+
+##### Article R3333-25
+
+L'agrément est délivré par le représentant de l'Etat dans le département aux personnels du prestataire qui remplissent les conditions suivantes :
+
+1° Etre de nationalité française ou ressortissant d'un autre Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen ou de la Confédération suisse ;
+
+2° Présenter des garanties d'honorabilité et de probité, appréciées notamment au vu du bulletin n° 3 du casier judiciaire et de la jouissance des droits civiques dans l'Etat dont la personne est ressortissante. Pour les personnels qui ne sont pas de nationalité française, ces garanties sont établies par la production d'un document émanant des autorités de l'Etat dont elles sont ressortissantes ;
+
+3° Etre majeur et ne pas être placé sous sauvegarde de justice, sous tutelle ou sous curatelle.
+
+> Décret n°2026-1045 du 13 novembre 2026 - art. 1
+
+##### Article R3333-26
+
+L'agrément est délivré, pour chaque personne physique, par arrêté du représentant de l'Etat dans le département. Il ne vaut que pour l'exercice des missions mentionnées au premier alinéa de l'article L. 3333-14 confiées au prestataire qui a sollicité l'agrément, sur le réseau taxable auquel s'applique le contrat entre le prestataire et le département qui lui a confié ces missions.
+
+La décision d'agrément ou de rejet de la demande est notifiée au prestataire et à la personne concernée par la demande d'agrément. En cas de rejet, la notification mentionne les voies et délais de recours.
+
+Le silence gardé pendant deux mois par l'administration sur une demande d'agrément vaut rejet.
+
+L'agrément entre en vigueur à la date de notification de l'arrêté d'agrément à la personne concernée.
+
+> Décret n°2026-1045 du 13 novembre 2026 - art. 1
+
+##### Article R3333-27
+
+I. - Le représentant de l'Etat dans le département constate la caducité de l'agrément lorsque :
+
+1° La personne agréée cesse d'exercer, pour le compte du prestataire, les fonctions à raison desquelles elle a été agréée ;
+
+2° Le contrat par lequel le département a confié au prestataire qui emploie la personne agréée tout ou partie des missions mentionnées au premier alinéa de l'article L. 3333-14 prend fin.
+
+II. - Le représentant de l'Etat dans le département retire l'agrément lorsque la personne agréée ne satisfait plus aux conditions prévues aux 1° à 3° de l'article R. 3333-25 ou a manqué aux obligations attachées à l'exercice des missions mentionnées au premier alinéa de l'article L. 3333-14, notamment à l'obligation de secret professionnel prévue au troisième alinéa de cet article.
+
+La décision de retrait d'agrément est prise après mise en œuvre de la procédure contradictoire prévue à l'article L. 122-1 du code des relations entre le public et l'administration.
+
+En cas d'urgence, lorsqu'il a connaissance de faits incompatibles avec l'exercice, par une personne agréée, des missions mentionnées au premier alinéa de l'article L. 3333-14, le préfet peut suspendre l'agrément à titre conservatoire, pour une durée maximale de trois mois. Cette mesure de suspension peut être renouvelée une fois.
+
+III. - Le constat de caducité, la suspension et le retrait de l'agrément sont notifiés à la personne concernée et au prestataire.
+
+Pendant la période de suspension de l'agrément, le prestataire suspend l'affectation de la personne concernée aux missions mentionnées au premier alinéa de l'article L. 3333-14.
+
+IV. - Lorsqu'il a connaissance de la survenance de faits conduisant à la caducité de l'agrément ou susceptibles de justifier son retrait, le prestataire en informe le représentant de l'Etat dans le département dans un délai de huit jours à compter de la date à laquelle il en a eu connaissance.
+
+> Décret n°2026-1045 du 13 novembre 2026 - art. 1
+
+##### Article R3333-28
+
+I. - Après transmission de la demande d'agrément au représentant de l'Etat dans le département, le prestataire détruit immédiatement tout document collecté relatif au casier judiciaire de la personne concernée.
+
+II. - En cas de délivrance de l'agrément, le prestataire conserve une copie des documents, autres que celui mentionné au I, relatifs à la demande d'agrément et à l'agrément pendant la durée de validité de l'agrément puis pendant une durée de trois ans à compter de la fin de l'année au cours de laquelle l'agrément est devenu caduc ou a été retiré.
+
+En cas de rejet de la demande d'agrément, le prestataire détruit immédiatement tout document collecté relatif à cette demande.
+
+> Décret n°2026-1045 du 13 novembre 2026 - art. 1
+
+#### Sous-section 4 : Agrément des agents des départements
+
+
+##### Article D3333-29
+
+Le département présente une demande d'agrément au nom et pour le compte de chacun de ses agents qu'il entend affecter à l'exercice de la mission mentionnée à l'article L. 3333-27.
+
+Il adresse la demande d'agrément au procureur de la République dans le département où se situe le siège du département d'appartenance de l'agent concerné.
+
+Pour être recevable, la demande doit être accompagnée des documents listés à l'article D. 3333-30.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
+
+##### Article D3333-30
+
+La demande d'agrément est adressée par une lettre du département, accompagnée, pour chaque agent concerné, des documents suivants :
+
+1° Pour les agents de nationalité française :
+
+a) Une copie lisible, recto verso, d'une pièce d'identité ou d'un certificat de nationalité ;
+
+b) Le bulletin n° 3 du casier judiciaire datant de moins de trois mois ;
+
+c) Une attestation sur l'honneur du candidat indiquant qu'il n'est pas placé sous sauvegarde de justice, sous tutelle ou sous curatelle ;
+
+2° Pour les ressortissants d'un autre Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen ou de la Confédération suisse :
+
+a) Une copie lisible, recto verso, d'une pièce d'identité en cours de validité (carte d'identité ou passeport), d'un certificat de nationalité ou d'un titre de séjour ;
+
+b) Le bulletin n° 3 du casier judiciaire datant de moins de trois mois ;
+
+c) Une attestation sur l'honneur du candidat indiquant qu'il n'est pas placé sous sauvegarde de justice, sous tutelle ou sous curatelle ;
+
+d) Une attestation émanant de l'autorité compétente du pays d'origine du candidat indiquant qu'il présente des garanties d'honorabilité et de probité et qu'il jouit de ses droits civiques dans ce pays ou une attestation sur l'honneur.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
+
+##### Article D3333-31
+
+L'agrément est délivré par le procureur de la République aux agents du département qui remplissent les conditions suivantes :
+
+1° Etre de nationalité française ou ressortissant d'un autre Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen ou de la Confédération suisse ;
+
+2° Présenter des garanties d'honorabilité et de probité, appréciées notamment au vu du bulletin n° 3 du casier judiciaire, et de la jouissance des droits civiques dans l'Etat dont l'agent est ressortissant. Pour les agents qui ne sont pas de nationalité française, ces garanties sont établies par la production d'un document émanant des autorités de l'Etat dont elles sont ressortissantes ;
+
+3° Etre majeurs et ne pas être placés sous sauvegarde de justice, sous tutelle ou sous curatelle.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
+
+##### Article D3333-32
+
+L'agrément est délivré, pour chaque agent, par arrêté du procureur de la République. Il ne vaut que pour l'exercice de la mission mentionnée à l'article L. 3333-27, sur l'ensemble du réseau taxable mentionné au 1er alinéa de l'article L. 421-193 du code des impositions sur les biens et services.
+
+La décision d'agrément ou de rejet de la demande est notifiée à la collectivité et à l'agent concerné par la demande d'agrément. En cas de rejet, la notification mentionne les voies et délais de recours.
+
+L'agrément entre en vigueur à la date de notification de l'arrêté d'agrément à l'agent concerné.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
+
+##### Article D3333-33
+
+I. - Le procureur de la République constate la caducité de l'agrément lorsque l'agent agréé cesse d'exercer, pour le compte du département, les fonctions à raison desquelles il a été agréé.
+
+II. - Le procureur de la République retire l'agrément lorsque l'agent agréé ne satisfait plus aux conditions prévues aux 1° à 3° de l'article D. 3333-31 ou a manqué aux obligations attachées à l'exercice de la mission mentionnée à l'article L. 3333-27.
+
+La décision de retrait d'agrément est prise après mise en œuvre de la procédure contradictoire prévue à l'article L. 122-1 du code des relations entre le public et l'administration.
+
+En cas d'urgence, lorsqu'il a connaissance de faits incompatibles avec l'exercice, par un agent agréé, de la mission mentionnée à l'article L. 3333-27, le procureur de la République peut suspendre l'agrément à titre conservatoire, pour une durée maximale de trois mois. Cette mesure de suspension peut être renouvelée une fois.
+
+III. - Le constat de caducité, la suspension et le retrait de l'agrément sont notifiés à l'agent concerné et au département.
+
+Pendant la période de suspension de l'agrément, le département suspend l'affectation de l'agent concerné à la mission mentionnée à l'article L. 3333-27.
+
+IV. - Lorsqu'il a connaissance de la survenance de faits conduisant à la caducité de l'agrément ou susceptibles de justifier son retrait, le département en informe le procureur de la République dans un délai de huit jours à compte de la date à laquelle il en a eu connaissance.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
+
+##### Article D3333-34
+
+I. - Après transmission de la demande d'agrément au procureur de la République, le département détruit immédiatement tout document collecté relatif au casier judiciaire de l'agent concerné.
+
+II. - En cas de délivrance de l'agrément, le département conserve une copie des documents, autres que celui mentionné au I, relatifs à la demande d'agrément et à l'agrément pendant la durée de validité de l'agrément puis pendant une durée de trois ans à compter de la fin de l'année au cours de laquelle l'agrément a été retiré.
+
+En cas de rejet de la demande d'agrément, le département détruit immédiatement tout document collecté relatif à cette demande.
+
+> Décret n°2026-1046 du 13 novembre 2026 - art. 1
 
 ## CHAPITRE IV : Concours financiers de l'Etat
 
