@@ -3,7 +3,7 @@ code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-IV-patrimoine-naturel — titre-III-peche-en-eau-douce-et-gestion-des-ressources-pisci"
 version_du: 2026-09-01
-articles: 195
+articles: 194
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1798,11 +1798,9 @@ Lorsque la limite est atteinte, ce préfet le constate par un arrêté qui entra
 
 I. - Tout pêcheur en eau douce, professionnel ou de loisir, doit tenir à jour un carnet de pêche selon les modalités fixées par le plan de gestion des poissons migrateurs. Toutefois, pour la pêche de l'anguille, ces modalités sont fixées par arrêté du ministre chargé de la pêche en eau douce.
 
- II. - En outre, toute capture d'anguille à l'aide d'engins ou de filets est enregistrée dans la fiche de pêche et déclarée selon les modalités fixées par l'arrêté prévu au I.
+II. - En outre, toute capture d'anguille à l'aide d'engins ou de filets est enregistrée dans la fiche de pêche et déclarée selon les modalités fixées par l'arrêté prévu au I.
 
- III. - Les obligations auxquelles sont tenus les pêcheurs de loisir ainsi que leurs associations pour permettre l'évaluation du nombre des pêcheurs d'anguille et du volume de leurs captures sont déterminées par arrêté du ministre chargé de la pêche en eau douce.
-
-> Décret n°94-157 du 16 février 1994 - art. 21 (Ab) · Décret n°2010-1110 du 22 septembre 2010 - art. 3
+> Décret n°94-157 du 16 février 1994 - art. 21 (Ab) · Décret n°2026-1042 du 12 novembre 2026 - art. 1
 
 ###### Article R436-65
 
@@ -1865,11 +1863,13 @@ IV. – Les arrêtés prévus au III distinguent la part des captures qui doit �
 
 ###### Article R436-65-4
 
-I. – La pêche de l'anguille jaune est autorisée pendant une période fixée par unité de gestion, et le cas échéant par secteur, par arrêté conjoint du ministre chargé de la pêche en eau douce et du ministre chargé de la pêche maritime.
+I. - La pêche de loisir de l'anguille jaune est interdite.
 
-II. – La pêche de l'anguille jaune par les pêcheurs professionnels, ainsi que, lorsqu'ils utilisent des engins ou des filets, par les membres des associations agréées de pêche et de protection du milieu aquatique et les pêcheurs de loisir en zone maritime, est subordonnée à l'obtention d'une autorisation délivrée selon les modalités fixées, selon le cas, par arrêté du ministre chargé de la pêche en eau douce ou par arrêté du ministre chargé de la pêche maritime.
+II. - La pêche de l'anguille jaune peut être autorisée aux membres des associations départementales ou interdépartementales agréées des pêcheurs professionnels en eau douce et aux marins pêcheurs professionnels pendant les périodes et dans des conditions fixées par arrêté conjoint du ministre chargé de la pêche en eau douce et du ministre chargé de la pêche maritime.
 
-> Décret n°2010-1110 du 22 septembre 2010 - art. 1
+Elle est subordonnée à l'obtention d'une autorisation délivrée selon les modalités fixées, selon le cas, par arrêté du ministre chargé de la pêche en eau douce ou par arrêté du ministre chargé de la pêche maritime.
+
+> Décret n°2026-1042 du 12 novembre 2026 - art. 1
 
 ###### Article R436-65-5
 
@@ -1900,12 +1900,6 @@ Ces captures sont soumises à la réglementation de la pêche maritime en matiè
 Les mesures relatives au repeuplement ainsi que le suivi, l'évaluation et le contrôle de celles-ci sont définis par arrêté conjoint du ministre chargé de la pêche en eau douce et du ministre chargé de la pêche maritime
 
 > Décret n°2010-1110 du 22 septembre 2010 - art. 1
-
-###### Article R436-65-9
-
-Entre la limite de salure des eaux et la limite transversale de la mer, la pêche de loisir de l'anguille ne peut s'exercer plus d'une demi-heure avant le lever du soleil, ni plus d'une demi-heure après son coucher.
-
-> Décret n°2016-417 du 7 avril 2016 - art. 25
 
 #### Sous-section 5 : Classement en cours d'eau à saumon et à truite de mer
 

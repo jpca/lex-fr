@@ -1158,7 +1158,7 @@ Il établit, périodiquement, un rapport d'activité qui est rendu public.
 
 #### Article D571-100
 
-I. – Le Conseil national du bruit comprend quarante-huit membres, nommés par arrêté du ministre chargé de l'environnement, soit :
+I. – Le Conseil national du bruit comprend quarante-neuf membres, nommés par arrêté du ministre chargé de l'environnement, soit :
 
 1° Douze représentants de l'Etat, désignés sur proposition des ministres chargés du travail, de la santé, de la justice, de l'éducation nationale, de l'intérieur, de l'économie, de l'industrie, des transports, du logement, de la culture, de l'environnement, de la jeunesse et des sports ;
 
@@ -1184,19 +1184,21 @@ I. – Le Conseil national du bruit comprend quarante-huit membres, nommés par 
 
 12° Un représentant des observatoires du bruit en agglomération ;
 
+ 12-1° Un représentant de l'Autorité de contrôle des nuisances aéroportuaires ;
+
 13° Dix personnalités désignées en raison de leur compétence en matière d'environnement sonore parmi lesquelles le président du Centre d'information et de documentation sur le bruit et le président de la Société française d'acoustique.
 
 II. – Les membres titulaires du Conseil national du bruit, à l'exception des personnalités qualifiées, peuvent se faire représenter par un suppléant nommé dans les mêmes conditions.
 
 III. – Les fonctions de membre du Conseil national du bruit sont exercées à titre gratuit.
 
-> Décret n°2000-662 du 6 juillet 2000 - art. 3 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2023-400 du 23 mai 2023 - art. 2
+> Décret n°2000-662 du 6 juillet 2000 - art. 3 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1049 du 13 novembre 2026 - art. 1
 
 #### Article D571-101
 
-Le président du conseil est nommé par le ministre chargé de l'environnement parmi les membres du Conseil national du bruit. Le secrétariat du conseil est assuré par le ministère chargé de l'environnement parmi les membres du Conseil national du bruit.
+Le président et le vice-président du conseil sont nommés par le ministre chargé de l'environnement parmi les membres du Conseil national du bruit. Le secrétariat du conseil est assuré par le ministère chargé de l'environnement parmi les membres du Conseil national du bruit.
 
-> Décret n°2000-662 du 6 juillet 2000 - art. 4 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2023-400 du 23 mai 2023 - art. 3
+> Décret n°2000-662 du 6 juillet 2000 - art. 4 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1049 du 13 novembre 2026 - art. 2
 
 #### Article D571-102
 
@@ -1206,11 +1208,11 @@ Le conseil arrête son règlement intérieur : il peut constituer des commission
 
 #### Article D571-103
 
-Le conseil se réunit en assemblée plénière sur convocation de son président, en tant que de besoin et au moins deux fois par an.
+Le conseil se réunit en assemblée plénière sur convocation de son président ou de son vice-président, en tant que de besoin et au moins deux fois par an.
 
- Sur demande de la moitié des membres du conseil, une assemblée plénière peut être organisée dans le délai maximum de deux mois.
+Sur demande de la moitié des membres du conseil, une assemblée plénière peut être organisée dans le délai maximum de deux mois.
 
-> Décret n°2000-662 du 6 juillet 2000 - art. 6 (Ab) · Décret 2007-1467 2007-10-12 JORF 16 octobre 2007
+> Décret n°2000-662 du 6 juillet 2000 - art. 6 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1049 du 13 novembre 2026 - art. 3
 
 #### Article D571-104
 
