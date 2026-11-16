@@ -827,8 +827,7 @@ Pour l'application de l'article L. 262 à l'élection du conseil de Paris ou du 
 
 ### Article L273
 
-Un décret en conseil d'Etat détermine les conditions d'application des articles L. 229,
-L. 240, L. 241 et L. 256.
+Un décret en conseil d'Etat détermine les conditions d'application des articles L. 229, L. 240, L. 241 et L. 256.
 
 **Notes :**
 
