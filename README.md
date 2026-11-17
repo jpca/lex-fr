@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 330 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-16T22:56:58+00:00
+- **Volume** : 76 codes, ~159 338 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-17T22:57:06+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -86,7 +86,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code général des impôts, annexe IV](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/) | 2026-06-01 | — | 477 | [`code-general-des-impots-annexe-IV`](codes/code-general-des-impots-annexe-IV/) |
 | [Code minier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071785/) | 2017-03-02 | — | 129 | [`code-minier`](codes/code-minier/) |
 | [Code minier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962/) | 2026-05-28 | 2027-12-31, 2029-01-01 | 569 | [`code-minier-nouveau`](codes/code-minier-nouveau/) |
-| [Code monétaire et financier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/) | 2026-09-01 | 2026-11-20, 2027-01-01, 2027-01-11, 2027-05-26, 2027-07-01, 2027-07-10, 2028-01-09, 2028-01-10, 2029-01-01, 2029-07-10, 2222-02-22 | 5170 | [`code-monetaire-et-financier`](codes/code-monetaire-et-financier/) |
+| [Code monétaire et financier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/) | 2026-09-01 | 2026-11-20, 2027-01-01, 2027-01-11, 2027-05-26, 2027-07-01, 2027-07-10, 2028-01-09, 2028-01-10, 2029-01-01, 2029-07-10, 2222-02-22 | 5178 | [`code-monetaire-et-financier`](codes/code-monetaire-et-financier/) |
 | [Code pénal](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/) | 2026-07-01 | 2029-01-01 | 1202 | [`code-penal`](codes/code-penal/) |
 | [Code pénitentiaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/) | 2026-08-19 | 2026-12-01, 2027-12-31, 2028-01-01, 2029-01-01 | 1786 | [`code-penitentiaire`](codes/code-penitentiaire/) |
 | [Code rural (ancien)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071366/) | 2013-01-01 | — | 69 | [`code-rural-ancien`](codes/code-rural-ancien/) |
