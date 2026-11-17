@@ -1442,7 +1442,7 @@ c) Pour l'impôt sur la fortune immobilière, la décharge est égale à la diff
 
 Pour l'application du présent c, le patrimoine imposable des enfants mineurs du demandeur non issus de son mariage avec le conjoint ou de son union avec le partenaire de pacte civil de solidarité est ajouté au patrimoine imposable propre du demandeur ; la moitié du patrimoine imposable des enfants mineurs du demandeur et de son conjoint ou de son partenaire de pacte civil de solidarité est ajoutée à la moitié du patrimoine imposable commun ;
 
-d) Pour les intérêts de retard et les pénalités mentionnées aux articles 1727,1728,1729,1732 et 1758 A consécutifs à la rectification d'un bénéfice ou revenu propre au conjoint ou au partenaire de pacte civil de solidarité du demandeur, la décharge de l'obligation de paiement est prononcée en totalité. La décharge de l'obligation de paiement des intérêts de retard et des pénalités mentionnées aux mêmes articles 1727,1728,1729,1732 et 1758 A est prononcée, dans les autres situations, dans les proportions définies aux a, b ou c du présent 2.
+d) Pour les intérêts de retard et les pénalités mentionnées aux articles 1727, 1728, 1729, 1732 et 1758 A consécutifs à la rectification d'un bénéfice ou revenu propre au conjoint ou au partenaire de pacte civil de solidarité du demandeur, la décharge de l'obligation de paiement est prononcée en totalité. La décharge de l'obligation de paiement des intérêts de retard et des pénalités mentionnées aux mêmes articles 1727,1728,1729,1732 et 1758 A est prononcée, dans les autres situations, dans les proportions définies aux a, b ou c du présent 2.
 
 3. Le bénéfice de la décharge de l'obligation de paiement est subordonné au respect des obligations déclaratives du demandeur prévues par les articles 170 et 982 à compter de la date de la fin de la période d'imposition commune.
 
@@ -1892,7 +1892,7 @@ La majoration de 40 % s'applique lorsque cette déclaration n'a pas été dépos
 
 4. Lorsque la déclaration d'ensemble des revenus prévue à l'article 170 déposée hors délai comporte des éléments provenant d'une ou plusieurs déclarations de revenus catégoriels également déposées hors délai et que plusieurs majorations de taux différents sont encourues, ces dernières sont appliquées à l'impôt sur le revenu réparti proportionnellement aux revenus représentatifs de chaque infraction. Toutefois, le taux de la majoration encourue au titre de la déclaration d'ensemble des revenus s'applique à la totalité de l'impôt lorsqu'il est supérieur à celui applicable au titre des autres déclarations.
 
-5. Pour les obligations déclaratives prévues à l'article 982 , la majoration de 10 % prévue au a du 1 du présent article est portée à 40 % lorsque le dépôt fait suite à la révélation d'avoirs à l'étranger qui n'ont pas fait l'objet des obligations déclaratives prévues aux articles 1649 A, 1649 AA et 1649 AB.
+5. Pour les obligations déclaratives prévues à l'article 982, la majoration de 10 % prévue au a du 1 du présent article est portée à 40 % lorsque le dépôt fait suite à la révélation d'avoirs à l'étranger qui n'ont pas fait l'objet des obligations déclaratives prévues aux articles 1649 A, 1649 AA et 1649 AB.
 
 > LOI n°2026-103 du 19 février 2026 - art. 126
 
@@ -2965,7 +2965,7 @@ Indépendamment des sanctions fiscales applicables, les infractions aux disposit
 
 Quiconque a tiré ou tenté de tirer profit de l'infraction commise est, aussi, passible personnellement des peines prévues au premier alinéa.
 
-> LOI n° 2009-1674 du 30 décembre 2009 - art. 22 (V)
+> LOI n°2009-1674 du 30 décembre 2009 - art. 22 (M)
 
 ###### Article 1783 B
 
