@@ -3,7 +3,7 @@ code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-reglementaire — livre-Ier-la-monnaie — titre-IV-la-banque-de-france"
 version_du: 2026-09-01
-articles: 43
+articles: 51
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -460,6 +460,94 @@ III. – Les informations détenues par la Banque de France relatives à la fail
 IV. – Lorsque la fonction de dirigeant d'entreprise ou l'exercice de l'activité d'entrepreneur cesse, la durée maximale de diffusion par la Banque de France des informations détenues sur lesdites fonctions ou sur l'exercice de l'activité est de cinq ans à compter de la date de cessation des fonctions ou de l'arrêt de l'activité d'entrepreneur.
 
 > Décret n°2019-859 du 20 août 2019 - art. 2
+
+#### Article D144-12-1
+
+I.-Les sociétés de gestion mentionnées au deuxième alinéa de l'article L. 144-1 du code monétaire et financier sont les sociétés de gestion de portefeuille mentionnées à l'article L. 532-9 du même code qui remplissent cumulativement les conditions suivantes :
+
+1° La société de gestion de portefeuille dispose d'un agrément de l'Autorité des marchés financiers qui lui permet, dans le cadre de son programme d'activité, d'exercer l'une au moins des activités suivantes :
+
+a) La sélection et la gestion des créances ;
+
+b) L'octroi de prêts.
+
+2° La société de gestion sélectionne et gère des créances ou octroie des prêts, dans le cadre de la gestion d'un placement collectif, ou développe l'une ou l'autre de ces activités dans un délai n'excédant pas douze mois, à compter de la date de son agrément. Elle communique à cet effet à l'Autorité des marchés financiers un document annuel de synthèse portant sur ces activités.
+
+II.-Les prestataires des services de financement participatif mentionnés au deuxième alinéa de l'article L. 144-1 du code monétaire et financier sont les prestataires des services de financement participatif agréés en cette qualité par l'Autorité des marchés financiers conformément à l'article L. 547-1 du même code et dont l'activité consiste en la facilitation de l'octroi de prêts à des fins professionnelles et commerciales.
+
+III.-L'Autorité des marchés financiers transmet à la Banque de France, selon une périodicité qu'elles déterminent, les listes actualisées des sociétés de gestion et des prestataires des services de financement participatif agréés mentionnés au présent article. La Banque de France transmet à l'Autorité des marchés financiers, selon une périodicité qu'elles déterminent, un relevé d'activité de ces sociétés de gestion et de ces prestataires des services de financement participatif.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 1 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-2
+
+Les demandes formées par les conseils régionaux en application du deuxième alinéa de l'article L. 144-1 du code monétaire et financier portent sur les informations et données strictement nécessaires à l'examen des attributions d'aides publiques aux entreprises, et ce dès l'instruction préalable des dossiers.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 1-1 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 1 · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-3
+
+1° Les demandes formées par l'administration fiscale en application du deuxième alinéa de l'article L. 144-1 du code monétaire et financier portent sur les informations et données strictement nécessaires dans le cadre de sa mission économique de détection, de prévention et de traitement des difficultés des entreprises.
+
+2° Les demandes formées par les administrations d'État à vocation économique ou financière en application du deuxième alinéa de l'article L. 144-1 du code monétaire et financier portent sur les informations et données strictement nécessaires à la détection, à la prévention et au traitement des difficultés des entreprises.
+
+3° Les demandes formées par l'autorité administrative visée à la section 10 du chapitre IX du titre II du livre II de la partie législative du code de l'environnement en application du deuxième alinéa de l'article L. 144-1 du code monétaire et financier portent sur les informations et données strictement nécessaires à l'évaluation de la capacité financière des entreprises dans le cadre du mécanisme d'ajustement carbone aux frontières.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 1-2 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-4
+
+Les entités énumérées aux deuxième et troisième alinéas de l'article L. 144-1 du code monétaire et financier, à l'exception de celles exclues par le dernier alinéa de ce même article, qui demandent à la Banque de France communication de renseignements qu'elle détient sur la situation financière des entreprises, concluent avec elle une convention conforme aux dispositions de l'article 3.
+
+Les sociétés de gestion et les prestataires des services de financement participatif concernés sont ceux définis à l'article 1er du présent décret.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 2 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-5
+
+La convention mentionnée à l'article 2 définit les conditions générales d'accès aux informations et données détenues par la Banque de France sur la situation financière des entreprises, les services proposés, leur tarification, la durée de l'engagement contractuel et ses modalités de reconduction, les responsabilités et obligations respectives des parties, notamment en matière de confidentialité des informations et données. Ces informations et données ne peuvent être utilisées par les entités adhérentes mentionnées à l'article 2 que dans le cadre des dispositions légales et réglementaires en vigueur, et au regard des activités mentionnées à l'article L. 144-1 du code monétaire et financier et précisées, le cas échéant, par le présent décret.
+
+Les informations et données sur la situation financière des entreprises ne peuvent être communiquées à un tiers par l'entité adhérente, sauf accord préalable de la Banque de France et conclusion d'un avenant spécifique au contrat l'autorisant expressément.
+
+Ces informations et données ne peuvent être communiquées au sein même de l'entité adhérente que dans la mesure où cette communication est destinée à l'exécution de ses activités mentionnées à l'article L. 144-1 du code monétaire et financier et précisées, le cas échéant, par le présent décret. Cette communication s'inscrit dans le respect des règles et des procédures en matière de gestion des conflits d'intérêts, notamment prévues par le règlement général de l'Autorité des marchés financiers.
+
+La reconduction de la convention avec les entités adhérentes est subordonnée au maintien effectif d'une activité mentionnée à l'article L. 144-1 susvisé et précisée, le cas échéant, par le présent décret. Pour les sociétés de gestion et les prestataires des services de financement participatif, cette effectivité découle de leur inscription sur une des listes mentionnées au III de l'article 1er.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 3 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 2 · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-6
+
+Les entités adhérentes mentionnées à l'article 2 transmettent à la Banque de France, selon une périodicité et des modalités qu'elle détermine, et conformément à l'article 5, des informations et données portant sur :
+
+-les prêts aux entreprises qu'elles ont consentis ou qu'elles détiennent ;
+
+-les créances qu'elles gèrent ;
+
+-les financements obtenus par les porteurs de projet dans le cadre de financements participatifs ;
+
+-les aides publiques qu'elles accordent ;
+
+-les garanties qu'elles consentent.
+
+La convention mentionnée à l'article 2 peut prévoir la transmission à la Banque de France par les entités adhérentes d'autres informations et données qui lui sont nécessaires pour l'exercice de sa mission de suivi du financement des entreprises non financières, y compris la mesure de l'exposition de ces entreprises aux risques climatiques. Les informations et données ainsi transmises sont définies d'un commun accord entre l'Adhérent et la Banque de France.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 4 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 3 · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-7
+
+Les déclarations mentionnées à l'article 4 comprennent toutes les informations et données nécessaires, déterminées par la Banque de France, pour apprécier le risque encouru lié aux prêts ou aux financements accordés ou aux créances gérées.
+
+ Les entités adhérentes mentionnées à l'article 4 déclarent ces informations et données conformément à une nomenclature définie par la Banque de France qui tient compte de la nature et des caractéristiques des entités déclarantes.
+
+ L'ensemble de ces informations et données et leurs modalités de transmission sont précisées dans un cahier des charges défini par la Banque de France. La première transmission d'informations et de données des nouveaux déclarants peut être effectuée dans un délai de douze mois.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 5 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 4
+
+#### Article D144-12-8
+
+Les sociétés de gestion définies à l'article 1er, les entreprises d'assurance, les mutuelles et les institutions de prévoyance, mentionnées au deuxième alinéa de l'article L. 144-1 du code monétaire et financier poursuivent, en cas de cession de la créance, leurs obligations déclaratives à la Banque de France jusqu'à extinction de la créance. Après accord de la Banque de France, les organismes cédant la créance sont déchargés des obligations déclaratives transférées au cessionnaire.
+
+> Décret n°2015-1854 du 30 décembre 2015 - art. 6 (T) · Décret n°2026-1052 du 12 novembre 2026 - art. 4
 
 #### Article R144-13
 
