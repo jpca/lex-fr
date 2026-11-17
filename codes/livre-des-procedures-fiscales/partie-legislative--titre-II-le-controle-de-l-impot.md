@@ -1730,7 +1730,7 @@ Les agents de l'administration peuvent prendre copie des documents dont ils ont 
 
 Des fonctionnaires des administrations des autres Etats membres de l'Union européenne et d'autres Etats ou territoires ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales peuvent assister à l'exercice du droit de communication dans les conditions prévues aux II et III de l'article L. 45.
 
-> LOI 1920-07-31 ART. 31 · LOI 45-195 1945-12-31 ART. 30 · LOI n°2026-534 du 25 juin 2026 - art. 85 · LOI 1941-01-03 ANNEXE I ART. 151
+> LOI 1920-07-31 ART. 31 · LOI 1941-01-03 ANNEXE I ART. 151 · LOI 45-195 1945-12-31 ART. 30 · LOI n°2026-534 du 25 juin 2026 - art. 85
 
 ### Article L81 A
 
