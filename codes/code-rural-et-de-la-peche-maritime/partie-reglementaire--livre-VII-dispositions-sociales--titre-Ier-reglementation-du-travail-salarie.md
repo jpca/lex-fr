@@ -623,7 +623,7 @@ Le repos hebdomadaire est accordé de plein droit, selon l'une des modalités pr
 
 5° A des opérations d'insémination artificielle ;
 
-6° A des activités d'organisation de manifestations, d'installation de stands et d'exposition dans l'enceinte des foires et salons ayant fait l'objet d'une autorisation ou d'un agrément ;
+6° A des activités d'organisation de manifestations, d'installation de stands et d'exposition dans l'enceinte des foires et salons régulièrement déclarés ou autorisés ;
 
 7° Aux soins et à la surveillance des animaux ;
 
@@ -637,7 +637,7 @@ Le repos hebdomadaire est accordé de plein droit, selon l'une des modalités pr
 
 12° Dans les jardineries et graineteries coopératives.
 
-> Décret 75-957 1975-10-17 art. 1, al. 1 à 12 · Décret n°75-957 du 17 octobre 1975 - art. 1 (M) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2017-1819 du 29 décembre 2017 - art. 5
+> Décret 75-957 1975-10-17 art. 1, al. 1 à 12 · Décret n°75-957 du 17 octobre 1975 - art. 1 (M) · Décret n° 2005-368 du 19 avril 2005 · Décret n°2026-1056 du 17 novembre 2026 - art. 1
 
 ##### Article R714-2
 
