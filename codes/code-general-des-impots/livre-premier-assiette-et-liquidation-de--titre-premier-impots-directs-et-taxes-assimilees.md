@@ -5050,7 +5050,7 @@ Le revenu est déterminé :
 
 (1) Annexe III, art. 41 octies à 41 duodecies.
 
-> Décret 83-899 1983-10-06 · Edition du 10 juillet 1983 · Loi n°83-1 du 3 janvier 1983 - art. 22 (V) JORF 4 JANVIER 1983
+> Loi n°83-1 du 3 janvier 1983 - art. 22 (V) JORF 4 JANVIER 1983 · Décret 83-899 1983-10-06 · Edition du 10 juillet 1983
 
 ###### 2 bis : Retenue à la source de l'impôt sur le revenu
 
