@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-VII-traitement-des-situations-de-s — titre-V-fichier-national-recensant-les-informations-sur-les"
-version_du: 2026-10-01
-articles: 5
+version_du: 2026-11-20
+articles: 9
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -34,6 +34,47 @@ L'organisme de caution mentionné aux articles 26-7 et 26-12 de la loi n° 65-55
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · LOI n°2024-322 du 9 avril 2024 - art. 4 · Code de la consommation - art. L333-4, I, alinéas 2 à 5 (Ab)
 
+### Article L751-3
+
+La Banque de France est déliée du secret professionnel pour la communication, aux entreprises mentionnées à l'article L. 752-1, des informations nominatives contenues dans le fichier.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 82 · Code de la consommation - art. L333-4, IV, alinéa 1 (Ab)
+
+### Article L751-4
+
+Les conditions dans lesquelles la Banque de France et les entreprises mentionnées à l'article L. 752-1 informent les personnes de leur inscription et de leur radiation du fichier ainsi que de leurs droits sont précisées par arrêté, pris après avis de la Commission nationale de l'informatique et des libertés.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 83 · Code de la consommation - art. L333-4, IV, alinéa 2 (Ab)
+
+### Article L751-5
+
+Il est interdit à la Banque de France et aux entreprises mentionnées à l'article L. 752-1 de remettre à quiconque copie des informations contenues dans le fichier.
+
+Cette interdiction ne s'applique pas aux intéressés, lesquels exercent leur droit d'accès aux informations les concernant contenues dans le fichier conformément à l'article 49 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 84 · Code de la consommation - art. L333-4, IV, alinéa 3 (Ab)
+
 ### Article L751-6
 
 Un arrêté du ministre chargé de l'économie, pris après avis de la Commission nationale de l'informatique et des libertés et du comité consultatif du secteur financier, fixe les modalités de collecte, d'enregistrement, de conservation et de consultation des informations.
@@ -44,6 +85,39 @@ Cet arrêté détermine également les modalités selon lesquelles les établiss
 
 ## Chapitre II : Inscription et radiation
 
+
+### Article L752-1
+
+Les entreprises mentionnées au premier alinéa de l'article L. 751-2 sont tenues de déclarer à la Banque de France, dans des conditions précisées par arrêté, les incidents de paiement caractérisés dans les conditions précisées par l'arrêté mentionné à l'article L. 751-6.
+
+Dès la réception de cette déclaration, la Banque de France inscrit immédiatement les incidents de paiement caractérisés au fichier et, dans le même temps, met cette information à la disposition de l'ensemble des entreprises ayant accès au fichier. Les frais afférents à cette déclaration ne peuvent être facturés aux personnes physiques concernées.
+
+Les informations relatives à ces incidents sont radiées immédiatement à la réception de la déclaration de paiement intégral des sommes dues effectuée par l'entreprise responsable de la gestion de l'inscription.
+
+En cas de cession du contrat de crédit ou de transfert des droits du créancier à une entreprise mentionnée au premier alinéa de l'article L. 751-2, cette dernière est responsable de la déclaration de paiement intégral des sommes dues.
+
+En cas de cession du contrat de crédit ou de transfert des droits du créancier à un acheteur de crédits mentionné à l'article L. 54-11-1 du code monétaire financier, le gestionnaire de crédits mentionné au même article est responsable de la déclaration de paiement intégral des sommes dues.
+
+Dans les cas mentionnés aux deux alinéas précédents, l'entreprise qui cède le contrat de crédit ou transfère ses droits sur celui-ci transmet au nouveau titulaire ou au gestionnaire de crédit toutes les informations utiles à la gestion de l'inscription.
+
+En cas de cession du contrat de crédit ou de transfert des droits du créancier à un tiers non-mentionné au présent article, ce dernier informe immédiatement l'entreprise responsable de la gestion de l'inscription du règlement intégral des sommes dues aux fins de radiation.
+
+Les informations relatives à ces incidents ne peuvent être conservées dans le fichier pendant plus de cinq ans à compter de la date d'enregistrement par la Banque de France de l'incident ayant entraîné la déclaration.
+
+Les conditions d'application du présent article sont fixées par l'arrêté mentionné à l'article L. 751-6, qui précise également les mesures à prendre par les entreprises mentionnées aux premier et quatrième alinéas, en cas de retrait de leur agrément, pour garantir la continuité de la gestion de l'inscription des créances dont elles ont eu la gestion.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 85 · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 3 · Code de la consommation - art. L333-4, II (Ab)
 
 ### Article L752-2
 

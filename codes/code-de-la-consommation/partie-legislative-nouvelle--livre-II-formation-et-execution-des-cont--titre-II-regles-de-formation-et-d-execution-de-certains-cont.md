@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-II-formation-et-execution-des-cont — titre-II-regles-de-formation-et-d-execution-de-certains-cont"
-version_du: 2026-10-01
-articles: 215
+version_du: 2026-11-20
+articles: 218
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -707,6 +707,21 @@ Les dispositions de l'article L. 222-7 ne s'appliquent pas aux contrats d'utilis
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L121-29, III (Ab)
 
+#### Article L222-12
+
+L'exercice du droit de rétractation emporte résolution de plein droit du contrat de vente ou de prestation de services. Lorsqu'un service accessoire lié au contrat conclu à distance portant sur un service financier est fourni par le professionnel ou par un tiers sur la base d'un accord que celui-ci a passé avec le professionnel, le consommateur n'est pas lié par le contrat accessoire s'il exerce son droit de rétractation en application de l'article L. 222-7. S'il choisit de se rétracter du seul contrat accessoire, aucun frais ne lui est imputé.
+
+Toute livraison ou fourniture anticipée est à la charge du vendeur, qui en supporte tous les risques.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 22 · Code de la consommation - art. L121-29, IV, aliéas 2 et 3 (Ab)
+
 #### Article L222-13
 
 Les contrats pour lesquels s'applique le délai de rétractation défini à l'article L. 222-7 ne peuvent recevoir de commencement d'exécution par les parties avant l'arrivée du terme de ce délai sans l'accord du consommateur. Lorsque celui-ci exerce son droit de rétractation, il ne peut être tenu qu'au paiement proportionnel du service financier effectivement fourni, à l'exclusion de toute pénalité.
@@ -728,6 +743,19 @@ Le consommateur restitue au fournisseur dans les meilleurs délais et au plus ta
 >
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2026-2 du 5 janvier 2026 - art. 14 · Code de la consommation - art. L121-30, II, partiel hors sanctions (Ab)
+
+#### Article L222-15-1
+
+Les dispositions de la présente section ne s'appliquent pas au droit de rétractation en matière de contrats de crédit conclus à distance relevant du chapitre II du titre Ier du livre III.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 24
 
 ### Section 5 : Dispositions particulières
 
@@ -2293,6 +2321,25 @@ Les offres de contrat faites dans les foires et les salons mentionnent l'absence
 Les modalités de mise en œuvre des dispositions des articles L. 224-59 et L. 224-60 sont fixées par arrêté du ministre chargé de l'économie.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L121-97, alinéa 3 (Ab)
+
+#### Article L224-62
+
+Lorsque la conclusion d'un contrat de vente ou de prestation de services entre un professionnel et un consommateur, à l'occasion d'une foire, d'un salon ou de toute manifestation commerciale relevant du chapitre II du titre VI du livre VII du code de commerce, s'accompagne, de la part du professionnel, d'une offre de crédit affecté tel que défini au 11° de l'article L. 311-1, le contrat de vente ou de prestation de services mentionne en des termes clairs et lisibles, dans un encadré apparent, que :
+
+1° L'acheteur dispose d'un droit de rétractation pour le crédit affecté servant à financer son achat ;
+
+2° Le contrat de vente ou de prestation de services est résolu de plein droit, sans indemnité, si l'emprunteur, dans le délai de quatorze jours, exerce son droit de rétractation relatif au crédit affecté dans les conditions prévues à l'article L. 312-52 ;
+
+3° En cas de résolution du contrat de vente ou de prestation de services consécutive à l'exercice du droit de rétractation pour le crédit affecté, le vendeur ou le prestataire de services rembourse, sur simple demande, toute somme que l'acheteur aurait versée d'avance sur le prix.
+
+**Notes :**
+
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 3 · Code de la consommation - art. L121-97, alinéas 1, 2 et 3 hors sanction (Ab)
 
 ### Section 6 : Transports et automobile
 

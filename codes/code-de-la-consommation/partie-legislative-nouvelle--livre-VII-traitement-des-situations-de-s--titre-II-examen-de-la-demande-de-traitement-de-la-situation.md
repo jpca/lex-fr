@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-VII-traitement-des-situations-de-s — titre-II-examen-de-la-demande-de-traitement-de-la-situation"
-version_du: 2026-10-01
-articles: 31
+version_du: 2026-11-20
+articles: 32
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -107,6 +107,23 @@ Cette suspension et cette interdiction ne peuvent excéder deux ans.
 En cas de saisie immobilière, lorsque la vente forcée a été ordonnée, le report de la date d'adjudication ne peut résulter que d'une décision du juge chargé de la saisie immobilière, saisi à cette fin par la commission, pour causes graves et dûment justifiées.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L331-3-1, 4ème phrase (Ab)
+
+##### Article L722-5
+
+La suspension et l'interdiction des procédures d'exécution diligentées à l'encontre des biens du débiteur emportent interdiction pour celui-ci de faire tout acte qui aggraverait son insolvabilité, de payer, en tout ou partie, une créance autre qu'alimentaire, y compris les découverts mentionnés aux 12° et 13° de l'article L. 311-1, née antérieurement à la suspension ou à l'interdiction, de désintéresser les cautions qui acquitteraient des créances nées antérieurement à la suspension ou à l'interdiction, de faire un acte de disposition étranger à la gestion normale du patrimoine ; elles emportent aussi interdiction de prendre toute garantie ou sûreté.
+
+Le débiteur peut toutefois saisir le juge des contentieux de la protection afin qu'il l'autorise à accomplir l'un des actes mentionnés au premier alinéa.
+
+L'interdiction mentionnée au même premier alinéa ne s'applique pas aux créances locatives lorsqu'une décision judiciaire a accordé des délais de paiement au débiteur en application des V et VI de l'article 24 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 82-1290 du 23 décembre 1986.
+
+**Notes :**
+
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 3 · Code de la consommation - art. L331-3-1, alinéas 2 et 3 (Ab)
 
 #### Sous-section 2 : Suspension des mesures d'expulsion
 

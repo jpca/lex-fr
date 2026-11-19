@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-III-credit — titre-Ier-operations-de-credit"
-version_du: 2026-10-01
-articles: 172
+version_du: 2026-11-20
+articles: 221
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -14,11 +14,77 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ## Chapitre Ier : Définitions
 
 
+### Article L311-1
+
+Pour l'application des dispositions du présent titre, sont considérés comme :
+
+1° Prêteur, toute personne qui consent ou s'engage à consentir un crédit mentionné au présent titre dans le cadre de l'exercice de ses activités commerciales ou professionnelles ;
+
+2° Emprunteur ou consommateur, toute personne physique qui est en relation avec un prêteur, ou un intermédiaire de crédit, dans le cadre d'une opération de crédit réalisée ou envisagée dans un but étranger à son activité commerciale ou professionnelle ;
+
+3° Acquéreur, toute personne qui acquiert, souscrit ou commande au moyen des prêts mentionnés au 1° de l'article L. 313-1 ;
+
+4° Vendeur, l'autre partie à ces mêmes opérations ;
+
+5° Intermédiaire de crédit, toute personne qui, dans le cadre de ses activités commerciales ou professionnelles habituelles et contre une rémunération ou un avantage économique, apporte son concours à la réalisation d'une opération mentionnée au présent titre, sans agir en qualité de prêteur ;
+
+6° Opération ou contrat de crédit, un contrat en vertu duquel un prêteur consent ou s'engage à consentir à l'emprunteur un crédit, relevant du champ d'application du présent titre, sous la forme d'un paiement différé, d'un prêt, y compris sous forme de découvert ou de toute autre facilité de paiement similaire, à l'exception des contrats conclus en vue de la fourniture d'une prestation continue ou à exécution successive de services ou de biens de même nature et aux termes desquels l'emprunteur en règle le coût par paiements échelonnés pendant toute la durée de la fourniture ;
+
+7° Coût total du crédit pour l'emprunteur, tous les coûts, y compris les intérêts, les frais, les taxes, les commissions ou rémunérations de toute nature, directs ou indirects, supportés par l'emprunteur et connus du prêteur à la date d'émission de l'offre de crédit ou de l'avenant au contrat de crédit, ou dont le montant peut être déterminé à ces mêmes dates, et qui constituent une condition pour obtenir le crédit ou pour l'obtenir aux conditions annoncées. Ce coût ne comprend pas les frais liés à l'acquisition des immeubles mentionnés au 1° de l'article L. 313-1 tels que les taxes y afférentes ou les frais d'acte notarié, ni les frais à la charge de l'emprunteur en cas de non-respect de l'une de ses obligations prévues dans le contrat de crédit.
+
+L'ensemble de ces coûts est défini à l'article L. 314-1 relatif au taux annuel effectif global, selon des modalités précisées par décret en Conseil d'Etat.
+
+8° Taux débiteur, le taux d'intérêt exprimé en pourcentage fixe ou variable, appliqué au capital emprunté ou au montant de crédit utilisé, sur une base annuelle. Le taux débiteur est fixe lorsque le contrat de crédit prévoit soit un taux débiteur constant sur toute la durée du contrat de crédit, soit plusieurs taux débiteurs constants appliqués à des périodes partielles prédéterminées ; dans ce dernier cas, le taux est fixe uniquement pour ces périodes partielles, dans les autres cas, le taux débiteur est variable ou révisable ;
+
+9° Montant total dû par l'emprunteur, la somme du montant total du crédit et du coût total du crédit dû par l'emprunteur ;
+
+10° Montant total du crédit, le plafond ou le total des sommes rendues disponibles en vertu d'un contrat ou d'une opération de crédit ;
+
+11° Contrat de crédit affecté ou contrat de crédit lié, le crédit servant exclusivement à financer un contrat relatif à la fourniture de biens particuliers ou la prestation de services particuliers ; ces deux contrats constituent une opération commerciale unique. Une opération commerciale unique est réputée exister lorsque le vendeur ou le prestataire de services finance lui-même le crédit ou, en cas de financement par un tiers, lorsque le prêteur recourt aux services du vendeur ou du prestataire pour la conclusion ou la préparation du contrat de crédit ou encore lorsque le contrat de crédit mentionne spécifiquement les biens ou les services concernés ;
+
+12° Autorisation de découvert ou facilité de découvert, le contrat de crédit en vertu duquel le prêteur autorise expressément l'emprunteur à disposer de fonds qui dépassent le solde du compte de dépôt de ce dernier ;
+
+13° Dépassement, un découvert tacitement accepté en vertu duquel un prêteur autorise l'emprunteur à disposer de fonds qui dépassent le solde de son compte de dépôt ou de l'autorisation de découvert convenue ;
+
+14° Support durable, tout instrument permettant à l'emprunteur de conserver les informations qui lui sont adressées personnellement, d'une manière qui permet de s'y reporter aisément à l'avenir pendant un laps de temps adapté aux fins auxquelles les informations sont destinées et qui permet la reproduction identique des informations stockées ;
+
+15° Service accessoire, un service proposé à l'emprunteur en rapport avec un contrat de crédit entrant dans le champ du présent titre ;
+
+16° Crédit relais, un crédit d'une durée limitée destiné à faire l'avance partielle ou totale, et temporaire du produit de la vente d'un bien immobilier pour en acquérir un autre avant la vente du premier bien ;
+
+17° Services de conseil, la fourniture à l'emprunteur de recommandations personnalisées en ce qui concerne un ou plusieurs contrats de crédit et qui constitue une activité distincte de l'octroi de crédit et de l'activité d'intermédiation ;
+
+18° Services de conseil aux personnes endettées, une aide personnalisée, de nature technique, juridique ou psychologique en faveur d'emprunteurs qui ont ou pourraient avoir des difficultés à respecter leurs engagements financiers, apportée par des professionnels indépendants qui ne sont pas des prêteurs, des intermédiaires de crédit, des acheteurs de crédits ou des gestionnaires de crédits au sens des 3° et 4° de l'article L. 54-11-1 du code monétaire et financier ;
+
+19° Remboursement anticipé, l'acquittement, intégral ou partiel, par l'emprunteur des obligations qui lui incombent en vertu d'un contrat de crédit, avant la date convenue pour son terme.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 2 · Code de la consommation - art. L311-1 (Ab) · Code de la consommation - art. L312-1 (Ab)
+
 ## Chapitre II : Crédit à la consommation
 
 
 ### Section 1 : Champ d'application
 
+
+#### Article L312-1
+
+Les dispositions du présent chapitre s'appliquent à toute opération de crédit mentionnée au 6° de l'article L. 311-1, qu'elle soit conclue à titre onéreux ou à titre gratuit et, le cas échéant, à son cautionnement, dès lors que le montant total du crédit est inférieur ou égal à 100 000 euros.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 4 · Code de la consommation - art. L311-2, alinéa 1 (Ab) · Code de la consommation - art. L311-3, 2° (Ab)
 
 #### Article L312-2
 
@@ -33,8 +99,122 @@ Le contenu des informations que les caisses mentionnées au premier alinéa doiv
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-2, alinéas 3 et 4 (Ab)
 
+#### Article L312-4
+
+Sont exclus du champ d'application des dispositions du présent chapitre :
+
+1° Les opérations de crédit destinées à permettre l'acquisition ou le maintien de droits de propriété ou de jouissance d'un terrain ou d'un immeuble existant ou à construire, y compris lorsque ces opérations visent également à permettre la réalisation de travaux de réparation, d'amélioration ou d'entretien du terrain ou de l'immeuble ainsi acquis ;
+
+2° Les opérations de crédit garanties par une hypothèque, par une autre sûreté comparable sur les biens immobiliers à usage d'habitation ou par un droit lié à un bien immobilier à usage d'habitation relevant des dispositions du chapitre III du présent titre ;
+
+3° Les opérations dont le montant total du crédit est supérieur à 100 000 euros, à l'exception de celles mentionnées à l'article L. 314-10 ayant pour objet le regroupement de crédits et de celles destinées à financer les dépenses relatives à la réparation, l'amélioration ou l'entretien d'un immeuble d'habitation ou à usage professionnel et d'habitation, lorsque le crédit n'est pas garanti par une hypothèque, par une autre sûreté comparable sur les biens immobiliers à usage d'habitation ou par un droit lié à un bien immobilier à usage d'habitation ;
+
+4° Les paiements différés accordés par un fournisseur de biens ou un prestataire de services, sauf lorsqu'il est une grande entreprise au sens du 4° de l'article L. 230-1 du code de commerce et que la conclusion du contrat a lieu à distance par voie électronique, s'ils répondent aux conditions cumulatives suivantes :
+
+a) Le paiement est entièrement exécuté dans un délai de cinquante jours à compter de la fourniture de biens ou de la prestation de services ;
+
+b) Le règlement du prix d'achat est sans intérêts et ne peut comporter que des frais limités dus par le consommateur en cas de retard de paiement ;
+
+c) Aucun tiers n'offre au consommateur un crédit pour le paiement du bien ou du service fourni ;
+
+5° Les paiements différés accordés pour la conclusion de contrats à distance par voie électronique pour la vente de biens ou la prestation de services par des fournisseurs de biens ou des prestataires de services qui sont des grandes entreprises au sens du 4° de l'article L. 230-1 du code de commerce, s'ils répondent aux conditions cumulatives suivantes :
+
+a) Le paiement est entièrement exécuté dans un délai de quatorze jours à compter de la fourniture de biens ou de la prestation de services ;
+
+b) Le règlement du prix d'achat est sans intérêts et ne peut comporter que des frais limités dus par le consommateur en cas de retard de paiement ;
+
+c) Aucun tiers n'offre un crédit au consommateur pour le paiement du bien ou du service fourni ni n'achète la créance au fournisseur de biens ou au prestataire de services ;
+
+6° Les opérations mentionnées au 3 de l'article L. 511-6 du code monétaire et financier ;
+
+7° Les opérations mentionnées au 2 de l'article L. 321-2 du code monétaire et financier ;
+
+8° Les contrats qui sont l'expression d'un accord intervenu devant une juridiction ;
+
+9° Les contrats résultant d'un plan conventionnel de redressement mentionné à l'article L. 732-1 conclu devant la commission de surendettement des particuliers ;
+
+10° Les accords portant sur des délais de paiement accordés pour le règlement amiable d'une dette existante, à condition qu'aucuns frais supplémentaires à ceux stipulés dans le contrat ne soient mis à la charge du consommateur ;
+
+11° Les cartes proposant un débit différé n'excédant pas quarante jours et n'occasionnant aucuns autres frais que la cotisation liée au bénéfice de ce moyen de paiement ;
+
+12° Les contrats de crédit accordés à un nombre restreint d'emprunteurs en vertu d'une disposition législative ou réglementaire et à un taux d'intérêt débiteur inférieur à celui pratiqué sur le marché, sans intérêts ou à d'autres conditions plus favorables à l'emprunteur que celles en vigueur sur le marché.
+
+**Notes :**
+
+> Conformément au I de l'article 99 de l'ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> II. - Les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.
+>
+> III. - Par dérogation au II, les articles 34, 35, 43 à 45, 59 à 61, 64 et 72 s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 5 · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 1 · Code de la consommation - art. L311-3 (Ab)
+
+#### Article L312-4-1
+
+Les 4°, 5° et 6° de l'article L. 312-6, le IV de l'article L. 312-16, l'article L. 312-17 et les articles L. 312-48 à L. 312-53 ne s'appliquent pas, d'une part, aux opérations de crédit comportant un délai de remboursement ne dépassant pas trois mois et qui ne sont assorties d'aucun intérêt ni d'aucun frais ou qui sont assorties d'intérêts et de frais d'un montant négligeable et, d'autre part, aux opérations de crédit dont le montant total de crédit est inférieur à 200 euros.
+
+Les 4°, 5° et 6° de l'article L. 312-6 ne s'appliquent pas aux opérations comportant un délai de remboursement supérieur à trois mois et qui ne sont assorties d'aucun intérêt ni d'aucun frais.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 6
+
 ### Section 2 : Publicité
 
+
+#### Article L312-5
+
+Toute publicité qui porte sur l'une des opérations mentionnées à l'article L. 312-1, quel qu'en soit le support, est claire, loyale et non trompeuse. Elle contient, quel que soit le support utilisé, la mention suivante : " Attention ! Un crédit coûte de l'argent et doit être remboursé ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 8 · Code de la consommation - art. L311-5, alinéa 6 (Ab)
+
+#### Article L312-6
+
+Toute publicité, quel qu'en soit le support, qui porte sur l'une des opérations mentionnées à l'article L. 312-1 et indique un taux d'intérêt ou des informations chiffrées liées au coût du crédit mentionne de façon claire, précise, visible ou le cas échéant audible, les informations suivantes à l'aide d'un exemple représentatif :
+
+1° Le taux débiteur et la nature fixe, variable ou révisable du taux ainsi que les informations relatives à tous les frais compris dans le coût total du crédit pour l'emprunteur ;
+
+2° Le montant total du crédit ;
+
+3° Le taux annuel effectif global ;
+
+4° S'il y a lieu, la durée du contrat de crédit ;
+
+5° S'il s'agit d'un crédit accordé sous la forme d'un paiement différé pour un bien ou un service donné, le prix au comptant et le montant de tout acompte ;
+
+6° S'il y a lieu le montant total dû par l'emprunteur et le montant des échéances.
+
+Ces informations sont adaptées aux contraintes techniques du support utilisé.
+
+Lorsque le support électronique utilisé pour communiquer les informations visées au présent article ne permet pas d'afficher ces informations de manière visible et claire, l'emprunteur peut accéder aux informations visées au 5° et au 6° en cliquant, en faisant défiler ou en balayant l'écran. Dans le cas des publicités radiodiffusées, les informations visées au 5° et au 6° ne sont pas requises.
+
+Si le prêteur exige qu'un service accessoire soit fourni pour l'obtention du crédit, notamment une assurance, la publicité mentionne de façon claire, précise et visible la nécessité de contracter ce service.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 9 · Code de la consommation - art. L311-4, alinéas 1 à 7 et 9 (Ab)
 
 #### Article L312-7
 
@@ -58,14 +238,265 @@ Lorsque cette publicité indique un taux d'intérêt ou des informations chiffr�
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-5, alinéa 2 (Ab)
 
+#### Article L312-10
+
+Les communications publicitaires et commerciales susceptibles de faire naître chez l'emprunteur de fausses attentes concernant la disponibilité, le coût du crédit ou encore le montant total dû sont interdites.
+
+Il est interdit dans toute publicité d'indiquer qu'une opération ou un contrat de crédit, ou une opération de crédit consistant à regrouper des crédits antérieurs peut être consenti sans élément d'information permettant d'apprécier la situation financière de l'emprunteur, ou de laisser entendre que le prêt améliore la situation financière ou le budget de l'emprunteur, entraîne une augmentation de ressources, constitue un substitut d'épargne ou accorde une réserve automatique d'argent immédiatement disponible sans contrepartie financière identifiable.
+
+Lorsqu'une publicité compare le montant des échéances d'un ou plusieurs crédits antérieurs, et le cas échéant d'autres dettes, à celui d'une échéance résultant d'une opération de regroupement de crédits, elle mentionne de manière claire et apparente, d'une part, la somme des coûts totaux des crédits antérieurs et, d'autre part, le coût total du crédit postérieur à l'opération précitée.
+
+Il est interdit dans toute publicité de mettre en avant la facilité d'obtention d'un crédit. Il est également interdit dans toute publicité de mentionner l'existence d'une période de franchise de paiement de loyers ou de remboursement des échéances du crédit supérieure à trois mois. Cette interdiction ne s'applique pas aux prêts aidés par l'Etat destinés au financement d'une formation à la conduite et à la sécurité routière et aux prêts garantis par l'Etat destinés au financement de leurs études par les étudiants.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 10 · Code de la consommation - art. L311-5, alinéas 3 et 4 (Ab)
+
 #### Article L312-11
 
 Il est interdit dans toute publicité de proposer sous quelque forme que ce soit des lots promotionnels liés à l'acceptation d'une offre préalable de crédit.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-5, alinéa 5 (Ab)
 
+### Section 2 bis : Informations générales
+
+
+#### Article L312-11-1
+
+Le prêteur ou, le cas échéant, l'intermédiaire de crédit assure gratuitement la disponibilité permanente, soit sur support papier, soit au moyen d'un autre support durable choisi par le consommateur, des informations générales, claires et compréhensibles sur les contrats de crédit relevant du chapitre II du livre III. Lorsque les informations générales sur les contrats de crédit sont mises à disposition des consommateurs, dans leurs locaux, par les prêteurs ou, le cas échéant, par les intermédiaires de crédit, elles le sont au moins sur support papier.
+
+ Un décret en Conseil d'Etat précise les conditions d'application du présent article, notamment la liste et le contenu de ces informations générales.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 11
+
 ### Section 3 : Information précontractuelle de l'emprunteur
 
+
+#### Article L312-12
+
+Préalablement à la conclusion du contrat de crédit, le prêteur ou l'intermédiaire de crédit fournit à l'emprunteur en temps utile, sous forme d'une fiche d'informations, soit sur support papier soit sur un autre support durable choisi par l'emprunteur, les informations claires et compréhensibles, nécessaires à la comparaison de différentes offres et permettant à l'emprunteur, compte tenu de ses préférences, d'appréhender l'étendue de son engagement.
+
+La liste et le contenu des informations devant figurer dans la fiche d'informations à fournir pour chaque offre de crédit ainsi que les conditions de sa présentation sont fixés par décret en Conseil d'Etat.
+
+Cette fiche comporte, en caractères lisibles, la mention indiquée à l'article L. 312-5.
+
+La présentation de ces informations tient compte des contraintes techniques du support au moyen duquel elles sont communiquées.
+
+Lorsque ces informations sont fournies moins d'un jour avant que l'emprunteur soit lié par un contrat ou une offre de crédit, le prêteur ou, le cas échéant, l'intermédiaire de crédit envoie un rappel à l'emprunteur l'informant de la possibilité qu'il a de se rétracter du contrat de crédit et lui indiquant la procédure à suivre à cet effet. Ce rappel est adressé à l'emprunteur, soit sur support papier soit au moyen d'un autre support durable choisi par celui-ci, entre un et sept jours après la conclusion du contrat de crédit.
+
+Lorsque le consommateur sollicite la conclusion d'un contrat de crédit sur le lieu de vente, le prêteur veille à ce que la fiche d'informations mentionnée au premier alinéa lui soit fournie, sur le lieu de vente, sur support papier, ou tout autre support durable.
+
+Lorsque le prêteur offre à l'emprunteur ou exige de lui la souscription d'une assurance, le prêteur ou l'intermédiaire de crédit informe l'emprunteur du coût de l'assurance en portant à sa connaissance les éléments mentionnés à l'article L. 312-7.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 12 · Code de la consommation - art. L311-6 (Ab)
+
+#### Article L312-13
+
+A la demande de l'emprunteur, le prêteur lui fournit sans frais, s'il est disposé à lui consentir un crédit, outre les informations mentionnées à l'article L. 312-12, un exemplaire de l'offre de contrat sur support papier ou tout autre support durable.
+
+Toutes les informations complémentaires que le prêteur souhaite donner à l'emprunteur sont fournies dans un document distinct de la fiche mentionnée à l'article L. 312-12.
+
+Lorsqu'une offre de contrat est personnalisée au moyen d'un traitement automatisé de données à caractère personnel, le prêteur ou l'intermédiaire de crédit en informe l'emprunteur de manière claire et compréhensible.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 13 · Code de la consommation - art. L311-7 (Ab)
+
+### Section 4 : Explications fournies à l'emprunteur, services de conseil et devoir de mise en garde
+
+
+#### Sous-section 1 : Explications fournies à l'emprunteur
+
+
+##### Article L312-14
+
+Le prêteur ou l'intermédiaire de crédit fournit gratuitement à l'emprunteur les explications lui permettant de déterminer si le contrat de crédit et les éventuels services accessoires proposés sont adaptés à ses besoins et à sa situation financière.
+
+Ces explications comprennent :
+
+1° Les informations contenues dans la fiche mentionnée à l'article L. 312-12 et, le cas échéant, celles mentionnées à l'article L. 322-4 ;
+
+2° Les caractéristiques essentielles du ou des contrats de crédit et des éventuels services accessoires proposés ;
+
+3° Les conséquences que le ou les contrats de crédit et les éventuels services accessoires proposés peuvent avoir sur sa situation financière, y compris les conséquences en cas de retard ou de défaut de paiement ;
+
+4° S'agissant des éventuels services accessoires au contrat de crédit, la possibilité ou non de résilier chaque composante séparément et les implications d'une telle procédure pour l'emprunteur.
+
+Lorsque le crédit est proposé sur un lieu de vente, le prêteur veille à ce que l'emprunteur reçoive ces explications de manière complète et appropriée sur le lieu même de la vente, dans des conditions garantissant la confidentialité des échanges.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 15 · Code de la consommation - art. L311-8, alinéas 1 et 2 (Ab)
+
+##### Article L312-15
+
+Lorsque la conclusion d'une opération mentionnée à l'article L. 312-1 donne droit, ou peut donner droit, à titre gratuit, immédiatement ou à terme, à une prime en nature de produits ou biens, la valeur de cette prime ne peut être supérieure à un seuil fixé par arrêté du ministre chargé de l'économie.
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-10-1 (Ab)
+
+#### Sous-section 1 bis : Services de conseil
+
+
+##### Article L312-15-1
+
+En plus des explications mentionnées à l'article L. 312-14, le prêteur ou l'intermédiaire peut fournir à l'emprunteur un service de conseil en matière de contrats de crédit soumis aux dispositions du présent chapitre sous la forme d'une recommandation personnalisée fournie sur support papier ou au moyen d'un autre support durable choisi par l'emprunteur.
+
+Cette recommandation personnalisée porte sur un ou plusieurs contrats de crédit adaptés aux besoins et à la situation financière de l'emprunteur et se fonde :
+
+-pour les prêteurs ainsi que pour les intermédiaires, lorsque ceux-ci agissent en vertu d'un mandat délivré par un prêteur, sur un nombre suffisamment important de contrats de crédit de leur gamme de produits ;
+
+-pour les intermédiaires, lorsque ceux-ci agissent en vertu d'un mandat délivré par un client au sens de l'article L. 519-2 du code monétaire et financier, sur un nombre suffisamment important de contrats de crédit disponibles sur le marché.
+
+Les conditions de fourniture du service de conseil sont précisées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 16
+
+##### Article L312-15-2
+
+Le conseil est qualifié d'indépendant dès lors qu'il est rendu à partir d'un nombre suffisamment important de contrats de crédit disponibles sur le marché et que sa fourniture ne donne lieu à aucune rémunération autre que celle versée, le cas échéant, par l'emprunteur. Le service de conseil indépendant ne peut en aucun cas donner lieu à une rémunération, sous quelque forme que ce soit, de la part d'un prêteur ou d'un intermédiaire de crédit.
+
+ Le prêteur ou l'intermédiaire de crédit qui fournit un service de conseil indépendant peut se prévaloir de l'appellation de conseiller indépendant.
+
+ Les conditions de fourniture du service de conseil indépendant sont précisées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 16
+
+##### Article L312-15-3
+
+Le cas échéant, le prêteur fournit à l'emprunteur une indication des frais qu'il doit payer pour les services de conseil ou, si le montant de ces frais ne peut être déterminé au moment où les informations sont fournies, la méthode employée pour les calculer.
+
+ Le prêteur indique au consommateur, le cas échéant, qu'il ne fournit pas son service en qualité de conseil indépendant.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 16
+
+#### Sous-section 1 ter : Devoir de mise en garde
+
+
+##### Article L312-15-4
+
+Sans préjudice de l'examen de solvabilité mentionné à l'article L. 312-16, le prêteur ou l'intermédiaire de crédit est tenu de mettre en garde, sans frais, l'emprunteur lorsque, compte tenu de sa situation financière, un contrat de crédit peut induire des risques spécifiques pour lui.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 16
+
+### Section 4 bis : Evaluation de la solvabilité de l'emprunteur
+
+
+#### Article L312-16
+
+I.-Avant de conclure le contrat de crédit, le prêteur procède à une évaluation minutieuse de la solvabilité de l'emprunteur. Cette évaluation tient compte des facteurs pertinents permettant de vérifier la probabilité que l'emprunteur remplisse l'ensemble des obligations stipulées par le contrat de crédit.
+
+II.-L'évaluation de la solvabilité s'effectue sur la base d'informations pertinentes et exactes relatives aux revenus et charges de l'emprunteur ainsi qu'à d'autres critères économiques et financiers, qui sont nécessaires et proportionnées à la nature, à la durée, au montant du crédit et aux risques qu'il présente pour l'emprunteur.
+
+III.-Les informations mentionnées au II peuvent comprendre des preuves de revenus ou d'autres types de ressources, des informations sur les actifs et passifs financiers ou des informations sur d'autres engagements financiers. Ces informations peuvent également comprendre l'existence de preuves suffisantes que le ou les crédits seront susceptibles d'apporter à l'emprunteur des revenus futurs, l'existence de sûretés ou d'autres formes de garanties que l'emprunteur pourrait fournir. Ces informations ne comprennent pas les catégories particulières de données visées au I de l'article 6 de la loi n° 78-17 du 6 janvier 1978.
+
+Ces informations sont recueillies par le prêteur auprès de toutes sources internes ou externes pertinentes, y compris auprès de l'emprunteur, et comprennent notamment les informations fournies, le cas échéant, par l'intermédiaire de crédit. Les réseaux sociaux ne sont pas considérés comme une source externe pertinente aux fins du présent article.
+
+Les informations recueillies font l'objet d'une vérification, si nécessaire en se référant à des documents autres que ceux fournis par l'emprunteur.
+
+IV.-Le prêteur consulte le fichier prévu à l'article L. 751-1, dans les conditions prévues par l'arrêté mentionné à l'article L. 751-6, sauf dans le cas d'une opération mentionnée au 1 de l'article L. 511-6 ou au 1 du I de l'article L. 511-7 du code monétaire et financier. L'évaluation de la solvabilité ne se fonde pas exclusivement sur cette consultation.
+
+V.-Si la demande de crédit est présentée conjointement par plusieurs emprunteurs, le prêteur effectue l'évaluation de la solvabilité sur la base de la capacité de remboursement conjointe des emprunteurs.
+
+VI.-Le prêteur ne peut accorder le crédit à l'emprunteur que si le résultat de l'évaluation de la solvabilité indique que les obligations découlant du contrat de crédit seront vraisemblablement respectées conformément à ce qui est prévu par ce contrat compte tenu des facteurs pertinents mentionnés au I.
+
+VII.-Le prêteur ne peut ni résilier ni modifier ultérieurement le contrat de crédit conclu avec l'emprunteur au motif qu'il a vérifié la solvabilité de manière incorrecte, sauf dans l'hypothèse où il est avéré que des informations mentionnées au II ont été dissimulées ou falsifiées par l'emprunteur.
+
+VIII.-S'il y a lieu, le prêteur informe l'emprunteur de ce que l'évaluation de sa solvabilité est fondée sur un traitement automatisé des données à caractère personnel. Dans ce cas, il lui indique la procédure à suivre pour contester la décision de rejet de sa demande de crédit et de son droit à une intervention humaine.
+
+L'emprunteur a le droit d'obtenir une explication claire et compréhensible de l'évaluation de sa solvabilité, de la logique et des risques associés au traitement automatisé des données à caractère personnel ainsi que de sa signification et de ses effets sur la décision, d'exprimer son point de vue et de demander un réexamen de l'évaluation de sa solvabilité et de la décision prise par le prêteur sur sa demande de crédit.
+
+IX.-A l'issue de la vérification de la solvabilité de l'emprunteur, lorsque la demande de crédit est rejetée, le prêteur l'informe dans les meilleurs délais de ce rejet et peut l'orienter, le cas échéant, vers des services de conseil aux personnes endettées facilement accessibles mentionnés à l'article L. 312-35-2.
+
+Lorsque cette décision est fondée sur le résultat de la consultation du fichier mentionné au IV, le prêteur en informe l'emprunteur. Il lui communique sans délai et sans frais ce résultat ainsi que des informations sur ce fichier et la nature des données prises en considération.
+
+X.-Le prêteur réévalue la solvabilité de l'emprunteur, sur la base d'informations mises à jour, avant d'accorder une augmentation significative du montant total du crédit.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 18 · Ordonnance n°2025-880 du 3 septembre 2025 - art. 19 · Code de la consommation - art. L311-9 (Ab)
+
+#### Article L312-17
+
+Sans préjudice des dispositions de l'article L. 312-16 lorsque les opérations de crédit sont conclues sur le lieu de vente ou au moyen d'une technique de communication à distance, une fiche d'informations distincte de la fiche mentionnée à l'article L. 312-12 est fournie par le prêteur ou par l'intermédiaire de crédit à l'emprunteur.
+
+Cette fiche, établie sur support papier ou sur un autre support durable, comporte notamment les éléments relatifs aux ressources et charges de l'emprunteur ainsi que, le cas échéant, à la totalité des prêts en cours contractés par ce dernier.
+
+La fiche est signée ou son contenu confirmé par voie électronique par l'emprunteur et contribue à l'évaluation de sa solvabilité par le prêteur. Les informations figurant dans la fiche font l'objet d'une déclaration certifiant sur l'honneur leur exactitude.
+
+Cette fiche est conservée par le prêteur pendant toute la durée du prêt.
+
+Si le montant du crédit accordé est supérieur à un seuil défini par décret, la fiche est corroborée par des pièces ou documents justificatifs dont la liste est définie par décret.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 18 · Ordonnance n°2025-880 du 3 septembre 2025 - art. 20 · Code de la consommation - art. L311-10 (Ab)
 
 ### Section 5 : Formation du contrat de crédit
 
@@ -77,6 +508,61 @@ L'offre de contrat de crédit est établie sur support papier ou sur un autre su
 La remise ou l'envoi de l'offre de contrat de crédit à l'emprunteur oblige le prêteur à en maintenir les conditions pendant une durée minimale de quinze jours à compter de cette remise ou de cet envoi.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2017-1433 du 4 octobre 2017 - art. 12 · Code de la consommation - art. L311-11 (Ab)
+
+#### Article L312-18-1
+
+L'octroi d'un crédit qui n'a pas fait l'objet d'une demande préalable ni d'un accord explicite de la part de l'emprunteur est interdit.
+
+Le consentement de l'emprunteur à la conclusion de tout contrat de crédit ou à l'achat de services accessoires est exprimé par un accord exprès.
+
+Il est interdit au prêteur et à l'intermédiaire de crédit de présupposer le consentement de l'emprunteur à la conclusion de tout contrat de crédit ou d'achat de services accessoires, lorsque ce contrat comporte des options prédéterminées, notamment au moyen de cases pré-cochées.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 17
+
+#### Article L312-19
+
+I.-L'emprunteur peut se rétracter sans motifs d'un contrat de crédit dans un délai de quatorze jours calendaires.
+
+II.-Le délai de rétractation mentionné au I court à compter du jour où :
+
+1° L'offre de contrat de crédit comprenant les informations prévues à l'article L. 312-28 est acceptée ;
+
+2° L'emprunteur reçoit les conditions contractuelles et les informations prévues à l'article L. 312-28, si leur date de réception est postérieure à celle mentionnée au 1° du présent article.
+
+III.-Si l'emprunteur n'a pas reçu l'offre de contrat de crédit ni les informations prévues à l'article L. 312-28, le délai de rétractation expire en tout état de cause douze mois et quatorze jours après la conclusion du contrat de crédit.
+
+Par dérogation à l'alinéa précédent, le délai de rétractation n'expire pas si l'emprunteur n'a pas été informé de son droit de rétractation par le prêteur.
+
+IV.-Le délai mentionné au I est réputé avoir été respecté si l'emprunteur envoie au prêteur sa rétractation avant l'expiration de ce délai.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 25 · Code de la consommation - art. L311-12, alinéa 1, 1ère phrase (Ab)
+
+#### Article L312-20
+
+Dans le cas d'un contrat de crédit affecté conclu pour l'achat d'un bien pour lequel le vendeur garantit un remboursement intégral pendant une durée déterminée dépassant quatorze jours calendaires, le délai d'exercice du droit de rétractation est prolongé de la durée du délai prévu pour le retour du bien, sans pouvoir excéder celle du contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 26
 
 #### Article L312-21
 
@@ -96,6 +582,68 @@ En cas d'exercice de son droit de rétractation, l'emprunteur n'est plus tenu pa
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-12, alinéa 2 (Ab)
 
+#### Article L312-24
+
+Le contrat accepté par l'emprunteur ne devient parfait qu'à la double condition que celui-ci n'ait pas fait usage de sa faculté de rétractation et que le prêteur ait fait connaître à l'emprunteur sa décision d'accorder le crédit, dans un délai de sept jours. L'agrément de la personne de l'emprunteur est réputé refusé si, à l'expiration de ce délai, la décision d'accorder le crédit n'a pas été portée à la connaissance de l'intéressé. L'agrément de la personne de l'emprunteur parvenu à sa connaissance après l'expiration de ce délai reste néanmoins valable si celui-ci entend toujours bénéficier du crédit.
+
+La mise à disposition des fonds vaut agrément de l'emprunteur par le prêteur.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 27 · Code de la consommation - art. L311-13 (Ab)
+
+#### Article L312-25
+
+Avant l'acceptation du contrat par l'emprunteur, aucun paiement, sous quelque forme et à quelque titre que ce soit, ne peut être fait par le prêteur à l'emprunteur ou pour le compte de celui-ci, ni par l'emprunteur au prêteur.
+
+Avant l'acceptation du contrat par l'emprunteur, l'emprunteur ne peut non plus faire, au titre de l'opération en cause, aucun dépôt au profit du prêteur ou pour le compte de celui-ci.
+
+Si une autorisation du prélèvement sur son compte bancaire est signée par l'emprunteur, sa validité et sa prise d'effet sont subordonnées à celles du contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 28 · Code de la consommation - art. L311-14 (Ab)
+
+#### Article L312-26
+
+A compter du jour suivant la mise à disposition des fonds à l'emprunteur et en cas de rétractation, l'emprunteur rembourse au prêteur le capital versé et paye les intérêts cumulés sur ce capital depuis la date à laquelle le crédit lui a été versé jusqu'à la date à laquelle le capital est remboursé, sans retard indu et au plus tard trente jours après avoir envoyé la notification de la rétractation au prêteur. Les intérêts sont calculés sur la base du taux débiteur figurant au contrat.
+
+Le prêteur n'a droit à aucune indemnité versée par l'emprunteur en cas de rétractation, à l'exception, le cas échéant, d'une indemnité limitée au montant des frais non récupérables que le prêteur a payés à une administration publique.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 29 · Code de la consommation - art. L311-15 (Ab)
+
+#### Article L312-26-1
+
+L'emprunteur qui a exercé son droit de rétractation d'un contrat de location avec option d'achat dont l'exécution a commencé avant la fin du délai de rétractation verse au bailleur un montant correspondant à l'usage du bien jusqu'à la notification de sa décision de se rétracter. Ce montant est proportionné à la valeur marchande du bien qui a été fourni.
+
+Le bailleur n'a droit à aucune indemnité versée par l'emprunteur en cas de rétractation, à l'exception le cas échéant d'une indemnité limitée au montant des frais non récupérables que le prêteur a payés à une administration publique.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 30
+
 #### Article L312-27
 
 Le prêteur est responsable de plein droit à l'égard de l'emprunteur de la bonne exécution des obligations relatives à la formation du contrat de crédit, que ces obligations soient à exécuter par le prêteur qui a conclu ce contrat ou par des intermédiaires de crédit intervenant dans le processus de formation du contrat de crédit, sans préjudice de son droit de recours contre ceux-ci.
@@ -104,6 +652,40 @@ Le prêteur est responsable de plein droit à l'égard de l'emprunteur de la bon
 
 ### Section 6 : Informations mentionnées dans le contrat
 
+
+#### Article L312-28
+
+Le contrat de crédit est établi sur support papier ou sur un autre support durable. Il constitue un document distinct de tout support ou document publicitaire, ainsi que de la fiche mentionnée à l'article L. 312-12. Un encadré, inséré au début du contrat, informe l'emprunteur des caractéristiques essentielles du crédit.
+
+La liste des informations figurant dans le contrat et dans l'encadré mentionné au premier alinéa est fixée par décret en Conseil d'Etat.
+
+La présentation de ces informations est lisible et adaptée aux contraintes techniques du support au moyen duquel elles sont communiquées.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 32 · Code de la consommation - art. L311-18 (Ab)
+
+#### Article L312-29
+
+Lorsque l'offre de contrat de crédit est assortie d'une proposition d'assurance, une notice est fournie à l'emprunteur dans un document distinct de l'offre de contrat, sur support papier, ou au moyen de tout autre support durable. Cette notice comporte les extraits des conditions générales de l'assurance le concernant, notamment les nom et adresse de l'assureur, la durée, les risques couverts et ceux qui sont exclus.
+
+Si l'assurance est exigée par le prêteur pour obtenir le financement, la fiche d'informations mentionnée à l'article L. 312-12 et l'offre de contrat de crédit rappellent que l'emprunteur peut souscrire une assurance équivalente auprès de l'assureur de son choix. Si l'assurance est facultative, l'offre de contrat de crédit rappelle les modalités suivant lesquelles l'emprunteur peut ne pas y adhérer.
+
+Si l'assurance est exigée par le prêteur pour accorder le financement, l'emprunteur est informé de ce qu'il dispose d'un délai d'au moins trois jours à compter de la réception de la proposition mentionnée au premier alinéa pour comparer les offres d'assurance. Pendant ce délai, cette proposition n'est pas modifiée. L'emprunteur peut accepter un contrat d'assurance avant l'expiration du délai s'il en fait expressément la demande.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 33 · Code de la consommation - art. L311-19 (Ab)
 
 #### Article L312-30
 
@@ -117,6 +699,40 @@ Cette disposition ne s'applique pas aux contrats de crédit renouvelable mention
 
 #### Sous-section 1 : Information de l'emprunteur
 
+
+##### Article L312-31
+
+En cas de modification du taux débiteur, l'emprunteur en est informé en temps utile sur support papier ou au moyen d'un autre support durable précisé dans le contrat de crédit, avant que la modification n'entre en vigueur. Cette information indique le montant des échéances après l'entrée en vigueur du nouveau taux débiteur ainsi que, le cas échéant, toute modification du nombre ou de la périodicité des échéances.
+
+Lorsque la modification du taux débiteur résulte d'une variation du taux de référence, que le nouveau taux de référence est rendu public en temps opportun par des moyens appropriés et que l'information relative au nouveau taux de référence est également disponible dans les locaux du prêteur et, si ce dernier en dispose, sur son site internet et sur son application mobile, les parties peuvent convenir dans le contrat de crédit que cette information est fournie périodiquement à l'emprunteur.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 34 · Code de la consommation - art. L311-21 (Ab)
+
+##### Article L312-31-1
+
+Avant de modifier les clauses et les conditions du contrat de crédit, le prêteur communique à l'emprunteur les informations relatives aux modifications envisagées au contrat de crédit de ce dernier, en précisant celles qui nécessitent son consentement, ainsi que les informations relatives au calendrier de mise en œuvre des modifications envisagées et aux modalités de réclamation et de médiation.
+
+La liste des informations à communiquer à l'emprunteur par tout moyen, sur support papier ou au moyen de tout autre support durable précisé dans le contrat de crédit, est fixée par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 35
 
 ##### Article L312-32
 
@@ -133,8 +749,111 @@ Lorsque la souscription d'une assurance a été exigée par le prêteur et que l
 #### Sous-section 2 : Remboursement anticipé
 
 
+##### Article L312-34
+
+L'emprunteur peut toujours, à son initiative, rembourser par anticipation, en partie ou en totalité, le crédit qui lui a été consenti. Dans ce cas, l'emprunteur a droit à une réduction du coût total du crédit pour la durée résiduelle du contrat de crédit, proportionnelle à la durée restante du contrat. Tous les frais imposés par le prêteur à l'emprunteur sont pris en compte lors du calcul de cette réduction.
+
+Aucune indemnité de remboursement anticipé n'est réclamée à l'emprunteur dans les cas suivants :
+
+1° En cas d'autorisation de découvert ;
+
+2° Si le remboursement anticipé a été effectué en exécution d'un contrat d'assurance destiné à garantir le remboursement du crédit ;
+
+3° Si le remboursement anticipé intervient dans une période où le taux débiteur n'est pas fixe.
+
+Dans les autres cas, lorsque le montant du remboursement anticipé est supérieur à un seuil fixé par décret, le prêteur peut exiger une indemnité qui ne dépasse pas 1 % du montant du crédit faisant l'objet du remboursement anticipé si le délai entre le remboursement anticipé et la date de fin du contrat de crédit est supérieur à un an. Si le délai ne dépasse pas un an, l'indemnité ne dépasse pas 0,5 % du montant du crédit faisant l'objet d'un remboursement anticipé. En aucun cas l'indemnité éventuelle ne peut dépasser le montant des intérêts que l'emprunteur aurait payés durant la période comprise entre le remboursement anticipé et la date de fin du contrat de crédit convenue initialement.
+
+Aucune indemnité autre que celle mentionnée au présent article ni aucuns frais ne sont mis à la charge de l'emprunteur en cas de remboursement par anticipation.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 36 · Code de la consommation - art. L311-22, hors alinéa 6 (Ab)
+
+##### Article L312-35
+
+Pour les opérations de location-vente et de location avec option d'achat, le locataire peut, à tout moment et à son initiative, acquérir par anticipation le bien loué. Dans ce cas, le locataire a droit à une réduction du coût total du contrat dans les conditions prévues au premier alinéa de l'article L. 312-34. Le montant que le prêteur peut exiger du locataire ne peut dépasser la somme du prix de la levée d'option d'achat au terme de la location tel que convenu dans le contrat et des loyers restant à échoir au moment de l'achat, diminuée de la moitié des intérêts restants dus ou d'une proportion supérieure lorsque cette moitié ne permet pas de garantir au locataire une réduction du coût total du contrat.
+
+Aucun autre intérêt ni aucun autre frais ne peuvent être mis à la charge du locataire en cas d'acquisition du bien par anticipation.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 37 · Code de la consommation - art. L311-22-1 (Ab)
+
 #### Sous-section 3 : Mesures de remédiation
 
+
+##### Article L312-35-1
+
+Le prêteur s'astreint à respecter un délai raisonnable avant d'engager une procédure d'exécution à l'encontre d'un emprunteur en difficulté financière et lui propose, s'il y a lieu, des mesures de renégociation tenant notamment compte de sa situation personnelle. Ces mesures peuvent être :
+
+1° Le refinancement total ou partiel du contrat de crédit ;
+
+2° La modification des conditions du contrat de crédit, qui peut comprendre entre autres :
+
+a) L'allongement de la durée du contrat de crédit ;
+
+b) La modification du type de contrat de crédit ;
+
+c) Le report de tout ou partie des versements du remboursement pendant une période donnée ;
+
+d) Une réduction du taux débiteur ;
+
+e) Le réaménagement de l'échéancier, notamment la réduction du montant des versements du remboursement ;
+
+f) Des remboursements partiels ;
+
+g) Une remise de dette partielle et la consolidation de la dette ;
+
+h) Une proposition de dispense temporaire de remboursement ;
+
+i) Des conversions de monnaie.
+
+Le prêteur n'est pas tenu de procéder à l'évaluation de solvabilité mentionnée à l'article L. 312-16 lorsqu'il modifie les conditions existantes d'un contrat de crédit conformément au 2°, sous réserve que le montant total dû par l'emprunteur n'augmente pas de manière significative.
+
+Sauf si la situation de l'emprunteur le justifie, le prêteur n'est pas tenu de proposer à plusieurs reprises des mesures de renégociation.
+
+Le prêteur formalise les modifications des clauses et conditions existantes d'un contrat de crédit mentionnées au 2° dans les conditions prévues à l'article L. 312-31-1.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 38
+
+#### Sous-section 3 bis : Services de conseil aux personnes endettées
+
+
+##### Article L312-35-2
+
+Le prêteur se dote d'un dispositif de détection des emprunteurs qui ont ou pourraient avoir des difficultés à respecter leurs engagements financiers. A ce titre, il peut utiliser le dispositif de détection des situations de fragilité financière mentionné à l'article L. 312-1-1-A du code monétaire et financier.
+
+ Le prêteur oriente gratuitement les emprunteurs qui éprouvent des difficultés à respecter leurs engagements financiers vers des entités qui fournissent des services de conseil aux personnes endettées.
+
+ Ces entités prodiguent une aide personnalisée, sont indépendantes des prêteurs, des intermédiaires de crédit, des acheteurs de crédits ou des gestionnaires de crédits et sont facilement accessibles pour les consommateurs. Cette aide est fournie à titre gratuit ou pour un coût limité.
+
+ Les modalités d'application du présent article sont fixées par décret.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 39
 
 #### Sous-section 4 : Défaillance de l'emprunteur
 
@@ -216,6 +935,23 @@ Aucun engagement ne peut valablement être contracté par l'acheteur à l'égard
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-34, 2ème et 3ème phrase (Ab)
 
+#### Article L312-47
+
+Tant que le prêteur ne l'a pas avisé de l'octroi du crédit, et tant que l'emprunteur peut exercer sa faculté de rétractation, le vendeur n'est pas tenu d'accomplir son obligation de livraison ou de fourniture.
+
+Toutefois, l'emprunteur peut, par une demande expresse, solliciter la livraison ou la fourniture immédiate du bien ou de la prestation de services.
+
+Toute livraison ou fourniture anticipée est à la charge du vendeur qui en supporte tous les frais et risques.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 40 · Code de la consommation - art. L311-35 (Ab)
+
 #### Article L312-48
 
 Les obligations de l'emprunteur ne prennent effet qu'à compter de la livraison du bien ou de la fourniture de la prestation.
@@ -262,6 +998,19 @@ Le contrat n'est pas résolu si, avant l'expiration des délais mentionnés au p
 Dans les cas de résolution du contrat de vente ou de prestations de services prévus à l'article L. 312-52, le vendeur ou le prestataire de services rembourse, sur simple demande, toute somme que l'acheteur aurait versée d'avance sur le prix.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-37, hors sanctions (Ab)
+
+#### Article L312-54
+
+Lorsque le consommateur exerce son droit de rétractation du contrat de vente ou de fourniture de prestation de services mentionné au 11° de l'article L. 311-1, le contrat de crédit destiné à en assurer le financement est résilié de plein droit sans frais ni indemnité, à l'exception éventuellement des frais engagés pour l'ouverture du dossier de crédit.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 41 · Code de la consommation - art. L311-38 (Ab)
 
 #### Article L312-55
 
@@ -508,6 +1257,127 @@ Lorsque l'ouverture de crédit est assortie de l'usage d'une carte de crédit, l
 ### Section 11 : Opérations de découvert en compte
 
 
+#### Article L312-88
+
+Pour les opérations consenties sous la forme d'une autorisation de découvert, le prêteur est tenu d'adresser régulièrement et au moins une fois par mois à l'emprunteur, pendant toute la durée du contrat de crédit, sur support papier ou au moyen d'un autre support durable précisé dans le contrat de crédit, un relevé de compte comprenant les informations dont la liste et le contenu sont fixés par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 43 · Code de la consommation - art. L311-44, alinéa 1 (Ab)
+
+#### Article L312-89
+
+En cas d'augmentation du taux débiteur ou des frais dont il est redevable, l'emprunteur est informé sur support papier ou au moyen d'un autre support durable précisé dans le contrat de crédit, en temps utile avant que ces modifications n'entrent en vigueur.
+
+Lorsque la modification du taux débiteur résulte d'une variation du taux de référence, que le nouveau taux de référence est rendu public par des moyens appropriés et que l'information relative au nouveau taux de référence est également disponible s'il y a lieu dans les locaux du prêteur, et, si ce dernier en dispose, sur son site internet et sur son application mobile, les parties peuvent convenir dans le contrat de crédit que cette information est fournie dans le relevé de compte mentionné à l'article L. 312-88.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 44 · Code de la consommation - art. L311-44, alinéas 2 et 3 (Ab)
+
+#### Article L312-90
+
+L'emprunteur peut procéder à tout moment et sans frais à la résiliation d'une autorisation de découvert à durée indéterminée, à moins que les parties n'aient convenu d'un délai de préavis. Ce délai ne peut être supérieur à un mois.
+
+Si le contrat le prévoit, le prêteur a la faculté de résilier l'autorisation de découvert à durée indéterminée. La résiliation peut intervenir moyennant un préavis d'au moins deux mois. L'information doit en être donnée à l'emprunteur sur support papier ou au moyen d'un autre support durable précisé dans le contrat de crédit. Par dérogation, pour des motifs objectivement justifiés, la résiliation peut intervenir sans préavis et, dans ce cas, le prêteur en fournit les motifs à l'emprunteur, si possible avant la résiliation et au plus tard immédiatement après celle-ci à moins que la communication de cette information soit interdite par la loi ou que des motifs d'ordre public ou de sécurité publique s'y opposent.
+
+Lorsque l'autorisation de découvert à durée indéterminée est réduite par le prêteur, l'emprunteur a la possibilité de rembourser, sans frais supplémentaires, le montant utilisé au titre du découvert qui excède le nouveau plafond d'autorisation fixé par le prêteur avant que des procédures d'exécution soient engagées. Il en est de même dans le cas d'une résiliation de l'autorisation. Ce remboursement, formalisé par tout moyen, sur un support papier ou au moyen d'un autre support durable, est, à moins que l'emprunteur ne décide de rembourser dans un délai plus court, effectué en douze mensualités égales au taux débiteur applicable à l'autorisation de découvert.
+
+Ces dispositions s'appliquent sans préjudice de l'application de celles de l'article L. 312-35-1.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 45 · Code de la consommation - art. L311-44, alinéa 4 (Ab)
+
+#### Article L312-91
+
+Le prêteur a la faculté de réduire ou de résilier l'autorisation de découvert à durée déterminée moyennant un préavis d'au moins trente jours. L'information doit en être donnée à l'emprunteur selon les modalités convenues dans le contrat de crédit.
+
+Lorsque l'autorisation de découvert à durée déterminée est réduite par le prêteur, l'emprunteur a la possibilité de rembourser, sans frais supplémentaires, le montant utilisé au titre du découvert qui excède le nouveau plafond d'autorisation fixé par le prêteur avant que des procédures d'exécution soient engagées. Il en est de même dans le cas d'une résiliation de l'autorisation de découvert. Ce remboursement, formalisé par tout moyen, sur un support papier ou au moyen d'un autre support durable, est, à moins que l'emprunteur ne décide de rembourser dans un délai plus court, effectué en douze mensualités égales au taux débiteur applicable à l'autorisation de découvert.
+
+Ces dispositions s'appliquent sans préjudice de l'application de celles de l'article L. 312-35-1.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 46 · Code de la consommation - art. L311-44, alinéa 5 (Ab)
+
+#### Article L312-92
+
+Lorsque la convention de compte mentionnée au deuxième alinéa du II de l'article L. 312-1-1 du code monétaire et financier prévoit la possibilité d'un dépassement, cette convention mentionne le taux débiteur, les conditions applicables à ce taux, tout indice ou taux de référence qui se rapporte au taux débiteur initial, les frais applicables à cette possibilité de dépassement dès la conclusion de la convention et, le cas échéant, les conditions dans lesquelles ces frais peuvent être modifiés. Dans tous les cas, le prêteur fournit ces informations sur support papier ou sur un autre support durable à intervalles réguliers.
+
+La signature de la convention de compte qui prévoit la possibilité d'un dépassement dans les conditions prévues au premier alinéa vaut accord explicite de la part de l'emprunteur au sens de l'article L. 312-18-1.
+
+Dans le cas d'un dépassement significatif qui se prolonge au-delà d'un mois, le prêteur fournit cette information à l'emprunteur, sans délai, sur support papier ou au moyen d'un autre support durable choisi par l'emprunteur et précisé dans la convention de compte. Il l'informe également, du montant du dépassement, du taux débiteur, de tous les frais ou intérêts sur arriérés qui sont applicables et de la date de remboursement.
+
+Dans le cas d'un dépassement récurrent, le prêteur propose des services de conseil à l'emprunteur, lorsqu'ils sont disponibles, et l'oriente sans frais vers les services de conseil aux personnes endettées mentionnés à l'article L. 312-35-2.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 47 · Code de la consommation - art. L311-46 (Ab)
+
+#### Article L312-93
+
+Lorsque le dépassement se prolonge au-delà de trois mois, le prêteur propose sans délai à l'emprunteur un autre type d'opération de crédit au sens du 6° de l'article L. 311-1, dans les conditions régies par les dispositions du présent chapitre.
+
+Le prêteur adresse une notification à l'emprunteur, selon les modalités convenues, lorsque le dépassement n'est plus autorisé ou que la limite du dépassement est réduite, au moins trente jours avant la date à laquelle l'annulation ou la réduction du dépassement prend effet.
+
+Lorsque, s'il y a lieu, la limite du dépassement est réduite ou que le dépassement n'est plus rendu possible par le prêteur, l'emprunteur peut rembourser, sans frais supplémentaires, le montant effectivement dû dans la mesure de cette réduction ou dénonciation avant que des procédures d'exécution soient engagées. A moins que l'emprunteur ne décide de rembourser dans un délai plus court, ce remboursement est effectué en douze mensualités égales au taux débiteur applicable au dépassement.
+
+Ces dispositions s'appliquent sans préjudice de l'application de celles de l'article L. 312-35-1.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 48 · Code de la consommation - art. L311-47 (Ab)
+
+#### Article L312-94
+
+Les dispositions des articles L. 311-1, L. 312-1 à L. 312-4-1, du premier alinéa de l'article L. 312-18-1, des articles L. 312-35-1, L. 312-35-2, L. 312-92, L. 312-93, L. 314-6, L. 752-1 du présent code et des articles L. 54-11-10 et L. 54-11-33 du code monétaire et financier s'appliquent aux opérations de crédit consenties sous la forme d'un dépassement mentionné au 13° de l'article L. 311-1.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 49 · Code de la consommation - art. L311-45 (Ab)
+
 #### Article L312-95
 
 Le prêteur s'assure que les contrats prévus à la présente section répondent aux exigences d'accessibilité aux personnes handicapées fixées à l'article L. 412-13.
@@ -707,6 +1577,27 @@ Sans préjudice de l'examen de solvabilité mentionné à l'article L. 313-16, l
 
 #### Sous-section 2 : Service de conseil
 
+
+##### Article L313-13
+
+Sans préjudice des dispositions relatives aux explications adéquates et à la mise en garde mentionnées aux articles L. 313-11 et L. 313-12, le prêteur ou l'intermédiaire peut fournir à l'emprunteur un service de conseil en matière de contrats de crédit définis à l'article L. 313-1. Il formule à son endroit une recommandation personnalisée.
+
+Cette recommandation personnalisée porte sur un ou plusieurs contrats de crédits adaptés aux besoins et à la situation financière de l'emprunteur sur la base de la prise en considération :
+
+-par les prêteurs ainsi que les intermédiaires, lorsque ceux-ci agissent en vertu d'un mandat délivré par un prêteur, d'un nombre suffisamment important de contrats de crédit de leur gamme de produits ;
+
+-par les intermédiaires, lorsque ceux-ci agissent en vertu d'un mandat délivré par un client au sens de l'article L. 519-2 du code monétaire et financier, d'un nombre suffisamment important de contrats de crédit disponibles sur le marché.
+
+Les conditions de la fourniture du service de conseil sont précisées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 3
 
 ##### Article L313-14
 
@@ -1266,6 +2157,21 @@ Le taux effectif global déterminé selon les modalités prévues aux articles L
 #### Sous-section 2 : Taux d'usure
 
 
+##### Article L314-6
+
+Constitue un prêt usuraire tout prêt conventionnel consenti à un taux effectif global qui excède, au moment où il est consenti, de plus du tiers, le taux effectif moyen pratiqué au cours du trimestre précédent par les établissements de crédit et les sociétés de financement pour des opérations de même nature comportant des risques analogues, telles que définies par l'autorité administrative après avis du Comité consultatif du secteur financier. Les catégories d'opérations pour les prêts aux particuliers n'entrant pas dans le champ d'application du 1° de l'article L. 313-1 ou ne constituant pas une opération de crédit d'un montant supérieur à 100 000 euros destiné à financer, pour les immeubles à usage d'habitation ou à usage professionnel et d'habitation, les dépenses relatives à leur réparation, leur amélioration ou leur entretien sont définies à raison du montant des prêts.
+
+Les crédits accordés à l'occasion de ventes à tempérament sont, pour l'application de la présente section, assimilés à des prêts conventionnels et considérés comme usuraires dans les mêmes conditions que les prêts d'argent ayant le même objet.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 7 · Code de la consommation - art. L313-3, alinéas 1 et 2 (Ab) · Code monétaire et financier - art. L313-5 (VD)
+
 ##### Article L314-7
 
 Les conditions de calcul et de publicité des taux effectifs moyens mentionnés à l'article L. 314-6 sont fixées par décret.
@@ -1300,6 +2206,19 @@ Lorsque les crédits mentionnés à l'article L. 312-1 font l'objet d'une opéra
 Lorsqu'une opération de crédit destinée à regrouper des crédits antérieurs comprend un ou des crédits mentionnés à l'article L. 313-1 dont la part relative ne dépasse pas un seuil fixé par décret en Conseil d'Etat, le nouveau contrat de crédit est soumis au chapitre II. Lorsque cette part relative dépasse ce seuil, le nouveau contrat de crédit est soumis au chapitre III du présent titre.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2016-351 du 25 mars 2016 - art. 4 · Code de la consommation - art. L313-15, alinéa 2 (Ab)
+
+#### Article L314-11-1
+
+Pour les opérations relevant de l'article L. 314-10 et soumises au chapitre II en application de l'article L. 314-11, pendant un délai de sept jours calendaires à compter de l'acceptation du contrat par l'emprunteur, aucun paiement, sous quelque forme et à quelque titre que ce soit, ne peut être fait par le prêteur à l'emprunteur ou pour le compte de celui-ci, ni par l'emprunteur au prêteur. Pendant ce même délai, l'emprunteur ne peut non plus faire, au titre de l'opération en cause, aucun dépôt au profit du prêteur ou pour le compte de celui-ci.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 31
 
 #### Article L314-12
 
@@ -1353,8 +2272,82 @@ Les dispositions de l'article L. 511-5 du code de commerce sont applicables aux 
 ### Section 6 : Règle de conduite et rémunération
 
 
+#### Article L314-22
+
+Dans le cadre des activités d'élaboration, d'octroi, de facilitation de l'octroi, d'exécution d'un contrat de crédit, ou de publicité de produits de crédit, de service de conseil ou de services accessoires, les prêteurs agissent d'une manière honnête, équitable, transparente et professionnelle, au mieux des droits et des intérêts des emprunteurs.
+
+L'octroi et la facilitation de l'octroi de crédit ainsi que la fourniture de services de conseil s'appuient sur les informations relatives à la situation de l'emprunteur et sur toute demande spécifique formulée par celui-ci, ainsi que sur les hypothèses raisonnables quant aux risques pour l'emprunteur pendant toute la durée du contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 50
+
+#### Article L314-23
+
+La manière dont les prêteurs rémunèrent leur personnel et les intermédiaires de crédit ne porte pas atteinte aux obligations mentionnées à l'article L. 314-22.
+
+Les personnels concernés sont les personnes physiques qui travaillent pour le prêteur et qui exercent directement ou participent à des activités d'élaboration, de proposition, d'octroi ou d'exécution des contrats de crédit ou de fourniture de services de conseil mentionnés au présent titre. Sont également concernées les personnes physiques qui encadrent directement les personnes susmentionnées.
+
+Tout vendeur personne physique, salarié ou non d'un prêteur, ne peut, en aucun cas, être rémunéré en fonction du taux du crédit ou du type de crédit qu'il a fait contracter.
+
+Pour les opérations de crédit relevant des chapitres II et III du présent livre, la politique de rémunération du personnel responsable de l'évaluation de la solvabilité est élaborée, dans la mesure nécessaire compte tenu de la taille, de l'organisation interne et de la nature, de l'étendue et de la complexité des activités du prêteur, dans le respect des principes énoncés à l'article L. 511-71 du code monétaire et financier.
+
+Les prêteurs veillent à ce que la politique de rémunération permette et promeuve une gestion du risque saine et comporte des mesures visant à éviter les conflits d'intérêts.
+
+Cette politique de rémunération ne dépend pas du nombre ou de la proportion des demandes acceptées.
+
+La politique de rémunération du personnel fournissant des services de conseil mentionnés aux articles L. 312-15-1, L. 312-15-2, L. 313-13 et L. 313-14 ne porte pas atteinte à sa capacité de servir au mieux les intérêts de l'emprunteur et ne dépend pas des objectifs de vente.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 51 · Code de la consommation - art. L313-11 (Ab)
+
 ### Section 7 : Formation du prêteur et de l'intermédiaire
 
+
+#### Article L314-24
+
+Les prêteurs et intermédiaires de crédit veillent à ce que le personnel placé sous leur autorité possède et maintienne à jour des connaissances et compétences appropriées concernant l'élaboration, la proposition et l'octroi des contrats de crédit relevant des chapitres II et III du présent titre, la fourniture de services de conseil, les droits des consommateurs dans le domaine où ils exercent ainsi que, le cas échéant, l'activité d'intermédiation de crédit.
+
+Lorsque la conclusion d'un contrat de crédit implique la souscription de services accessoires, un niveau suffisant de connaissance de ces services et de compétence pour leur fourniture est exigé.
+
+Les modalités d'application du présent article sont fixées par décret.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 52 · Code de la consommation - art. L314-26 (VD)
+
+#### Article L314-25
+
+Les personnes autres que le personnel des prêteurs et intermédiaires de crédit chargées de fournir à l'emprunteur les explications sur les prêts mentionnés aux articles L. 312-1 et L. 312-2 et de recueillir les informations nécessaires à l'établissement de la fiche prévue à l'article L. 312-17 sont formées à la distribution du crédit à la consommation et à la prévention du surendettement. L'employeur de ces personnes tient à disposition, à des fins de contrôle, l'attestation de formation établie par un des prêteurs dont les crédits sont proposés ou par un organisme de formation enregistré. Les exigences minimales auxquelles doit répondre cette formation sont définies par décret.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 53 · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 2 · Code de la consommation - art. L311-8, alinéa 3 (Ab)
 
 ### Section 8 : Dispositions d'ordre public
 

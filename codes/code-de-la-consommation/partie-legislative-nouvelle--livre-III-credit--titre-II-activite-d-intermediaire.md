@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-III-credit — titre-II-activite-d-intermediaire"
-version_du: 2026-10-01
-articles: 5
+version_du: 2026-11-20
+articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -55,6 +55,19 @@ Toute publicité diffusée par ou pour le compte d'une personne physique ou mora
 Cette publicité indique le nom et l'adresse de l'établissement de crédit, des établissements de crédit, de la société de financement ou des sociétés de financement pour le compte duquel, desquels, de laquelle ou desquelles l'intermédiaire exerce son activité.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L321-2 (Ab)
+
+### Article L322-3
+
+Toute publicité et tout document destinés aux emprunteurs et diffusés par ou pour le compte d'un intermédiaire de crédit au sens du 5° de l'article L. 311-1 indiquent, de manière apparente, l'étendue des pouvoirs de l'intermédiaire, et notamment s'il travaille à titre exclusif avec un ou plusieurs prêteurs ou en qualité de courtier indépendant.
+
+**Notes :**
+
+> Conformément au I de l’article 7 de l’ordonnance n° 2025-1154 du 2 décembre 2025, ces dispositions, dans leur rédaction issue de ladite ordonnance, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II du même article, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de ladite ordonnance.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-1154 du 2 décembre 2025 - art. 3 · Code de la consommation - art. L321-3 (Ab)
 
 ### Article L322-4
 

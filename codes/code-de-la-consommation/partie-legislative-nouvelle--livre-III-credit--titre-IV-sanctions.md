@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-III-credit — titre-IV-sanctions"
-version_du: 2026-10-01
-articles: 51
+version_du: 2026-11-20
+articles: 75
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,6 +16,89 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Section 1 : Crédit à la consommation
 
+
+#### Article L340-1
+
+Le maximum de l'amende administrative encourue en application des articles L. 340-2, L. 340-3, L. 341-1-1 et L. 341-12 à L. 341-20 est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.
+
+Lorsque le prêteur est déchu du droit aux intérêts dans les conditions prévues aux articles L. 341-1 et L. 341-2 à L. 341-8, l'emprunteur n'est tenu qu'au seul remboursement du capital suivant l'échéancier prévu, ainsi que, le cas échéant, au paiement des intérêts dont le prêteur n'a pas été déchu. Les sommes déjà perçues par le prêteur au titre des intérêts, qui sont productives d'intérêts au taux de l'intérêt légal à compter du jour de leur versement, sont restituées par celui-ci ou imputées sur le capital restant dû.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 54
+
+#### Sous-section 1 : Publicité et informations générales
+
+
+##### Article L340-2
+
+Tout manquement aux obligations relatives à la publicité et à la mention " crédit renouvelable " mentionnées aux articles L. 312-5 à L. 312-11, L. 312-41 et L. 312-58 à L. 312-61 est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+L'autorité administrative compétente peut également prévoir la rectification de la publicité aux frais du professionnel.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 55
+
+##### Article L340-3
+
+Tout manquement aux obligations prévues à l'article L. 312-11-1 relatif aux informations générales est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 55
+
+#### Sous-section 1 bis : Information précontractuelle de l'emprunteur
+
+
+##### Paragraphe 1 : Sanctions civiles
+
+
+###### Article L341-1
+
+Sous réserve des dispositions du second alinéa, le prêteur qui accorde un crédit sans communiquer à l'emprunteur les informations précontractuelles dans les conditions fixées par l'article L. 312-12 est déchu du droit aux intérêts.
+
+En cas de défaut de mention ou de mention erronée du taux annuel effectif global déterminé conformément aux articles L. 314-1 à L. 314-4, le prêteur peut être déchu du droit aux intérêts dans la proportion fixée par le juge, au regard notamment du préjudice pour l'emprunteur.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 42 · Ordonnance n°2025-880 du 3 septembre 2025 - art. 57 · Code de la consommation - art. L311-48, alinéa 1 info précontractuelle (Ab)
+
+##### Paragraphe 2 : Sanctions administratives
+
+
+###### Article L341-1-1
+
+Tout manquement aux obligations prévues aux articles L. 312-12 et L. 312-13 relatifs aux informations précontractuelles est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 58
 
 #### Sous-section 2 : Formation et exécution du contrat
 
@@ -35,17 +118,79 @@ Le prêteur qui accorde un crédit sans remettre et faire signer ou valider par 
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-48, alinéa 1 fiche (Ab)
 
+###### Article L341-4
+
+Sous réserve des dispositions du second alinéa, le prêteur qui accorde un crédit sans remettre à l'emprunteur un contrat satisfaisant aux conditions fixées par les articles L. 312-18, L. 312-21, L. 312-28, L. 312-29, L. 312-43 ainsi que pour les dépassements par l'article L. 312-92, est déchu du droit aux intérêts.
+
+En cas de défaut de mention ou de mention erronée du taux annuel effectif global déterminé conformément aux articles L. 314-1 à L. 314-4, le prêteur peut être déchu du droit aux intérêts dans la proportion fixée par le juge, au regard notamment du préjudice pour l'emprunteur.
+
+Le prêteur qui n'a pas respecté le délai prévu au troisième alinéa de l'article L. 312-29 ou qui n'a pas informé l'emprunteur de ce délai est déchu du droit aux intérêts.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 59 · Code de la consommation - art. L311-48, alinéa 1 contrat (Ab)
+
 ###### Article L341-5
 
 Le prêteur qui accorde un crédit renouvelable sans remettre à l'emprunteur un contrat satisfaisant aux conditions fixées par les articles L. 312-64, L. 312-65 et L. 312-66 est déchu du droit aux intérêts.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-48, alinéa 1, contrat crédit renouvelable (Ab)
 
+###### Article L341-6
+
+Le prêteur qui n'a pas respecté les obligations relatives à l'information de l'emprunteur en cas de modification du taux débiteur fixées à l'article L. 312-31 et, pour les opérations de découvert en compte, à l'article L. 312-89, et les obligations relatives à l'information de l'emprunteur en cas de modification du contrat fixées à l'article L. 312-31-1 est déchu du droit aux intérêts, en totalité ou dans la proportion fixée par le juge.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 60 · Code de la consommation - art. L311-48, alinéa 2 taux (Ab)
+
 ###### Article L341-7
 
 Le prêteur qui n'a pas respecté les modalités d'utilisation du crédit renouvelable fixées par les dispositions des articles L. 312-68, L. 312-69 et L. 312-70 est déchu du droit aux intérêts, en totalité ou dans la proportion fixée par le juge.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-48, alinéa 2 utilisation crédit (Ab)
+
+###### Article L341-8
+
+Le prêteur qui résilie ou réduit l'autorisation de découvert sans respecter les obligations prévues aux articles L. 312-90 et L. 312-91 est déchu du droit aux intérêts.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 61 · Code de la consommation - art. L311-48, alinéa 3 (Ab)
+
+###### Article L341-9
+
+Le prêteur qui n'a pas respecté les formalités prescrites au troisième alinéa de l'article L. 312-92 et à l'article L. 312-93 ne peut réclamer à l'emprunteur les sommes correspondant aux intérêts et frais de toute nature applicables au titre du dépassement mentionné à ces articles.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 62 · Code de la consommation - art. L311-48, alinéa 4 (Ab)
 
 ###### Article L341-10
 
@@ -58,6 +203,142 @@ Dans les cas de résolution du contrat de vente ou de prestations de services pr
 Dans le cas d'un contrat de crédit affecté mentionné à l'article L. 312-44, l'engagement préalable de payer comptant en cas de refus de prêt est nul de plein droit.
 
 > Ordonnance n°2016-301 du 14 mars 2016 - art · Code de la consommation - art. L311-39 (Ab)
+
+##### Paragraphe 2 : Sanctions administratives
+
+
+###### Article L341-12
+
+Tout manquement aux obligations prévues aux articles L. 312-15 relatif à la prime en nature, L. 312-15-1 relatif à la remise d'une recommandation personnalisée répondant aux exigences de cet article, L. 312-15-3 relatif à l'indication des frais ou de la méthode de calcul des frais pour les services de conseil, L. 312-18 relatif à la remise de l'offre de contrat de crédit, L. 312-21 relatif au formulaire de rétractation, L. 312-28 relatif au contrat de crédit, L. 312-29 relatif à la notice d'assurance, L. 312-31-1 relatif à l'information de l'emprunteur en cas de modification du contrat, L. 312-32 relatif à l'information sur le capital restant dû et au dernier alinéa de l'article L. 312-35-1 relatif à la formalisation de la modification du contrat en cas de mesure de renégociation, est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 64 · Code de la consommation - art. L311-50, alinéas 1 et 2 (Ab)
+
+###### Article L341-13
+
+Toute violation de la part d'un prestataire de service de conseil indépendant de l'interdiction, prévue par le premier alinéa de l'article L. 312-15-2, d'être rémunéré par le prêteur ou un intermédiaire de crédit est passible d'une amende administrative dont le montant ne peut excéder 15 000 euros pour une personne physique et 75 000 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 65 · Code de la consommation - art. L311-50, alinéas 1 et 3 (Ab)
+
+###### Article L341-14
+
+Le fait pour le prêteur d'octroyer un crédit sans demande préalable ni accord explicite de la part de l'emprunteur, en méconnaissance des dispositions de l'article L. 312-18-1, est passible d'une amende administrative dont le montant ne peut excéder 300 000 euros pour une personne physique et 1 500 000 euros pour une personne morale.
+
+Le montant de l'amende peut être porté, de manière proportionnée aux avantages tirés du manquement, à 10 % du chiffre d'affaires moyen annuel, calculé sur les trois derniers chiffres d'affaires annuels connus à la date des faits.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 66 · Code de la consommation - art. L311-50, alinéas 1 et 4 (Ab)
+
+###### Article L341-15
+
+Est passible d'une amende administrative dont le montant ne peut excéder 300 000 euros pour une personne physique et 1 500 000 euros pour une personne morale :
+
+1° Le fait pour le prêteur ou le vendeur de réclamer ou de recevoir de l'emprunteur ou de l'acheteur un paiement sous quelque forme que ce soit, en méconnaissance des dispositions de l'article L. 312-25 ainsi que, pour un contrat de crédit affecté, de celles de l'article L. 312-50 et, pour un contrat de regroupement de crédits soumis au chapitre II, de celles de l'article L. 314-11-1 ;
+
+2° Le fait de faire signer une autorisation de prélèvements sur compte bancaire contenant des clauses contraires aux dispositions de l'article L. 312-25 et, pour un contrat de crédit affecté, à celles de l'article L. 312-50 et, pour un contrat de regroupement de crédits soumis au chapitre II, à celles de l'article L. 314-11-1 ;
+
+3° Le fait de faire souscrire ou accepter ou avaliser par l'emprunteur ou l'acheteur des lettres de change ou des billets à ordre ;
+
+4° Le fait d'enregistrer ou faire enregistrer sur un fichier, en méconnaissance des dispositions de l'article L. 312-22, le nom des personnes faisant usage de la faculté de rétractation ;
+
+5° Le fait de faire signer par un même client une ou plusieurs offres de contrat de crédit d'un montant total en capital supérieur à la valeur payable à crédit du bien acheté ou de la prestation de services fournie.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 67 · Code de la consommation - art. L311-50, alinéas 1 et 6 (Ab)
+
+###### Article L341-16
+
+Tout manquement du vendeur aux obligations prévues à l'article L. 312-42 relatif au prix de vente d'un bien soumis à une opération de crédit gratuit est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+Tout manquement du prêteur aux obligations prévues à l'article L. 312-43 relatif à la conclusion d'un contrat de crédit proposé concomitamment à une opération de crédit gratuit est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 68 · Code de la consommation - art. L311-50, alinéas 1 et 7 (Ab)
+
+###### Article L341-17
+
+Tout manquement du vendeur ou du prestataire à l'obligation, prévue à l'article L. 312-45, de préciser dans le contrat que le paiement du prix est acquitté à l'aide d'un crédit est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 69 · Code de la consommation - art. L311-50, alinéas 1 et 5 (Ab)
+
+###### Article L341-18
+
+Le fait pour le vendeur ou le prestataire de services de ne pas rembourser les sommes dues à l'acheteur en cas de résolution du contrat de vente ou de prestation de services, en méconnaissance des dispositions de l'article L. 312-53, est passible d'une amende administrative dont le montant ne peut excéder 300 000 euros pour une personne physique et 1 500 000 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 70 · Code de la consommation - art. L311-50,alinéa 8 (Ab)
+
+###### Article L341-19
+
+Tout manquement du prêteur ou de l'intermédiaire de crédit aux obligations concernant les crédits renouvelables prévues par les articles L. 312-62 et L. 312-63 relatifs à l'information précontractuelle, par les articles L. 312-64 à L. 312-66 relatifs au formalisme du contrat de crédit renouvelable, par l'article L. 312-67 relatif à la mention “ carte de crédit ”, par l'article L. 312-68 relatif aux avantages liés à la carte à laquelle est assorti le crédit renouvelable, par l'article L. 312-71 relatif à l'état actualisé de l'exécution du contrat de crédit renouvelable et par les articles L. 312-75 à L. 312-83 relatifs à la reconduction est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 71 · Code de la consommation - art. L311-42, renvois sanctions (Ab)
+
+###### Article L341-20
+
+Tout manquement du prêteur aux obligations prévues aux articles L. 312-90 et L. 312-91 en matière de réduction ou résiliation de l'autorisation de découvert et à celles prescrites à l'article L. 312-93 en matière de réduction ou résiliation du dépassement est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au III de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, par dérogation au II, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Ordonnance n°2016-301 du 14 mars 2016 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 72 · Code de la consommation - art. L311-45, renvoi sanction (Ab)
 
 ### Section 2 : Crédit immobilier
 
@@ -341,6 +622,97 @@ En cas de défaut de mention ou de mention erronée du taux effectif global pré
 Lorsque le prêteur est déchu du droit aux intérêts dans les conditions prévues à l'alinéa précédent, l'emprunteur n'est tenu qu'au seul remboursement du capital suivant l'échéancier prévu ainsi que, le cas échéant, au paiement des intérêts dont le prêteur n'a pas été déchu. Les sommes perçues au titre des intérêts, qui sont productives d'intérêts au taux de l'intérêt légal à compter du jour de leur versement, sont restituées par le prêteur ou imputées sur le capital restant dû.
 
 > Ordonnance n°2019-740 du 17 juillet 2019 - art. 1
+
+#### Sous-section 2 : Sanctions administratives
+
+
+##### Article L341-49
+
+Tout manquement à l'obligation prévue à l'article L. 314-5 de mentionner le taux effectif global exprimé avec une précision d'au moins une décimale est passible d'une amende administrative dont le montant ne peut excéder 150 000 euros pour une personne physique et 750 000 euros pour une personne morale.
+
+Le maximum de l'amende encourue est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 74 · Code de la consommation - art. L313-2, alinéas 2 et 3 (Ab) · Code de la consommation - art. L341-36 (MMN) · Code monétaire et financier - art. L313-4 (V)
+
+#### Sous-section 3 : Sanctions pénales
+
+
+##### Article L341-50
+
+Le fait de consentir à autrui un prêt usuraire ou d'apporter à quelque titre et de quelque manière que ce soit, directement ou indirectement, son concours à l'obtention ou à l'octroi d'un prêt usuraire ou d'un prêt qui deviendrait usuraire au sens de l'article L. 314-6 du fait de son concours est puni d'un emprisonnement de deux ans et d'une amende de 300 000 euros.
+En cas de condamnation, le tribunal peut en outre ordonner :
+1° La publication intégrale, ou par extraits, de sa décision, aux frais du condamné, dans les journaux qu'il désigne, ainsi que l'affichage de cette décision dans les conditions prévues à l'article 131-35 du code pénal ;
+2° La fermeture, pour une durée de cinq ans au plus ou définitive, de l'entreprise dont l'une des personnes chargées de l'administration ou de la direction est condamnée en application de l'alinéa premier du présent article, assortie éventuellement de la nomination d'un administrateur ou d'un liquidateur ;
+3° L'interdiction, suivant les modalités prévues par l'article 131-27 du code pénal, soit d'exercer une fonction publique ou d'exercer l'activité professionnelle ou sociale dans l'exercice ou à l'occasion de l'exercice de laquelle l'infraction a été commise, soit d'exercer une profession commerciale ou industrielle, de diriger, d'administrer, de gérer ou de contrôler à un titre quelconque, directement ou indirectement, pour son propre compte ou pour le compte d'autrui, une entreprise commerciale ou industrielle ou une société commerciale. Ces interdictions d'exercice ne peuvent excéder une durée de cinq ans. Elles peuvent être prononcées cumulativement.
+En cas de fermeture, le tribunal fixe la durée pendant laquelle le délinquant ou l'entreprise doit continuer à payer à son personnel les salaires, indemnités et rémunérations de toute nature auxquels celui-ci avait droit jusqu'alors ; cette durée ne saurait excéder trois mois.
+
+> Ordonnance n°2016-351 du 25 mars 2016 - art. 5 · Code de la consommation - art. L313-5, hors prescription (Ab) · Code de la consommation - art. L341-37 (MMN)
+
+### Section 5 : Règle de conduite, rémunération et formation
+
+
+#### Article L341-51-1
+
+Toute violation de l'interdiction prévue au troisième alinéa de l'article L. 314-23 de rémunérer un vendeur en fonction du taux du crédit ou du type de crédit qu'il a fait contracter est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+Toute violation, par un vendeur, de l'interdiction prévue au troisième alinéa de l'article L. 314-23 d'être rémunéré en fonction du taux de crédit ou du type de crédit qu'il a fait contracter est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+Le maximum de l'amende encourue est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 78
+
+#### Article L341-52
+
+Le fait de rémunérer ou de faire rémunérer les personnels mentionnés aux quatrième et septième alinéas de l'article L. 314-23 dans des conditions contraires à ces dispositions est puni d'une amende de 30 000 euros.
+
+> Ordonnance n°2016-351 du 25 mars 2016 - art. 5
+
+#### Article L341-52-1
+
+Tout manquement aux obligations prévues aux articles L. 314-24 et L. 314-25 en matière de formation est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+Le maximum de l'amende encourue est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 79
+
+### Section 5 bis : Dispositions relatives à la mise à disposition ou remise d'informations ou documents sur tout autre support durable que le papier
+
+
+#### Article L341-52-2
+
+Tout manquement aux obligations prévues au troisième alinéa de l'article L. 314-27 relatif à l'information de l'emprunteur de son droit de s'opposer à l'utilisation d'un support autre que papier, aux articles L. 314-28 relatif à l'exercice du droit d'opposition à l'utilisation d'un support autre que papier et L. 314-29 relatif à l'information de l'emprunteur de la disponibilité des documents sur l'espace personnel sécurisé, ainsi qu'aux obligations relatives aux délais prévus à l'article L. 314-30 est passible d'une amende administrative dont le montant ne peut excéder 1 500 euros pour une personne physique et 7 500 euros pour une personne morale.
+
+Le maximum de l'amende encourue est doublé en cas de réitération du manquement dans un délai de deux ans à compter de la date à laquelle la première décision de sanction est devenue définitive.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 80
 
 ### Section 6 : Prêt viager hypothécaire
 

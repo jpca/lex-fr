@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-reglementaire-nouvelle — annexes"
-version_du: 2026-10-01
-articles: 15
+version_du: 2026-11-20
+articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -295,6 +295,502 @@ Conformément au deuxième alinéa de l'article L. 224-99, l'exercice du droit d
 Conformément au troisième alinéa du même article, le consommateur-vendeur ne dispose pas d'un droit de rétractation pour les opérations d'or investissement.
 
 > Décret n°2016-884 du 29 juin 2016 - art · Décret n°2017-1166 du 12 juillet 2017 - art. 6
+
+## Article Annexe à l'article R312-5
+
+Informations précontractuelles européennes normalisées en matière de crédit aux consommateurs
+
+ Attention ! Un crédit coûte de l'argent et doit être remboursé
+
+ Informations essentielles
+
+ Partie I [Toujours sur la première page]
+
+ |
+
+ Prêteur
+
+ Le cas échéant
+
+ Intermédiaire de crédit
+ |
+
+ [Identité]
+
+ [Identité]
+
+ |
+
+ Montant total du crédit
+
+ Il s'agit du plafond ou du total des sommes mises à disposition au titre du contrat de crédit. Pour les opérations de location avec option d'achat, il s'agit du prix au comptant du bien loué.
+ |
+
+ |
+
+ Durée du contrat de crédit
+ |
+
+ |
+
+ Le taux débiteur ou, le cas échéant, les différents taux débiteurs qui s'appliquent au contrat de crédit
+ |
+
+ [%
+
+ - fixe, ou
+
+ - variable,
+
+ - périodes]
+
+ Préciser la nature du taux : fixe ou variable (avec l'indice ou le taux de référence applicable au taux débiteur initial) ou révisable
+
+ Préciser les périodes, conditions et procédures d'adaptation du taux débiteur ou de chaque taux s'il y a plusieurs taux débiteurs.
+
+ Lorsque le taux est révisable, indiquer la période de validité du taux (ou : taux en vigueur au …) et la fréquence de modification du taux (ou l'information selon laquelle le taux sera/ peut être modifié en cours de contrat par décision du prêteur).
+
+ |
+
+ Taux annuel effectif global (TAEG)
+
+ Il s'agit du coût total exprimé en pourcentage annuel du montant total du crédit
+
+ Le TAEG vous permet de comparer différentes offres
+ |
+
+ |
+
+ Montant total que vous devrez payer
+
+ Il s'agit du montant du capital emprunté majoré des intérêts et des coûts éventuels liés à votre crédit.
+ |
+
+ [La somme du montant total du crédit et du coût total du crédit pour l'emprunteur]
+
+ |
+
+ Le cas échéant
+
+ Le crédit est consenti sous la forme d'un paiement différé pour des biens ou des services précis ou est un crédit affecté servant à financer l'acquisition de biens ou la prestation de services déterminés
+
+ Nom du bien/service
+
+ Prix au comptant
+
+ En cas de location avec option d'achat :
+
+ - La description du bien loué
+
+ - Le prix à acquitter en cas d'achat en fin de location
+ |
+
+ |
+
+ Frais et indemnités en cas de retard de paiement
+ |
+
+ Vous devrez payer [… (taux d'intérêt applicable et modalités d'adaptation et de calcul, et, le cas échéant, frais d'inexécution)] en cas de retard de paiement.
+
+ Partie II [Si les éléments suivants ne peuvent pas être présentés sur la première page, ils sont présentés dans la première partie du formulaire, sur la deuxième page]
+
+ |
+
+ Les échéances et, le cas échéant, l'ordre selon lequel elles sont réparties
+ |
+
+ Vous devrez payer ce qui suit : [Le montant, le nombre et la périodicité des paiements que l'emprunteur doit effectuer]
+
+ Les intérêts et/ou les frais seront dus de la façon suivante :
+
+ |
+
+ Avertissement relatif aux conséquences des défauts ou retards de paiement
+
+ Les défauts ou retards de paiement risquent d'avoir de graves conséquences pour vous (par exemple vente forcée) et de vous rendre plus difficile l'obtention d'un crédit à l'avenir.
+ |
+
+ |
+
+ Droit de rétractation
+
+ Vous disposez d'un délai de 14 jours calendaires pour revenir sur votre engagement vis-à-vis du contrat de crédit.
+ |
+
+ Oui/Non
+
+ |
+
+ Remboursement anticipé
+
+ Vous avez le droit de procéder à tout moment au remboursement anticipé, total ou partiel, du crédit.
+
+ Le cas échéant, vous avez le droit d'acheter par anticipation le bien loué pour les opérations de location avec option d'achat.
+
+ Le cas échéant
+
+ Le prêteur a droit à une indemnité en cas de remboursement anticipé.
+
+ Le cas échéant
+
+ Le prêteur a droit à une indemnité en cas d'achat par anticipation pour les opérations de location-vente et de location avec option d'achat.
+ |
+
+ Oui
+
+ |
+
+ Prêteur
+
+ Adresse géographique
+
+ Numéro de téléphone
+
+ Adresse électronique
+
+ Adresse internet (*)
+ |
+
+ |
+
+ Le cas échéant
+
+ Intermédiaire de crédit
+
+ Adresse géographique
+
+ Numéro de téléphone
+
+ Adresse électronique
+
+ Adresse internet (*)
+ |
+
+ 1. Description des principales caractéristiques du produit de crédit
+
+ |
+
+ Le type de crédit
+ |
+
+ |
+
+ Les conditions régissant la mise à disposition des fonds
+
+ Il s'agit de la façon dont vous obtiendrez l'argent et du moment auquel vous l'obtiendrez.
+
+ Le cas échéant
+
+ D'autres modalités de mise à disposition des fonds pour le type de contrat de crédit concerné peuvent donner lieu à l'application de taux annuel effectifs globaux plus élevés.
+ |
+
+ [Lorsque le contrat de crédit offre à l'emprunteur différentes possibilités quant à la mise à disposition du crédit, assorties de frais ou de taux débiteurs différents, et que le prêteur applique l'hypothèse énoncée au 2° de la partie II de l'annexe à l'article R. 314-3, insérer la mention du fait que d'autres modalités de mise à disposition des fonds pour le type de crédit concerné peuvent donner lieu à l'application de taux annuels effectifs globaux plus élevés]
+
+ |
+
+ Le cas échéant
+
+ Sûretés exigées
+
+ Il s'agit d'une description de la sûreté que vous devez fournir en relation avec le contrat de crédit.
+ |
+
+ [Type de sûretés]
+
+ |
+
+ Le cas échéant
+
+ Les remboursements n'entraînent pas un amortissement immédiat du capital.
+ |
+
+ |
+
+ Le cas échéant
+
+ Le prix a été personnalisé, en tout ou partie, sur la base d'une prise de décision automatisée.
+ |
+
+ 2. Coûts du crédit
+
+ |
+
+ Le cas échéant
+
+ Les différents taux débiteurs qui s'appliquent au contrat de crédit
+ |
+
+ [%
+
+ - fixe, ou
+
+ - variable (avec l'indice ou le taux de référence applicable au taux débiteur initial),
+
+ - périodes,
+
+ - les conditions régissant l'application de chaque taux débiteur,
+
+ - les périodes, les conditions et les procédures d'adaptation de chaque taux débiteur]
+
+ Indiquer le taux exprimé en % :
+
+ Préciser la nature du taux : fixe ou variable (avec l'indice ou le taux de référence applicable au taux débiteur initial) ou révisable
+
+ Préciser les périodes, conditions et procédures d'adaptation du taux débiteur ou de chaque taux s'il y a plusieurs taux débiteurs.
+
+ Lorsque le taux est révisable, indiquer la période de validité du taux (ou : taux en vigueur au …) et la fréquence de modification du taux (ou l'information selon laquelle le taux sera/ peut être modifié en cours de contrat par décision du prêteur.]
+
+ |
+
+ Exemple représentatif illustrant le taux annuel effectif global (TAEG) et le montant total dû par l'emprunteur
+ |
+
+ [% Donner ici un exemple représentatif qui mentionne toutes les hypothèses utilisées pour calculer le taux annuel effectif global]
+
+ |
+
+ Est-il obligatoire de souscrire, pour l'obtention du crédit ou pour son obtention aux conditions particulières prévues par les clauses et conditions commerciales :
+
+ - une police d'assurance garantissant le crédit, ou
+
+ - un autre contrat de service accessoire ?
+
+ Si les coûts de ces services ne sont pas connus du prêteur, ils ne sont pas inclus dans le TAEG.
+
+ Lorsqu'une assurance est proposée ou exigée par le prêteur, coût de cette assurance exprimé à l'aide d'un exemple chiffré en taux annuel effectif de l'assurance, en montant total dû en euro et par mois sur la base de la cotisation mensuelle la plus élevée.
+ |
+
+ Oui/non [si oui, préciser le type d'assurance]
+
+ Oui/non [si oui, préciser le type de service accessoire]
+
+ |
+
+ Coûts liés
+
+ |
+
+ Le cas échéant
+
+ Frais pour la tenue d'un ou de plusieurs comptes obligatoires pour enregistrer tant les opérations de paiement que les prélèvements
+ |
+
+ |
+
+ Le cas échéant
+
+ Montant des coûts d'utilisation d'un moyen particulier de paiement (par exemple une carte de crédit)
+ |
+
+ |
+
+ Le cas échéant
+
+ Tout autre coût lié au contrat de crédit
+ |
+
+ |
+
+ Le cas échéant
+
+ Conditions dans lesquelles les coûts susmentionnés liés au contrat de crédit peuvent être modifiés
+ |
+
+ |
+
+ Le cas échéant
+
+ Obligation de payer des frais de notaire
+ |
+
+ 3. Autres aspects juridiques importants
+
+ |
+
+ Le cas échéant
+
+ Le prêteur a droit à une indemnité en cas de remboursement anticipé.
+
+ Le cas échéant
+
+ Le prêteur a droit à une indemnité en cas d'achat par anticipation pour les opérations de location-vente et de location avec option d'achat.
+ |
+
+ [Fixation de l'indemnité (méthode de calcul) conformément aux dispositions du code de la consommation]
+
+ |
+
+ Consultation d'une base de données
+
+ Le prêteur doit vous informer immédiatement et sans frais du résultat de la consultation d'une base de données si une demande de crédit est rejetée sur la base d'une telle consultation.
+ |
+
+ |
+
+ Droit à un projet de contrat de crédit
+
+ Vous avez le droit d'obtenir gratuitement, sur demande, un exemplaire du projet de contrat de crédit. Cette disposition s'applique si, au moment de votre demande, le prêteur est disposé, à conclure le contrat de crédit avec vous.
+ |
+
+ |
+
+ Le cas échéant
+
+ Le délai pendant lequel le prêteur est lié par les informations précontractuelles.
+ |
+
+ Les informations contenues dans le présent formulaire sont valables du […] au […].
+
+ |
+
+ Concernant le recours
+
+ Vous avez le droit de recourir à des procédures extrajudiciaires de réclamation et de recours.
+ |
+
+ [Procédures extrajudiciaires de réclamation et de recours accessibles à l'emprunteur et modalités d'accès]
+
+ |
+
+ Avertissement concernant les conséquences juridiques et financières du non-respect
+
+ Le non-respect des engagements liés au contrat de crédit autres que les retards ou défauts de paiement pourrait avoir de graves conséquences pour vous.
+ |
+
+ |
+
+ Calendrier de remboursement
+ |
+
+ [Calendrier de remboursement contenant tous les paiements et remboursements à effectuer par l'emprunteur pendant la durée du contrat de crédit, y compris les paiements pour d'éventuels services accessoires]
+
+ Dans le cas d'une autorisation de découvert ou d'un crédit renouvelable, le calendrier de remboursement repose sur un exemple représentatif d'une utilisation en totalité et en une seule fois du montant de cette autorisation ou du montant de crédit disponible, sur toute la durée d'utilisation de l'autorisation de découvert ou du crédit renouvelable au taux débiteur convenu.
+
+ Le cas échéant
+
+ 4. Informations complémentaires en cas de vente à distance de services financiers
+
+ |
+
+ a) Relatives au prêteur
+ |
+
+ |
+
+ Le cas échéant
+
+ Représentant du prêteur dans l'État membre dans lequel vous résidez
+
+ Adresse
+
+ Numéro de téléphone
+
+ Adresse électronique
+
+ Adresse internet (*)
+ |
+
+ [Identité]
+
+ [Adresse géographique à utiliser par l'emprunteur]
+
+ |
+
+ Le cas échéant
+
+ Enregistrement
+ |
+
+ [Le registre du commerce dans lequel le prêteur est inscrit et son numéro d'enregistrement ou un moyen équivalent d'identification dans ce registre]
+
+ |
+
+ Le cas échéant
+
+ L'autorité de surveillance
+ |
+
+ |
+
+ b) Relatives au contrat de crédit
+
+ |
+
+ Le cas échéant
+
+ Exercice du droit de rétractation
+ |
+
+ [Instructions pratiques pour l'exercice du droit de rétractation indiquant, entre autres, la période pendant laquelle ce droit peut être exercé, l'adresse à laquelle la notification de ce droit doit être envoyée et les conséquences du non-exercice du droit de rétractation]
+
+ |
+
+ Le cas échéant
+
+ La législation sur laquelle le prêteur se fonde pour établir des relations avec vous avant la conclusion du contrat de crédit
+ |
+
+ |
+
+ Le cas échéant
+
+ Clause concernant la législation applicable au contrat de crédit et/ou la juridiction compétente
+ |
+
+ [Mentionner la clause pertinente ici]
+
+ |
+
+ Le cas échéant
+
+ Régime linguistique
+ |
+
+ Les informations et les conditions contractuelles seront fournies en [langue]. Avec votre accord, nous comptons communiquer en [langue/langues] pendant la durée du contrat de crédit.
+
+ (*) : Les informations suivies de ce signe sont facultatives pour le prêteur.
+
+"Le cas échéant" : lorsque cette mention est indiquée, le prêteur doit remplir la case de la colonne de droite si l'information est pertinente pour le type de crédit concerné ou supprimer l'information ou toute la ligne si l'information n'est pas pertinente pour le type de crédit concerné.
+
+ Les explications qui figurent en italique devraient aider l'emprunteur à mieux comprendre les chiffres.
+
+ Les indications qui figurent entre crochets sont des explications destinées au prêteur ou à l'intermédiaire de crédit et doivent être remplacées par les informations correspondantes.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 15
+
+## Article Annexe à l'article R312-9
+
+Modèle type de bordereau détachable
+
+Bordereau de rétractation
+
+A renvoyer au plus tard quatorze jours après la date de votre acceptation du contrat de crédit.
+
+Le délai commence à courir à compter du jour de votre acceptation de l'offre de contrat de crédit.
+
+La présente rétractation n'est valable que si elle est adressée, lisiblement et parfaitement remplie, avant l'expiration des délais rappelés ci-dessus, par lettre recommandée avec accusé de réception (1), à (identité et adresse du prêteur).
+
+Je soussigné (*), ........................, déclare renoncer à l'offre de crédit de (*) ..................... euros que j'avais acceptée le (*) .................... pour l'acquisition de (*) (2) .................... (précisez le bien acheté ou le service fourni) chez (*) (2) (vendeur ou prestataire de services, nom et ville).
+
+Date et signature de l'emprunteur (et du co-emprunteur le cas échéant).
+
+(*) Mention de la main de l'emprunteur. (1) Mention facultative. (2) Lorsque le crédit sert exclusivement à financer la fourniture de biens particuliers ou la prestation de services particuliers, mentionnés par le contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 16
 
 ## Article Annexe à l'article D312-26
 
@@ -1362,6 +1858,197 @@ Les différentes garanties peuvent faire l'objet de contrats séparés.
 Conformément à la loi, dès aujourd'hui et jusqu'à 12 mois après la signature de l'offre de prêt, voire au-delà si votre contrat de prêt le prévoit, vous pouvez souscrire une assurance auprès de l'assureur de votre choix et la proposer en garantie au prêteur. Celui-ci ne peut pas la refuser si elle présente un niveau de garantie équivalent au contrat d'assurance qu'il vous a proposé.
 
 > Décret n°2016-884 du 29 juin 2016 - art
+
+## Article Annexe à l'article R314-3
+
+PARTIE I : Equation de base traduisant l'équivalence des prêts, d'une part, et des remboursements et charges, d'autre part.
+
+L'équation de base, qui définit le taux annuel effectif global (TAEG), exprime sur base annuelle l'égalité entre, d'une part, la somme des valeurs actualisées des utilisations du crédit et, d'autre part, la somme des valeurs actualisées des montants des remboursements et paiements des frais, soit :
+
+Vous pouvez consulter l'image dans le fac-similé du JO
+
+n º 0151 du 30/06/2016, texte n º 62
+
+ https :// www. legifrance. gouv. fr/ jo _ pdf. do ? id = JORFTEXT000032797752
+
+-Signification des lettres et symboles :
+
+-X est le TAEG ;
+
+-m désigne le numéro d'ordre de la dernière utilisation effectuée sur le crédit ;
+
+-k désigne le numéro d'ordre d'une utilisation effectuée sur le crédit, donc 1 ≤ k ≤ m ;
+
+-Ck est le montant de l'utilisation effectuée sur le crédit numéro k ;
+
+-tk désigne l'intervalle de temps, exprimé en années et fractions d'année, entre la date de la première utilisation effectuée sur le crédit et la date de chacune des utilisations suivantes effectuées, donc t 1 = 0 ;
+
+-m'est le numéro d'ordre du dernier remboursement ou paiement de frais ;
+
+-l est le numéro d'ordre d'un remboursement ou paiement de frais ;
+
+-Dl est le montant d'un remboursement ou paiement de frais ;
+
+-sl est l'intervalle de temps, exprimé en années et fractions d'années, entre la date de la première utilisation effectuée sur le crédit et la date de chaque remboursement ou paiement de frais.
+
+PARTIE II-Calcul du Taux annuel effectif global (TAEG) pour les crédits encadrés par les articles L. 312-1 et suivants et par les articles L. 315-1 et suivants.
+
+Remarques
+
+a) Les sommes versées de part et d'autre à différents moments ne sont pas nécessairement égales et ne sont pas nécessairement versées à des intervalles égaux ;
+
+b) La date initiale est celle du premier prêt ;
+
+c) L'écart entre les dates utilisées pour le calcul du TAEG, ainsi que pour celui du taux débiteur, est exprimé en années ou en fractions d'années. Une année compte 365 jours, ou, pour les années bissextiles, 366 jours, 52 semaines ou 12 mois normalisés. Un mois normalisé compte 30,416 66 jours (c'est-à-dire 365/12), que l'année soit bissextile ou non ;
+
+Lorsque l'écart entre les dates utilisées pour le calcul ne peut être exprimé en nombre entier de semaines, de mois ou d'années, il est exprimé en nombre entier de l'une de ces périodes en combinaison avec un nombre de jours.
+
+ En cas d'utilisation de jours :
+
+ i) chaque jour est compté, y compris les weekends et les jours fériés ;
+
+ ii) l'intervalle de temps est calculé par périodes normalisées et ensuite par jours en remontant jusqu'à la date du prélèvement initial ;
+
+ iii) la durée en jours est obtenue en excluant le premier jour et en incluant le dernier et elle est exprimée en années en divisant le nombre obtenu par le nombre de jours (365 ou 366) de l'année complète en remontant du dernier jour au même jour de l'année précédente.
+
+d) Le résultat du calcul est exprimé avec une exactitude d'au moins une décimale. Lorsque le chiffre est arrondi à une décimale particulière, la règle suivante est d'application : si le chiffre de la décimale suivant cette décimale particulière est supérieur ou égal à 5, le chiffre de cette décimale particulière sera augmenté de 1.
+
+Hypothèses
+
+Le calcul du taux annuel effectif global se fait, le cas échéant, conformément aux hypothèses suivantes :
+
+1° Si un contrat de crédit laisse au consommateur le libre choix quant au mode d'utilisation du crédit, le montant total du crédit est réputé entièrement et immédiatement utilisé ;
+
+2° Si un contrat de crédit laisse en général au consommateur le libre choix quant au mode d'utilisation du crédit, mais prévoit parmi les divers modes d'utilisation une limite quant au montant et à la durée, le montant du crédit est réputé utilisé à la date la plus proche prévue dans le contrat et conformément à ces limites de mode d'utilisation ;
+
+3° Si un contrat de crédit offre au consommateur différentes possibilités quant au mode d'utilisation du crédit, assorties de frais ou de taux débiteurs différents, le montant total du crédit est réputé utilisé au taux débiteur le plus élevé et avec les frais les plus élevés dans la catégorie d'opérations la plus fréquemment utilisée dans ce type de contrat de crédit ;
+
+4° En cas de facilité de découvert, le montant total du crédit est réputé utilisé en totalité et pour la durée totale du contrat de crédit. Si la durée de la facilité de découvert n'est pas connue, le taux annuel effectif global est calculé en partant de l'hypothèse que la durée du crédit est de trois mois ;
+
+5° En cas de contrat de crédit sans durée fixe, y compris les crédits qui doivent être remboursés en totalité dans ou après un délai donné mais qui, une fois remboursés, sont disponibles pour une nouvelle utilisation, et autre qu'une facilité de découvert ou qu'un contrat de prêt mentionné aux articles L. 315-1 et L. 315-2 :
+
+a) Le crédit est réputé être octroyé pour une durée d'un an à partir de la date d'utilisation initiale, et le paiement final effectué par le consommateur liquide le solde du capital, les intérêts et les autres frais éventuels ;
+
+b) Le capital est supposé être remboursé par le consommateur en mensualités égales, le remboursement débutant un mois après la date de l'utilisation initiale. Toutefois, dans les cas où le capital doit être remboursé en totalité uniquement, en un seul versement, à l'intérieur de chaque période de paiement, les utilisations et les remboursements successifs de la totalité du capital par le consommateur sont supposés être effectués sur la durée d'un an. Les intérêts et autres frais sont appliqués conformément à ces utilisations et remboursements du capital, d'une part, et aux dispositions du contrat de crédit, d'autre part ;
+
+5° bis Pour les contrats de prêts mentionnés aux articles L. 315-1 et L. 315-2, le crédit, pour la seule vérification des dispositions relatives à l'usure, est réputé octroyé pour une durée de dix ans à la date de formation du contrat de prêt. Le paiement final liquide le solde du capital, les intérêts et les autres frais éventuels ;
+
+6° En cas de contrats de crédit autres que les découverts et les contrats de crédits sans durée fixe visés dans les hypothèses des points 4° et 5° :
+
+a) Si la date ou le montant d'un remboursement de capital devant être effectué par le consommateur ne peuvent être établis, le remboursement est réputé être effectué à la date la plus proche prévue dans le contrat de crédit et pour le montant le plus bas prévu dans le contrat ;
+
+b) Si la date de conclusion du contrat de crédit n'est pas connue, la date d'utilisation initiale est réputée être la date qui correspond à l'intervalle le plus court entre cette date et la date du premier paiement que le consommateur doit effectuer ;
+
+7° Si la date ou le montant d'un paiement devant être effectué par le consommateur ne peuvent être établis sur la base du contrat de crédit ou des hypothèses exposées aux points 4°, 5° ou 6°, le paiement est réputé être effectué aux dates et conditions requises par le prêteur et, lorsque celles-ci ne sont pas connues :
+
+a) Les frais d'intérêts sont payés en même temps que les remboursements du capital ;
+
+b) Les frais autres que d'intérêts, exprimés sous la forme d'une somme unique, sont payés à la date de conclusion du contrat de crédit ;
+
+c) Les frais autres que d'intérêts, exprimés sous la forme de paiements multiples, sont payés à intervalles réguliers, à partir de la date du premier remboursement du capital, et si le montant de ces paiements n'est pas connu, les montants sont réputés égaux ;
+
+d) Le paiement final liquide le solde du capital, les intérêts et les autres frais éventuels ;
+
+8° Si le plafond du crédit n'a pas encore été arrêté, le plafond est supposé être de 1 500 € ;
+
+9° Si des taux débiteurs et des frais différents sont proposés pendant une période limitée ou pour un montant limité, le taux débiteur et les frais sont réputés être le taux le plus élevé pendant la durée totale du contrat de crédit ;
+
+10° Pour les contrats de crédit aux consommateurs pour lesquels un taux débiteur fixe a été convenu dans le cadre de la période initiale, à la fin de laquelle un nouveau taux débiteur est établi et est ensuite périodiquement ajusté en fonction d'un indicateur convenu, le calcul du taux annuel effectif global part de l'hypothèse que, à compter de la fin de la période à taux débiteur fixe, le taux débiteur est le même qu'au moment du calcul du taux annuel effectif global, en fonction de la valeur de l'indicateur convenu à ce moment-là.
+
+PARTIE III-Calcul du Taux annuel effectif global (TAEG) pour les crédits encadrés par les articles L. 313-1 et suivants.
+
+Remarques
+
+a) Les sommes versées de part et d'autre à différents moments ne sont pas nécessairement égales et ne sont pas nécessairement versées à des intervalles égaux ;
+
+b) La date initiale est celle de la première utilisation du crédit ;
+
+c) L'écart entre les dates utilisées pour le calcul du TAEG, ainsi que pour celui du taux débiteur, est exprimé en années ou en fractions d'années. Une année compte 365 jours, ou, pour les années bissextiles, 366 jours, 52 semaines ou 12 mois normalisés. Un mois normalisé compte 30,416 66 jours (c'est-à-dire 365/12), que l'année soit bissextile ou non.
+
+Lorsque l'écart entre les dates utilisées pour le calcul ne peut être exprimé en nombre entier de semaines, de mois ou d'années, il est exprimé en nombre entier de l'une de ces périodes en combinaison avec un nombre de jours. En cas d'utilisation de jours :
+
+i) chaque jour est compté, y compris les weekends et les jours fériés ;
+
+ii) l'intervalle de temps est calculé par périodes normalisées et ensuite par jours en remontant jusqu'à la date du prêt initial ;
+
+iii) la durée en jours est obtenue en excluant le premier jour et en incluant le dernier et elle est exprimée en années en divisant le nombre obtenu par le nombre de jours (365 ou 366) de l'année complète en remontant du dernier jour au même jour de l'année précédente ;
+
+d) Le résultat du calcul est exprimé avec une exactitude d'au moins une décimale. Lorsque le chiffre est arrondi à une décimale particulière, la règle suivante est d'application : si le chiffre de la décimale suivant cette décimale particulière est supérieur ou égal à 5, le chiffre de cette décimale particulière sera augmenté de 1 ;
+
+e) On peut réécrire l'équation en n'utilisant qu'une seule sommation et en utilisant la notion de flux (A k), qui seront positifs ou négatifs, c'est-à-dire respectivement payés ou perçus aux périodes 1 à n exprimées en années, soit :
+
+Vous pouvez consulter l'image dans le fac-similé du JO
+
+n º 0151 du 30/06/2016, texte n º 62
+
+ https :// www. legifrance. gouv. fr/ jo _ pdf. do ? id = JORFTEXT000032797752
+
+S étant le solde des flux actualisés et dont la valeur sera nulle si on veut conserver l'équivalence des flux.
+
+Hypothèses
+
+Le calcul du taux annuel effectif global se fait, le cas échéant, conformément aux hypothèses suivantes :
+
+1° Si un contrat de crédit laisse au consommateur le libre choix quant au mode d'utilisation du crédit, le montant total du crédit est réputé entièrement et immédiatement utilisé ;
+
+2° Si un contrat de crédit offre au consommateur différentes possibilités quant au mode d'utilisation du crédit, assorties de frais ou de taux débiteurs différents, le montant total du crédit est réputé utilisé au taux débiteur le plus élevé et avec les frais les plus élevés dans la catégorie d'opérations la plus fréquemment utilisée dans ce type de contrat de crédit ;
+
+3° Si un contrat de crédit laisse en général au consommateur le libre choix quant au mode d'utilisation du crédit, mais prévoit parmi les divers modes d'utilisation une limite quant au montant et à la durée, le montant du crédit est réputé utilisé à la date la plus proche prévue dans le contrat et conformément à ces limites de mode d'utilisation ;
+
+4° Si des taux débiteurs et des frais différents sont proposés pendant une période limitée ou pour un montant limité, le taux débiteur et les frais les plus élevés sont réputés être le taux débiteur et les frais pendant la durée totale du contrat de crédit ;
+
+5° Pour les contrats de crédit pour lesquels un taux débiteur fixe a été convenu dans le cadre de la période initiale, à la fin de laquelle un nouveau taux débiteur est établi et est ensuite périodiquement ajusté en fonction d'un indicateur ou d'un taux de référence interne convenu, le calcul du TAEG part de l'hypothèse que, à la fin de la période à taux débiteur fixe, le taux débiteur est le même qu'au moment du calcul du TAEG, en fonction de la valeur, à ce moment-là, de l'indicateur ou du taux de référence interne convenu, sans être inférieur, cependant, au taux débiteur fixe ;
+
+6° Si le plafond du crédit n'a pas encore été arrêté, le plafond est supposé être de 170 000 EUR. En cas de contrats de crédit, autres que les cautionnements ou les garanties, dont le but n'est pas d'acquérir ou de conserver un droit de propriété sur un bien immobilier ou un terrain, de découverts, de cartes de crédit, ce plafond est supposé être de 1 500 EUR ;
+
+7° En cas de contrats de crédit autres que les découverts, les crédits ponts ou relais, les contrats de crédit en fonds partagés, les cautionnements ou les garanties et les crédits à durée indéterminée visés dans les hypothèses des points 9°, 10°, 11°, 12° et 13° :
+
+i) si la date ou le montant d'un remboursement de capital devant être effectué par le consommateur ne peuvent être établis, le remboursement est réputé être effectué à la date la plus proche prévue dans le contrat de crédit et pour le montant le plus bas prévu dans le contrat ;
+
+ii) si l'intervalle entre la date d'utilisation initiale et celle du premier paiement devant être effectué par le consommateur ne peut pas être établi, il est supposé être l'intervalle le plus court ;
+
+8° Si la date ou le montant d'un paiement devant être effectué par le consommateur ne peuvent être établis sur la base du contrat de crédit ou des hypothèses exposées aux points 7°, 9°, 10°, 11°, 12°, et 13°, le paiement est réputé être effectué aux dates et aux conditions requises par le prêteur et, lorsque celles-ci ne sont pas connues ;
+
+i) les frais d'intérêts sont payés en même temps que les remboursements du capital ;
+
+ii) les frais autres que d'intérêts, exprimés sous la forme d'une somme unique, sont payés à la date de conclusion du contrat de crédit ;
+
+iii) les frais autres que d'intérêts, exprimés sous la forme de paiements multiples, sont payés à intervalles réguliers, à partir de la date du premier remboursement du capital, et si le montant de ces paiements n'est pas connu, les montants sont réputés égaux ;
+
+iv) le paiement final liquide le solde du capital, les intérêts et les autres frais éventuels ;
+
+9° En cas de facilité de découvert, le montant total du crédit est réputé utilisé en totalité et pour la durée totale du contrat de crédit. Si la durée de la facilité de découvert n'est pas connue, on calcule le TAEG en partant de l'hypothèse que la durée du crédit est de trois mois ;
+
+10° En cas de crédit pont ou relais, le montant total du crédit est réputé utilisé en totalité et pour la durée totale du contrat de crédit. Si la durée du contrat de crédit n'est pas connue, on calcule le TAEG en partant de l'hypothèse que la durée du crédit est de douze mois ;
+
+11° En cas de contrat de crédit à durée indéterminée, autre qu'une facilité de découvert ou un crédit pont ou relais :
+
+i) en cas de contrats de crédit dont le but est d'acquérir ou de conserver des droits de propriété sur un bien immobilier, le crédit est réputé être octroyé pour une durée de vingt ans à partir de la date d'utilisation initiale, et le paiement final effectué par le consommateur liquide le solde du capital, les intérêts et les autres frais éventuels ; en cas de contrats de crédit dont le but n'est pas d'acquérir ou de conserver des droits de propriété sur un bien immobilier ou dont les utilisations sont effectuées au moyen de cartes de crédit, cette durée est d'un an ;
+
+ii) le capital est supposé être remboursé par le consommateur en mensualités égales, le remboursement débutant un mois après la date de l'utilisation initiale. Toutefois, dans les cas où le capital doit être remboursé en totalité uniquement, en un seul versement, à l'intérieur de chaque période de paiement, les utilisations et les remboursements successifs de la totalité du capital par le consommateur sont supposés être effectués sur la durée d'un an. Les intérêts et autres frais sont appliqués conformément à ces utilisations et remboursements du capital, d'une part, et aux dispositions du contrat de crédit, d'autre part.
+
+Aux fins du présent point, on entend, par contrat de crédit à durée indéterminée, un contrat de crédit sans durée fixe, y compris les crédits qui doivent être remboursés en totalité dans ou après un délai donné mais qui, une fois remboursés, sont disponibles pour une nouvelle utilisation ;
+
+12° En cas d'engagements conditionnels ou de garanties, le montant total du crédit est réputé utilisé en totalité en une fois à celle des dates suivantes qui intervient le plus tôt :
+
+i) la dernière date d'utilisation autorisée en vertu du contrat de crédit susceptible de faire intervenir l'engagement conditionnel ou la garantie ; ou
+
+ii) en cas de contrat de crédit renouvelable, à la fin de la période initiale préalablement à la reconduction du contrat ;
+
+13° En cas de contrats de crédit en fonds partagés :
+
+i) les paiements effectués par les consommateurs sont réputés intervenir à la (ou aux) dernière (s) date (s) autorisée (s) en vertu du contrat de crédit ;
+
+ii) le pourcentage d'accroissement de la valeur du bien immobilier qui garantit le contrat de crédit en fonds partagés, ainsi que le taux de tout indice d'inflation visé dans le contrat, sont supposés égaux à la valeur la plus élevée entre le taux d'inflation cible de la banque centrale en vigueur et le niveau d'inflation dans l'Etat membre où le bien immobilier est situé au moment de la conclusion du contrat de crédit ou à 0 % si ces pourcentages sont négatifs.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 18
 
 ## Article Annexe à l'article R314-6
 

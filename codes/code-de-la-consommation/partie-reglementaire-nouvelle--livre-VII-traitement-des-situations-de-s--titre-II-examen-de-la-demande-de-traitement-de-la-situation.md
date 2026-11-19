@@ -2,7 +2,7 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-reglementaire-nouvelle — livre-VII-traitement-des-situations-de-s — titre-II-examen-de-la-demande-de-traitement-de-la-situation"
-version_du: 2026-10-01
+version_du: 2026-11-20
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

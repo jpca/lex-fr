@@ -2,7 +2,7 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-legislative-nouvelle — livre-II-formation-et-execution-des-cont — titre-III-loi-applicable-aux-contrats-transfrontaliers"
-version_du: 2026-10-01
+version_du: 2026-11-20
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

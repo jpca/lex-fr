@@ -2,8 +2,8 @@
 code: "Code de la consommation"
 cid_texte: LEGITEXT000006069565
 section: "partie-reglementaire-nouvelle — livre-III-credit — titre-Ier-operations-de-credit"
-version_du: 2026-10-01
-articles: 85
+version_du: 2026-11-20
+articles: 105
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069565/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -26,14 +26,153 @@ Les lots promotionnels liés à l'acceptation de l'offre préalable de crédit m
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. D311-2 (Ab)
 
+### Section 1 bis : Informations générales
+
+
+#### Article R312-1-1
+
+Les informations mentionnées à l'article L. 312-11-1 comportent au moins les éléments suivants :
+
+ 1° L'identité, l'adresse géographique, le numéro de téléphone et l'adresse électronique du prêteur et, le cas échéant, de l'intermédiaire de crédit qui fournit les informations ;
+
+ 2° Les finalités possibles du crédit ;
+
+ 3° La durée possible du contrat de crédit ;
+
+ 4° Les types de taux débiteurs proposés, et la nature fixe, variable ou révisable des taux, ainsi qu'un bref exposé des caractéristiques de chacun de ces types de taux, y compris leurs implications pour l'emprunteur ;
+
+ 5° Un exemple représentatif du montant total du crédit, du coût total du crédit pour l'emprunteur, du montant total dû par ce dernier et du taux annuel effectif global ;
+
+ 6° L'indication d'autres coûts éventuels, non compris dans le coût total du crédit pour l'emprunteur, à payer en lien avec le contrat de crédit ;
+
+ 7° Les différentes modalités de remboursement possibles, y compris le nombre, la périodicité et le montant des versements réguliers ;
+
+ 8° Une description des conditions directement liées à un remboursement anticipé ;
+
+ 9° Une description des conditions dans lesquelles s'exerce le droit de rétractation ;
+
+ 10° L'indication des services accessoires imposés à l'emprunteur pour l'obtention du crédit ou qui doivent être souscrits par lui pour obtenir ce crédit aux conditions particulières prévues par les clauses et conditions commerciales ; le cas échéant, la précision que ces services accessoires peuvent être souscrits auprès d'un fournisseur autre que le prêteur ;
+
+ 11° Un avertissement général concernant les éventuelles conséquences d'un non-respect des obligations liées au contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 2
+
 ### Section 2 : Information précontractuelle de l'emprunteur
 
+
+#### Article R312-2
+
+Pour l'application des dispositions de l'article L. 312-12, le prêteur ou l'intermédiaire de crédit fournit à l'emprunteur les informations suivantes :
+
+ 1° L'identité du prêteur ainsi que, le cas échéant, l'identité de l'intermédiaire de crédit concerné ;
+
+ 2° Le montant total du crédit ;
+
+ 3° La durée du contrat de crédit ;
+
+ 4° Le taux débiteur, ou tous les taux débiteurs si différents taux débiteurs s'appliquent en fonction des circonstances ;
+
+ 5° Le taux annuel effectif global et le montant total dû par l'emprunteur ;
+
+ 6° En cas de crédit accordé sous la forme d'un paiement différé pour un bien ou service donné et en cas de crédit affecté servant à financer l'acquisition d'un bien ou service donné, la description de ce bien ou service et son prix au comptant. En cas de location avec option d'achat, la description du bien loué et le prix à acquitter en cas d'achat ;
+
+ 7° Les indemnités dues en cas de retard de paiement et, le cas échéant, les frais d'inexécution que le prêteur peut demander à l'emprunteur en cas de défaillance, ainsi que les modalités d'adaptation de ces indemnités et de ces frais ;
+
+ 8° Le montant, le nombre et la périodicité des paiements que l'emprunteur doit effectuer et, le cas échéant, l'ordre dans lequel ces paiements seront affectés aux différents soldes dus fixés à des taux débiteurs différents aux fins du remboursement ;
+
+ 9° Un avertissement relatif aux conséquences des défauts ou retards de paiement ;
+
+ 10° L'existence du droit de rétractation et le délai de rétractation ;
+
+ 11° Le droit au remboursement anticipé et, le cas échéant, le droit du prêteur à une indemnité. En cas de location avec option d'achat, le droit de lever l'option d'achat de façon anticipée ;
+
+ 12° L'adresse géographique, le numéro de téléphone et l'adresse électronique du prêteur et, le cas échéant, l'adresse géographique, le numéro de téléphone et l'adresse électronique de l'intermédiaire de crédit concerné ;
+
+ 13° Le type de crédit ;
+
+ 14° Les conditions régissant la mise à disposition des fonds ;
+
+ 15° Lorsque différents taux débiteurs s'appliquent en fonction des différentes circonstances, les conditions régissant l'application de chaque taux débiteur et, le cas échéant, tout indice ou taux de référence qui se rapporte à chaque taux débiteur initial, ainsi que les périodes, conditions et procédures d'adaptation de chaque taux débiteur ;
+
+ 16° Le cas échéant, les frais de tenue d'un ou de plusieurs comptes obligatoires destinés à enregistrer tant les opérations de paiement que les prélèvements, les frais d'utilisation d'un moyen de paiement permettant à la fois des opérations de paiement et des prélèvements, ainsi que tous les autres frais découlant du contrat de crédit et les conditions dans lesquelles chacun de ces frais peut éventuellement être modifié ;
+
+ 17° Un exemple représentatif illustrant le taux annuel effectif global et le montant total dû par l'emprunteur, mentionnant toutes les hypothèses utilisées pour le calcul de ce taux. Le prêteur tient compte du ou des éléments du crédit que l'emprunteur lui a indiqué privilégier le cas échéant, tels que la durée du contrat de crédit et le montant total du crédit ;
+
+ 18° Le cas échéant, l'existence de frais de notaire dus par l'emprunteur à la conclusion du contrat de crédit ;
+
+ 19° Le cas échéant, l'obligation de contracter un service accessoire lié au contrat de crédit, lorsque la conclusion d'un tel contrat est obligatoire pour l'obtention du crédit ou nécessaire pour son obtention aux conditions particulières prévues par les clauses et conditions commerciales ;
+
+ 20° Le cas échéant, les sûretés exigées ;
+
+ 21° Le cas échéant, le mode de calcul de l'indemnité due au prêteur en cas de remboursement anticipé en application de l'article L. 312-34 ;
+
+ 22° Le droit de l'emprunteur d'être informé sans frais du résultat de la consultation du fichier national des incidents de remboursement des crédits aux particuliers lorsque le rejet de sa demande de crédit est fondé sur le résultat de la consultation de ce fichier ;
+
+ 23° Le droit de l'emprunteur à se voir remettre, sur demande, sur papier ou sur un autre support durable et sans frais, un exemplaire de l'offre de contrat de crédit si, au moment de la demande, le prêteur est disposé à conclure le contrat de crédit ;
+
+ 24° Le cas échéant, le recours à un dispositif de prise de décision automatisée destiné à adapter le prix aux caractéristiques propres de l'emprunteur ;
+
+ 25° Le cas échéant, le délai pendant lequel le prêteur est lié par les informations précontractuelles ;
+
+ 26° La possibilité pour l'emprunteur de recourir à des procédures extrajudiciaires de réclamation et leurs modalités d'exercice ;
+
+ 27° Un avertissement et une explication concernant les conséquences juridiques et financières du non-respect des autres engagements liés au contrat de crédit concerné ;
+
+ 28° Tous les autres frais liés au contrat de crédit et les conditions dans lesquelles ils peuvent être modifiés ;
+
+ 29° Un calendrier de remboursement contenant tous les paiements et remboursements prévus pendant la durée du contrat de crédit, y compris les paiements et remboursements pour tous les services accessoires liés au contrat de crédit qui sont vendus simultanément ; les paiements et les remboursements sont basés sur des adaptations raisonnables à la hausse du taux débiteur, si des taux débiteurs différents s'appliquent dans des circonstances différentes ; dans le cas d'une autorisation de découvert ou d'un crédit renouvelable, le calendrier de remboursement repose sur un exemple représentatif d'une utilisation en totalité et en une seule fois du montant de cette autorisation ou du montant de crédit disponible, sur toute la durée d'utilisation de l'autorisation de découvert ou du crédit renouvelable au taux débiteur convenu.
+
+ Les informations mentionnées aux 1° à 12° sont présentées dans la première partie de la fiche mentionnée à l'article L. 312-12 sur deux pages maximum et, si possible, sur une seule page. Si la présentation de ces informations est faite sur deux pages, les informations mentionnées aux 1° à 7° sont présentées sur la première page de la fiche.
+
+ Les informations mentionnées aux 13° à 29° sont présentées après celles mentionnées aux 1° à 12° et nettement séparées de ces dernières. Elles ne sont pas requises pour les contrats de crédit mentionnés à l'article L. 312-4-1.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 3 · Code de la consommation - art. R311-3, I et II, alinéa 1 (Ab)
+
+#### Article R312-2-1
+
+Lorsque le contrat de crédit fait référence à un indice mentionné au i du 4° du II de l'article L. 621-5-3 du code monétaire et financier, le nom de cet indice de référence et de son administrateur, ainsi que les répercussions éventuelles, pour l'emprunteur, de l'utilisation de cet indice sont précisés dans un document séparé, qui peut être annexé à la fiche mentionnée à l'article L. 312-12.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 3
 
 #### Article R312-3
 
 Pour le calcul du taux effectif global, si le contrat prévoit la possibilité pour l'emprunteur de disposer des sommes disponibles en vertu du contrat de crédit selon des modalités différentes assorties de frais ou de taux débiteurs différents, le prêteur précise la modalité qu'il a prise comme référence conformément à l'hypothèse figurant au 3° de la partie II de l'annexe au présent code, mentionnée à l'article R. 314-3. Il indique que les autres modalités peuvent avoir pour conséquence l'application de taux annuels effectifs globaux plus élevés.
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R311-3, II, alinéa 2 (Ab)
+
+#### Article R312-4
+
+Dans le cas d'un contrat de crédit en vertu duquel les échéances n'entraînent pas immédiatement un amortissement correspondant du montant total du crédit, mais servent à reconstituer le capital aux périodes et dans les conditions prévues par le contrat de crédit ou par un contrat accessoire, l'information précontractuelle indique que cette modalité d'exécution ne garantit pas le remboursement du montant total du crédit consenti, sauf si une telle garantie est expressément donnée.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 4 · Code de la consommation - art. R311-3, III (Ab)
 
 #### Article R312-5
 
@@ -47,6 +186,87 @@ Toute information complémentaire fournie à l'emprunteur par le prêteur ou l'i
 
 > Décret n°2016-884 du 29 juin 2016 - art · Décret n°2018-229 du 30 mars 2018 - art. 17 · Code de la consommation - art. R311-3, V (Ab)
 
+### Section 3 : Explications à fournir à l'emprunteur, évaluation de sa solvabilité et services de conseil
+
+
+#### Article D312-6-1
+
+Les procédures relatives à l'évaluation de la solvabilité mentionnée à l'article L. 312-16 sont documentées et conservées par le prêteur.
+
+Les informations sur lesquelles repose l'évaluation de la solvabilité mentionnée à l'article L. 312-16 sont documentées et conservées par le prêteur tout au long de la durée du crédit et dans le respect des dispositions du règlement général sur la protection des données.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026
+>
+
+> Décret n°2026-719 du 1er août 2026 - art. 2
+
+#### Article R312-6-1
+
+Le prêteur ou l'intermédiaire de crédit indique explicitement à l'emprunteur s'il propose le service de conseil mentionné à l'article L. 312-15-1.
+
+ Il précise, avant la conclusion du contrat portant sur ce service, sur support papier ou sur tout autre support durable :
+
+ 1° S'il s'agit d'un conseil indépendant mentionné à l'article L. 312-15-2 ;
+
+ 2° Si la recommandation faite dans le cadre de ce service porte sur sa propre gamme de produits ou sur une large gamme de contrats de crédit disponibles sur le marché ;
+
+ 3° Si l'emprunteur devra acquitter des frais en rémunération de ce service et, le cas échéant, le montant de ces frais ou, si ce montant ne peut être déterminé avec certitude au moment de la fourniture des informations, son mode de détermination.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 6
+
+#### Article R312-6-2
+
+Afin de pouvoir, dans le cadre de la fourniture d'un service de conseil mentionné à l'article L. 312-15-1, recommander à l'emprunteur les contrats de crédit appropriés, le prêteur ou l'intermédiaire de crédit recueille les informations nécessaires sur l'emprunteur, sur sa situation personnelle et financière ainsi que sur ses préférences et ses objectifs.
+
+ La recommandation est fondée sur des informations actualisées et sur des hypothèses raisonnables quant aux risques encourus par l'emprunteur pendant la durée du contrat proposé.
+
+ Elle est établie au regard d'une gamme de produits comprenant au moins trois contrats de crédit distincts relevant du présent chapitre.
+
+ Le prêteur ou l'intermédiaire de crédit fournit à l'emprunteur, sur support papier ou tout autre support durable au choix de l'emprunteur parmi ceux proposés par le prêteur ou par l'intermédiaire, le nombre de contrats examinés et la dénomination des établissements de crédit ou des sociétés de financement dont les contrats ont été examinés, sa recommandation et la motivation de celle-ci au regard des informations recueillies.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 6
+
+#### Article D312-7
+
+Le seuil mentionné au dernier alinéa de l'article L. 312-17 est fixé à 3 000 euros.
+
+> Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. D311-10-2 (Ab)
+
+#### Article D312-8
+
+Les données ou documents justificatifs mentionnés à l'article L. 312-17 sont les suivantes :
+
+1° Toutes données ou tout document justifiant du domicile de l'emprunteur ; et
+
+2° Toutes données ou tout document justifiant du revenu de l'emprunteur ; et
+
+3° Toutes données ou tout document justifiant de l'identité de l'emprunteur.
+
+Les données ou documents justificatifs doivent être à jour au moment de l'établissement de la fiche d'information mentionnée à l'article L. 312-17.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-719 du 1er août 2026 - art. 3 · Code de la consommation - art. D311-10-3 (Ab)
+
 ### Section 4 : Formation du contrat de crédit
 
 
@@ -59,6 +279,99 @@ Il ne peut comporter au verso aucune mention autre que le nom et l'adresse du pr
 
 ### Section 5 : Informations mentionnées dans le contrat
 
+
+#### Article R312-10
+
+Le contrat de crédit prévu à l'article L. 312-28 est rédigé en caractères dont la hauteur ne peut être inférieure à celle du corps huit, soit une hauteur d'au moins trois millimètres du haut des lettres montantes au bas des lettres descendantes.
+
+Il comporte de manière claire et lisible, dans l'ordre précisé ci-dessous :
+
+1° L'identité, l'adresse géographique, le numéro de téléphone et l'adresse électronique des parties contractantes ainsi que, le cas échéant, l'identité et l'adresse géographique de l'intermédiaire de crédit concerné ;
+
+2° L'encadré mentionné à l'article L. 312-28 qui indique en caractère plus apparents que le reste du contrat, dans l'ordre choisi par le prêteur et à l'exclusion de toute autre information :
+
+a) Le type de crédit ;
+
+b) Le montant total du crédit et les conditions de mise à disposition des fonds ou, en cas de location avec option d'achat, le montant total des loyers TTC, exprimé en euros et/ou en pourcentage du prix au comptant TTC du bien loué, ainsi que le coût total de l'opération si le bien est acheté au terme de la location, correspondant à la somme, exprimée en euros et/ou en pourcentage du prix au comptant TTC du bien loué, du total des loyers et du prix de vente final ;
+
+c) La durée du contrat de crédit ;
+
+d) Le montant, le nombre et la périodicité des échéances ou, en cas de location avec option d'achat, des loyers que l'emprunteur doit verser et, le cas échéant, l'ordre dans lequel les échéances seront affectées aux différents soldes dus fixés à des taux débiteurs différents aux fins du remboursement. Pour les découverts, il est indiqué le montant et la durée de l'autorisation que l'emprunteur doit rembourser ;
+
+e) Le taux débiteur, les conditions applicables à ce taux, le cas échéant tout indice ou taux de référence qui se rapporte au taux débiteur initial, ainsi que les périodes, conditions et procédures d'adaptation du taux. Pour le calcul du taux débiteur en cas de location avec option d'achat, le capital emprunté s'entend du montant de l'opération financée. Si différents taux débiteurs s'appliquent en fonction des circonstances, ces informations portent sur tous les taux applicables ;
+
+f) Le taux annuel effectif global, et le montant total dû par l'emprunteur ou le locataire, calculés au moment de la conclusion du contrat de crédit. Toutes les hypothèses utilisées pour calculer ce taux sont mentionnées ;
+
+g) Tous les frais liés à l'exécution du contrat de crédit, dont, le cas échéant, les frais de tenue d'un ou plusieurs comptes destinés à la mise à disposition des fonds ou au paiement des échéances de crédit et les frais liés à l'utilisation d'un instrument de paiement déterminé, ainsi que les conditions dans lesquelles ces frais peuvent être modifiés ;
+
+h) Les sûretés et les assurances exigées, le cas échéant ;
+
+i) Le cas échéant, l'existence de frais de notaire ;
+
+j) En cas de crédit servant à financer l'acquisition de bien ou service déterminés, ce bien ou ce service et son prix au comptant ;
+
+k) En cas de location avec option d'achat, la description du bien loué, son prix au comptant ainsi que le prix de vente final au terme de la location, exprimé en euros et/ou en pourcentage du prix au comptant TTC du bien loué.
+
+3° Les modalités de remboursement par l'emprunteur ou, en cas de location avec option d'achat, de paiement des loyers par le locataire ;
+
+4° L'identité et l'adresse des cautions éventuelles ;
+
+5° Une rubrique sur les conditions d'acceptation ou de rétractation du contrat de crédit qui mentionne notamment, dans l'ordre choisi par le prêteur :
+
+a) Les informations relatives aux conditions de conclusion du contrat, dont l'existence et les modalités d'expression de l'agrément de l'emprunteur ou du locataire conformément aux dispositions de l'article L. 312-24 ;
+
+b) L'existence du droit de rétractation, le délai et les conditions d'exercice de ce droit, y compris le support à utiliser conformément aux dispositions de l'article L. 312-12, l'obligation incombant à l'emprunteur ou au locataire conformément aux dispositions de l'article L. 312-26, le montant de l'intérêt journalier servant au calcul des intérêts cumulés mentionnés à ce même article et, en cas de location avec option d'achat, le montant pouvant être réclamé par le bailleur en application de l'article L. 312-26-1 ;
+
+c) Les dispositions de l'article L. 312-25 ;
+
+d) Le cas échéant, les droits de l'emprunteur d'un crédit affecté ainsi que leurs conditions d'exercice ;
+
+e) En cas de location avec option d'achat, les droits et obligations du locataire relatifs à la livraison du bien et à la résolution de plein droit du contrat ;
+
+f) En cas de location avec option d'achat, la mention : “Tout engagement préalable de payer au comptant le vendeur en cas de refus du bailleur d'accorder le crédit est nul de plein droit.”
+
+5° bis Le type de support durable sur lequel l'emprunteur reçoit :
+
+a) Le rappel mentionné au cinquième alinéa de l'article L. 312-12 ;
+
+b) Les informations relatives à la modification du contrat de crédit mentionnées à l'article L. 312-31-1 ;
+
+c) Les informations sur la modification du taux débiteur mentionnées à l'article L. 312-31 ;
+
+d) Le cas échéant, les informations mentionnées aux articles L. 312-88 et L. 312-89 ;
+
+e) Le cas échéant, les informations mentionnées aux articles L. 312-90 et L. 312-91 ;
+
+6° Une rubrique sur les informations relatives à l'exécution du contrat qui mentionne notamment, dans l'ordre choisi par le prêteur :
+
+a) Les conditions et modalités selon lesquelles l'emprunteur peut rembourser le crédit par anticipation, ainsi que les conditions et le mode de calcul de l'indemnité de remboursement anticipé que le prêteur peut réclamer en application de l'article L. 312-34 ou, en cas de location avec option d'achat, les conditions et modalités selon lesquelles le locataire peut acquérir le bien par anticipation, ainsi que les conditions et le mode de calcul de l'indemnité que le bailleur peut réclamer en application de l'article L. 312-35 ;
+
+b) Les conditions et modalités selon lesquelles l'emprunteur peut résilier le contrat ;
+
+c) Un avertissement relatif aux conséquences d'un défaut ou d'un retard de paiement de l'emprunteur;
+
+d) Les indemnités en cas de retard de paiement et, le cas échéant, les frais d'inexécution que le prêteur ou le bailleur peut demander à l'emprunteur ou au locataire en cas de défaillance, ainsi que les modalités d'adaptation et de calcul de ces indemnités et de ces frais ;
+
+e) Pour les opérations de crédit amortissable à durée déterminée, lesquelles excluent la location-vente et la location avec option d'achat, le droit de l'emprunteur de recevoir un relevé sous la forme d'un tableau d'amortissement, à sa demande et sans frais, à tout moment durant toute la durée du contrat ;
+
+7° Une rubrique sur les informations relatives au traitement des litiges, qui mentionne notamment, dans l'ordre choisi par le prêteur :
+
+a) La procédure de la médiation mentionnée à l'article L. 316-1 du code monétaire et financier et ses modalités d'accès ;
+
+b) Les dispositions de l'article R. 312-35 ;
+
+c) L'adresse de l'autorité mentionnée à l'article L. 612-1 du code monétaire et financier et celle de l'autorité administrative chargée de la concurrence et de la consommation.
+
+8° Les coordonnées d'au moins un prestataire de services de conseil aux personnes endettées et une recommandation à l'emprunteur de contacter un tel organisme en cas de difficultés de remboursement.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 7 · Code de la consommation - art. R311-5, I, sauf 2ème alinéa du e) du 2° (Ab)
 
 #### Article R312-11
 
@@ -84,6 +397,29 @@ Le tableau mentionné au e du 6° de l'article R. 312-10 indique les montants, p
 #### Sous-section 1 : Information de l'emprunteur
 
 
+##### Article R312-14-1
+
+Les informations mentionnées à l'article L. 312-31-1 comportent :
+
+1° Une description claire des modifications proposées et, le cas échéant, de la nécessité d'obtenir le consentement de l'emprunteur par tout moyen, sur support papier ou sur un autre support durable ; cette description précise aussi, le cas échéant, si ces modifications résultent d'un changement de la réglementation en vigueur ;
+
+2° Le calendrier de mise en œuvre des modifications mentionnées au 1° ;
+
+3° Les moyens dont dispose l'emprunteur pour adresser une réclamation se rapportant aux modifications mentionnées au 1° ;
+
+4° Le délai fixé pour le dépôt d'une telle réclamation ;
+
+5° Le nom et l'adresse du ou des médiateurs compétents ainsi que les modalités pratiques pour les saisir.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la seconde phrase du II de l'article 30 du décret précité, ces dispositions, dans leur rédaction issue de l'article 9 du décret précité, s'appliquent à tous les contrats de crédit à durée indéterminée en cours à la date du 20 novembre 2026.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 9
+
 #### Sous-section 2 : Remboursement anticipé
 
 
@@ -92,6 +428,25 @@ Le tableau mentionné au e du 6° de l'article R. 312-10 indique les montants, p
 Le seuil mentionné à l'article L. 312-34 est fixé à 10 000 euros au cours d'une période de douze mois.
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. D311-14 (Ab)
+
+##### Article D312-15-1
+
+Sans préjudice des dispositions de l'article L. 314-1, en cas de remboursement anticipé d'un crédit, dans les conditions prévues à l'article L. 312-34, ne sont pas considérés comme des frais imposés par le prêteur, pour l'application de la réduction du coût total du crédit, les frais qui, cumulativement :
+
+1° Ont été convenus entre un tiers et l'emprunteur, sauf si le recours à un tiers était une condition imposée par le prêteur ;
+
+2° Ont été facturés par ce tiers ;
+
+3° Ont été payés directement à ce tiers y compris le cas échéant par le prêteur qui en fait l'avance ;
+
+4° Ne dépendent pas de la durée du contrat de crédit.
+
+**Notes :**
+
+> Conformément au I de l'article 3 du décret n° 2026-861 du 12 septembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 du décret précité, entrent en vigueur le 20 novembre 2026
+>
+
+> Décret n°2026-861 du 12 septembre 2026 - art. 1
 
 #### Sous-section 3 : Défaillance de l'emprunteur
 
@@ -816,6 +1171,48 @@ Les charges liées aux garanties dont les crédits sont éventuellement assortis
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R313-1-0-1 (MMN) · Code monétaire et financier - art. R313-1 (V)
 
+##### Article R314-3
+
+Pour toutes les opérations de crédit autres que celles mentionnées à l'article R. 314-2, le taux annuel effectif global mentionné à l'article L. 314-3 est calculé à terme échu, exprimé pour cent unités monétaires, selon la méthode d'équivalence définie par la formule figurant en annexe au présent code. La durée de la période doit être expressément communiquée à l'emprunteur.
+
+Le taux annuel effectif global est calculé actuariellement et assure, selon la méthode des intérêts composés, l'égalité entre, d'une part, les sommes prêtées et, d'autre part, tous les versements dus par l'emprunteur au titre de ce prêt pour le remboursement du capital et le paiement du coût total du crédit au sens du 7° de l'article L. 311-1 ces éléments étant, le cas échéant, estimés.
+
+Pour les contrats de crédit pour lesquels un taux débiteur fixe a été convenu dans le cadre de la période initiale d'au moins cinq ans, à la fin de laquelle une négociation est menée sur le taux débiteur afin de convenir d'un nouveau taux fixe pour une nouvelle période, le calcul du taux annuel effectif global illustratif supplémentaire figurant dans la fiche d'information standardisée européenne mentionnée à l'article L. 313-7 couvre uniquement la période initiale à taux fixe et se fonde sur l'hypothèse selon laquelle, au terme de la période à taux débiteur fixe, le capital restant est remboursé.
+
+Pour les opérations de location avec option d'achat ou de location-vente, le taux annuel effectif global est calculé actuariellement et assure, selon la méthode des intérêts composés, l'égalité entre, d'une part, le prix de vente du bien le cas échéant minoré du premier loyer versé par le locataire et, d'autre part, tous les versements dus par le locataire pour la réalisation de cette opération incluant l'achat du bien au prix initialement déterminé comme dernière échéance.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 11 · Code de la consommation - art. R313-1-0-2 (MMN) · Code monétaire et financier - art. R313-1 (V)
+
+##### Article R314-4
+
+Sont compris dans le taux annuel effectif global du prêt, lorsqu'ils sont nécessaires pour obtenir le crédit ou pour l'obtenir aux conditions annoncées, notamment :
+
+1° Les frais de dossier ;
+
+2° Les frais payés ou dus à des intermédiaires intervenus de quelque manière que ce soit dans l'octroi du prêt, même si ces frais, commissions ou rémunérations correspondent à des débours réels ;
+
+3° Les coûts d'assurance et de garanties obligatoires ainsi que les prestations imposées dans le cas d'une location avec option d'achat et de location-vente ;
+
+4° Les frais d'ouverture et de tenue d'un compte donné, d'utilisation d'un moyen de paiement permettant d'effectuer à la fois des opérations et des prélèvements à partir de ce compte ainsi que les autres frais liés aux opérations de paiement ;
+
+5° Le coût de l'évaluation du bien immobilier, hors frais d'enregistrement liés au transfert de propriété du bien immobilier.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2026-105 du 19 février 2026 - art. 12 · Code de la consommation - art. R313-1-0-3 (MMN) · Code monétaire et financier - art. R313-1 (V)
+
 ##### Article R314-5
 
 Ne sont pas compris dans le taux annuel effectif global :
@@ -851,6 +1248,19 @@ Pour les découverts destinés à financer les besoins d'une activité professio
 Lorsqu'il s'agit d'une opération d'escompte, le taux de période s'entend du rapport qui s'établit entre les intérêts et frais divers dus par l'emprunteur au titre de l'escompte et le montant de l'effet escompté. La période est égale au nombre de jours de calendrier, de la date de négociation exclue jusqu'à la date réelle d'échéance de l'effet incluse ; cette période ne peut être retenue pour une durée inférieure à dix jours.
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. R313-3 (Ab)
+
+##### Article R314-9
+
+Lorsque le montant des opérations mentionnées aux articles R. 314-7 et R. 314-8 est inférieur à un montant fixé par arrêté du ministre chargé de l'économie et des finances, il peut être perçu pour chaque opération un minimum forfaitaire ; ce minimum doit être porté à la connaissance de l'emprunteur.
+
+**Notes :**
+
+> Conformément au I de l'article 30 du décret n° 2026-105 du 19 février 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément à la première phrase du II de l'article 30 du décret précité, les contrats en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur dudit décret.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-105 du 19 février 2026 - art. 13 · Code de la consommation - art. R313-4 (Ab)
 
 ##### Article R314-10
 
@@ -979,6 +1389,60 @@ Si l'emprunteur n'est pas non plus en mesure de fournir ces éléments déclarat
 ### Section 3 : Formation du prêteur et de l'intermédiaire
 
 
+#### Article D314-22
+
+Les personnels concernés par l'obligation de compétence professionnelle mentionnée à l'article L. 314-24 sont les personnes physiques qui travaillent pour le prêteur et qui exercent directement des activités d'élaboration, de proposition, d'octroi ou de conseil en matière de contrats de crédit relevant des chapitres II et III du présent titre, ainsi que les personnes physiques qui dirigent ou encadrent directement les personnes précitées.
+
+Les personnels concernés des intermédiaires de crédit s'entendent au sens de l'article R. 519-15 du code monétaire et financier.
+
+Les personnels concernés par l'obligation de compétence professionnelle mentionnée à l'article L. 314-25 sont les personnes physiques qui travaillent pour les personnes définies au 1° de l'article R. 519-2 du code monétaire et financier.
+
+Toutefois les obligations de compétence professionnelle mentionnées aux articles L. 314-24 et L. 314-25 ne s'appliquent pas aux personnels employés dans le cadre d'un contrat de formation en alternance prévu aux articles L. 6221-1 et L. 6325-1 du code du travail pendant la durée de ce contrat, sous réserve qu'ils ne participent aux activités mentionnées au premier alinéa qu'en présence et sous la direction d'un salarié ayant la formation ou l'expérience professionnelle requise.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2026-719 du 1er août 2026 - art. 5 · Code de la consommation - art. D313-10-1 (MMN)
+
+#### Article D314-23
+
+Les prêteurs et les intermédiaires de crédit veillent à ce que les personnels définis aux deux premiers alinéas de l'article D. 314-22 remplissent les conditions de compétence professionnelle résultant :
+
+1° Soit d'un diplôme mentionné dans l'accord du 10 juin 2011 relatif à la formation professionnelle, conclu dans le cadre de la convention collective nationale de la banque et rendu obligatoire par l'arrêté du 5 juillet 2012 portant extension d'un avenant et d'accords conclus dans le cadre de la convention collective nationale de la banque (n° 2120), à l'exception de la formation bancaire de premier niveau (BP banque) ; ou d'un diplôme sanctionnant un cycle d'études supérieures d'un niveau correspondant au niveau 5 du cadre national des certifications professionnelles relatif aux questions de finances, de banque, de gestion, d'économie, de droit, ou d'assurance ; ou d'un diplôme de commerce sanctionnant un cycle d'études supérieures d'un niveau de formation I.
+
+Si ce diplôme est acquis en France, il est enregistré au répertoire national des certifications professionnelles mentionné à l'article L. 6113-5 du code du travail et relève d'une nomenclature de formation précisée par arrêté du ministre chargé de l'économie, ou est délivré au nom de l'Etat conformément aux articles L. 613-1, L. 641-4 et L. 641-5 du code de l'éducation.
+
+Si ce diplôme est acquis à l'étranger, il est reconnu par le Centre ENIC-NARIC France, rattaché à France Education international mentionné à l'article R. 314-51 du code de l'éducation, sur la base d'une attestation de comparabilité ;
+
+2° Soit d'une formation professionnelle adaptée à la réalisation d'opérations de crédit, suivie :
+
+a) Auprès d'un établissement de crédit, d'une société de financement mentionnés au titre Ier du livre V du code monétaire et financier ;
+
+b) Auprès d'un organisme de formation choisi par l'intéressé ou son employeur dans les conditions prévues à l'article D. 314-26.
+
+La durée et le programme de formation pour le personnel distribuant des crédits relevant du chapitre III du présent titre sont fixés par arrêté du ministre chargé de l'économie.
+
+ Le programme de formation pour le personnel distribuant des crédits relevant du chapitre II du présent titre est défini à l'article D. 314-27. La durée de formation est d'une durée suffisante.
+
+3° Soit d'une expérience professionnelle :
+
+ a) D'une durée d'un an dans des fonctions liées à la réalisation d'activités d'élaboration, de proposition ou d'octroi des contrats de crédit relevant, selon leur nature, de l'obligation de compétence professionnelle et exercées au cours des trois dernières années, ou ;
+
+ b) D'une durée de trois ans dans des fonctions liées à la réalisation d'activités d'élaboration, de proposition ou d'octroi des contrats de crédit relevant, selon leur nature, de l'obligation de compétence professionnelle exercées au cours des dix dernières années.
+
+Cette expérience professionnelle est cumulée au suivi d'une formation professionnelle adaptée à la réalisation d'opérations de crédit suivie dans les conditions du 2° ci-dessus et dont la durée minimale est fixée par arrêté du ministre chargé de l'économie.
+
+ Toutefois, les personnels des intermédiaires qui justifient d'une compétence professionnelle au titre des articles R. 519-8, R. 519-9 du code monétaire et financier, et, pour les crédits relevant du chapitre II du présent titre, au I du R. 519-10 du même code sont réputés remplir les conditions de compétence professionnelle mentionnées au présent article.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2026-719 du 1er août 2026 - art. 6 · Code de la consommation - art. D313-10-2 (MMN)
+
 #### Article D314-24
 
 Les prêteurs et les intermédiaires veillent à ce que leurs personnels satisfassent à l'obligation de formation professionnelle mentionnée au 2° de l'article D. 314-23 au moment de leur prise de fonction.
@@ -1005,11 +1469,90 @@ Cette formation est dispensée par :
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. D313-10-4 (MMN)
 
+#### Article D314-26
+
+Pour les crédits visés au chapitre III du présent titre, la formation professionnelle mentionnée au 2° de l'article D. 314-23 ainsi que la formation continue mentionnée à l'article D. 314-25 :
+
+1° Ont pour objet de permettre d'acquérir, préalablement à l'entrée dans la profession, et de maintenir en cours d'activité des compétences en matière juridique, économique et financière. Les compétences acquises dans ce cadre et leurs mises à jour font l'objet d'un contrôle à l'issue de la formation ;
+
+2° Donnent lieu à la délivrance d'un livret et d'une attestation signée par la personne responsable de la formation. Les personnels se voient également remettre un livret signé des personnes auprès desquelles la formation a été suivie. Le livret comprend en annexe les résultats du contrôle des compétences prévu au 1°. L'attestation et le livret sont remis à leur titulaire à l'issue de la formation.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-719 du 1er août 2026 - art. 7 · Code de la consommation - art. D313-10-5 (Ab)
+
+#### Article D314-27
+
+Pour les crédits visés au chapitre II du présent titre, les prêteurs, les intermédiaires et les personnes définies au 1° de l'article R. 519-2 du code monétaire et financier veillent à ce que leurs personnels définis à l'article D. 314-22 assistent à une formation permettant, au minimum, d'acquérir :
+
+1° Les connaissances nécessaires à la distribution de crédits à la consommation :
+
+a) La nature et les caractéristiques des différentes formes de crédit à la consommation que la personne en formation est susceptible de commercialiser, en distinguant les besoins de financement auxquels elles sont susceptibles de répondre ;
+
+b) L'analyse des caractéristiques financières d'un crédit à la consommation, notamment : le taux débiteur ; le taux annuel effectif global ; le coût total du crédit ; la durée du crédit ; le montant total dû par l'emprunteur ; le montant total du crédit ; le montant, le nombre et le contenu des échéances ; pour les locations avec option d'achat, le montant des loyers et le prix d'achat en cas d'exercice de l'option ;
+
+c) Les modalités de garantie des crédits et les conditions de fonctionnement de la garantie, y compris celles des assurances des emprunteurs ;
+
+2° La connaissance, pour les différentes formes de crédit à la consommation que la personne en formation est susceptible de commercialiser, des droits et obligations de l'emprunteur et du conjoint non co-emprunteur, en particulier :
+
+a) Entre la formation d'un contrat de crédit et le moment où il devient parfait, notamment en vertu des articles L. 312-18 à L. 312-27 ; L. 312-46 à L. 312-54 et L. 312-62 ;
+
+b) Au cours de l'exécution du contrat de crédit, notamment en vertu des articles L. 312-31 à L. 312-40 et des articles L. 312-68 à L. 312-83 ;
+
+3° Les connaissances et diligences à accomplir ainsi que les explications à fournir pour assurer une bonne information de l'emprunteur, notamment :
+
+a) Les explications à fournir à l'emprunteur pour lui permettre de comprendre le contenu de la fiche mentionnée à l'article L. 312-12 ;
+
+b) L'établissement de la fiche mentionnée à l'article L. 312-17, notamment les demandes à adresser à l'emprunteur pour réunir les informations nécessaires à cette fin ;
+
+c) Les explications à fournir à l'emprunteur pour lui permettre de comprendre les caractéristiques essentielles du crédit proposé ainsi que les conséquences que le crédit peut avoir sur sa situation financière, y compris en cas de défaut de paiement ;
+
+d) Les explications ou avertissements qui peuvent être adressés à l'emprunteur en amont de l'analyse de sa solvabilité par le prêteur, en fonction des informations réunies sur le lieu de vente sur ses revenus et charges, afin de lui permettre de s'orienter vers un achat et une demande de financement adaptés à ses besoins, à ses préférences et à sa situation ;
+
+e) La remise de l'offre de contrat de crédit ainsi que les explications à fournir à l'emprunteur pour lui permettre de comprendre son contenu, en particulier celui de l'encadré mentionné à l'article L. 312-28 ;
+
+f) Les explications à donner à l'emprunteur pour lui faire connaître les droits et obligations mentionnés au a et au b du 2° et notamment pour l'avertir des conséquences d'un éventuel défaut de paiement ;
+
+4° Les connaissances et les démarches nécessaires à la prévention du surendettement :
+
+a) Une présentation des caractéristiques des situations de surendettement ;
+
+b) Les explications et les avertissements qui peuvent être données à un emprunteur qui présente un risque de surendettement, dans le cas où celui-ci s'interroge sur l'opportunité de formuler une demande de crédit ou de procéder à un achat au comptant, ainsi que sur le type de financement qu'il serait susceptible de demander ;
+
+c) Une présentation des grands principes des procédures de traitement du surendettement, et notamment du risque auquel s'expose le prêteur en cas de surendettement de l'emprunteur, en particulier la possibilité pour les commissions de surendettement d'annuler en tout ou partie les dettes contractées par ce dernier ;
+
+d) Les explications qui peuvent être données à un emprunteur sur la possibilité de recourir à des services de conseil aux personnes endettées mentionnés à l'article L. 312-35-2 ;
+
+5° La connaissance des infractions et manquements relatifs au non-respect des règles figurant au chapitre II du titre Ier du livre III du présent code et de leurs sanctions ;
+
+6° L'employeur de ces personnes tient à disposition, à des fins de contrôle, l'attestation de formation établie par un des prêteurs dont les crédits sont proposés ou par un organisme de formation enregistré.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-719 du 1er août 2026 - art. 8 · Code de la consommation - art. D313-10-6, I (MMN)
+
 #### Article D314-28
 
 Le contenu de la formation peut être adapté lorsque les personnes concernées justifient auprès de leur employeur de l'obtention d'un diplôme national portant sur les connaissances, diligences et démarches prévues à l'article D. 314-27. Ce diplôme national sanctionne un premier cycle d'études supérieures juridiques, économiques, financières ou de gestion, d'un niveau de formation III au sens de la nomenclature des niveaux de formation utilisés par la Commission nationale de la certification professionnelle.
 
 > Décret n°2016-884 du 29 juin 2016 - art · Code de la consommation - art. D313-10-6, II (MMN)
+
+#### Article D314-29
+
+L'employeur veille à ce que les connaissances acquises lors de la formation définie à l'article D. 314-27 soient régulièrement mises à jour en cas notamment de changement de la législation ou de la réglementation applicable au crédit à la consommation ou au surendettement.
+
+**Notes :**
+
+> Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.
+>
+
+> Décret n°2016-884 du 29 juin 2016 - art · Décret n°2026-719 du 1er août 2026 - art. 9 · Code de la consommation - art. D313-10-6, III (MMN)
 
 ## Chapitre V : Prêt viager hypothécaire et prêt avance mutation
 
