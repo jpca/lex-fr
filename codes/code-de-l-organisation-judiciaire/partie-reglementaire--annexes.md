@@ -1571,6 +1571,20 @@ Carcassonne
 
  |
 
+Cour d'appel de Pau
+
+ |
+
+Landes
+
+ |
+
+ Mont-de-Marsan
+
+ | Biscarrosse
+
+ |
+
  Cour d'appel de Poitiers
 
  |
@@ -1791,7 +1805,7 @@ Carcassonne
 
  Les Mureaux, Trappes.
 
-> Arrêté du 9 juillet 2026 - art
+> Arrêté du 13 novembre 2026 - art
 
 ## Article Annexe Tableau IV
 
