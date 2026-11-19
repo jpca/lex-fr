@@ -2,8 +2,8 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-III-les-services — titre-Ier-les-operations-de-banque-les-services-de-paiement"
-version_du: 2026-09-01
-articles: 140
+version_du: 2026-11-20
+articles: 141
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1082,6 +1082,19 @@ Les règles relatives au taux effectif global des crédits sont fixées par les 
 
 ##### Paragraphe 3 : Taux de l'usure
 
+
+###### Article L313-5
+
+La définition du taux de l'usure est fixée par les articles L. 314-6 à L. 314-9 du code de la consommation.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 86 · Code de la consommation - art. L313-3 (M) · Code de la consommation - art. L314-6 · Code de la consommation - art. L314-7 · Code de la consommation - art. L314-8 · Code de la consommation - art. L314-9
 
 ###### Article L313-5-1
 

@@ -2,8 +2,8 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-VII-conditions-d-application-en-outre-mer-des-disposit"
-version_du: 2026-09-01
-articles: 146
+version_du: 2026-11-20
+articles: 158
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -205,6 +205,132 @@ L'article L. 500-1 est applicable en Nouvelle-Calédonie, dans sa rédaction ré
 
 ##### Paragraphe 1 : Définitions, activités et interdictions
 
+
+###### Article L773-2
+
+I.-Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 511-1
+
+ |
+
+ l'ordonnance n° 2021-796 du 23 juin 2021
+
+ |
+
+L. 511-2
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 511-3
+
+ |
+
+ la loi n° 2014-773 du 7 juillet 2014
+
+ |
+
+L. 511-4
+
+ |
+
+ l'ordonnance n° 2019-698 du 3 juillet 2019
+
+ |
+
+L. 511-4-2
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 511-4-3
+
+ |
+
+ la loi n° 2019-1147 du 8 novembre 2019
+
+ |
+
+L. 511-5
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+ L. 511-6 à l'exception de ses quatrième à sixième, douzième à quinzième et dix-huitième à vingt-deuxième alinéas
+ |
+
+ l'ordonnance n° 2023-1142 du 6 décembre 2023
+
+ |
+
+L. 511-7 à l'exception de ses troisième, neuvième et dixième alinéas
+
+ |
+
+l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+ L. 511-8
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+ Le II de l'article L. 511-8-1
+
+ |
+
+ l'ordonnance n° 2015-558 du 21 mai 2015
+
+ |
+
+L. 511-8-2
+
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+II.-Pour l'application du I :
+
+1° A l'article L. 511-1, les mots : " du 4 de l'article L. 511-21 " sont remplacés par les mots : " de l'article L. 722-2 " ;
+
+2° A l'article L. 511-6 :
+
+a) Le premier alinéa est remplacé par l'alinéa suivant :
+
+" Sans préjudice des dispositions particulières qui leur sont applicables, les interdictions définies à l'article L. 511-5 ne concernent ni les entreprises d'investissement, ni les établissements de monnaie électronique, ni les établissements de paiement, ni les FIA relevant des paragraphes 1,2,3 et 6 de la sous-section 2, et des sous-sections 3,4 et 5 de la section 2 du chapitre IV du titre Ier du livre II. " ;
+
+b) Au douzième alinéa, les mots : ", des sociétés de financement et des institutions ou services mentionnés à l'article L. 518-1 " sont remplacés par les mots : " et des sociétés de financement ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L745-1-1 (Ab) en partie
 
 ##### Paragraphe 2 : Conditions d'accès à la profession
 
@@ -1136,6 +1262,165 @@ II. - Pour l'application des articles mentionnés dans le tableau ci-dessus :
 
 #### Sous-section 8 : Intermédiaires en opérations de banque et en services de paiement
 
+
+##### Article L773-15
+
+I.-Sous réserve des dispositions d'adaptation prévues aux II et III, sont applicables en Nouvelle-Calédonie les articles mentionnés dans la première colonne du tableau ci-après, dans leur rédaction indiquée dans la seconde colonne du même tableau :
+
+“
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 519-1
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-1-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3 et L. 519-3-1
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+ Premier alinéa de l'article L. 519-3-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3-3
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+L. 519-3-4
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-4
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 519-4-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-4-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-5
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+ L. 519-6
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+ L. 519-6-1
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-11, à l'exception du second alinéa du I, L. 519-12 à L. 519-17
+ |
+
+ la loi n° 2021-402 du 8 avril 2021
+
+“ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° Les dispositions relatives aux associations professionnelles sont remplacées par les dispositions en vigueur localement ayant le même objet ;
+
+“ 2° Les références au registre mentionné au I de l'article L. 546-1 sont remplacées par les références au registre prévu par les dispositions applicables localement ayant le même objet.
+
+“ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° A l'article L. 519-1, le II est remplacé par les dispositions suivantes :
+
+“ II.-Le second alinéa du I ne s'applique ni aux établissements de crédit, ni aux sociétés de financement, ni aux sociétés de gestion de portefeuille mentionnées à l'article L. 532-9 lorsqu'elles agissent pour un placement collectif qu'elles gèrent, ni aux établissements de monnaie électronique qui fournissent des services de paiement, ni aux établissements de paiement, ni aux prestataires de services d'information sur les comptes, ni aux personnes physiques salariées d'un établissement de crédit, d'une société de financement, d'un établissement de monnaie électronique qui fournit des services de paiement ou d'un établissement de paiement ni aux personnes qui, pratiquant une activité d'intermédiation en opérations de banque et en services de paiement, répondent à des conditions fixées par décret en Conseil d'Etat, ni aux personnes physiques salariées des personnes pratiquant une activité d'intermédiation en opérations de banque et en services de paiement. Les conditions fixées par ce décret tiennent notamment à l'activité de l'intermédiaire et à la nature du contrat de crédit et de service de paiement. ;
+
+“ 2° A l'article L. 519-1-1, le premier alinéa est remplacé par les alinéas suivants :
+
+“ Les intermédiaires en opérations de banque et en services de paiement peuvent fournir à leurs clients un service de conseil en matière d'opérations relatives à des contrats de crédit immobilier, à l'exclusion des opérations de regroupement de crédit.
+
+“ Constituent des contrats de crédit immobilier pour l'application du présent article, les contrats de crédit garantis par une hypothèque, par une autre sûreté comparable ou par un droit lié à un bien immobilier à usage résidentiel et les contrats de crédit destinés à permettre l'acquisition ou le maintien de droits de propriété sur un terrain ou un immeuble existant ou à construire. ;
+
+“ 3° A l'article L. 519-5, les mots : L. 353-1 à L. 353-5 sont remplacés par les mots : L. 353-1 à L. 353-4 ;
+
+“ 4° A l'article L. 519-6, les références à l'article L. 353-5 du code monétaire et financier sont remplacées par les dispositions en vigueur localement ayant le même objet ;
+
+“ 5° Au II de l'article L. 519-11, le 3° est supprimé ;
+
+“ 6° Au dernier alinéa du I de l'article L. 519-14, le mot : judiciaire est remplacé par les mots : de première instance ;
+
+“ 7° A l'article L. 519-15, les références aux procédures de liquidation judiciaire sont remplacées par les références aux procédures en vigueur localement ayant le même objet. ”
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L745-6-1 (Ab)
 
 ### Section 3 : Services financiers de l'Office des postes et télécommunications
 
@@ -2725,6 +3010,54 @@ II. - (Abrogé)
 #### Sous-section 11 : Gestionnaires de crédits et acheteurs de crédits
 
 
+##### Article L773-40-1
+
+I.-Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ | Articles applicables
+ | Dans leur rédaction résultant de
+
+ | L. 54-11-1 à L. 54-11-5, à l'exception du dernier alinéa de l'article L. 54-11-5
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ | L. 54-11-5-1 à L. 54-11-7
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-8 à L. 54-11-12
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ | L. 54-11-13 et L. 54-11-14
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-15 et L. 54-11-16
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ | L. 54-11-20
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-21 et L. 54-11-25 à L. 54-11-33
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ | L. 54-11-34
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+II.-Pour l'application du I :
+
+1° Aux 2° et 14° de l'article L. 54-11-1 et au 4° de l'article L. 54-11-4, les références au règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 sont remplacées par les références aux articles L. 712-7 et L. 712-9 du présent code ;
+
+2° Au 5° de l'article L. 54-11-4, la référence au règlement (UE) n° 2016/679 du Parlement européen et du Conseil du 27 avril 2016 est remplacée par la référence à l'article 126 de la loi n° 78-17 du 6 janvier 1978 dans sa rédaction issue de l'ordonnance n° 2018-1125 du 12 décembre 2018 ;
+
+3° A l'article L. 54-11-26, la référence au règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013 est remplacée par la référence aux règles en vigueur en métropole en vertu du règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 98
+
 ### Section 7 : Intermédiaires en biens divers et offre au public, admission à la négociation de crypto-actifs et émetteurs de jetons se référant à un ou des actifs, autres que les établissements de crédit
 
 
@@ -3124,6 +3457,146 @@ L. 572-25
 
 > Ordonnance n°2026-466 du 10 juin 2026 - art. 13 · Code monétaire et financier - art. L745-1-1 (Ab) en partie · Code monétaire et financier - art. L745-3 (Ab) en partie · Code monétaire et financier - art. L745-7 (Ab) en partie
 
+#### Sous-section 5 : Dispositions relatives aux prestataires de services d'investissement, aux conseillers en investissements financiers, aux prestataires de services de financement participatif, aux intermédiaires en investissements participatifs et aux gestionnaires de crédits
+
+
+##### Article L773-49
+
+Sont applicables en Nouvelle-Calédonie les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 573-1
+
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-1-1
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 573-2
+
+ |
+
+ la loi n° 2003-706 du 1er août 2003
+
+ |
+
+L. 573-2-1
+
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+ |
+
+L. 573-3 à L. 573-6
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-7
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-8
+
+ |
+
+ la loi n° 2019-486 du 22 mai 2019
+
+ |
+
+L. 573-9
+
+ |
+
+ l'ordonnance n° 2005-429 du 6 mai 2005
+
+ |
+
+L. 573-10
+
+ |
+
+ la loi n° 2003-706 du 1er août 2003
+
+ |
+
+L. 573-11
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-12
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-13 et L. 573-14
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-15
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-16 et L. 573-17
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-18
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L745-11-9 (Ab) 3e ligne du tableau · Code monétaire et financier - art. L745-12 (Ab) ecqc l’article L. 572-27 · Code monétaire et financier - art. L745-8-3 (Ab) en partie · Code monétaire et financier - art. L745-8-4 (Ab) en partie
+
 #### Sous-section 6 : Dispositions relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme
 
 
@@ -3185,6 +3658,92 @@ L'article L. 500-1 est applicable en Polynésie française, dans sa rédaction r
 
 ##### Paragraphe 1 : Définitions, activités et interdictions
 
+
+###### Article L774-2
+
+I.-Sont applicables en Polynésie française, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ | Articles applicables
+ | Dans leur rédaction résultant de
+
+ |
+L. 511-1
+
+ | l'ordonnance n° 2021-796 du 23 juin 2021
+
+ |
+L. 511-2
+
+ | la loi n° 2013-672 du 26 juillet 2013
+
+ |
+L. 511-3
+
+ | la loi n° 2014-773 du 7 juillet 2014
+
+ |
+L. 511-4
+
+ | l'ordonnance n° 2019-698 du 3 juillet 2019
+
+ |
+L. 511-4-2
+
+ | la loi n° 2013-672 du 26 juillet 2013
+
+ |
+L. 511-4-3
+
+ | la loi n° 2019-1147 du 8 novembre 2019
+
+ |
+L. 511-5
+
+ | l'ordonnance n° 2013-544 du 27 juin 2013
+
+ | L. 511-6 à l'exception de ses quatrième à sixième, douzième à quinzième et dix-huitième à vingt-deuxième alinéas
+ | l'ordonnance n° 2023-1142 du 6 décembre 2023
+
+ |
+
+L. 511-7 à l'exception de ses troisième, neuvième et dixième alinéas
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+L. 511-8
+
+ | l'ordonnance n° 2013-544 du 27 juin 2013
+
+ | Le II de l'article L. 511-8-1
+
+ | l'ordonnance n° 2015-558 du 21 mai 2015
+
+ |
+L. 511-8-2
+
+ | l'ordonnance n° 2014-158 du 20 février 2014
+
+II.-Pour l'application du I :
+
+1° A l'article L. 511-1, les mots : " du 4 de l'article L. 511-21 " sont remplacés par les mots : " de l'article L. 722-2 " ; :
+
+2° A l'article L. 511-6 :
+
+a) Le premier alinéa est remplacé par l'alinéa suivant :
+
+" Sans préjudice des dispositions particulières qui leur sont applicables, les interdictions définies à l'article L. 511-5 ne concernent ni les entreprises d'investissement, ni les établissements de monnaie électronique, ni les établissements de paiement, ni les FIA relevant des paragraphes 1,2,3 et 6 de la sous-section 2, et des sous-sections 3,4 et 5 de la section 2 du chapitre IV du titre Ier du livre II. " ;
+
+b) Au douzième alinéa, les mots : ", des sociétés de financement et des institutions ou services mentionnés à l'article L. 518-1 " sont remplacés par les mots : " et des sociétés de financement ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L755-1-1 (Ab) en partie
 
 ##### Paragraphe 2 : Conditions d'accès à la profession
 
@@ -4161,6 +4720,165 @@ Les sommes déposées, au titre de l'article L. 312-20 du présent code, à la C
 
 #### Sous-section 8 : Intermédiaires en opérations de banque et en services de paiement
 
+
+##### Article L774-15
+
+I.-Sous réserve des dispositions d'adaptation prévues aux II et III, sont applicables en Polynésie française les articles mentionnés dans la première colonne du tableau ci-après, dans leur rédaction indiquée dans la seconde colonne du même tableau :
+
+“
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 519-1
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-1-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3 et L. 519-3-1
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+ Premier alinéa de l'article L. 519-3-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3-3
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+L. 519-3-4
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-4
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 519-4-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-4-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-5
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+ L. 519-6
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+ L. 519-6-1
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-11, à l'exception du second alinéa du I, L. 519-12 à L. 519-17
+ |
+
+ la loi n° 2021-402 du 8 avril 2021
+
+“ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° Les dispositions relatives aux associations professionnelles sont remplacées par les dispositions en vigueur localement ayant le même objet ;
+
+“ 2° Les références au registre mentionné au I de l'article L. 546-1 sont remplacées par les références au registre prévu par les dispositions applicables localement ayant le même objet.
+
+“ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° A l'article L. 519-1, le II est remplacé par les dispositions suivantes :
+
+“ II.-Le second alinéa du I ne s'applique ni aux établissements de crédit, ni aux sociétés de financement, ni aux sociétés de gestion de portefeuille mentionnées à l'article L. 532-9 lorsqu'elles agissent pour un placement collectif qu'elles gèrent, ni aux établissements de monnaie électronique qui fournissent des services de paiement, ni aux établissements de paiement, ni aux prestataires de services d'information sur les comptes, ni aux personnes physiques salariées d'un établissement de crédit, d'une société de financement, d'un établissement de monnaie électronique qui fournit des services de paiement ou d'un établissement de paiement ni aux personnes qui, pratiquant une activité d'intermédiation en opérations de banque et en services de paiement, répondent à des conditions fixées par décret en Conseil d'Etat, ni aux personnes physiques salariées des personnes pratiquant une activité d'intermédiation en opérations de banque et en services de paiement. Les conditions fixées par ce décret tiennent notamment à l'activité de l'intermédiaire et à la nature du contrat de crédit et de service de paiement. ;
+
+“ 2° A l'article L. 519-1-1, le premier alinéa est remplacé par les alinéas suivants :
+
+“ Les intermédiaires en opérations de banque et en services de paiement peuvent fournir à leurs clients un service de conseil en matière d'opérations relatives à des contrats de crédit immobilier, à l'exclusion des opérations de regroupement de crédit.
+
+“ Constituent des contrats de crédit immobilier pour l'application du présent article, les contrats de crédit garantis par une hypothèque, par une autre sûreté comparable ou par un droit lié à un bien immobilier à usage résidentiel et les contrats de crédit destinés à permettre l'acquisition ou le maintien de droits de propriété sur un terrain ou un immeuble existant ou à construire. ;
+
+“ 3° A l'article L. 519-5, les mots : L. 353-1 à L. 353-5 sont remplacés par les mots : L. 353-1 à L. 353-4 ;
+
+“ 4° A l'article L. 519-6, les références à l'article L. 353-5 du code monétaire et financier sont remplacées par les dispositions en vigueur localement ayant le même objet ;
+
+“ 5° Au II de l'article L. 519-11, le 3° est supprimé ;
+
+“ 6° Au dernier alinéa du I de l'article L. 519-14, le mot : judiciaire est remplacé par les mots : de première instance ;
+
+“ 7° A l'article L. 519-15, les références aux procédures de liquidation judiciaire sont remplacées par les références aux procédures en vigueur localement ayant le même objet. ”
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L755-6-1 (Ab)
 
 ### Section 3 : Services financiers de l'Office des postes et télécommunications
 
@@ -5740,6 +6458,69 @@ II. - (Abrogé)
 #### Sous-section 11 : Gestionnaires de crédits et acheteurs de crédits
 
 
+##### Article L774-40-1
+
+I.-Sont applicables en Polynésie française, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ | Articles applicables
+ | Dans leur rédaction résultant de
+
+ |
+
+L. 54-11-1 à L. 54-11-5, à l'exception du dernier alinéa de l'article L. 54-11-5
+
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-5-1 à L. 54-11-7
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-8 à L. 54-11-12
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-13 et L. 54-11-14
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-15 et L. 54-11-16
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-20
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-21 et L. 54-11-25 à L. 54-11-33
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-34
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+II.-Pour l'application du I :
+
+1° Aux 2° et 14° de l'article L. 54-11-1 et au 4° de l'article L. 54-11-4, les références au règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 sont remplacées par les références aux articles L. 712-7 et L. 712-9 du présent code ;
+
+2° Au 5° de l'article L. 54-11-4, la référence au règlement (UE) n° 2016/679 du Parlement européen et du Conseil du 27 avril 2016 est remplacée par la référence à l'article 126 de la loi n° 78-17 du 6 janvier 1978 dans sa rédaction issue de l'ordonnance n° 2018-1125 du 12 décembre 2018 ;
+
+3° A l'article L. 54-11-26, la référence au règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013 est remplacée par la référence aux règles en vigueur en métropole en vertu du règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 98
+
 ### Section 7 : Intermédiaires en biens divers et offre au public, admission à la négociation de crypto-actifs et émetteurs de jetons se référant à un ou des actifs, autres que les établissements de crédit
 
 
@@ -6131,6 +6912,146 @@ L. 572-23 et L. 572-24
 
 > Ordonnance n°2026-466 du 10 juin 2026 - art. 13 · Code monétaire et financier - art. L755-1-1 (Ab) en partie · Code monétaire et financier - art. L755-3 (Ab) en partie · Code monétaire et financier - art. L755-7 (Ab) en partie
 
+#### Sous-section 5 : Dispositions relatives aux prestataires de services d'investissement, aux conseillers en investissements financiers, aux prestataires de services de financement participatif, aux intermédiaires en investissements participatifs et aux gestionnaires de crédits
+
+
+##### Article L774-49
+
+Sont applicables en Polynésie française les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 573-1
+
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-1-1
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 573-2
+
+ |
+
+ l'ordonnance n° 2003-706 du 1er août 2003
+
+ |
+
+L. 573-2-1
+
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+ |
+
+L. 573-3 à L. 573-6
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-7
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-8
+
+ |
+
+ la loi n° 2019-486 du 22 mai 2019
+
+ |
+
+L. 573-9
+
+ |
+
+ l'ordonnance n° 2005-429 du 6 mai 2005
+
+ |
+
+L. 573-10
+
+ |
+
+ la loi n° 2003-706 du 1er août 2003
+
+ |
+
+L. 573-11
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-12
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-13 et L. 573-14
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-15
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-16 et L. 573-17
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-18
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L755-11-9 (Ab) ligne 2 du tableau · Code monétaire et financier - art. L755-12 (Ab) ecqe L. 572-27 · Code monétaire et financier - art. L755-8-3 (Ab) en partie · Code monétaire et financier - art. L755-8-4 (Ab) en partie
+
 #### Sous-section 6 : Dispositions relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme
 
 
@@ -6192,6 +7113,132 @@ L'article L. 500-1 est applicable dans les îles Wallis et Futuna, dans sa réda
 
 ##### Paragraphe 1 : Définitions, activités et interdictions
 
+
+###### Article L775-2
+
+I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 511-1
+
+ |
+
+ l'ordonnance n° 2021-796 du 23 juin 2021
+
+ |
+
+L. 511-2
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 511-3
+
+ |
+
+ la loi n° 2014-773 du 7 juillet 2014
+
+ |
+
+L. 511-4
+
+ |
+
+ l'ordonnance n° 2019-698 du 3 juillet 2019
+
+ |
+
+L. 511-4-2
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 511-4-3
+
+ |
+
+ la loi n° 2019-1147 du 8 novembre 2019
+
+ |
+
+L. 511-5
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+ L. 511-6 à l'exception de ses quatrième à sixième, douzième à quinzième et dix-huitième à vingt-deuxième alinéas
+ |
+
+ l'ordonnance n° 2023-1142 du 6 décembre 2023
+
+ |
+
+ L. 511-7 à l'exception de ses troisième, neuvième et dixième alinéas
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 511-8
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+ Le II de l'article L. 511-8-1
+
+ |
+
+ l'ordonnance n° 2015-558 du 21 mai 2015
+
+ |
+
+L. 511-8-2
+
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+II.-Pour l'application du I :
+
+1° A l'article L. 511-1, les mots : " du 4 de l'article L. 511-21 " sont remplacés par les mots : " de l'article L. 722-2 " ;
+
+2° A l'article L. 511-6 :
+
+a) Le premier alinéa est remplacé par l'alinéa suivant :
+
+" Sans préjudice des dispositions particulières qui leur sont applicables, les interdictions définies à l'article L. 511-5 ne concernent ni les entreprises d'investissement, ni les établissements de monnaie électronique, ni les établissements de paiement, ni les FIA relevant des paragraphes 1,2,3 et 6 de la sous-section 2, et des sous-sections 3,4 et 5 de la section 2 du chapitre IV du titre Ier du livre II. " ;
+
+b) Au douzième alinéa, les mots : ", des sociétés de financement et des institutions ou services mentionnés à l'article L. 518-1 " sont remplacés par les mots : " et des sociétés de financement ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L765-1-1 (Ab) articles L. 511-1 à L. 511-8-2
 
 ##### Paragraphe 2 : Conditions d'accès à la profession
 
@@ -6953,6 +8000,165 @@ b) Les références au règlement (UE) 2023/1113 du Parlement européen et du Co
 
 #### Sous-section 7 : Intermédiaires en opérations de banque et en services de paiement
 
+
+##### Article L775-14
+
+I.-Sous réserve des dispositions d'adaptation prévues aux II et III, sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la première colonne du tableau ci-après, dans leur rédaction indiquée dans la seconde colonne du même tableau :
+
+“
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 519-1
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-1-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3 et L. 519-3-1
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+ Premier alinéa de l'article L. 519-3-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-3-3
+
+ |
+
+ la loi n° 2010-1249 du 22 octobre 2010
+
+ |
+
+L. 519-3-4
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-4
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 519-4-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-4-2
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 519-5
+
+ |
+
+ la loi n° 2013-672 du 26 juillet 2013
+
+ |
+
+L. 519-6
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-6-1
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 519-11, à l'exception du second alinéa du I, L. 519-12 à L. 519-17
+ |
+
+ la loi n° 2021-402 du 8 avril 2021
+
+“ II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° Les dispositions relatives aux associations professionnelles sont remplacées par les dispositions en vigueur localement ayant le même objet ;
+
+“ 2° Les références au registre mentionné au I de l'article L. 546-1 sont remplacées par les références au registre prévu par les dispositions applicables localement ayant le même objet.
+
+“ III.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+“ 1° A l'article L. 519-1, le II est remplacé par les dispositions suivantes :
+
+“ II.-Le second alinéa du I ne s'applique ni aux établissements de crédit, ni aux sociétés de financement, ni aux sociétés de gestion de portefeuille mentionnées à l'article L. 532-9 lorsqu'elles agissent pour un placement collectif qu'elles gèrent, ni aux établissements de monnaie électronique qui fournissent des services de paiement, ni aux établissements de paiement, ni aux prestataires de services d'information sur les comptes, ni aux personnes physiques salariées d'un établissement de crédit, d'une société de financement, d'un établissement de monnaie électronique qui fournit des services de paiement ou d'un établissement de paiement ni aux personnes qui, pratiquant une activité d'intermédiation en opérations de banque et en services de paiement, répondent à des conditions fixées par décret en Conseil d'Etat, ni aux personnes physiques salariées des personnes pratiquant une activité d'intermédiation en opérations de banque et en services de paiement. Les conditions fixées par ce décret tiennent notamment à l'activité de l'intermédiaire et à la nature du contrat de crédit et de service de paiement. ;
+
+“ 2° Le premier alinéa de l'article L. 519-1-1 est remplacé par les alinéas suivants :
+
+“ Les intermédiaires en opérations de banque et en services de paiement peuvent fournir à leurs clients un service de conseil en matière d'opérations relatives à des contrats de crédit immobilier, à l'exclusion des opérations de regroupement de crédit.
+
+“ Constituent des contrats de crédit immobilier pour l'application du présent article, les contrats de crédit garantis par une hypothèque, par une autre sûreté comparable ou par un droit lié à un bien immobilier à usage résidentiel et les contrats de crédit destinés à permettre l'acquisition ou le maintien de droits de propriété sur un terrain ou un immeuble existant ou à construire. ;
+
+“ 3° A l'article L. 519-5, la référence : L. 353-5 est remplacée par la référence : L. 353-4 ;
+
+“ 4° Au dernier alinéa de l'article L. 519-6, la référence à l'article L. 353-5 du code monétaire et financier est remplacée par la référence aux dispositions en vigueur localement ayant le même objet ;
+
+“ 5° Au II de l'article L. 519-11, le 3° est supprimé ;
+
+“ 6° Au dernier alinéa du I de l'article L. 519-14, le mot : judiciaire est remplacé par les mots : de première instance ”
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L765-7 (Ab) sauf L. 571-15 et L. 571-16
 
 ### Section 3 : Prestataires de services de paiement, changeurs manuels et émetteurs de monnaie électronique
 
@@ -8474,6 +9680,69 @@ II. - (Abrogé)
 #### Sous-section 11 : Gestionnaires de crédits et acheteurs de crédits
 
 
+##### Article L775-34-1
+
+I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ | Articles applicables
+ | Dans leur rédaction résultant de
+
+ |
+
+L. 54-11-1 à L. 54-11-5, à l'exception du dernier alinéa de l'article L. 54-11-5
+
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-5-1 à L. 54-11-7
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-8 à L. 54-11-12
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-13 et L. 54-11-14
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-15 et L. 54-11-16
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-20
+
+ | la loi n° 2025-391 du 30 avril 2025
+
+ | L. 54-11-21 et L. 54-11-25 à L. 54-11-33
+ | l'ordonnance n° 2023-1139 du 6 décembre 2023
+
+ |
+
+L. 54-11-34
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+II.-Pour l'application du I :
+
+1° Aux 2° et 4° de l'article L. 54-11-1 et au 4° de l'article L. 54-11-4, les références au règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 sont remplacées par les références aux articles L. 712-7 et L. 712-9 du présent code ;
+
+2° Au 5° de l'article L. 54-11-4, la référence au règlement (UE) n° 2016/679 du Parlement européen et du Conseil du 27 avril 2016 est remplacée par la référence à l'article 126 de la loi n° 78-17 du 6 janvier 1978 dans sa rédaction issue de l'ordonnance n° 2018-1125 du 12 décembre 2018 ;
+
+3° A l'article L. 54-11-26, la référence au règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013 est remplacée par la référence aux règles en vigueur en métropole en vertu du règlement (UE) n° 1024/2013 du Conseil n° 1024/2013 du 15 octobre 2013.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 98
+
 ### Section 6 : Intermédiaires en biens divers et offre au public, admission à la négociation de crypto-actifs et émetteurs de jetons se référant à un ou des actifs, autres que les établissements de crédit
 
 
@@ -8771,6 +10040,146 @@ L. 572-23 et L. 572-24
  | la loi n° 2023-451 du 9 juin 2023
 
 > Ordonnance n°2026-466 du 10 juin 2026 - art. 13 · Code monétaire et financier - art. L765-11-9 (Ab) ligne 3 du tableau du I · Code monétaire et financier - art. L765-8-3 (Ab) en partie · Code monétaire et financier - art. L765-8-4 (Ab) en partie · Code monétaire et financier - art. L765-8-5 (Ab) en partie
+
+#### Sous-section 4 : Dispositions relatives aux prestataires de services d'investissement, aux conseillers en investissements financiers, aux prestataires de services de financement participatif, aux intermédiaires en investissements participatifs et aux gestionnaires de crédits
+
+
+##### Article L775-42
+
+Sont applicables dans les îles Wallis et Futuna les articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 573-1
+
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-1-1
+
+ |
+
+ l'ordonnance n° 2010-76 du 21 janvier 2010
+
+ |
+
+L. 573-2
+
+ |
+
+ l'ordonnance n° 2000-916 du 19 septembre 2000
+
+ |
+
+L. 573-2-1
+
+ |
+
+ l'ordonnance n° 2014-158 du 20 février 2014
+
+ |
+
+L. 573-3 à L. 573-6
+ |
+
+ l'ordonnance n° 2017-1107 du 22 juin 2017
+
+ |
+
+L. 573-7
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-8
+
+ |
+
+ la loi n° 2019-486 du 22 mai 2019
+
+ |
+
+L. 573-9
+
+ |
+
+ l'ordonnance n° 2005-429 du 6 mai 2005
+
+ |
+
+L. 573-10
+
+ |
+
+ la loi n° 2003-706 du 1er août 2003
+
+ |
+
+L. 573-11
+
+ |
+
+ la loi n° 2009-526 du 12 mai 2009
+
+ |
+
+L. 573-12
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-13 et L. 573-14
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-15
+
+ |
+
+ l'ordonnance n° 2021-1735 du 22 décembre 2021
+
+ |
+
+L. 573-16 et L. 573-17
+
+ |
+
+ l'ordonnance n° 2014-559 du 30 mai 2014
+
+ |
+
+L. 573-18
+
+ | l'ordonnance n° 2025-880 du 3 septembre 2025
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L765-11 (Ab) en partie · Code monétaire et financier - art. L765-11-1 (Ab) en partie · Code monétaire et financier - art. L765-11-6 (Ab) en partie · Code monétaire et financier - art. L765-11-7 (Ab) en partie
 
 #### Sous-section 5 : Dispositions relatives à la lutte contre le blanchiment des capitaux et le financement du terrorisme
 

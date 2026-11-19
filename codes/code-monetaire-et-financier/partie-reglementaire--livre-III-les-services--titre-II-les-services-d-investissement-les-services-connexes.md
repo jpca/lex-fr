@@ -2,7 +2,7 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-reglementaire — livre-III-les-services — titre-II-les-services-d-investissement-les-services-connexes"
-version_du: 2026-09-01
+version_du: 2026-11-20
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

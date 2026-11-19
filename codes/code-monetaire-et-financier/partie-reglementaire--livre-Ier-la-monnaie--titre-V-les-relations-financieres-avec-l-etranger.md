@@ -2,7 +2,7 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-reglementaire — livre-Ier-la-monnaie — titre-V-les-relations-financieres-avec-l-etranger"
-version_du: 2026-09-01
+version_du: 2026-11-20
 articles: 26
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

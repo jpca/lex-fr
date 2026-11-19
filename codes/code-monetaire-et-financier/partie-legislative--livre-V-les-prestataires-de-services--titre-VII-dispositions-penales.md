@@ -2,8 +2,8 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-V-les-prestataires-de-services — titre-VII-dispositions-penales"
-version_du: 2026-09-01
-articles: 72
+version_du: 2026-11-20
+articles: 73
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -620,6 +620,22 @@ Les personnes morales déclarées responsables pénalement, dans les conditions 
 L'interdiction mentionnée au 2° de ce même article porte sur l'activité dans l'exercice ou à l'occasion de l'exercice de laquelle l'infraction a été commise.
 
 > Ordonnance n°2014-559 du 30 mai 2014 - art. 25
+
+### Section 5 : Dispositions relatives aux gestionnaires de crédits
+
+
+#### Article L573-18
+
+La méconnaissance par les personnes mentionnées à l'article L. 54-11-34 du secret professionnel est sanctionnée par les peines prévues aux articles 226-13 et 226-14 du code pénal.
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2025-880 du 3 septembre 2025 - art. 93
 
 ## Chapitre IV : Dispositions relatives à la lutte contre le blanchiment de capitaux et le financement des activités terroristes
 

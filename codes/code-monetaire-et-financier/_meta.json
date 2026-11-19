@@ -1,5 +1,5 @@
 {
- "articles": 5178,
+ "articles": 5210,
  "cid": "LEGITEXT000006072026",
  "etat": "VIGUEUR",
  "fichiers": 83,
@@ -8,9 +8,8 @@
  "nature": "CODE",
  "titre": "Code monétaire et financier",
  "titrefull": "Code monétaire et financier",
- "version_du": "2026-09-01",
+ "version_du": "2026-11-20",
  "versions_a_venir": [
-  "2026-11-20",
   "2027-01-01",
   "2027-01-11",
   "2027-05-26",

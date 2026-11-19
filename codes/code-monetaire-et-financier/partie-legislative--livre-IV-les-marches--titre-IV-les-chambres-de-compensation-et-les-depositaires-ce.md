@@ -2,7 +2,7 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-IV-les-marches — titre-IV-les-chambres-de-compensation-et-les-depositaires-ce"
-version_du: 2026-09-01
+version_du: 2026-11-20
 articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

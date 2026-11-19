@@ -2,8 +2,8 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-V-conditions-d-application-en-outre-mer-des-dispositio"
-version_du: 2026-09-01
-articles: 57
+version_du: 2026-11-20
+articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -314,6 +314,94 @@ II.-En l'absence d'accord au 1er septembre et en tenant compte des négociations
 
 #### Sous-section 1 : Dispositions générales
 
+
+##### Article L752-5
+
+I.-Sont applicables en Nouvelle-Calédonie, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 313-1
+ |
+
+ l'ordonnance n° 2000-1223 du 14 décembre 2000
+
+ |
+
+L. 313-2
+ |
+
+ l'ordonnance n° 2014-947 du 20 août 2014
+
+ |
+
+L. 313-3
+ |
+
+ l'ordonnance n° 2006-461 du 21 avril 2006
+
+ |
+
+L. 313-4
+ |
+
+ l'ordonnance n° 2019-740 du 17 juillet 2019
+
+ |
+
+L. 313-5
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 313-5-1
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 313-5-2
+ |
+
+ la loi n° 2003-721 du 1er août 2003
+
+ |
+
+L. 313-6
+ |
+
+ l'ordonnance n° 2016-301 du 14 mars 2016
+
+II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+1° Au troisième alinéa de l'article L. 313-2, les mots : " du taux directeur de la Banque centrale européenne sur les opérations principales de refinancement et " sont supprimés ;
+
+2° L'article L. 313-4 est complété par les mots : " dans les conditions prévues aux articles L. 351-5, L. 351-6, L. 354-1 et L. 354-3 du même code " ;
+
+3° Le début du premier alinéa de l'article L. 313-5 est ainsi rédigé :
+
+" En application des articles L. 351-5 et L. 351-6 du code de la consommation, (le reste sans changement) " ;
+
+4° L'article L. 313-6 est complété par les mots : " dans les conditions prévues aux articles L. 771-4 à L. 771-7 du même code ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L743-3, sauf L.351-1 (Ab)
 
 #### Sous-section 2 : Catégories de crédits
 
@@ -1320,6 +1408,102 @@ II. - En l'absence d'accord au 1er septembre et en tenant compte des négociatio
 
 #### Sous-section 1 : Dispositions générales
 
+
+##### Article L753-5
+
+I.-Sont applicables en Polynésie française, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 313-1
+
+ |
+
+ l'ordonnance n° 2000-1223 du 14 décembre 2000
+
+ |
+
+L. 313-2
+
+ |
+
+ l'ordonnance n° 2014-947 du 20 août 2014
+
+ |
+
+L. 313-3
+
+ |
+
+ l'ordonnance n° 2006-461 du 21 avril 2006
+
+ |
+
+L. 313-4
+
+ |
+
+ l'ordonnance n° 2019-740 du 17 juillet 2019
+
+ |
+
+L. 313-5
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 313-5-1
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 313-5-2
+
+ |
+
+ la loi n° 2003-721 du 1er août 2003
+
+ |
+
+L. 313-6
+
+ |
+
+ l'ordonnance n° 2016-301 du 14 mars 2016
+
+II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+1° Au troisième alinéa de l'article L. 313-2, les mots : " du taux directeur de la Banque centrale européenne sur les opérations principales de refinancement et " sont supprimés ;
+
+2° L'article L. 313-4 est complété par les mots : " dans les conditions prévues aux articles L. 351-5, L. 351-6, L. 354-1 et L. 354-3 du même code " ;
+
+3° Le début du premier alinéa de l'article L. 313-5 est ainsi rédigé :
+
+" En application des articles L. 351-5 et L. 351-6 du code de la consommation, (le reste sans changement) " ;
+
+4° L'article L. 313-6 est complété par les mots : " dans les conditions prévues aux articles L. 771-4 à L. 771-7 du même code ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98 · Code monétaire et financier - art. L753-3, sauf L_351-1 (Ab)
 
 #### Sous-section 2 : Catégories de crédits
 
@@ -2388,6 +2572,102 @@ b) Au troisième alinéa du III, les mots : " le département, la caisse d'alloc
 
 #### Sous-section 1 : Dispositions générales
 
+
+##### Article L754-3
+
+I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des dispositions prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+
+ |
+
+ Articles applicables
+ |
+
+ Dans leur rédaction résultant de
+
+ |
+
+L. 313-1
+
+ |
+
+ l'ordonnance n° 2000-1223 du 14 décembre 2000
+
+ |
+
+L. 313-2
+
+ |
+
+ l'ordonnance n° 2014-947 du 20 août 2014
+
+ |
+
+L. 313-3
+
+ |
+
+ l'ordonnance n° 2006-461 du 21 avril 2006
+
+ |
+
+L. 313-4
+
+ |
+
+ l'ordonnance n° 2019-740 du 17 juillet 2019
+
+ |
+
+L. 313-5
+
+ |
+
+ l'ordonnance n° 2025-880 du 3 septembre 2025
+
+ |
+
+L. 313-5-1
+
+ |
+
+ l'ordonnance n° 2013-544 du 27 juin 2013
+
+ |
+
+L. 313-5-2
+
+ |
+
+ la loi n° 2003-721 du 1er août 2003
+
+ |
+
+L. 313-6
+
+ |
+
+ l'ordonnance n° 2016-301 du 14 mars 2016
+
+II.-Pour l'application des articles mentionnés dans le tableau ci-dessus :
+
+1° Au troisième alinéa de l'article L. 313-2, les mots : " du taux directeur de la Banque centrale européenne sur les opérations principales de refinancement et " sont supprimés ;
+
+2° L'article L. 313-4 est complété par les mots : " dans les conditions prévues aux articles L. 351-7, L. 351-8, L. 354-1 et L. 354-2 du même code " ;
+
+3° Le début du premier alinéa de l'article L. 313-5 est ainsi rédigé :
+
+" En application des articles L. 351-7 et L. 351-8 du code de la consommation, (le reste sans changement) " ;
+
+4° L'article L. 313-6 est complété par les mots : " dans les conditions prévues aux articles L. 771-1 à L. 771-3 du même code ".
+
+**Notes :**
+
+> Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.
+>
+> Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.
+>
+
+> Ordonnance n°2022-230 du 15 février 2022 - art · Ordonnance n°2025-880 du 3 septembre 2025 - art. 98
 
 #### Sous-section 2 : Catégories de crédits
 

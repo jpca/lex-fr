@@ -2,7 +2,7 @@
 code: "Code monétaire et financier"
 cid_texte: LEGITEXT000006072026
 section: "partie-legislative — livre-VI-les-institutions-en-matiere-ban — titre-IV-dispositions-penales"
-version_du: 2026-09-01
+version_du: 2026-11-20
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
