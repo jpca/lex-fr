@@ -2,7 +2,7 @@
 code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-reglementaire — livre-VII-dispositions-sociales — titre-VIII-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-11-01
+version_du: 2026-11-19
 articles: 121
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
