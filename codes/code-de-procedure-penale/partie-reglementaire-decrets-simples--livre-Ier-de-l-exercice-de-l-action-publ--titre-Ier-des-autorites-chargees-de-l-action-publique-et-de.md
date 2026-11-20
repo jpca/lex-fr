@@ -472,17 +472,17 @@ Les dispositions du dernier alinéa de l'article 28 prévoyant l'absence de reno
 
 #### Article D15-1-1
 
-Il est créé au sein de la direction nationale de la police judiciaire un service interministériel d'assistance technique composé de fonctionnaires de police, de militaires de la gendarmerie et d'agents des douanes. Ce service est chargé de la formation des agents infiltrés, de l'assistance technique aux opérations d'infiltrations définies par l'article 706-81 du code de procédure pénale et par l'article 67 bis-II du code des douanes et de la centralisation des informations de ces opérations menées par les douanes, la police et la gendarmerie nationales. Ce service est également chargé de procéder à l'évaluation mentionnée à l'article 706-63-1 B dans le cadre de l'octroi du statut de collaborateur de justice et de la mise en œuvre des mesures de protection et de réinsertion décidées par la commission nationale de protection et de réinsertion.
+Il est créé au sein de la direction nationale de la police judiciaire un service interministériel d'assistance technique composé de fonctionnaires de police, de militaires de la gendarmerie et d'agents des douanes. Ce service est chargé de la formation des agents infiltrés, de l'assistance technique aux opérations d'infiltrations définies par les articles 706-81 et 706-87-1 du code de procédure pénale et par l'article 67 bis-II du code des douanes et de la centralisation des informations de ces opérations menées par les douanes, la police et la gendarmerie nationales. Ce service est également chargé de procéder à l'évaluation mentionnée à l'article 706-63-1 B dans le cadre de l'octroi du statut de collaborateur de justice ainsi qu'à celle mentionnée à l'article 706-87-1 dans le cadre de la mise en place de la procédure d'infiltration civile, et de mettre en œuvre les mesures de protection et de réinsertion décidées par la commission nationale de protection et de réinsertion.
 
-> Décret n° 58-1304 du 23 décembre 1958 · Décret n°2026-225 du 30 mars 2026 - art. 1
+> Décret n° 58-1304 du 23 décembre 1958 · Décret n°2026-1061 du 18 novembre 2026 - art. 1
 
 #### Article D15-1-2
 
-Peuvent être habilités à participer aux opérations d'infiltration telles que définies par l'article 706-81 du code de procédure pénale les officiers ou agents de police judiciaire des services de la police nationale et des unités de la gendarmerie nationale et les agents de l'administration des douanes spécialement habilités à effectuer des enquêtes.
+Peuvent être habilités à participer aux opérations d'infiltration telles que définies par les articles 706-81 et 706-87-1 du code de procédure pénale les officiers ou agents de police judiciaire des services de la police nationale et des unités de la gendarmerie nationale.
 
-Peuvent être également habilités à participer à ces opérations les agents des douanes visés à l'article 67 bis du code des douanes, dans le cadre des infractions visées au II de cet article.
+Peuvent être également habilités à participer aux opérations d'infiltration prévues à l'article 706-81 du code de procédure pénale les agents de l'administration des douanes spécialement habilités à effectuer des enquêtes, ainsi que les agents des douanes visés à l'article 67 bis du code des douanes, dans le cadre des infractions visées au II de cet article.
 
-> Décret 58-1304 1958-12-23 · Décret n°2004-1026 du 29 septembre 2004 - art. 1 () JORF 30 septembre 2004
+> Décret n° 58-1304 du 23 décembre 1958 · Décret n°2026-1061 du 18 novembre 2026 - art. 2
 
 #### Article D15-1-3
 
