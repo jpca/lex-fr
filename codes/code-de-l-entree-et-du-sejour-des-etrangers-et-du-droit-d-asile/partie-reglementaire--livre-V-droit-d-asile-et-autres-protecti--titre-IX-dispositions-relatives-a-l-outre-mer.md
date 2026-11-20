@@ -28,11 +28,17 @@ Pour l'application du présent livre dans les collectivités régies par l'artic
 
 1° bis L'article R. 523-14 n'est pas applicable ;
 
+1° ter :
+
+ a) A la première phrase du neuvième alinéa de l'article R. 531-17, les mots : “lettre recommandée avec demande d'avis de réception” sont remplacés par les mots : “tout moyen assurant la confidentialité de la demande d'asile et permettant d'en accuser réception” ;
+
+ b) A l'article R. 531-17, il est ajouté un avant-dernier alinéa ainsi rédigé : “Afin de permettre la notification par remise en mains propres de la décision mentionnée à l'alinéa précédent, le demandeur se voit remettre contre récépissé une convocation, lors de l'introduction de sa demande ou à l'issue de l'entretien prévu à l'article R. 531-11. La décision de l'office est réputée notifiée à la date à laquelle le demandeur a été convoqué si, sans motif légitime, il ne s'est pas présenté à cette convocation ;”
+
 2° Les dispositions du titre VII ne sont pas applicables ;
 
 3° L'article R. 581-19 n'est pas applicable.
 
-> Décret n°2025-1345 du 26 décembre 2025 - art. 4
+> Décret n°2026-1060 du 17 novembre 2026 - art. 1
 
 ##### Article D591-2
 
@@ -70,7 +76,7 @@ Dans le cas prévu à l'article R. 591-3, pour l'application des dispositions du
 
 2° A l'article R. 531-4, les mots : " huit jours " sont remplacés par les mots : " trois jours " ;
 
-3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres, du caractère complet du dossier " ;
+3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres ou au moyen du procédé électronique mentionné à l'article R. 531-17, du caractère complet du dossier " ;
 
 4° L'article R. 531-6 est ainsi rédigé :
 
@@ -82,17 +88,11 @@ Dans le cas prévu à l'article R. 591-3, pour l'application des dispositions du
 
 6° A l'article R. 531-11 :
 
-a) Les mots : “ dans les conditions prévues à l'article R. 531-17 ” sont remplacés par les mots : “ par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète ” ;
+a) Le premier alinéa est complété par les mots : “ou par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète” ;
 
-b) Le second alinéa n'est pas applicable.
+b) (Abrogé).
 
-7° L'article R. 531-17 est ainsi modifié :
-
-a) Les mots : “ par lettre recommandée avec demande d'avis de réception ” sont remplacés par les mots : “ par remise en mains propres contre récépissé par un agent de l'office ” ;
-
-b) Avant le dernier alinéa est inséré un alinéa ainsi rédigé : “ Afin de permettre la notification par remise en mains propres mentionnée à l'alinéa précédent, le demandeur se voit remettre contre récépissé une convocation, lors de l'introduction de sa demande ou à l'issue de l'entretien prévu à l'article R. 531-11. La décision de l'office est réputée notifiée à la date à laquelle le demandeur a été convoqué si, sans motif légitime, il ne s'est pas présenté à cette convocation ”.
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1345 du 26 décembre 2025 - art. 4
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1060 du 17 novembre 2026 - art. 2
 
 ##### Article R591-5
 
@@ -128,7 +128,7 @@ Dans le cas prévu à l'article R. 591-6, pour l'application des dispositions du
 
 2° A l'article R. 531-4, les mots : " huit jours " sont remplacés par les mots : " trois jours " ;
 
-3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres, du caractère complet du dossier " ;
+3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres ou au moyen du procédé électronique mentionné à l'article R. 531-17, du caractère complet du dossier " ;
 
 4° L'article R. 531-6 est ainsi rédigé :
 
@@ -140,17 +140,11 @@ Dans le cas prévu à l'article R. 591-6, pour l'application des dispositions du
 
 6° A l'article R. 531-11 :
 
-a) Les mots : “ dans les conditions prévues à l'article R. 531-17 ” sont remplacés par les mots : “ par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète ” ;
+a) Le premier alinéa est complété par les mots : “ou par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète” ;
 
-b) Le second alinéa n'est pas applicable.
+b) (Abrogé).
 
-7° L'article R. 531-17 est ainsi modifié :
-
-a) Les mots : “ par lettre recommandée avec demande d'avis de réception ” sont remplacés par les mots : “ par remise en mains propres contre récépissé par un agent de l'office ” ;
-
-b) Avant le dernier alinéa est inséré un alinéa ainsi rédigé : “ Afin de permettre la notification par remise en mains propres mentionnée à l'alinéa précédent, le demandeur se voit remettre contre récépissé une convocation, lors de l'introduction de sa demande ou à l'issue de l'entretien prévu à l'article R. 531-11. La décision de l'office est réputée notifiée à la date à laquelle le demandeur a été convoqué si, sans motif légitime, il ne s'est pas présenté à cette convocation ”.
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1345 du 26 décembre 2025 - art. 4
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1060 du 17 novembre 2026 - art. 3
 
 ##### Article R591-8
 
@@ -197,7 +191,7 @@ Dans le cas prévu à l'article R. 591-10, pour l'application des dispositions d
 
 2° A l'article R. 531-4, les mots : " huit jours " sont remplacés par les mots : " trois jours " ;
 
-3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres, du caractère complet du dossier " ;
+3° A l'article R. 531-5, les mots : " l'Office français de protection des réfugiés et apatrides en accuse réception " sont remplacés par les mots : " l'Office français de protection des réfugiés et apatrides informe le demandeur, par lettre remise en mains propres ou au moyen du procédé électronique mentionné à l'article R. 531-17, du caractère complet du dossier " ;
 
 4° L'article R. 531-6 est ainsi rédigé :
 
@@ -209,17 +203,11 @@ Dans le cas prévu à l'article R. 591-10, pour l'application des dispositions d
 
 6° A l'article R. 531-11 :
 
-a) Les mots : “ dans les conditions prévues à l'article R. 531-17 ” sont remplacés par les mots : “ par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète ” ;
+a) Le premier alinéa est complété par les mots : “ou par remise en mains propres de la convocation lors de l'introduction de la demande d'asile complète” ;
 
-b) Le second alinéa n'est pas applicable.
+b) (Abrogé).
 
-7° L'article R. 531-17 est ainsi modifié :
-
-a) Les mots : “ par lettre recommandée avec demande d'avis de réception ” sont remplacés par les mots : “ par remise en mains propres contre récépissé par un agent de l'office ” ;
-
-b) Avant le dernier alinéa est inséré un alinéa ainsi rédigé : “ Afin de permettre la notification par remise en mains propres mentionnée à l'alinéa précédent, le demandeur se voit remettre contre récépissé une convocation, lors de l'introduction de sa demande ou à l'issue de l'entretien prévu à l'article R. 531-11. La décision de l'office est réputée notifiée à la date à laquelle le demandeur a été convoqué si, sans motif légitime, il ne s'est pas présenté à cette convocation ”.
-
-> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2025-1345 du 26 décembre 2025 - art. 4
+> Décret n°2020-1734 du 16 décembre 2020 - art · Décret n°2026-1060 du 17 novembre 2026 - art. 4
 
 ##### Article R591-12
 
@@ -246,7 +234,7 @@ Pour l'application du chapitre Ier du titre III du présent livre à Mayotte :
 
 2° A l'article R. 531-4 : les mots : “ huit jours ” sont remplacés par les mots : “ trois jours ” ;
 
-3° A l'article R. 531-5 : les mots : “ l'Office français de protection des réfugiés et apatrides en accuse réception ” sont remplacés par les mots : “ l'Office français de protection des réfugiés et apatrides en informe le demandeur, par lettre remise en mains propres ” ;
+3° A l'article R. 531-5 : les mots : “ l'Office français de protection des réfugiés et apatrides en accuse réception ” sont remplacés par les mots : “ l'Office français de protection des réfugiés et apatrides en informe le demandeur, par lettre remise en mains propres ou au moyen du procédé électronique mentionné à l'article R. 531-17 ” ;
 
 4° L'article R. 531-6 est remplacé par les dispositions suivantes :
 
@@ -258,17 +246,11 @@ Pour l'application du chapitre Ier du titre III du présent livre à Mayotte :
 
 6° A l'article R. 531-11 :
 
-a) Les mots : “ dans les conditions prévues à l'article R. 531-17 ˮ sont remplacés par les mots : “ par remise en mains propres et contre récépissé d'une convocation, lors de l'introduction de la demande d'asile complète. La convocation mentionne la date à laquelle la décision de l'office sera notifiée au demandeur ” ;
+a) Le premier alinéa est complété par les mots : “ou par remise en mains propres et contre récépissé d'une convocation, lors de l'introduction de la demande d'asile complète” ;
 
-b) Le second alinéa n'est pas applicable.
+b) (Abrogé).
 
-7° L'article R. 531-17 est ainsi modifié :
-
-a) Les mots : “ par lettre recommandée avec demande d'avis de réception ” sont remplacés par les mots : “ par remise en mains propres contre récépissé par un agent de l'office ” ;
-
-b) Avant le dernier alinéa est inséré un alinéa ainsi rédigé : “ La décision de l'office est réputée notifiée à la date à laquelle le demandeur a été convoqué si, sans motif légitime, il ne s'est pas présenté à cette convocation. ”
-
-> Décret n°2025-1345 du 26 décembre 2025 - art. 4
+> Décret n°2026-1060 du 17 novembre 2026 - art. 5
 
 ##### Article D591-13
 
