@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 498 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-19T22:57:00+00:00
+- **Volume** : 76 codes, ~159 505 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-20T22:57:23+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -22,7 +22,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de déontologie des architectes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/) | 1992-09-23 | — | 48 | [`code-de-deontologie-des-architectes`](codes/code-de-deontologie-des-architectes/) |
 | [Code de justice administrative](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/) | 2026-09-01 | — | 1279 | [`code-de-justice-administrative`](codes/code-de-justice-administrative/) |
 | [Code de justice militaire (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071360/) | 2025-12-01 | 2029-01-01 | 477 | [`code-de-justice-militaire-nouveau`](codes/code-de-justice-militaire-nouveau/) |
-| [Code de l'action sociale et des familles](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069/) | 2026-07-23 | 2027-01-01, 2027-07-01, 2028-01-01, 2028-12-01, 2029-01-01, 2029-05-01, 2030-01-01, 2030-12-01, 2031-12-01, 2034-12-31, 2035-01-01 | 3660 | [`code-de-l-action-sociale-et-des-familles`](codes/code-de-l-action-sociale-et-des-familles/) |
+| [Code de l'action sociale et des familles](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069/) | 2026-07-23 | 2027-01-01, 2027-07-01, 2028-01-01, 2028-12-01, 2029-01-01, 2029-05-01, 2030-01-01, 2030-12-01, 2031-12-01, 2034-12-31, 2035-01-01 | 3661 | [`code-de-l-action-sociale-et-des-familles`](codes/code-de-l-action-sociale-et-des-familles/) |
 | [Code de l'artisanat](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006075116/) | 2025-12-11 | 2027-01-01 | 392 | [`code-de-l-artisanat`](codes/code-de-l-artisanat/) |
 | [Code de l'aviation civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074234/) | 2025-02-07 | — | 12 | [`code-de-l-aviation-civile`](codes/code-de-l-aviation-civile/) |
 | [Code de l'entrée et du séjour des étrangers et du droit d'asile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/) | 2026-08-01 | 2026-12-31, 2027-01-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01 | 2466 | [`code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile`](codes/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/) |
@@ -72,7 +72,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code du patrimoine](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074236/) | 2025-09-01 | 2029-01-01 | 1634 | [`code-du-patrimoine`](codes/code-du-patrimoine/) |
 | [Code du service national](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071335/) | 2026-08-19 | 2029-01-01 | 620 | [`code-du-service-national`](codes/code-du-service-national/) |
 | [Code du sport](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/) | 2026-10-08 | 2027-01-01, 2028-01-01, 2029-01-01 | 1905 | [`code-du-sport`](codes/code-du-sport/) |
-| [Code du tourisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/) | 2026-09-03 | 2027-01-01, 2029-01-01, 2034-01-01 | 641 | [`code-du-tourisme`](codes/code-du-tourisme/) |
+| [Code du tourisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/) | 2026-09-03 | 2027-01-01, 2029-01-01, 2034-01-01 | 647 | [`code-du-tourisme`](codes/code-du-tourisme/) |
 | [Code du travail](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/) | 2026-11-01 | 2026-12-26, 2027-01-01, 2027-01-15, 2027-06-25, 2027-07-01, 2027-12-31, 2028-01-01, 2028-07-01, 2029-01-01, 2029-03-01, 2032-01-01, 2035-01-01, 2036-01-01, 2222-02-22 | 11476 | [`code-du-travail`](codes/code-du-travail/) |
 | [Code du travail maritime](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072051/) | 2020-09-25 | — | 3 | [`code-du-travail-maritime`](codes/code-du-travail-maritime/) |
 | [Code forestier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/) | 2026-07-01 | 2029-01-01 | 1367 | [`code-forestier-nouveau`](codes/code-forestier-nouveau/) |
