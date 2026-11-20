@@ -3,7 +3,7 @@ code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-reglementaire — livre-III-equipements-et-amenagements — titre-Ier-hotels-auberges-collectives-cafes-et-debits-de-boi"
 version_du: 2026-09-03
-articles: 22
+articles: 24
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -112,6 +112,19 @@ La validité du classement est prorogée le temps strictement nécessaire à son
 >
 
 > Arrêté 1986-02-14 art. 6 al. 1 (hôtels) · Décret 66-371 1966-06-13 art. 3 (hôtels) · Décret n°2026-14 du 14 janvier 2026 - art. 1 · Code du tourisme. - art. D311-7 (V) · Code du tourisme. - art. D311-9 (T)
+
+#### Article R311-8-1
+
+I. - Le classement mentionné à l'article D. 311-8 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+II. - L'obtention du label mentionné au quatrième alinéa de l'article L. 311-6 est subordonnée au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
 
 #### Article D311-9
 
@@ -272,6 +285,17 @@ La validité du classement est prorogée le temps strictement nécessaire à son
 >
 
 > Décret n°2026-14 du 14 janvier 2026 - art. 1
+
+### Article R312-6-1
+
+Le classement mentionné à l'article D. 312-6 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
 
 ### Article D312-7
 

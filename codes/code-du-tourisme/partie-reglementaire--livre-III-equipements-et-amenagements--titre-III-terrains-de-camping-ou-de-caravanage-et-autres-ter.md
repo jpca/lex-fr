@@ -3,7 +3,7 @@ code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-reglementaire — livre-III-equipements-et-amenagements — titre-III-terrains-de-camping-ou-de-caravanage-et-autres-ter"
 version_du: 2026-09-03
-articles: 37
+articles: 39
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -178,6 +178,17 @@ Pour les terrains de camping classés dans une des catégories désignées par u
 
 > Décret 68-134 1968-02-09 art. 8 al. 5 1ère phrase · Décret n°2026-14 du 14 janvier 2026 - art. 1 · Code du tourisme. - art. D332-3 (VD) · Code du tourisme. - art. D332-5 (VT)
 
+#### Article R332-4-1
+
+Le classement mentionné à l'article D. 332-4 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
+
 #### Article D332-5
 
 Les établissements classés terrains de camping apposent obligatoirement à leur entrée un panonceau selon un modèle établi par l'organisme mentionné à l'article L. 141-2 et homologué par arrêté du ministre chargé du tourisme
@@ -312,6 +323,17 @@ En cas d'augmentation supérieure à 10 % du nombre d'emplacements indiqué dans
 >
 
 > Décret n°2026-14 du 14 janvier 2026 - art. 1
+
+##### Article R333-5-3-1
+
+Le classement mentionné à l'article D. 333-5-3 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
 
 ##### Article D333-5-4
 

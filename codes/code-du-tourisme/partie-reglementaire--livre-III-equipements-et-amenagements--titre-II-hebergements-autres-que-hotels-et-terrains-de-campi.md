@@ -3,7 +3,7 @@ code: "Code du tourisme"
 cid_texte: LEGITEXT000006074073
 section: "partie-reglementaire — livre-III-equipements-et-amenagements — titre-II-hebergements-autres-que-hotels-et-terrains-de-campi"
 version_du: 2026-09-03
-articles: 73
+articles: 75
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074073/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -94,6 +94,17 @@ La validité du classement est prorogée le temps strictement nécessaire à son
 >
 
 > Arrêté 1986-02-14 art. 6 al. 1 (résidences) · Décret n°2026-14 du 14 janvier 2026 - art. 1
+
+#### Article R321-6-1
+
+Le classement mentionné à l'article D. 321-6 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
 
 #### Article D321-7
 
@@ -841,6 +852,17 @@ La validité du classement est prorogée le temps strictement nécessaire à son
 >
 
 > Arrêté 1982-12-08 art. 6 · Décret n°2026-14 du 14 janvier 2026 - art. 1
+
+##### Article R325-7-1
+
+Le classement mentionné à l'article D. 325-7 est subordonné au paiement préalable, auprès de l'organisme mentionné à l'article L. 141-2, de frais de classement dont le montant et les modalités de perception sont fixés par arrêté du ministre chargé du tourisme.
+
+**Notes :**
+
+> Conformément à l'article 2 du décret n° 2026-1065 du 18 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent aux demandes de classement déposées à compter du 1er janvier 2027.
+>
+
+> Décret n°2026-1065 du 18 novembre 2026 - art. 1
 
 ##### Article D325-8
 
