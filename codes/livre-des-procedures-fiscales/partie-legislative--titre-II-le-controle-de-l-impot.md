@@ -1938,7 +1938,7 @@ Les contribuables soumis aux obligations comptables du code de commerce doivent 
 > Aux termes du C du III de l'article 21 de la loi n° 2014-1655 du 29 décembre 2014, ces dispositions s'appliquent aux droits de communication exercés à compter du 1er janvier 2015.
 >
 
-> CGI 1991 (AL. 1, AL. 2, 1ERE PHRASE) · CGI 1991 (AL. 1, AL. 2, 1RE PHRASE) · Décret n°2001-436 du 21 mai 2001 · LOI n°2014-1655 du 29 décembre 2014 - art. 21 (V) · Décret 1934-07-20 ANNEXE ART. 154 (LOI 1934-07-06 ART. 13) · Décret 1937-07-08 ART. 14 (LOI 1937-06-30 ART. UNIQUE)
+> CGI 1991 (AL. 1, AL. 2, 1ERE PHRASE) · CGI 1991 (AL. 1, AL. 2, 1RE PHRASE) · Décret 1934-07-20 ANNEXE ART. 154 (LOI 1934-07-06 ART. 13) · Décret 1937-07-08 ART. 14 (LOI 1937-06-30 ART. UNIQUE) · Décret 71-290 1971-04-15 ART. 5 · Décret n°2001-436 du 21 mai 2001
 
 #### 6° bis : Personnes versant des revenus de capitaux mobiliers
 
@@ -2291,7 +2291,7 @@ L'administration des finances porte à la connaissance du juge d'instruction ou 
 
 Le résultat du traitement définitif de ces dossiers par l'administration des finances fait l'objet d'une communication au ministère public.
 
-> Décret n°93-1095 du 16 septembre 1993 · CGI 1989 (al. 1) · LOI n°2013-1117 du 6 décembre 2013 - art. 17 (Ab) · LOI n° 2015-1786 du 29 décembre 2015 - art. 92 · LOI 1926-04-04 art. 6 (al. 1)
+> Décret n°93-1095 du 16 septembre 1993 · CGI 1989 (al. 1) · LOI 1926-04-04 art. 6 (al. 1) · LOI n°2013-1117 du 6 décembre 2013 - art. 17 (Ab) · LOI n° 2015-1786 du 29 décembre 2015 - art. 92
 
 #### Article L101 A
 
