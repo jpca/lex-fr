@@ -44,7 +44,7 @@ Le bailleur doit joindre à sa déclaration de revenus au titre de l'année au c
 
 ###### Article 2 duodecies
 
-Pour l'application du premier alinéa du j du 1° du I de l'article 31 du code général des impôts, les plafonds de loyer et de ressources du locataire sont les suivants :
+Pour l'application du premier alinéa du j du 1° du I de l'article 31 du code général des impôts, dans sa version en vigueur au 30 décembre 2023, les plafonds de loyer et de ressources du locataire sont les suivants :
 
 a) Pour les baux conclus en 2022, les plafonds de loyer mensuel, charges non comprises, sont fixés à 19,36 € par mètre carré en zone A, 12,65 € en zone B et 9,18 € en zone C. Ces plafonds sont révisés au 1er janvier de chaque année selon les modalités prévues au premier alinéa de l'article L. 353-9-2 du code de la construction et de l'habitation, et arrondis au centime d'euro le plus proche. Toutefois, pour les conventions conclues à compter du 1er janvier 2015 pour l'application du premier alinéa du m du 1° du I de l'article 31 du code général des impôts, les plafonds de loyer sont égaux à ceux fixés au 1 du I de l'article 2 terdecies D, ou, le cas échéant, en application du III de ce même article, ou, pour les logements situés en outre-mer, au 1 du I de l'article 2 terdecies F, ou, le cas échéant, en application du III de ce même article. Pour ces mêmes conventions, les plafonds de loyer applicables pour les logements situés dans la zone C sont égaux à ceux fixés au présent alinéa pour les logements situés dans la zone B2 du 1 du I de l'article 2 terdecies D précité. Les plafonds fixés par arrêté du représentant de l'Etat dans la région en application des III des articles 2 terdecies D et 2 terdecies F ne s'appliquent qu'aux conventions conclues à compter de l'entrée en vigueur de l'arrêté.
 
@@ -58,111 +58,111 @@ Pour les baux conclus en 2022, les plafonds annuels de ressources sont les suiva
 
  |
 
-Composition du foyer locataire
+ Composition du foyer locataire
  |
 
-Lieu de location
-
- |
-
-Zone A (en €)
- |
-
-Zone B (en €)
- |
-
-Zone C (en €)
+ Lieu de location
 
  |
 
-Personne seule
+ Zone A (en €)
  |
 
-49 836
+ Zone B (en €)
  |
 
-38 516
- |
-
-33 703
+ Zone C (en €)
 
  |
 
-Couple
+ Personne seule
  |
 
-74 481
+ 49 836
  |
 
-51 434
+ 38 516
  |
 
-45 300
-
- |
-
-Personne seule ou couple ayant une personne à charge
- |
-
-89 530
- |
-
-61 851
- |
-
-54 232
+ 33 703
 
  |
 
-Personne seule ou couple ayant deux personnes à charge
+ Couple
  |
 
-107 242
+ 74 481
  |
 
-74 665
+ 51 434
  |
 
-65 634
-
- |
-
-Personne seule ou couple ayant trois personnes à charge
- |
-
-126 957
- |
-
-87 833
- |
-
-77 031
+ 45 300
 
  |
 
-Personne seule ou couple ayant quatre personnes à charge
+ Personne seule ou couple ayant une personne à charge
  |
 
-142 858
+ 89 530
  |
 
-98 986
+ 61 851
  |
 
-86 893
+ 54 232
 
  |
 
-Majoration par personne à charge à partir de la cinquième
+ Personne seule ou couple ayant deux personnes à charge
  |
 
-+ 15 924
+ 107 242
  |
 
-+ 11 039
+ 74 665
  |
 
-+ 9 870
+ 65 634
+
+ |
+
+ Personne seule ou couple ayant trois personnes à charge
+ |
+
+ 126 957
+ |
+
+ 87 833
+ |
+
+ 77 031
+
+ |
+
+ Personne seule ou couple ayant quatre personnes à charge
+ |
+
+ 142 858
+ |
+
+ 98 986
+ |
+
+ 86 893
+
+ |
+
+ Majoration par personne à charge à partir de la cinquième
+ |
+
+ + 15 924
+ |
+
+ + 11 039
+ |
+
+ + 9 870
 
 Ces plafonds sont révisés au 1er janvier de chaque année en fonction de l'évolution annuelle de l'indice des prix à la consommation hors tabac et arrondis à l'euro le plus proche. Cette variation est appréciée entre le 1er octobre de l'avant-dernière année et le 1er octobre de l'année précédente.
 
@@ -170,12 +170,7 @@ Toutefois, pour les conventions conclues à compter du 1er janvier 2015 pour l'a
 
 Les personnes à charge pour l'application des présentes dispositions s'entendent des personnes mentionnées aux articles 196 à 196 B du code général des impôts.
 
-**Notes :**
-
-> Modifications effectuées en conséquence de l'article 1er-I du décret n° 2010-1601 du 20 décembre 2010 et de l'article 2-2° et 3° du décret n° 2014-1102 du 30 septembre 2014.
->
-
-> Décret n°2022-782 du 4 mai 2022 - art. 3
+> Décret n°2026-1062 du 17 novembre 2026 - art. 1
 
 ###### Article 2 terdecies
 
@@ -5455,16 +5450,16 @@ La limite d'imputation sur le revenu global des déficits fonciers est rehaussé
 
 3. Le contribuable fournit à la demande de l'administration, outre les devis et factures justifiant du respect des dispositions définies à l'article D. 319-16 du code de la construction et de l'habitation, un diagnostic de performance énergétique au sens de l'article L. 126-26 du code de la construction et de l'habitation établissant que le bien objet des dépenses mentionnées au 1 respecte un niveau de performance énergétique au sens de l'article L. 173-1-1 du même code correspondant aux classes :
 
--E, F ou G, en cours de validité à une date comprise entre le 1er janvier 2023 et la veille de la réalisation des travaux et audits mentionnés au 1 ;
+- E, F ou G, en cours de validité à une date comprise entre le 1er janvier 2026 et la veille de la réalisation des travaux et audits mentionnés au 1 ;
 
--A, B, C ou D, en cours de validité à l'issue des travaux et audits mentionnés au 1 et réalisés au plus tard le 31 décembre 2025.
+- A, B, C ou D, en cours de validité à l'issue des travaux et audits mentionnés au 1 et réalisés au plus tard le 31 décembre 2027.
 
 **Notes :**
 
-> Conformément à l’article 2 du décret n° 2023-297 du 21 avril 2023, ces dispositions s'appliquent au titre des dépenses de rénovation énergétique pour lesquelles le contribuable justifie de l'acceptation d'un devis intervenue à compter du 5 novembre 2022 et qui sont payées entre le 1er janvier 2023 et le 31 décembre 2025.
+> Conformément à l’article 3 du décret n° 2026-1062 du 17 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 2 dudit décret, s'appliquent au titre des dépenses de rénovation énergétique qui sont payées entre le 1er janvier 2026 et le 31 décembre 2027.
 >
 
-> Décret n°2001-435 du 21 mai 2001 · Décret n°2023-297 du 21 avril 2023 - art. 1
+> Décret n°2001-435 du 21 mai 2001 · Décret n°2026-1062 du 17 novembre 2026 - art. 2
 
 #### I : Monuments historiques - Charges déductibles
 
