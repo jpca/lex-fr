@@ -2212,7 +2212,7 @@ Sont exonérés de l'accise les produits d'avitaillement consommés à bord :
 
 2° Des aéronefs réalisant des prestations de transport.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 302 F bis (Ab), 3°
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 302 F bis (Ab), 3°
 
 ##### Paragraphe 6 : Boissons fermentées consommées en Corse
 
@@ -2221,7 +2221,7 @@ Sont exonérés de l'accise les produits d'avitaillement consommés à bord :
 
 Sont exonérés de l'accise les produits relevant des catégories fiscales des vins qui sont consommés en Corse.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Section 4 : Exigibilité
 
