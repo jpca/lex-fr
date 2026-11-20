@@ -142,47 +142,47 @@ Par dérogation aux a et b de l'article 1601, les droits correspondants dus par 
  |
  |
 
- Hors départements du Bas-Rhin,
+Hors départements du Bas-Rhin,
 
 du Haut-Rhin et de la Moselle
 
  |
 
- Départements du Bas-Rhin
+Départements du Bas-Rhin
 
 et du Haut-Rhin
 
  |
 
- Département
+Département
 
 de la Moselle
 
  |
 
- Prestation de services
+Prestation de services
  |
 
- 0,48
+0,48
  |
 
- 0,65
+0,65
  |
 
- 0,83
+0,83
 
  |
 
- Achat-vente
+Achat-vente
  |
 
- 0,22
+0,22
  |
 
- 0,29
+0,29
  |
 
- 0, 37
+0, 37
 
 Toutefois, ces droits ne sont pas dus par les redevables de la cotisation foncière des entreprises qui bénéficient de l'exonération de cotisation minimum prévue au troisième alinéa du 1 du I de l'article 1647 D. Le bénéfice de cette exonération est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
@@ -819,7 +819,7 @@ De 50 001 à 60 000
 
  |
 
- 2 % PV-(60 000-PV) × 1/ 20De
+2 % PV-(60 000-PV) × 1/ 20De
 
  |
 
@@ -827,7 +827,7 @@ De 50 001 à 60 000
 
  |
 
- 2 % PVDe
+2 % PVDe
 
  |
 
@@ -835,7 +835,7 @@ De 50 001 à 60 000
 
  |
 
- 3 % PV-(110 000-PV) × 1/ 10De
+3 % PV-(110 000-PV) × 1/ 10De
 
  |
 
@@ -843,7 +843,7 @@ De 50 001 à 60 000
 
  |
 
- 3 % PVDe
+3 % PVDe
 
  |
 
@@ -851,7 +851,7 @@ De 50 001 à 60 000
 
  |
 
- 4 % PV-(160 000-PV) × 15/ 100De
+4 % PV-(160 000-PV) × 15/ 100De
 
  |
 
@@ -859,7 +859,7 @@ De 50 001 à 60 000
 
  |
 
- 4 % PVDe
+4 % PVDe
 
  |
 
@@ -867,7 +867,7 @@ De 50 001 à 60 000
 
  |
 
- 5 % PV-(210 000-PV) × 20/ 100De
+5 % PV-(210 000-PV) × 20/ 100De
 
  |
 
@@ -875,7 +875,7 @@ De 50 001 à 60 000
 
  |
 
- 5 % PVDe
+5 % PVDe
 
  |
 
@@ -883,7 +883,7 @@ De 50 001 à 60 000
 
  |
 
- 6 % PV-(260 000-PV) × 25/ 100Supérieur
+6 % PV-(260 000-PV) × 25/ 100Supérieur
 
  |
 
@@ -891,7 +891,7 @@ De 50 001 à 60 000
 
  |
 
- 6 % PV
+6 % PV
 
  | (PV = montant de la plus-value imposable)
 

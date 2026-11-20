@@ -847,7 +847,7 @@ VI.-Le XI de l'article 44 quindecies A s'applique au présent article.
 > Conformément au F du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, pour l'application au 1er juillet 2024 des présentes dispositions et de l'article 1466 G du code général des impôts, les délibérations des communes et de leurs établissements publics de coopération intercommunale à fiscalité propre mentionnées au I des mêmes articles 1383 K et 1466 G sont prises dans les quatre-vingt-dix jours suivant la publication de l'arrêté fixant la liste des communes classées en zone France ruralité revitalisation.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · LOI n°2025-127 du 14 février 2025 - art. 99 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · LOI n°2025-127 du 14 février 2025 - art. 99 (M)
 
 ###### 2° : Habitations à loyer modéré
 
@@ -3002,7 +3002,7 @@ V.-Le XI de l'article 44 quindecies A s'applique au présent article.
 > Conformément au F du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, pour l'application au 1er juillet 2024 des présentes dispositions et de l'article 1383 K du code général des impôts, les délibérations des communes et de leurs établissements publics de coopération intercommunale à fiscalité propre mentionnées au I des mêmes articles 1383 K et 1466 G sont prises dans les quatre-vingt-dix jours suivant la publication de l'arrêté fixant la liste des communes classées en zone France ruralité revitalisation.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · LOI n°2025-127 du 14 février 2025 - art. 99 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · LOI n°2025-127 du 14 février 2025 - art. 99 (M)
 
 #### III : Base d'imposition
 

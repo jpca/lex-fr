@@ -3486,15 +3486,15 @@ Toutefois, lorsque le résultat imposable d'un exercice est en hausse par rappor
 
 I. - 1. Les exploitants agricoles soumis à un régime réel d'imposition peuvent pratiquer une déduction pour épargne de précaution dont le montant est plafonné, par exercice de douze mois :
 
-a) A 100 % du bénéfice imposable, s'il est inférieur à 33 287 € ;
+a) A 100 % du bénéfice imposable, s'il est inférieur à 33 234 € ;
 
-b) A la somme de 33 287 € majorée de 30 % du bénéfice excédant cette limite, lorsqu'il est supérieur ou égal à 33 287 € et inférieur à 61 642 € ;
+b) A la somme de 33 234 € majorée de 30 % du bénéfice excédant cette limite, lorsqu'il est supérieur ou égal à 33 234 € et inférieur à 61 544 € ;
 
-c) A la somme de 41 794 € majorée de 20 % du bénéfice excédant 61 642 €, lorsqu'il est supérieur ou égal à 61 642 € et inférieur à 92 464 € ;
+c) A la somme de 41 728 € majorée de 20 % du bénéfice excédant 61 544 €, lorsqu'il est supérieur ou égal à 61 544 € et inférieur à 92 317 € ;
 
-d) A la somme de 47 957 € majorée de 10 % du bénéfice excédant 92 464 €, lorsqu'il est supérieur ou égal à 92 464 € et inférieur à 123 284 € ;
+d) A la somme de 47 881 € majorée de 10 % du bénéfice excédant 92 317 €, lorsqu'il est supérieur ou égal à 92 317 € et inférieur à 123 088 € ;
 
-e) A la somme de 51 040 €, lorsque le bénéfice imposable est supérieur ou égal à 123 284 €.
+e) A la somme de 50 959 €, lorsque le bénéfice imposable est supérieur ou égal à 123 088 €.
 
 Pour les groupements agricoles d'exploitation en commun et les exploitations agricoles à responsabilité limitée qui n'ont pas opté pour le régime fiscal des sociétés de capitaux, les plafonds mentionnés aux a à e sont multipliés par le nombre des associés exploitants, dans la limite de quatre, sans pouvoir excéder le montant du bénéfice imposable.
 
@@ -3566,7 +3566,7 @@ V. - Les bénéfices des exploitants titulaires de revenus mentionnés aux cinqu
 
 VI. - Le bénéfice de la déduction est subordonné au respect du règlement (UE) n° 1408/2013 de la Commission du 18 décembre 2013 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis dans le secteur de l'agriculture, du règlement (UE) n° 717/2014 de la Commission du 27 juin 2014 concernant l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis dans le secteur de la pêche et de l'aquaculture ou du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
-> Décret n°2006-356 du 24 mars 2006 · Décret n°2026-562 du 29 juin 2026 - art. 2
+> Décret n°2006-356 du 24 mars 2006 · Décret n°2026-1063 du 17 novembre 2026 - art. 1
 
 ###### Article 73 A
 
@@ -24376,7 +24376,7 @@ VIII. - Un décret fixe les modalités d'application du présent article, notamm
 > Conformément au B du X de l’article 71 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent aux offres de prêts avance mutation ne portant pas intérêt émises à compter du 1er septembre 2024 et jusqu'au 31 décembre 2027.
 >
 
-> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (V) · Décret n°2024-496 du 30 mai 2024 - art. 1
+> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (M) · Décret n°2024-496 du 30 mai 2024 - art. 1
 
 #### XLVI : Crédit d'impôt au titre des avances remboursables ne portant pas intérêt pour le financement de travaux d'amélioration de la performance énergétique des logements anciens
 

@@ -533,17 +533,16 @@ IV. – 1. L'établissement public de coopération intercommunale issu de la fus
 
 2. A défaut de délibérations prises dans les conditions prévues au 1, les délibérations adoptées antérieurement par chaque établissement public de coopération intercommunale préexistant :
 
-a. Sont maintenues pour leur durée et leur quotité lorsqu'elles sont prises en application des articles 1464 B, 1464 D, 1464 I, 1464 I bis, 1464 M, 1465, 1465 B, du I de l'article 1466 A et des articles 1466 B, 1466 B bis, , 1466 F, 1466 G et 1478 bis, et que les dispositions prévues par ces articles sont en cours d'application ou sont applicables pour la première fois l'année suivant celle de la fusion. Lorsque le nouvel établissement public de coopération intercommunale est soumis aux dispositions du I de l'article 1609 nonies C, il en est de même pour les délibérations prises, d'une part, par les communes visées au sixième alinéa du I de l'article L. 5211-41-3 du code général des collectivités territoriales et, d'autre part, par les communes membres d'un établissement public de coopération intercommunale préexistant à fiscalité propre additionnelle ou sans fiscalité propre ; toutefois, dans ce dernier cas, les exonérations sont maintenues en proportion du taux d'imposition de la commune et de l'établissement public de coopération intercommunale l'année de la fusion ;
+a. Sont maintenues pour leur durée et leur quotité lorsqu'elles sont prises en application des articles 1464 B, 1464 D, 1464 I, 1464 I bis, 1464 M, 1465, 1465 B, du I de l'article 1466 A et des articles 1466 B, 1466 B bis, 1466 F, 1466 G et 1478 bis, et que les dispositions prévues par ces articles sont en cours d'application ou sont applicables pour la première fois l'année suivant celle de la fusion. Lorsque le nouvel établissement public de coopération intercommunale est soumis aux dispositions du I de l'article 1609 nonies C, il en est de même pour les délibérations prises, d'une part, par les communes visées au sixième alinéa du I de l'article L. 5211-41-3 du code général des collectivités territoriales et, d'autre part, par les communes membres d'un établissement public de coopération intercommunale préexistant à fiscalité propre additionnelle ou sans fiscalité propre ; toutefois, dans ce dernier cas, les exonérations sont maintenues en proportion du taux d'imposition de la commune et de l'établissement public de coopération intercommunale l'année de la fusion ;
 
-b. Sont maintenues pour la première année suivant celle de la fusion lorsqu'elles sont prises en application du 3° de l'article 1459 et des articles 1464,1464 A, 1464 F, 1464 H,
-1518 A et 1647 D. Il en est de même pour les délibérations prises par les communes visées au sixième alinéa du I de l'article L. 5211-41-3 du code général des collectivités territoriales lorsque le nouvel établissement public de coopération intercommunale est soumis aux dispositions du I de l'article 1609 nonies C.
+b. Sont maintenues pour la première année suivant celle de la fusion lorsqu'elles sont prises en application du 3° de l'article 1459 et des articles 1464,1464 A, 1464 F, 1464 H, 1518 A et 1647 D. Il en est de même pour les délibérations prises par les communes visées au sixième alinéa du I de l'article L. 5211-41-3 du code général des collectivités territoriales lorsque le nouvel établissement public de coopération intercommunale est soumis aux dispositions du I de l'article 1609 nonies C.
 
 **Notes :**
 
 > Conformément au B du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent aux impositions établies à compter de 2025.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 #### Article 1639 A quater
 
@@ -553,7 +552,7 @@ II. - 1. L'établissement public de coopération intercommunale issu de la fusio
 
 2. A défaut de délibérations dans les conditions prévues au 1, les délibérations adoptées par chaque établissement public de coopération intercommunale préexistant sont maintenues dans les conditions suivantes :
 
-a) Pour leur durée et leur quotité lorsqu'elles sont prises en application des articles 1382 C bis, 1382 D, 1383,1383-0 B, 1383-0 B bis, 1383 C ter, 1383 D, 1383 E, 1383 F, 1383 H, 1383 İ, 1383 J et 1383 K du IV de l'article 1384 A, du premier alinéa de l'article 1384 B, du III de l'article 1384 C ainsi que des articles 1384 E, 1384 F, 1388 ter, 1388 sexies, 1388 octies, 1394 D, 1395 A, 1395 A bis, 1395 G, 1396 bis et 1647-00 bis et que les dispositions prévues par ces articles sont en cours d'application ou sont applicables pour la première fois l'année suivant celle de la fusion ;
+a) Pour leur durée et leur quotité lorsqu'elles sont prises en application des articles 1382 C bis, 1382 D, 1383, 1383-0 B, 1383-0 B bis, 1383 C ter, 1383 D, 1383 E, 1383 F, 1383 H, 1383 İ, 1383 J et 1383 K, du IV de l'article 1384 A, du premier alinéa de l'article 1384 B, du III de l'article 1384 C ainsi que des articles 1384 E, 1384 F, 1388 ter, 1388 sexies, 1388 octies, 1394 D, 1395 A, 1395 A bis, 1395 G, 1396 bis et 1647-00 bis et que les dispositions prévues par ces articles sont en cours d'application ou sont applicables pour la première fois l'année suivant celle de la fusion ;
 
 b) Pour la première année suivant celle de la fusion lorsqu'elles sont prises en application des articles 1382 B, 1382 C, 1382 E, 1382 G, 1382 H, 1383 E bis, 1383 G, 1383 G bis et 1383 G ter, du quatrième alinéa de l'article 1384 B ainsi que des articles 1388 quinquies, 1388 quinquies B, 1388 quinquies C, 1394 C, 1395 A ter, 1396, 1406 bis, 1407, 1518 A, 1518 A ter et 1518 A quater.
 
@@ -613,8 +612,7 @@ Les impositions à la cotisation foncière des entreprises établies au titre de
 
 L'Etat perçoit 3 % du montant des impositions de cotisation foncière des entreprises établies au titre de l'année 2010. Ces sommes sont ajoutées au montant de ces impositions.
 
-II. – 1. a) Par dérogation aux dispositions des articles L. 2331-3, L. 3332-1, L. 4331-2, L. 5214-23, L. 5215-32 et L. 5216-8 du code général des collectivités territoriales et des articles 1379,1586,1599 bis, 1609 bis, 1609 quinquies C,
-1609 nonies B et 1609 nonies C du présent code, les collectivités territoriales, à l'exception de la région Ile-de-France, et les établissements publics de coopération intercommunale dotés d'une fiscalité propre reçoivent au titre de l'année 2010, en lieu et place du produit de la taxe professionnelle, une compensation relais.
+II. – 1. a) Par dérogation aux dispositions des articles L. 2331-3, L. 3332-1, L. 4331-2, L. 5214-23, L. 5215-32 et L. 5216-8 du code général des collectivités territoriales et des articles 1379,1586,1599 bis, 1609 bis, 1609 quinquies C, 1609 nonies B et 1609 nonies C du présent code, les collectivités territoriales, à l'exception de la région Ile-de-France, et les établissements publics de coopération intercommunale dotés d'une fiscalité propre reçoivent au titre de l'année 2010, en lieu et place du produit de la taxe professionnelle, une compensation relais.
 
 Le montant de cette compensation relais est, pour chaque collectivité ou établissement public de coopération intercommunale à fiscalité propre, égal au plus élevé des deux montants suivants :
 
@@ -918,8 +916,7 @@ c) Taxe d'habitation sur les résidences secondaires ;
 
 d) Cotisation foncière des entreprises ;
 
-e) Imposition forfaitaire sur les entreprises de réseaux prévue aux articles 1519 D, 1519 E, 1519 F, 1519 G, 1519 H, 1519 HA, 1519 HB,
-1599 quater A, 1599 quater A bis et 1599 quater B ;
+e) Imposition forfaitaire sur les entreprises de réseaux prévue aux articles 1519 D, 1519 E, 1519 F, 1519 G, 1519 H, 1519 HA, 1519 HB, 1599 quater A, 1599 quater A bis et 1599 quater B ;
 
 f) Taxe additionnelle à la taxe foncière sur les propriétés non bâties prévue à l'article 1519 I ;
 
@@ -1213,7 +1210,7 @@ Des décrets en Conseil d'Etat fixent les conditions dans lesquelles les lois n�
 
 Un décret fixe la date et les conditions dans lesquelles les dispositions relatives à la mise à jour périodique de la valeur locative des propriétés bâties et non bâties seront applicables dans les départements d'outre-mer, ainsi que, le cas échéant, les mesures d'adaptation nécessaires.
 
-Un décret en Conseil d'Etat fixe la date d'entrée en vigueur et les adaptations nécessaires à l'application dans les départements d'outre-mer des articles 1465,1518,1518 bis, 1636 B sexies et 1636 B septies.
+Un décret en Conseil d'Etat fixe la date d'entrée en vigueur et les adaptations nécessaires à l'application dans les départements d'outre-mer des articles 1465, 1518, 1518 bis, 1636 B sexies et 1636 B septies.
 
 **Notes :**
 

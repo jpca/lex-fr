@@ -62,85 +62,85 @@ III. – Le montant de l'imposition forfaitaire est établi pour chaque matérie
 
  |
 
- CATÉGORIE DE MATÉRIELS ROULANTS
+CATÉGORIE DE MATÉRIELS ROULANTS
  |
 
- TARIFS (en euros)
-
- |
-
- - Engins à moteur thermique
- |
+TARIFS (en euros)
 
  |
 
- Automoteur
- |
-
- 36 950
-
- |
-
- Locomotive diesel
- |
-
- 36 950
-
- |
-
- - Engins à moteur électrique
+- Engins à moteur thermique
  |
 
  |
 
- Automotrice
+Automoteur
  |
 
- 28 329
-
- |
-
- Locomotive électrique
- |
-
- 24 635
+36 950
 
  |
 
- Motrice de matériel à grande vitesse
+Locomotive diesel
  |
 
- 43 110
-
- |
-
- - Automotrice tram-train
- |
-
- 14 167
+36 950
 
  |
 
- - Engins remorqués
-
- - Remorque pour le transport de passagers
+- Engins à moteur électrique
  |
-
- 5 913
 
  |
 
- - Remorque pour le transport de passagers à grande vitesse
+Automotrice
  |
 
- 12 316
+28 329
 
  |
 
- - Remorque tram-train
+Locomotive électrique
  |
 
- 2 956
+24 635
+
+ |
+
+Motrice de matériel à grande vitesse
+ |
+
+43 110
+
+ |
+
+- Automotrice tram-train
+ |
+
+14 167
+
+ |
+
+- Engins remorqués
+
+- Remorque pour le transport de passagers
+ |
+
+5 913
+
+ |
+
+- Remorque pour le transport de passagers à grande vitesse
+ |
+
+12 316
+
+ |
+
+- Remorque tram-train
+ |
+
+2 956
 
 Les catégories de matériels roulants sont précisées par arrêté conjoint des ministres chargés du transport et du budget en fonction de leur capacité de traction, de captation de l'électricité, d'accueil de voyageurs et de leur performance.
 
@@ -179,36 +179,36 @@ III. – Le montant de l'imposition forfaitaire est établi pour chaque matérie
 
  |
 
- CATÉGORIE DE MATÉRIELS ROULANTS
+CATÉGORIE DE MATÉRIELS ROULANTS
  |
 
- TARIFS (en euros)
-
- |
-
- Métro Motrice et remorque
- |
-
- 15 101
+TARIFS (en euros)
 
  |
 
- Autre matériel
+Métro Motrice et remorque
+ |
+
+15 101
+
+ |
+
+Autre matériel
  |
 
  |
 
- Automotrice et motrice
+Automotrice et motrice
  |
 
- 28 329
+28 329
 
  |
 
- Remorque
+Remorque
  |
 
- 5 913
+5 913
 
 Les catégories de matériels roulants sont précisées par arrêté conjoint des ministres chargés du transport et du budget en fonction de leur capacité de traction, de captation de l'électricité, d'accueil de voyageurs et de leur performance.
 
@@ -297,23 +297,23 @@ V. – 1. – Un tarif au mètre carré est appliqué par circonscription, défi
 
  |
 
- 1re circonscription
+1re circonscription
  |
 
- 2e circonscription
+2e circonscription
  |
 
- 3e circonscription
+3e circonscription
 
  |
 
- 5,05 €
+5,05 €
  |
 
- 2,93 €
+2,93 €
  |
 
- 1,49 €
+1,49 €
 
 Par dérogation, pour les surfaces de stationnement faisant l'objet d'une exploitation commerciale, les tarifs sont réduits de 75 % pour l'année 2019, de 50 % pour l'année 2020 et de 25 % pour l'année 2021.
 
