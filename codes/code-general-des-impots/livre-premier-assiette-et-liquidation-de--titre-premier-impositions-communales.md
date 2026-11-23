@@ -3875,7 +3875,7 @@ La valeur locative des propriétés bâties mentionnées au deuxième alinéa du
 > Conformément au B du X de l'article 146 de la loi n° 2019-1479 du 28 décembre 2019, par dérogation au III de l'article 1518 ter, les opérations prévues au même III qui doivent être réalisées à la suite du prochain renouvellement des conseils municipaux sont réalisées au cours de la deuxième année suivant ce renouvellement.
 >
 
-> Décret n°2026-562 du 29 juin 2026 - art. 2
+> LOI n° 2019-1479 du 28 décembre 2019 - art. 146 (V) · Décret n°2026-562 du 29 juin 2026 - art. 2
 
 ##### A bis : Correction appliquée aux abattements lors du transfert de la part départementale de la taxe foncière sur les propriétés bâties aux communes
 
