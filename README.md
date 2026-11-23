@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 505 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-20T22:57:23+00:00
+- **Volume** : 76 codes, ~159 498 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-23T22:56:58+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -82,7 +82,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code général des impôts](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/) | 2026-09-01 | 2027-01-01, 2028-01-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2222-02-22 | 1978 | [`code-general-des-impots`](codes/code-general-des-impots/) |
 | [Code général des impôts, annexe I](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069568/) | 2025-07-01 | — | 71 | [`code-general-des-impots-annexe-I`](codes/code-general-des-impots-annexe-I/) |
 | [Code général des impôts, annexe II](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069569/) | 2026-07-11 | 2027-08-01, 2030-01-01 | 669 | [`code-general-des-impots-annexe-II`](codes/code-general-des-impots-annexe-II/) |
-| [Code général des impôts, annexe III](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069574/) | 2026-03-31 | 2029-01-01 | 1114 | [`code-general-des-impots-annexe-III`](codes/code-general-des-impots-annexe-III/) |
+| [Code général des impôts, annexe III](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069574/) | 2026-03-31 | 2029-01-01 | 1108 | [`code-general-des-impots-annexe-III`](codes/code-general-des-impots-annexe-III/) |
 | [Code général des impôts, annexe IV](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/) | 2026-06-01 | — | 477 | [`code-general-des-impots-annexe-IV`](codes/code-general-des-impots-annexe-IV/) |
 | [Code minier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071785/) | 2017-03-02 | — | 129 | [`code-minier`](codes/code-minier/) |
 | [Code minier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962/) | 2026-05-28 | 2027-12-31, 2029-01-01 | 569 | [`code-minier-nouveau`](codes/code-minier-nouveau/) |
@@ -92,4 +92,4 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code rural (ancien)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071366/) | 2013-01-01 | — | 69 | [`code-rural-ancien`](codes/code-rural-ancien/) |
 | [Code rural et de la pêche maritime](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/) | 2026-11-19 | 2027-01-01, 2027-09-01, 2027-10-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-08-18, 2030-01-01, 2222-02-22 | 9719 | [`code-rural-et-de-la-peche-maritime`](codes/code-rural-et-de-la-peche-maritime/) |
 | [Code électoral](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070239/) | 2026-07-01 | 2222-02-22 | 1189 | [`code-electoral`](codes/code-electoral/) |
-| [Livre des procédures fiscales](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/) | 2026-10-01 | 2026-04-12, 2027-01-01, 2029-01-01, 2030-01-01, 2030-07-01 | 812 | [`livre-des-procedures-fiscales`](codes/livre-des-procedures-fiscales/) |
+| [Livre des procédures fiscales](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/) | 2026-10-01 | 2026-04-12, 2027-01-01, 2029-01-01, 2030-01-01, 2030-07-01 | 811 | [`livre-des-procedures-fiscales`](codes/livre-des-procedures-fiscales/) |
