@@ -3,7 +3,7 @@ code: "Code général des impôts, annexe III"
 cid_texte: LEGITEXT000006069574
 section: "livre-premier-assiette-et-liquidation-de — titre-premier-impots-directs-et-taxes-assimilees"
 version_du: 2026-03-31
-articles: 612
+articles: 606
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069574/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -7864,13 +7864,13 @@ Pour l'application des premier et deuxième alinéas du I de l'article 220 quinq
 
 1° Le déficit constaté au titre d'un exercice s'entend du résultat fiscal déclaré passible de l'impôt sur les sociétés au taux normal prévu au deuxième alinéa du I de l'article 219 du code précité ;
 
-1° bis : Le bénéfice constaté au titre d'un exercice s'entend du bénéfice fiscal déclaré qui a été soumis à l'impôt sur les sociétés indifféremment aux taux prévus au deuxième alinéa et au b du I de l'article 219 du code général des impôts, à l'exclusion de la fraction de ce bénéfice qui a été distribuée, de celle qui a donné lieu à un impôt payé au moyen de crédits d'impôt et de celle qui a été prise en compte pour la détermination du crédit d'impôt prévu à l'article 220 quater du même code ;
+1° bis : Le bénéfice constaté au titre d'un exercice s'entend du bénéfice fiscal déclaré qui a été soumis à l'impôt sur les sociétés indifféremment aux taux prévus au deuxième alinéa et au b du I de l'article 219 du code général des impôts, à l'exclusion de la fraction de ce bénéfice qui a été distribuée et de celle qui a donné lieu à un impôt payé au moyen de crédits d'impôt ;
 
 2° La fraction non distribuée du bénéfice défini au 1° bis est obtenue en déduisant de ce bénéfice le montant des distributions effectuées par prélèvement sur ce même bénéfice ;
 
 3° Seule la fraction du déficit qui n'a pu être imputée sur le bénéfice de l'exercice précédant l'exercice déficitaire continue d'être reportable dans les conditions prévues au I de l'article 209 du code général des impôts.
 
-> Décret n°2025-547 du 17 juin 2025 - art. 4
+> Décret n°2026-1073 du 19 novembre 2026 - art. 1
 
 #### Article 46 quater-0 U
 
@@ -7884,11 +7884,7 @@ II. - En cas de cession à titre de garantie à un établissement de crédit ou 
 
 I. - L'entreprise qui exerce l'option prévue au premier alinéa du I de l'article 220 quinquies du code général des impôts doit joindre au relevé de solde de l'exercice au titre duquel cette option est exercée, une déclaration conforme au modèle fixé par l'administration.
 
-Lorsque cette déclaration est déposée par une société qui a fait l'objet d'un rachat dans les conditions prévues à l'article 220 quater du code général des impôts, elle est accompagnée d'un document attestant le montant du crédit d'impôt obtenu par la société constituée pour le rachat, au titre de l'exercice qui suit celui au cours duquel a été réalisé le bénéfice sur lequel un déficit est reporté en arrière.
-
-II. - Paragraphe supprimé (1).
-
-> Décret n°2025-547 du 17 juin 2025 - art. 4
+> Décret n°2026-1073 du 19 novembre 2026 - art. 1
 
 ### Section VI bis : Option de souscription, achat ou attribution gratuite d'actions
 
@@ -10910,52 +10906,6 @@ Les associés personnes morales joignent cette même déclaration spéciale à l
 Les exploitants individuels non tenus au dépôt de la déclaration annuelle de résultat prévue à l'article 53 A précité joignent la déclaration spéciale mentionnée au premier alinéa à leur déclaration de revenus.
 
 > Décret n°2012-431 du 29 mars 2012 - art. 29
-
-### Section V terdecies : Crédit d'impôt pour formation des dirigeants
-
-
-#### Article 49 septies ZC
-
-Pour l'application des dispositions de l'article 244 quater M du code général des impôts, les chefs d'entreprise s'entendent des exploitants individuels, des gérants, des présidents, des administrateurs, des directeurs généraux et des membres du directoire.
-
-> Décret n°2006-1040 du 23 août 2006 - art. 1 () JORF 25 août 2006
-
-#### Article 49 septies ZD
-
-Les formations ouvrant droit au crédit d'impôt sont celles qui entrent dans le champ d'application des dispositions relatives à la formation professionnelle continue mentionnées à l'article L. 6313-1 du code du travail et réalisées dans les conditions prévues par l'article L. 6353-1 du même code, dont les dépenses correspondantes sont admises en déduction du bénéfice imposable.
-
-**Notes :**
-
-> Modification effectuée en conséquence de l'article 24-VII-13° de la loi n° 2018-771 du 5 septembre 2018.
->
-
-> Décret n°2019-559 du 6 juin 2019 - art. 3
-
-#### Article 49 septies ZE
-
-Le taux horaire du salaire minimum de croissance mentionné au I de l'article 244 quater M du code général des impôts est celui en vigueur au 31 décembre de l'année au titre de laquelle est calculé le crédit d'impôt.
-
-> Décret n°2006-1040 du 23 août 2006 - art. 1 () JORF 25 août 2006
-
-#### Article 49 septies ZF
-
-Le crédit d'impôt prévu à l'article 244 quater M du code général des impôts est plafonné au niveau de chaque entreprise, y compris pour les sociétés de personnes, par année civile. En cas de clôture d'exercice en cours d'année, le crédit d'impôt est calculé en prenant en compte les heures passées par le ou les dirigeants en formation au cours de la dernière année civile écoulée.
-
-> Décret n°2006-1040 du 23 août 2006 - art. 1 () JORF 25 août 2006
-
-#### Article 49 septies ZG
-
-Le crédit d'impôt prévu à l'article 244 quater M du code général des impôts est imputé sur l'impôt dû après les prélèvements non libératoires et les autres crédits d'impôt.
-
-> Décret n°2006-1040 du 23 août 2006 - art. 1 () JORF 25 août 2006
-
-#### Article 49 septies ZH
-
-Pour l'application des dispositions des articles 199 ter L, 220 N et 244 quater M du code général des impôts, les entreprises déclarent les réductions et crédits d'impôt selon le format établi par l'administration dans les mêmes délais que la déclaration annuelle de résultat qu'elles sont tenues de souscrire en application des articles 53 A et 223 du code précité.
-
-La société mère d'un groupe au sens de l'article 223 A du code précité déclare les réductions et crédits d'impôt pour le compte des sociétés du groupe, y compris ceux la concernant, lors du dépôt de la déclaration relative au résultat d'ensemble du groupe.
-
-> Décret n°2016-395 du 31 mars 2016 - art. 1
 
 ### Section V quindecies : Crédit d'impôt en faveur des métiers d'art
 
