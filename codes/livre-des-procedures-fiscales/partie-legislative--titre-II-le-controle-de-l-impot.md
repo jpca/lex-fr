@@ -3,7 +3,7 @@ code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-legislative — titre-II-le-controle-de-l-impot"
 version_du: 2026-10-01
-articles: 324
+articles: 323
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2553,14 +2553,6 @@ L'administration fiscale peut rendre publiques les informations suivantes relati
 ### Section II : Dérogations à la règle du secret professionnel
 
 
-#### Article L113
-
-Des dérogations à la règle du secret professionnel sont établies au profit d'administrations et autorités administratives, collectivités, services, organismes publics et autres personnes dans les cas prévus à la présente section.
-
-Ceux qui bénéficient de ces dérogations en application des articles L. 123, L. 124, L. 127, L. 130, L. 135, L. 135 B, L. 135 D, L. 135 F, L. 135 H, L. 135 I, L. 135 J, L. 135 O, L. 135 ZD, L. 135 ZH, L. 136, L. 136 A, L. 139 A, L. 152, L. 152 A, L. 154, L. 158, L. 158 A, L. 163, L. 166 D et L. 166 F sont eux-mêmes soumis au secret professionnel dans les termes des articles 226-13 et 226-14 du code pénal.
-
-> CGI 1651 4 (2ème phrase) · CGI 2006 (al. dernier 2ème phrase) · CGI 2014 bis (2ème phrase) · CGI 2016 quater A (2ème al.) · CGI 2016 ter (2ème al.) · CGI 2019 (2ème phrase)
-
 #### I : Dérogations en matière d'assistance fiscale internationale
 
 
@@ -2776,7 +2768,7 @@ Afin de prévenir la fraude liée au revenu de solidarité active et de lutter c
 
 Les fonctionnaires qualifiés du ministère chargé de la marine marchande peuvent recevoir de l'administration des Impôts communication des renseignements relatifs à l'établissement de l'impôt sur les sociétés et de l'impôt sur le revenu nécessaires à la liquidation du prélèvement sur le bénéfice net des chantiers navals institué par la loi n° 51-675 du 24 mai 1951 relative à la construction navale.
 
-> CGI 2006 (AL. 4 1RE PHRASE) · LOI 51-675 1951-05-24 ART. 7 · Décret 81-859 1981-09-15 · Edition du 1er juillet 1981
+> LOI 51-675 1951-05-24 ART. 7 · Décret 81-859 1981-09-15 · CGI 2006 (AL. 4 1RE PHRASE) · Edition du 1er juillet 1981
 
 ##### Article L135 A
 
