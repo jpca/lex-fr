@@ -3069,7 +3069,7 @@ En sont dispensés :
 
 II. – (Abrogé).
 
-> LOI n° 2019-1479 du 28 décembre 2019 - art. 150 · L'article sera codifié ultérieurement
+> L'article sera codifié ultérieurement · LOI n° 2019-1479 du 28 décembre 2019 - art. 150
 
 ###### Article 801
 

@@ -2227,7 +2227,7 @@ b) Les sociétés d'intérêt collectif agricole dont plus de 50 % du capital ou
 > Conformément au III C de l’article 12 de la loi n° 2019-486 du 22 mai 2019, ces dispositions s'appliquent à compter des impositions établies au titre de 2019.
 >
 
-> LOI n° 2009-1673 du 30 décembre 2009 - art. 2 (VD) · LOI n°2015-1785 du 29 décembre 2015 - art. 15 (V) · LOI n°2019-486 du 22 mai 2019 - art. 12 (V)
+> LOI n° 2009-1673 du 30 décembre 2009 - art. 2 (VD) · LOI n°2015-1785 du 29 décembre 2015 - art. 15 (M) · LOI n°2019-486 du 22 mai 2019 - art. 12 (V)
 
 ##### Article 1452
 
@@ -2465,7 +2465,7 @@ En dehors des zones d'aide à finalité régionale, le bénéfice de l'exonérat
 > Conformément au B du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent aux impositions établies à compter de 2025.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article 1463 B
 
@@ -2490,7 +2490,7 @@ En dehors des zones d'aide à finalité régionale, le bénéfice de l'exonérat
 > Conformément au B du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent aux impositions établies à compter de 2025.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article 1464
 
@@ -2617,7 +2617,7 @@ III.-Pour bénéficier de l'exonération, les entreprises en adressent la demand
 
 L'exonération porte sur les éléments déclarés dans les délais prévus audit article 1477.
 
-IV.-Lorsqu'un établissement remplit les conditions requises pour bénéficier de l'une des exonérations prévues aux articles 1463 A, 1463 B, 1464 A, 1464 B, 1464 E, 1464 İ, 1464 İ bis, 1464 M, 1465, 1465 B, 1466 A, 1466 D , 1466 F ou 1466 G et de celle prévue au I du présent article, la demande du bénéfice de cette dernière exonération dans les conditions prévues au III vaut option pour celle-ci. L'option est irrévocable et vaut pour l'ensemble des communes et établissements publics de coopération intercommunale.
+IV.-Lorsqu'un établissement remplit les conditions requises pour bénéficier de l'une des exonérations prévues aux articles 1463 A, 1463 B, 1464 A, 1464 B, 1464 E, 1464 İ, 1464 İ bis, 1464 M, 1465, 1465 B, 1466 A, 1466 D, 1466 F ou 1466 G et de celle prévue au I du présent article, la demande du bénéfice de cette dernière exonération dans les conditions prévues au III vaut option pour celle-ci. L'option est irrévocable et vaut pour l'ensemble des communes et établissements publics de coopération intercommunale.
 
 A défaut d'option, le contribuable continue de bénéficier de l'application du régime dont il bénéficiait avant l'institution de l'exonération prévue au présent article.
 
@@ -2751,7 +2751,7 @@ Un décret en Conseil d'Etat fixe les conditions d'application du présent artic
 > Conformément au A du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er janvier 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article 1465 A
 
@@ -2789,7 +2789,7 @@ La condition d'investissement initial prévue à la deuxième phrase du premier 
 > Conformément au A du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er janvier 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article 1466 A
 
@@ -3264,7 +3264,7 @@ Toutefois, si ce loyer est notablement inférieur aux prix de location général
 
 Le conseil municipal d'une commune dont le territoire était, avant l'entrée en vigueur de la loi n° 83-636 du 13 juillet 1983 modifiée portant modification du statut des agglomérations nouvelles, partiellement inclus dans la zone de compétence d'un syndicat communautaire d'aménagement créé en application de la loi n° 70-610 du 10 juillet 1970, peut décider, par une délibération prise avant le 1er juillet 1986, que l'ensemble des locaux d'habitation et des locaux à usage professionnel de la commune sera évalué, à compter du 1er janvier 1987, par application des tarifs en vigueur dans la partie du territoire communal située hors de la zone de compétence du syndicat.
 
-> Edition du 4 juillet 1992 · Loi n°91-1256 du 17 décembre 1991 - art. 1 () JORF 19 décembre 1991 · Décret 92-836 1992-08-27
+> Loi n°91-1256 du 17 décembre 1991 - art. 1 () JORF 19 décembre 1991 · Décret 92-836 1992-08-27 · Edition du 4 juillet 1992
 
 ###### Article 1497
 
