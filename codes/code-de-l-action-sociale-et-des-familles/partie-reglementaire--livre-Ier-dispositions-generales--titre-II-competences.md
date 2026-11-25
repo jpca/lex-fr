@@ -822,7 +822,7 @@ Le conseil d'administration peut donner délégation de pouvoirs à son préside
 
 1° Attribution des prestations dans des conditions définies par le conseil d'administration ;
 
-2° Préparation, passation, exécution et règlement des marchés de travaux, de fournitures et de services passés selon la procédure adaptée prévue à l'article 26 du code des marchés publics ;
+2° Préparation, passation, exécution et règlement des marchés et des accords-cadres ainsi que toutes décisions concernant leurs modifications lorsque les crédits sont inscrits au budget ;
 
 3° Conclusion et révision des contrats de louage de choses pour une durée n'excédant pas douze ans ;
 
@@ -836,7 +836,7 @@ Le conseil d'administration peut donner délégation de pouvoirs à son préside
 
 8° Délivrance, refus de délivrance et résiliation des élections de domicile mentionnées à l'article L. 264-2.
 
-> Décret n°95-562 du 6 mai 1995 - art. 21 (M) · Décret n°95-562 du 6 mai 1995 - art. 21 (Ab) · Décret n°2023-632 du 20 juillet 2023 - art. 1
+> Décret n°95-562 du 6 mai 1995 - art. 21 (M) · Décret n°95-562 du 6 mai 1995 - art. 21 (Ab) · Décret n°2026-1079 du 24 novembre 2026 - art. 1
 
 ###### Article R123-22
 

@@ -1128,7 +1128,7 @@ Cette commission est composée notamment :
 
 3° Du responsable du service départemental de l'adoption ou son représentant ;
 
-4° D'un magistrat du siège ou du parquet compétent en matière de protection de l'enfance, choisi d'un commun accord entre les chefs de cour et désigné par le premier président ou le procureur général de la cour d'appel ;
+4° D'un magistrat du siège ou du parquet compétent en matière de protection de l'enfance ;
 
 5° D'un médecin ;
 
@@ -1145,7 +1145,7 @@ Le président du conseil départemental établit un règlement intérieur prévo
 > Conformément au IX de l'article 28 du décret n° 2020-1545 du 9 décembre 2020, à compter du 1er avril 2021, dans tous les textes réglementaires et actes individuels en vigueur qui les mentionnent, les références à &laquo; l'unité départementale de la direction régionale des entreprises, de la concurrence, de la consommation, du travail et de l'emploi &raquo;, à la &laquo; direction départementale de la cohésion sociale &raquo;, pour les missions mentionnées à l'article 4 du décret n° 2009-1484 du 3 décembre 2009, ou à la &laquo; direction départementale de la cohésion sociale et de la protection des populations &raquo;, pour les missions mentionnées aux articles 4 et 5 de ce même décret, sont remplacées par une référence à la &laquo; direction départementale de l'emploi, du travail et des solidarités &raquo; ou à la &laquo; direction départementale de l'emploi, du travail, des solidarités et de la protection des populations &raquo;.
 >
 
-> Décret n°2016-1639 du 30 novembre 2016 - art. 1
+> Décret n°2026-1080 du 24 novembre 2026 - art. 1
 
 #### Article D223-27
 
