@@ -233,7 +233,7 @@ On entend par "aérodrome" : un aérodrome qui correspond à la définition donn
  |
  |
 
- d) Zones de mouillages et d'équipements légers.
+ d) Zones de mouillages et d'équipements légers, à l'exception de celles soumises aux dispositions du III de l'article R. 2124-46 du code général de la propriété des personnes publiques.
 
  |
 
@@ -433,7 +433,7 @@ b) Système d'assainissement situé dans la bande littorale de cent mètres pré
 i) et, sur la façade métropolitaine Atlantique-Manche-mer du Nord et lorsque le rejet est situé à 1 kilomètre ou plus d'une zone conchylicole ou de cultures marines dont le volume maximal in situ dragué au cours de douze mois consécutifs est supérieur ou égal à 50 000 m3 ;
 
 ii) et, sur les autres façades ou lorsque le rejet est situé à moins de 1 km d'une zone conchylicole ou de cultures marines dont le volume maximal in situ dragué au cours de douze mois consécutifs est supérieur ou égal à 5 000 m3
- ;
+;
 
 -dont la teneur des sédiments extraits est inférieure ou égale au niveau de référence N1 pour l'ensemble des éléments qui y figurent et dont le volume in situ dragué au cours de douze mois consécutifs est supérieur ou égal à 500 000 m3.
 
@@ -444,7 +444,7 @@ b) Entretien d'un cours d'eau ou de canaux, à l'exclusion de l'entretien mentio
 ;
 
 -inférieure ou égal à 2 000 m3
- dont la teneur des sédiments extraits est supérieure ou égale au niveau de référence S1.
+dont la teneur des sédiments extraits est supérieure ou égale au niveau de référence S1.
 
  |
 
@@ -762,12 +762,7 @@ Toute création ou extension.
 
 (*) Etablissement : ensemble d'installations relevant d'un même exploitant sur un même site.
 
-**Notes :**
-
-> Conformément au II de l'article 18 du décret n° 2026-674 du 27 juillet 2026, ces dispositions, dans leur rédaction issue du I de l'article précité, sont applicables aux projets pour lesquels la première autorité compétente pour autoriser le projet ou l'autorité chargée de l'examen au cas par cas sont saisies à compter de la publication dudit décret, à savoir le 28 juillet 2026.
->
-
-> Décret n°2026-674 du 27 juillet 2026 - art. 18 (V)
+> Décret n°2026-1079 du 24 novembre 2026 - art. 47
 
 ## Article Annexe de l'article R122-3-1
 

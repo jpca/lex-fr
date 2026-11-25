@@ -111,7 +111,7 @@ Sont considérées comme espèces animales non domestiques celles qui n'ont pas 
 
 ##### Article R411-6
 
-Les dérogations définies au 4° de l'article L. 411-2 sont accordées par le préfet, sauf dans les cas prévus aux articles R. 411-7 et R. 411-8.
+Les dérogations définies au 4° de l'article L. 411-2 sont accordées par le préfet, sauf dans le cas prévu à l'article R. 411-7.
 
 Le silence gardé pendant plus de quatre mois par l'autorité administrative sur une demande de dérogation vaut décision de rejet.
 
@@ -122,7 +122,7 @@ Toutefois, lorsque la dérogation est sollicitée pour un projet entrant dans le
 > Se reporter aux dispositions de l'article 17 du décret n° 2017-81 du 26 janvier 2017 qui précisent les réserves d'entrée en vigueur.
 >
 
-> Décret n°2017-81 du 26 janvier 2017 - art. 5
+> Décret n°2026-1079 du 24 novembre 2026 - art. 36
 
 ##### Article R411-6-1
 
@@ -154,9 +154,14 @@ Lorsqu'elles concernent des opérations à des fins de recherche et d'éducation
 
 ##### Article R411-8
 
-Lorsqu'elles concernent des animaux appartenant à une espèce de vertébrés protégée au titre de l'article L. 411-1, menacée d'extinction en France en raison de la faiblesse, observée ou prévisible, de ses effectifs et dont l'aire de répartition excède le territoire d'un département, les dérogations définies au 4° de l'article L. 411-2 sont délivrées par le ministre chargé de la protection de la nature, pour les opérations suivantes : enlèvement, capture, destruction, transport en vue d'une réintroduction dans le milieu naturel, destruction, altération ou dégradation du milieu particulier de l'espèce.
+Lorsque la dérogation concerne une espèce protégée au titre de l'article L. 411-1, menacée d'extinction en France en raison de la faiblesse, observée ou prévisible, de ses effectifs et dont l'aire de répartition excède le territoire d'un département, qui figure à ce titre sur la liste établie en application de l'article R. 411-8-1, le préfet saisit pour avis le Conseil national de la protection de la nature dans les conditions prévues à l'article R. 411-13-2. Si l'avis du Conseil national de la protection de la nature est défavorable, le préfet saisit pour avis conforme le ministre chargé de la protection de la nature ainsi que, si la dérogation concerne une espèce marine, le ministre chargé des pêches maritimes. Les ministres se prononcent sur ces espèces figurant sur la liste établie au titre de l'article R. 411-8-1, le cas échéant en prévoyant des prescriptions dont la dérogation sera assortie. Leur avis est réputé favorable au-delà d'un délai de quarante-cinq jours à compter de leur saisine.
 
-> DÉCRET n°2015-1201 du 29 septembre 2015 - art. 1
+**Notes :**
+
+> Conformément au II de l'article 37 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue du I dudit article, s'appliquent aux demandes de dérogation présentées à compter de l'entrée en vigueur du décret précité, soit le 26 novembre 2026.
+>
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 37 (V)
 
 ##### Article R411-8-1
 
@@ -166,9 +171,9 @@ La liste des espèces mentionnées à l'article R. 411-8 est fixée par arrêté
 
 ##### Article R411-9
 
-Lorsqu'elles concernent des espèces marines, les dérogations définies aux articles R. 411-7 et R. 411-8 sont délivrées conjointement par le ministre chargé de la protection de la nature et le ministre chargé des pêches maritimes.
+Lorsqu'elles concernent des espèces marines, les dérogations définies à l'article R. 411-7 sont délivrées conjointement par le ministre chargé de la protection de la nature et le ministre chargé des pêches maritimes.
 
-> Décret 2005-934 2005-08-02 JORF 5 août 2005 · Décret n°2007-397 du 22 mars 2007 - art. 13 (V) JORF 23 mars 2007
+> Décret n°2005-934 du 2 août 2005 · Décret n°2026-1079 du 24 novembre 2026 - art. 38
 
 ##### Article R411-10
 
@@ -206,11 +211,11 @@ Le bénéficiaire de la dérogation peut demander une adaptation des prescriptio
 
 Les dérogations définies au 4° de l'article L. 411-2 précisent les conditions d'exécution de l'opération concernée. Elles peuvent être subordonnées à la tenue d'un registre.
 
-Le bénéficiaire d'une dérogation peut transférer celle-ci à une autre personne. Le nouveau bénéficiaire, au moins un mois avant la date d'effet du transfert, déclare celui-ci au préfet ou, dans les cas prévus aux articles R. 411-7 et R. 411-8, au ministre chargé de la protection de la nature. Cette déclaration mentionne, si le nouveau bénéficiaire est une personne physique, ses nom, prénoms et domicile et, s'il est une personne morale, sa dénomination ou sa raison sociale, sa forme juridique, l'adresse de son siège social ainsi que la qualité du signataire de la déclaration. Elle indique en outre la nature des activités du nouveau bénéficiaire et justifie la qualification des personnes amenées à mettre en œuvre l'opération autorisée.
+Le bénéficiaire d'une dérogation peut transférer celle-ci à une autre personne. Le nouveau bénéficiaire, au moins un mois avant la date d'effet du transfert, déclare celui-ci au préfet ou, dans les cas prévus à l'article R. 411-7, au ministre chargé de la protection de la nature. Cette déclaration mentionne, si le nouveau bénéficiaire est une personne physique, ses nom, prénoms et domicile et, s'il est une personne morale, sa dénomination ou sa raison sociale, sa forme juridique, l'adresse de son siège social ainsi que la qualité du signataire de la déclaration. Elle indique en outre la nature des activités du nouveau bénéficiaire et justifie la qualification des personnes amenées à mettre en œuvre l'opération autorisée.
 
 Dans le délai d'un mois à compter de la date de réception de la déclaration, l'autorité qui l'a reçue en délivre récépissé ou, dans le cas où le nouveau bénéficiaire ne dispose pas des capacités suffisantes pour respecter les conditions dont est assortie la dérogation, refuse le transfert. Ce refus est notifié au bénéficiaire initial de la dérogation et à l'auteur de la déclaration. Si, dans le délai mentionné ci-dessus, cette autorité n'a ni délivré récépissé de la déclaration, ni refusé le transfert de la dérogation, ce transfert est autorisé.
 
-> DÉCRET n°2015-1201 du 29 septembre 2015 - art. 1
+> Décret n°2026-1079 du 24 novembre 2026 - art. 39
 
 ##### Article R411-12
 
@@ -620,9 +625,9 @@ Outre les cas de consultation obligatoire prévus par la réglementation en vigu
 
 4° Toute question relative au réseau Natura 2000 défini à l'article L. 414-1.
 
-Le conseil scientifique régional du patrimoine naturel, pour l'examen des demandes de dérogations définies au 4° de l'article L. 411-2 et à la condition que ces demandes portent sur des affaires courantes dont les catégories ont été préalablement définies par le président de ce conseil, peut accorder une délégation à l'un de ses membres afin de donner un avis au préfet ou, dans les cas prévus aux articles R. 411-7 et R. 411-8, au ministre chargé de la protection de la nature. Ce membre rend compte régulièrement au conseil de l'exercice de cette délégation.
+Le conseil scientifique régional du patrimoine naturel, pour l'examen des demandes de dérogations définies au 4° de l'article L. 411-2 et à la condition que ces demandes portent sur des affaires courantes dont les catégories ont été préalablement définies par le président de ce conseil, peut accorder une délégation à l'un de ses membres afin de donner un avis au préfet ou, dans le cas prévu à l'article R. 411-7, au ministre chargé de la protection de la nature. Ce membre rend compte régulièrement au conseil de l'exercice de cette délégation.
 
-> DÉCRET n°2015-1201 du 29 septembre 2015 - art. 1
+> Décret n°2026-1079 du 24 novembre 2026 - art. 40
 
 #### Article R411-24
 
@@ -779,9 +784,9 @@ En cas d'urgence, notamment à des fins de préservation de la sécurité publiq
 
 Le lâcher des animaux ne peut intervenir qu'après une évaluation de ses conséquences par le préfet du département où il est envisagé.
 
-L'alinéa précédent est applicable lorsque l'autorité administrative envisage de relâcher dans un nouveau territoire des animaux n'ayant pas fait l'objet d'une introduction et appartenant à des espèces désignées en application des articles L. 411-4 et R. 411-31, dont l'évolution ou le comportement peuvent porter atteinte à la sécurité publique, aux activités agricoles, forestières et aquacoles ainsi qu'aux milieux naturels. Cette décision est prise par le préfet du département où il est envisagé de relâcher ces animaux, sauf dans le cas prévu à l'article R. 411-8.
+L'alinéa précédent est applicable lorsque l'autorité administrative envisage de relâcher dans un nouveau territoire des animaux n'ayant pas fait l'objet d'une introduction et appartenant à des espèces désignées en application des articles L. 411-4 et R. 411-31, dont l'évolution ou le comportement peuvent porter atteinte à la sécurité publique, aux activités agricoles, forestières et aquacoles ainsi qu'aux milieux naturels. Cette décision est prise par le préfet du département où il est envisagé de relâcher ces animaux.
 
-> Décret n°2017-595 du 21 avril 2017 - art. 1
+> Décret n°2026-1079 du 24 novembre 2026 - art. 41
 
 #### Sous-section 2 : Prévention de l'introduction et de la propagation des espèces exotiques envahissantes
 

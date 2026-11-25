@@ -468,7 +468,13 @@ A la demande d'enregistrement doivent être jointes les pièces suivantes :
 
 3° Un plan d'ensemble, à l'échelle de 1/200 au minimum, indiquant les dispositions projetées de l'installation ainsi que, jusqu'à 35 mètres au moins de celle-ci, l'affectation des constructions et terrains avoisinants, le tracé des réseaux enterrés existants, les canaux, plans d'eau et cours d'eau. Une échelle plus réduite peut, à la requête du pétitionnaire, être admise par l'administration ;
 
-4° Un document permettant au préfet d'apprécier la compatibilité des activités projetées avec l'affectation des sols prévue pour les secteurs délimités par le plan d'occupation des sols, le plan local d'urbanisme ou la carte communale ;
+4° Les éléments permettant au préfet d'apprécier la compatibilité des activités projetées avec l'affectation des sols prévue pour les secteurs délimités par le plan d'occupation des sols, le plan local d'urbanisme ou la carte communale :
+
+a) Lorsque l'implantation de l'installation nécessite l'obtention d'un permis de construire, la copie de la demande lorsque celle-ci a déjà été déposée ou, à défaut, l'indication du délai dans lequel le pétitionnaire prévoit de la déposer ;
+
+ b) Lorsque les activités projetées sont compatibles avec l'affectation des sols prévue par le plan local d'urbanisme ou le document en tenant lieu ou la carte communale en vigueur au moment de l'instruction, un document justifiant de cette compatibilité ;
+
+ c) Lorsque les activités projetées ne sont pas compatibles avec l'affectation des sols prévue par le plan local d'urbanisme ou le document en tenant lieu ou la carte communale en vigueur au moment du dépôt de la demande d'enregistrement, la justification de ce qu'une procédure de révision, de modification ou de mise en compatibilité du document d'urbanisme ayant pour effet de permettre la réalisation du projet est engagée, ainsi que de l'état d'avancement de cette procédure ;
 
 5° Dans le cas d'une installation à implanter sur un site nouveau, la proposition du demandeur sur le type d'usage futur, au sens du I de l'article D. 556-1 A, du site lorsque l'installation sera mise à l'arrêt définitif, accompagné de l'avis du propriétaire, lorsqu'il n'est pas le demandeur, ainsi que celui du maire ou du président de l'établissement public de coopération intercommunale compétent en matière d'urbanisme. Ces avis sont réputés émis si les personnes consultées ne se sont pas prononcées dans un délai de quarante-cinq jours suivant leur saisine par le demandeur ;
 
@@ -488,16 +494,11 @@ b) Une description des différentes sources d'émissions de gaz à effet de serr
 
 c) Une description des mesures de surveillance prises en application de l'article L. 229-6. Ces mesures peuvent être actualisées par l'exploitant dans les conditions prévues par ce même article sans avoir à modifier son enregistrement ;
 
- 11° L'analyse coûts-avantages prévue à l'article L. 233-5 du code de l'énergie, lorsqu'une installation classée pour la protection de l'environnement est soumise à l'obligation d'élaboration d'une telle analyse en application du même article, ou le justificatif d'exemption à cette obligation mentionné au V de l'article R. 237-1 du code de l'énergie ;
+11° L'analyse coûts-avantages prévue à l'article L. 233-5 du code de l'énergie, lorsqu'une installation classée pour la protection de l'environnement est soumise à l'obligation d'élaboration d'une telle analyse en application du même article, ou le justificatif d'exemption à cette obligation mentionné au V de l'article R. 237-1 du code de l'énergie ;
 
 12° Pour les installations de combustion de puissance thermique supérieure ou égale à 20MW, une description des mesures prises pour limiter la consommation d'énergie de l'installation. Sont fournis notamment les éléments sur l'optimisation de l'efficacité énergétique, tels que la récupération secondaire de chaleur.
 
-**Notes :**
-
-> Conformément au I de l'article 18 du décret n° 2025-1382 du 29 décembre 2025, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 1er janvier 2026.
->
-
-> Décret n°2025-1382 du 29 décembre 2025 - art. 16
+> Décret n°2026-1079 du 24 novembre 2026 - art. 18
 
 ##### Article R512-46-5
 
@@ -509,11 +510,11 @@ La demande d'enregistrement indique, le cas échéant, la nature, l'importance e
 
 La demande d'enregistrement est complétée dans les conditions suivantes :
 
-1° Lorsque l'implantation d'une installation nécessite l'obtention d'un permis de construire, la demande d'enregistrement doit être accompagnée ou complétée dans les dix jours suivant sa présentation par la justification du dépôt de la demande de permis de construire.L'octroi du permis de construire ne vaut pas enregistrement au sens des dispositions de la présente section ;
+1° Lorsque l'implantation d'une installation nécessite l'obtention d'un permis de construire et que le justificatif du dépôt de cette demande n'a pas été joint au dossier d'enregistrement, le pétitionnaire transmet ce justificatif au préfet dès que le dépôt a été effectué. L'octroi du permis de construire ne vaut pas enregistrement au sens des dispositions de la présente section ;
 
 2° Lorsque l'implantation d'une installation nécessite l'obtention d'une autorisation de défrichement, la demande d'enregistrement doit être accompagnée ou complétée dans les dix jours suivant sa présentation par la justification du dépôt de la demande d'autorisation de défrichement.L'octroi de l'autorisation de défrichement ne vaut pas enregistrement au sens des dispositions de la présente section.
 
-> Décret n°2010-368 du 13 avril 2010 - art. 20
+> Décret n°2026-1079 du 24 novembre 2026 - art. 19
 
 ##### Article R512-46-7
 
@@ -658,16 +659,11 @@ Lorsque le conseil départemental est saisi, le demandeur est informé par le pr
 
 Sauf s'il a décidé que la demande d'enregistrement sera instruite selon les règles de procédure prévues par les dispositions de la sous-section 2 de la section 1 du présent chapitre, le préfet statue dans un délai de cinq mois à compter de la réception du dossier complet et régulier. Il peut prolonger ce délai de deux mois, par arrêté motivé, dans des cas exceptionnels résultant par exemple de la nature, de la complexité, de la localisation ou de la dimension du projet.
 
-La décision de refus ou d'enregistrement est motivée notamment au regard des articles L. 512-7 et L. 512-7-2 et de l'ensemble des critères pertinents mentionnés à l'annexe de l'article R. 122-3-1, et notifiée au pétitionnaire.
+La décision de refus ou d'enregistrement est motivée notamment au regard des articles L. 512-7 et L. 512-7-2 et de l'ensemble des critères pertinents mentionnés à l'annexe de l'article R. 122-3-1, et notifiée au pétitionnaire. Le préfet peut refuser l'enregistrement lorsqu'il apparaît que l'enregistrement ou, le cas échéant, que l'autorisation d'urbanisme nécessaire à sa réalisation est manifestement insusceptible d'être délivré eu égard à l'affectation des sols définie par le plan local d'urbanisme ou le document en tenant lieu ou la carte communale en vigueur au moment de l'instruction, à moins qu'une procédure de révision, de modification ou de mise en compatibilité du document d'urbanisme ayant pour effet de permettre cette délivrance soit engagée.
 
 A défaut d'intervention d'une décision expresse dans les délais mentionnés au premier alinéa, le silence gardé par le préfet vaut décision de refus.
 
-**Notes :**
-
-> Conformément au I de l'article 15 du décret n° 2021-1000 du 30 juillet 2021, ces dispositions entrent en vigueur le 1er août 2021.
->
-
-> Décret n°2021-1000 du 30 juillet 2021 - art. 6
+> Décret n°2026-1079 du 24 novembre 2026 - art. 20
 
 #### Sous-section 3 : Enregistrement et prescriptions complémentaires
 

@@ -3321,9 +3321,9 @@ Les dérogations aux interdictions prévues au premier alinéa de l'article L. 4
 
 -par le préfet lorsqu'elles portent sur des espèces dont la chasse est autorisée en application des articles L. 424-1 à L. 424-7 et selon une procédure définie par un arrêté du ministre chargé de la chasse ;
 
--par les autorités mentionnées aux articles R. 411-6 à R. 411-8 lorsqu'elles portent sur des espèces dont la capture ou la destruction est interdite en application des articles L. 411-1 et L. 411-2 et selon une procédure définie par un arrêté du ministre chargé de la protection de la nature.
+-par les autorités mentionnées aux articles R. 411-6 à R. 411-7 lorsqu'elles portent sur des espèces dont la capture ou la destruction est interdite en application des articles L. 411-1 et L. 411-2 et selon une procédure définie par un arrêté du ministre chargé de la protection de la nature.
 
-> Décret n°2005-935 du 2 août 2005 · Décret n°2018-530 du 28 juin 2018 - art. 3
+> Décret n°2005-935 du 2 août 2005 · Décret n°2026-1079 du 24 novembre 2026 - art. 42
 
 #### Sous-section 2 : Interdiction temporaire
 
