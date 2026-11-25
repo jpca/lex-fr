@@ -852,7 +852,7 @@ La décision de la Commission nationale des comptes de campagne et des financeme
 
 Les électeurs sont répartis par arrêté du préfet en autant de bureaux de vote que l'exigent les circonstances locales et le nombre des électeurs.
 
-Tout arrêté modifiant le périmètre des bureaux de vote doit être notifié au maire avant le 31 août de chaque année. Il entre en vigueur le premier janvier suivant.
+Tout arrêté modifiant le périmètre des bureaux de vote doit être notifié au maire avant le 31 octobre de chaque année. Il entre en vigueur le premier janvier suivant.
 
 Toutefois, cet arrêté peut être modifié pour tenir compte des changements intervenus dans les limites des circonscriptions administratives ou des circonscriptions prévues par l'article L. 124.
 
@@ -862,7 +862,7 @@ Lorsqu'une commune comprend plusieurs bureaux de vote, le même arrêté déterm
 
 Sauf cas de force majeure, tout arrêté modifiant les lieux de vote et les bureaux centralisateurs est affiché au plus tard à l'ouverture de la campagne électorale dans la commune intéressée.
 
-> Décret n°64-1087 du 27 octobre 1964 · Décret n°2018-350 du 14 mai 2018 - art. 2
+> Décret n°64-1087 du 27 octobre 1964 · Décret n°2026-1079 du 24 novembre 2026 - art. 53
 
 #### Article R40-1
 
