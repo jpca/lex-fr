@@ -1223,13 +1223,13 @@ La demande d'autorisation, adressée au préfet, est accompagnée d'un dossier c
 
 4° Un plan de situation et un plan détaillé de la zone, faisant ressortir l'organisation des mouillages ainsi que des installations et des équipements légers annexes au mouillage ;
 
-5° L'étude d'impact prévue à l'article R. 122-5 du code de l'environnement ou la décision prise en application de l'article R. 122-3-1 du même code lorsque l'autorité chargé de l'examen au cas par cas décide qu'un projet ne nécessite par la réalisation d'une évaluation environnementale.
+5° L'étude d'impact prévue à l'article R. 122-5 du code de l'environnement ou la décision prise en application de l'article R. 122-3-1 du même code lorsque l'autorité chargé de l'examen au cas par cas décide qu'un projet ne nécessite pas la réalisation d'une évaluation environnementale.
 
 Cette demande d'autorisation peut être transmise par voie électronique.
 
-Le rapport de présentation indique les modalités de prise en compte de la vocation et des activités de la zone concernée et des terrains avoisinants, des impératifs de sécurité des personnes et des biens notamment du point de vue de la navigation, des conditions de préservation des sites et paysages du littoral et des milieux naturels aquatiques ainsi que des contraintes relatives à l'écoulement et à la qualité des eaux.
+Le rapport de présentation indique les modalités de prise en compte de la vocation et des activités de la zone concernée et des terrains avoisinants, des impératifs de sécurité des personnes et des biens notamment du point de vue de la navigation, des conditions de préservation des sites et paysages du littoral et des milieux naturels aquatiques ainsi que des contraintes relatives à l'écoulement et à la qualité des eaux. Il comprend également une cartographie des habitats naturels présents dans l'emprise du projet et une évaluation de leur état écologique.
 
-> Décret n°91-1110 du 22 octobre 1991 - art. 3 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2022-422 du 25 mars 2022 - art. 6
+> Décret n°91-1110 du 22 octobre 1991 - art. 3 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 44
 
 ##### Article R2124-42
 
@@ -1303,29 +1303,34 @@ Elle fixe la période annuelle d'exploitation de la zone ainsi que la proportion
 
 Elle précise les modalités selon lesquelles le titulaire de l'autorisation présente annuellement le bilan de sa gestion, à la fois matérielle et financière, ainsi que le projet de budget pour l'année suivante.
 
+ Elle précise également les modalités selon lesquelles le titulaire de l'autorisation présente au minimum tous les dix ans le bilan des incidences de la zone de mouillages et d'équipements légers sur les habitats naturels présents dans son emprise.
+
 La convention précise si l'utilisation des mouillages est subordonnée au règlement par l'usager d'une redevance pour service rendu.
 
-**Notes :**
-
-> Conformément à l’article 20 du décret n° 2020-677 du 4 juin 2020, ces dispositions s'appliquent, y compris en cas de renouvellement, aux demandes de concession ou d'autorisation déposées après sa publication, ainsi qu'aux autorisations qui en résultent.
->
-
-> Décret n°91-1110 du 22 octobre 1991 - art. 7 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2020-677 du 4 juin 2020 - art. 9
+> Décret n°91-1110 du 22 octobre 1991 - art. 7 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 45
 
 ##### Article R2124-46
 
-La convention est conclue pour une durée maximale de quinze ans.
+I. - La convention est conclue pour une durée maximale de vingt ans.
 
-Elle peut être reconduite, à la demande du bénéficiaire, après instruction administrative menée selon les modalités fixées aux articles R. 2124-41 à R. 2124-45.
+II. - Elle peut être reconduite, à la demande du bénéficiaire, après instruction administrative menée selon les modalités fixées aux articles R. 2124-41 à R. 2124-45.
 
 Elle fixe les modalités de sa modification à la demande du bénéficiaire ainsi que celles d'une dénonciation par l'administration, avant l'expiration du terme, pour des motifs d'intérêt général ou dans l'intérêt du domaine occupé selon les modalités prévues à l'article R. 2124-48.
 
-**Notes :**
+ III. - La demande de reconduction fait l'objet d'une procédure simplifiée sous réserve que son rapport de présentation justifie que les modifications qu'elle propose sont non substantielles au sens du IV du présent article et que les bilans successifs des incidences sur les habitats naturels présents dans l'emprise de la zone, tels que mentionnés au cinquième alinéa de l'article R. 2124-45, attestent que celle-ci n'a pas porté atteinte de manière notable à leur état écologique.
+ Dans ce cas, le demandeur est exempté de la production des documents mentionnés au 5° de l'article R. 2124-41 et, parmi les autorités énumérées à l'article R. 2124-43, seules sont consultées les autorités concernées par les modifications projetées. Faute de réponse dans un délai d'un mois à compter de la transmission de la demande, les avis, à l'exception de celui du directeur départemental des finances publiques, sont réputés favorables.
 
-> Conformément à l’article 20 du décret n° 2020-677 du 4 juin 2020, ces dispositions s'appliquent, y compris en cas de renouvellement, aux demandes de concession ou d'autorisation déposées après sa publication, ainsi qu'aux autorisations qui en résultent.
->
+ IV. - Sont regardées comme non substantielles les modifications qui respectent les conditions cumulatives suivantes :
 
-> Décret n°91-1110 du 22 octobre 1991 - art. 8 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2020-677 du 4 juin 2020 - art. 10
+ 1° Elles n'entraînent pas d'extension de l'emprise de la zone de mouillages et d'équipements légers ;
+
+ 2° Elles n'entraînent pas d'augmentation du nombre de mouillages supérieure à 10 % ;
+
+ 3° Elles ne modifient pas les conditions de sécurité maritime ;
+
+ 4° Elles n'entrainent pas de modification du dispositif d'ancrage susceptible de porter atteinte à l'état écologique des habitats naturels présents dans l'emprise de la zone.
+
+> Décret n°91-1110 du 22 octobre 1991 - art. 8 (V) · Décret n°2011-1612 du 22 novembre 2011 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 46
 
 ##### Article R2124-48
 
