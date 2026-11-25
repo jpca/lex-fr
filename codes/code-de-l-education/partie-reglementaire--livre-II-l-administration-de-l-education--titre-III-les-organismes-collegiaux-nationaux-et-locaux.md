@@ -1340,9 +1340,11 @@ Pour chaque membre titulaire du conseil académique de l'éducation nationale, i
 
 La durée des mandats des membres du conseil académique de l'éducation nationale est de trois ans. Tout membre qui perd la qualité en raison de laquelle il a été nommé perd sa qualité de membre du conseil académique de l'éducation nationale.
 
+Les membres mentionnés au 1° de l'article R. 234-2 poursuivent l'exercice de leur mandat jusqu'à la désignation des membres qui les remplacent.
+
 En cas de décès, de vacance ou d'empêchement définitif, il est procédé, dans le délai de trois mois et pour la durée du mandat en cours, au remplacement des membres dans les mêmes conditions que celles prévues à l'article R. 234-3.
 
-> Décret n°85-895 du 21 août 1985 - art. 10 (Ab) · Décret 2004-703 2004-07-13 JORF 24 février 2004
+> Décret n°85-895 du 21 août 1985 - art. 10 (Ab) · Décret n°2004-703 du 13 juillet 2004 · Décret n°2026-1079 du 24 novembre 2026 - art. 2
 
 #### Article R234-6
 
@@ -1807,9 +1809,11 @@ L'un des présidents ou vice-présidents peut inviter à assister aux séances, 
 
 La durée des mandats des membres titulaires et suppléants du conseil départemental de l'éducation nationale est de trois ans. Tout membre qui perd la qualité en raison de laquelle il a été nommé perd sa qualité de membre du conseil.
 
+Les membres mentionnés au 1° de l'article R. 235-2 poursuivent l'exercice de leur mandat jusqu'à la désignation des membres qui les remplacent.
+
 En cas de décès, de vacance ou d'empêchement définitif, il est procédé dans le délai de trois mois et pour la durée du mandat en cours, au remplacement des membres dans les mêmes conditions que celles prévues à l'article R. 235-3.
 
-> Décret n°85-895 du 21 août 1985 - art. 4 (Ab) · Décret 2004-703 2004-07-13 JORF 24 février 2004
+> Décret n°85-895 du 21 août 1985 - art. 4 (Ab) · Décret n°2004-703 du 13 juillet 2004 · Décret n°2026-1079 du 24 novembre 2026 - art. 2
 
 #### Article R235-7
 
@@ -2004,9 +2008,11 @@ Pour chaque membre titulaire, il est procédé, dans les mêmes conditions, à l
 
 La durée des mandats des membres titulaires et suppléants est de trois ans. Tout membre qui perd la qualité en raison de laquelle il a été nommé perd sa qualité de membre du conseil.
 
+Les membres mentionnés au 1° de l'article R. 235-19 poursuivent l'exercice de leur mandat jusqu'à la désignation des membres qui les remplacent.
+
 En cas de décès, de vacance ou d'empêchement définitif, il est procédé, dans le délai de trois mois et pour la durée du mandat en cours, au remplacement des membres dans les mêmes conditions que celles prévues à l'article R. 235-22.
 
-> DÉCRET n°2015-425 du 15 avril 2015 - art. 2
+> Décret n°2026-1079 du 24 novembre 2026 - art. 2
 
 #### Article R235-22
 
