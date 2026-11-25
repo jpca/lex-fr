@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-IV-administration-generale-de-la-s — titre-VI-mise-a-disposition-des-donnees-de-sante"
-version_du: 2026-11-01
+version_du: 2026-11-26
 articles: 23
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

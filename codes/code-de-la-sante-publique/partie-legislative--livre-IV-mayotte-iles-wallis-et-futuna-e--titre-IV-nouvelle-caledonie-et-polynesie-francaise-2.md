@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-IV-mayotte-iles-wallis-et-futuna-e — titre-IV-nouvelle-caledonie-et-polynesie-francaise-2"
-version_du: 2026-11-01
+version_du: 2026-11-26
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

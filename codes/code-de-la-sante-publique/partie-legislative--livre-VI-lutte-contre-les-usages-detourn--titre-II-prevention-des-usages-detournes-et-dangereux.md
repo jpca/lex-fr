@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-VI-lutte-contre-les-usages-detourn — titre-II-prevention-des-usages-detournes-et-dangereux"
-version_du: 2026-11-01
+version_du: 2026-11-26
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

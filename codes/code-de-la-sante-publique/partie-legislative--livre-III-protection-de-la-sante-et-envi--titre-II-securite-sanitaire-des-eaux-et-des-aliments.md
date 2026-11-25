@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-III-protection-de-la-sante-et-envi — titre-II-securite-sanitaire-des-eaux-et-des-aliments"
-version_du: 2026-11-01
+version_du: 2026-11-26
 articles: 34
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

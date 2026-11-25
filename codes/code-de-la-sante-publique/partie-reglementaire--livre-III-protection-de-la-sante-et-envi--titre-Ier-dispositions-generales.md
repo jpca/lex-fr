@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-protection-de-la-sante-et-envi — titre-Ier-dispositions-generales"
-version_du: 2026-11-01
-articles: 71
+version_du: 2026-11-26
+articles: 70
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -654,32 +654,13 @@ Il adresse chaque année au Premier ministre, aux ministres concernés et aux pr
 
 Le directeur général prend, au nom de l'Etat :
 
-1° Les décisions relatives aux produits phytopharmaceutiques et à leurs adjuvants mentionnés à l'article L. 253-1 du code rural et de la pêche maritime et aux matières fertilisantes et supports de culture et leurs adjuvants mentionnés à l'article L. 255-1 du même code, qui relèvent de la compétence de l'agence en application du neuvième alinéa de l'article L. 1313-1 du présent code ;
+1° Les décisions relatives aux produits phytopharmaceutiques et à leurs adjuvants mentionnés à l'article L. 253-1 du code rural et de la pêche maritime et aux matières fertilisantes et supports de culture et leurs adjuvants mentionnés à l'article L. 255-1 du même code, qui relèvent de la compétence de l'agence en application du onzième alinéa de l'article L. 1313-1 du présent code ;
 
 2° En matière de pharmacie vétérinaire les décisions qui relèvent de la compétence de l'agence, en application du titre IV du livre Ier de la cinquième partie du présent code, du décret n° 2007-358 du 19 mars 2007 relatif à la dissémination volontaire à toute autre fin que la mise sur le marché de produits composés en tout ou en partie d'organismes génétiquement modifiés et du décret n° 2007-359 du 19 mars 2007 relatif à la procédure d'autorisation de mise sur le marché de produits non destinés à l'alimentation composés en tout ou partie d'organismes génétiquement modifiés ;
 
 3° En matière de produits cosmétiques mentionnés à l'article L. 5131-1 et de produits de tatouage mentionnés à l'article L. 513-10-1, les décisions qui relèvent de la compétence de l'agence en application du quinzième alinéa de l'article L. 1313-1.
 
-**Notes :**
-
-> Conformément à l'article 5 du décret n° 2023-1113 du 28 novembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> Décret n°2023-1113 du 28 novembre 2023 - art. 1
-
-##### Article R1313-23
-
-Le directeur général peut déléguer sa signature aux personnels placés sous son autorité.
-
-Il peut déléguer à des agents désignés pour exercer des fonctions de responsabilité administrative ou scientifique dans l'établissement ou dans une unité commune avec d'autres organismes une partie de ses pouvoirs, à l'exception des avis et recommandations mentionnés à l'article R. 1313-21 et des décisions mentionnées à l'article R. 1313-22.
-
-Toutefois, il peut déléguer au directeur de l'Agence nationale du médicament vétérinaire ses pouvoirs pour prendre les décisions mentionnées à l'article R. 1313-22.
-
-Les personnels bénéficiant d'une délégation de pouvoir peuvent déléguer leur signature.
-
-Les délégations de pouvoir mentionnées aux troisième et quatrième alinéas font l'objet d'une publication au Journal officiel de la République française.
-
-> Décret n°2010-719 du 28 juin 2010 - art. 1
+> Décret n°2026-1077 du 24 novembre 2026 - art. 1
 
 #### Sous-section 3 : Conseil scientifique et comités d'experts
 
