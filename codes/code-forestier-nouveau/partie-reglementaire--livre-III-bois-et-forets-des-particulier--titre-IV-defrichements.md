@@ -3,7 +3,7 @@ code: "Code forestier (nouveau)"
 cid_texte: LEGITEXT000025244092
 section: "partie-reglementaire — livre-III-bois-et-forets-des-particulier — titre-IV-defrichements"
 version_du: 2026-07-01
-articles: 11
+articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -47,26 +47,68 @@ La demande est accompagnée d'un dossier comprenant les informations et document
 
 11° Un échéancier prévisionnel dans le cas d'exploitation de carrière ;
 
-12° Le cas échéant, la mention des demandes d'autorisation ou des déclarations déjà déposées au titre d'une autre législation pour le projet pour lequel la demande d'autorisation de défrichement est adressée, avec la date de dépôt et la mention de l'autorité compétente.
+12° Le cas échéant, la mention des demandes d'autorisation ou des déclarations déjà déposées au titre d'une autre législation pour le projet pour lequel la demande d'autorisation de défrichement est adressée, avec la date de dépôt et la mention de l'autorité compétente ;
+
+ 13° S'il y a lieu pour le demandeur de bénéficier de l'exonération de compensation mentionnée au premier alinéa de l'article L. 341-6 du code forestier, la note explicative prévue à l'article R. 341-1-1.
 
 **Notes :**
 
-> Le décret n° 2016-1110 a été pris pour l’application de l’ordonnance n° 2016-1058 dont l’article 6 prévoit que « Les dispositions de la présente ordonnance s'appliquent :
+> Conformément à l'article 34 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 31 dudit décret, s'appliquent aux demandes d'autorisation de défrichement déposées postérieurement à l'entrée en vigueur du décret précité.
 >
-> - aux projets relevant d'un examen au cas par cas pour lesquels la demande d'examen au cas par cas est déposée à compter du 1er janvier 2017 ;
->
-> - aux projets faisant l'objet d'une évaluation environnementale systématique pour lesquels la première demande d'autorisation est déposée à compter du 16 mai 2017. Pour les projets pour lesquels l'autorité compétente est le maître d'ouvrage, ces dispositions s'appliquent aux projets dont l'enquête publique est ouverte à compter du premier jour du sixième mois suivant la publication de la présente ordonnance ;
->
-> - aux plans et programmes pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique ou l'avis sur la mise à disposition du public est publié après le premier jour du mois suivant la publication de la présente ordonnance. »
+> Les demandes d'autorisation de défrichement déposées avant son entrée en vigueur et en cours d'examen bénéficient également de l'exonération des mesures compensatoires prévues à l'article L. 341-6 du code forestier, sous réserve de faire parvenir à l'autorité compétente la note explicative prévue à l'article R. 341-1-1 du code forestier.
 >
 
-> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2022-422 du 25 mars 2022 - art. 5 · Code forestier - art. R311-1 (Ab), al. 1 à 14
+> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2026-1079 du 24 novembre 2026 - art. 31 · Code forestier - art. R311-1 (Ab), al. 1 à 14
+
+#### Article R341-1-1
+
+Pour bénéficier de l'exonération de compensation mentionnée au premier alinéa de l'article L. 341-6 du code forestier, dans le cas d'une opération de défrichement prévue dans un espace mentionné aux articles L. 331-1, L. 332-1, L. 333-1, L. 341-2, L. 414-1 du code de l'environnement, dans un espace géré dans les conditions fixées à l'article L. 414-11 du même code ou dans une réserve biologique créée dans une zone identifiée par un document d'aménagement en application des articles L. 212-1 à L. 212-3 du code forestier ou à l'article L. 212-1 du code forestier, le demandeur dépose une note explicative préalable à la réalisation de l'opération de défrichement. Cette note est réalisée sous la responsabilité du demandeur et validée par le gestionnaire de l'espace concerné et doit démontrer que l'opération de défrichement, objet de la demande d'autorisation de défrichement, est éligible à l'exonération de la compensation forestière attachée au projet de défrichement.
+
+ La note explicative présente a minima les éléments suivants :
+
+ - la description de l'opération de défrichement prévue ;
+
+ - sa justification pour un motif de préservation ou de restauration du patrimoine naturel ou paysager ;
+
+ - son caractère nécessaire pour la mise en œuvre du document de gestion ou du programme de l'espace concerné.
+
+ Le document de gestion ou le programme mentionné à l'alinéa précédent est :
+
+ - soit la charte du parc national visé à l'article L. 331-3 du code de l'environnement ;
+
+ - soit le plan de gestion de la réserve naturelle nationale, régionale ou de Corse, visés respectivement aux articles R. 332-22, R. 332-43 et R. 332-60 du même code ;
+
+ - soit la charte du parc naturel régional visée à l'article L. 333-1 du même code ;
+
+ - soit le document de gestion, ou les orientations de gestion ou le programme d'actions au titre d'une démarche de labellisation prévue à l'article L. 341-15-1 du même code, pour les sites définis au L. 341-2 du même code ;
+
+ - soit le document d'objectifs du site Natura 2000 visé à l'article L.414-2 du même code ;
+
+ - soit le plan d'actions du conservatoire d'espaces naturels agréé dans les conditions fixées par l'article L. 414-11 du code de l'environnement ou le plan de gestion prévu au II de l'article D. 414-31 du code de l'environnement ;
+
+ - soit le plan de gestion de la réserve biologique prévu par l'article L. 212-2-1 du code forestier.
+
+**Notes :**
+
+> Conformément à l'article 34 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 32 dudit décret, s'appliquent aux demandes d'autorisation de défrichement déposées postérieurement à l'entrée en vigueur du décret précité.
+>
+> Les demandes d'autorisation de défrichement déposées avant son entrée en vigueur et en cours d'examen bénéficient également de l'exonération des mesures compensatoires prévues à l'article L. 341-6 du code forestier, sous réserve de faire parvenir à l'autorité compétente la note explicative prévue à l'article R. 341-1-1 du code forestier.
+>
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 32
 
 #### Article R341-2
 
-Lorsque la demande d'autorisation de défrichement est relative à des bois et forêts relevant du régime forestier, les pièces énumérées aux 5°, 6°, 7°, 8° et 9° de l'article R. 341-1 sont produites, pour le compte de la collectivité ou la personne morale propriétaire des terrains, par l'Office national des forêts.
+Lorsque la demande d'autorisation de défrichement est relative à des bois et forêts relevant du régime forestier, les pièces énumérées au 5°,6°, 7°, 8° et 9° de l'article R. 341-1, ainsi que les pièces énumérées à l'article R. 341-1-1, le cas échéant, sont produites, pour le compte de la collectivité ou d'une personne morale mentionnée au second alinéa de l'article L. 211-1, par l'Office national des forêts.
 
-> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2012-836 du 29 juin 2012 - art. (V) · Code forestier - art. R311-1 (Ab), al. 15
+**Notes :**
+
+> Conformément à l'article 34 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 32 dudit décret, s'appliquent aux demandes d'autorisation de défrichement déposées postérieurement à l'entrée en vigueur du décret précité.
+>
+> Les demandes d'autorisation de défrichement déposées avant son entrée en vigueur et en cours d'examen bénéficient également de l'exonération des mesures compensatoires prévues à l'article L. 341-6 du code forestier, sous réserve de faire parvenir à l'autorité compétente la note explicative prévue à l'article R. 341-1-1 du code forestier.
+>
+
+> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2026-1079 du 24 novembre 2026 - art. 32 · Code forestier - art. R311-1 (Ab), al. 15
 
 #### Article R341-3
 
@@ -83,11 +125,20 @@ Sous réserve des dispositions des articles R. 341-6 et R. 341-7, la demande pr�
 
 Lorsque le préfet soumet le projet à un examen au cas par cas en application des dispositions de l'article R. 122-2-1 du code de l'environnement dans le délai de quinze jours à compter de la réception du dossier complet, le délai qui lui est imparti pour se prononcer sur la demande est suspendu à compter de l'envoi de cette décision au demandeur. Cette suspension est levée à la réception, par le préfet, d'une des pièces prévues au 8° de l'article R. 341-1.
 
+ Dès lors qu'une demande d'autorisation de défrichement est assortie de la note explicative prévue à l'article R. 341-1-1 du code forestier, le bénéficiaire d'une autorisation tacite de défrichement est exonéré de mesures compensatoires. L'accusé de réception du dossier complet rappelle les termes du présent alinéa.
+
 Le préfet fixe par arrêté les travaux dont devra s'acquitter tout bénéficiaire d'une autorisation tacite de défrichement, ainsi que la base de calcul et le montant de l'indemnité équivalente qu'il devra acquitter à défaut de réaliser ces travaux, conformément au dernier alinéa de l'article L. 341-6. Ces travaux sont choisis parmi ceux mentionnés au 1° de l'article L. 341-6, sans application de coefficient multiplicateur. L'accusé de réception du dossier complet rappelle les termes de cet arrêté.
 
 Lorsque le préfet estime, compte tenu des éléments du dossier, qu'une reconnaissance de la situation et de l'état des terrains est nécessaire, il porte le délai d'instruction à quatre mois et en informe le demandeur dans les deux mois suivant la réception du dossier complet. Il peut, par une décision motivée, proroger ce délai d'une durée complémentaire de trois mois, notamment lorsque les conditions climatiques ont rendu la reconnaissance impossible.
 
-> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2022-422 du 25 mars 2022 - art. 5 · Code forestier - art. R312-1 (Ab)
+**Notes :**
+
+> Conformément à l'article 34 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 33 dudit décret, s'appliquent aux demandes d'autorisation de défrichement déposées postérieurement à l'entrée en vigueur du décret précité.
+>
+> Les demandes d'autorisation de défrichement déposées avant son entrée en vigueur et en cours d'examen bénéficient également de l'exonération des mesures compensatoires prévues à l'article L. 341-6 du code forestier, sous réserve de faire parvenir à l'autorité compétente la note explicative prévue à l'article R. 341-1-1 du code forestier.
+>
+
+> Décret n°2012-836 du 29 juin 2012 (V) · Décret n°2026-1079 du 24 novembre 2026 - art. 33 · Code forestier - art. R312-1 (Ab)
 
 #### Article R341-5
 
