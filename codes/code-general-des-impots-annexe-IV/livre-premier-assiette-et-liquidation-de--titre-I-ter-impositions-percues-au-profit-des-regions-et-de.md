@@ -2,7 +2,7 @@
 code: "Code général des impôts, annexe IV"
 cid_texte: LEGITEXT000006069576
 section: "livre-premier-assiette-et-liquidation-de — titre-I-ter-impositions-percues-au-profit-des-regions-et-de"
-version_du: 2026-06-01
+version_du: 2026-09-10
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

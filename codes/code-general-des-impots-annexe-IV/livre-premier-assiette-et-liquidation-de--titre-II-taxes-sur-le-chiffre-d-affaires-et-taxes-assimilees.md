@@ -2,8 +2,8 @@
 code: "Code général des impôts, annexe IV"
 cid_texte: LEGITEXT000006069576
 section: "livre-premier-assiette-et-liquidation-de — titre-II-taxes-sur-le-chiffre-d-affaires-et-taxes-assimilees"
-version_du: 2026-06-01
-articles: 105
+version_du: 2026-09-10
+articles: 104
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1748,34 +1748,6 @@ Les chaudières mentionnées au présent article sont équipées d'un régulateu
 >
 
 > Arrêté du 4 décembre 2024 - art. 1
-
-##### A quater : Equipements de production d'électricité utilisant l'énergie radiative du soleil d'une puissance inférieure ou égale à 9 kilowatts-crête
-
-
-###### Article 30-0 E
-
-1. Les équipements de production d'électricité utilisant l'énergie radiative du soleil d'une puissance inférieure ou égale à 9 kilowatts-crête (kWc) dont la livraison et l'installation bénéficient du taux réduit de taxe sur la valeur ajoutée mentionné au P de l'article 278-0 bis du code général des impôts sont ceux dont les caractéristiques respectent les critères cumulatifs suivants :
-
-a) Le bilan carbone des modules est inférieur à 530 kg CO2 eq/ kWc ;
-
-b) La quantité d'argent des cellules est inférieure à 14 mg/ W ;
-
-c) La teneur de plomb des modules est inférieure à 0,1 % ;
-
-d) La teneur de cadmium des modules est inférieure à 0,01 % ;
-
-e) Aux équipements du présent 1 est associé un système gestionnaire d'énergie permettant de collecter en temps réel les données de production et de consommation et de piloter le comportement de consommation des équipements électriques pour maximiser la consommation électrique sur le lieu de production.
-
-2. Le bilan carbone, la quantité d'argent et les teneurs de plomb et de cadmium mentionnés aux a à d du 1 sont évalués conformément à une méthodologie précisée par arrêté conjoint des ministres chargés de l'économie et de l'énergie.
-
-**Notes :**
-
-> Conformément à l'article 2 de l'arrêté du 8 septembre 2025 (NOR : ECOR2524069A), la méthodologie mentionnée au 2 du présent article est définie à l'annexe dudit arrêté.
->
-> Conformément à l'article 3 de l'arrêté du 8 septembre 2025 (NOR : ECOR2524069A), ces dispositions, dans leur rédaction issue de l'article 1er de l'arrêté précité, entrent en vigueur le 1er octobre 2025.
->
-
-> Arrêté du 8 septembre 2025 - art. 1
 
 ##### A quinquies : Prestations de pose, d'installation et d'entretien d'infrastructures de recharge pour véhicules électriques
 
