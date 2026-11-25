@@ -3,7 +3,7 @@ code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-decrets-en-conseil — livre-IV-regime-applicable-aux-construct — titre-II-dispositions-communes-aux-diverses-autorisations-et"
 version_du: 2026-09-01
-articles: 229
+articles: 228
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1607,23 +1607,6 @@ Lorsque le projet relève de l'article L. 123-19 du code de l'environnement, l'a
 L'autorité compétente informe le demandeur de la synthèse des observations et propositions du public.
 
 > Décret n°2018-1054 du 29 novembre 2018 - art. 25
-
-##### Article R*423-58
-
-Lorsque le projet a précédemment fait l'objet d'une enquête publique dans les conditions prévues au code de l'environnement et que l'avis de mise à l'enquête indiquait que celle-ci portait également sur la construction projetée, il n'y a pas lieu à nouvelle enquête au titre du permis de construire ou d'aménager, sauf si le projet a subi des modifications substantielles après la clôture de l'enquête.
-
-**Notes :**
-
-> Le décret n° 2016-1110 a été pris pour l’application de l’ordonnance n° 2016-1058 dont l’article 6 prévoit que « Les dispositions de la présente ordonnance s'appliquent :
->
-> - aux projets relevant d'un examen au cas par cas pour lesquels la demande d'examen au cas par cas est déposée à compter du 1er janvier 2017 ;
->
-> - aux projets faisant l'objet d'une évaluation environnementale systématique pour lesquels la première demande d'autorisation est déposée à compter du 16 mai 2017. Pour les projets pour lesquels l'autorité compétente est le maître d'ouvrage, ces dispositions s'appliquent aux projets dont l'enquête publique est ouverte à compter du premier jour du sixième mois suivant la publication de la présente ordonnance ;
->
-> - aux plans et programmes pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique ou l'avis sur la mise à disposition du public est publié après le premier jour du mois suivant la publication de la présente ordonnance. »
->
-
-> Décret 73-1023 1973-11-08 · Décret n°2016-1110 du 11 août 2016 - art. 9
 
 ##### Article R423-58-1
 

@@ -605,20 +605,9 @@ Dans ce cas, la mission régionale d'autorité environnementale transmet, sans d
 
 L'autorité environnementale prévue à l'article R. 104-21 est également compétente pour les procédures d'évolution affectant les documents mentionnés au même article.
 
-Toutefois, lorsqu'une déclaration de projet adoptée par l'Etat procède, dans le cadre de la mise en compatibilité d'un plan local d'urbanisme ou d'un schéma de cohérence territoriale, aux adaptations nécessaires d'un règlement ou d'une servitude mentionnés au deuxième alinéa de l'article L. 300-6, l'autorité environnementale est celle qui est consultée sur l'évaluation environnementale de ce règlement ou de cette servitude.
+Toutefois, lorsqu'une déclaration de projet adoptée par l'Etat procède, dans le cadre de la mise en compatibilité d'un plan local d'urbanisme ou d'un schéma de cohérence territoriale, aux adaptations nécessaires d'un règlement ou d'une servitude mentionnés au huitième alinéa de l'article L. 300-6, l'autorité environnementale est celle qui est consultée sur l'évaluation environnementale de ce règlement ou de cette servitude.
 
-**Notes :**
-
-> Le décret n° 2016-1110 a été pris pour l’application de l’ordonnance n° 2016-1058 dont l’article 6 prévoit que « Les dispositions de la présente ordonnance s'appliquent :
->
-> - aux projets relevant d'un examen au cas par cas pour lesquels la demande d'examen au cas par cas est déposée à compter du 1er janvier 2017 ;
->
-> - aux projets faisant l'objet d'une évaluation environnementale systématique pour lesquels la première demande d'autorisation est déposée à compter du 16 mai 2017. Pour les projets pour lesquels l'autorité compétente est le maître d'ouvrage, ces dispositions s'appliquent aux projets dont l'enquête publique est ouverte à compter du premier jour du sixième mois suivant la publication de la présente ordonnance ;
->
-> - aux plans et programmes pour lesquels l'arrêté d'ouverture et d'organisation de l'enquête publique ou l'avis sur la mise à disposition du public est publié après le premier jour du mois suivant la publication de la présente ordonnance. »
->
-
-> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2016-1110 du 11 août 2016 - art. 4 · Code de l'urbanisme - art. R*121-15, alinéas 6 et 7 (Ab)
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 35 · Code de l'urbanisme - art. R*121-15, alinéas 6 et 7 (Ab)
 
 #### Sous-section 2 : Avis de l'autorité environnementale
 

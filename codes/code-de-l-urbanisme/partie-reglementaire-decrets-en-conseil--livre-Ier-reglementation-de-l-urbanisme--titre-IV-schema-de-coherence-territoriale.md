@@ -121,14 +121,9 @@ Lorsque le schéma de cohérence territoriale tient lieu de plan climat-air-éne
 
 ##### Article R141-13
 
-Lorsque le schéma de cohérence territoriale tient lieu de plan climat-air-énergie territorial, le projet de schéma arrêté est soumis pour avis, outre aux personnes et organismes mentionnés à l'article L. 143-20, au préfet de région dans les conditions prévues par l'article R. 229-54 du code de l'environnement.
+Lorsque le schéma de cohérence territoriale tient lieu de plan climat-air-énergie territorial, les avis de l'Etat et de la région prévus par l'article L. 143-20 portent sur l'intégralité du projet, y compris les éléments prévus à l'article R. 141-11.
 
-**Notes :**
-
-> Conformément à l’article 7 du décret n° 2021-639 du 21 mai 2021, ces dispositions entrent en vigueur dans les conditions prévues aux deuxième à cinquième alinéas de l'article 7 de l'ordonnance n° 2020-744 du 17 juin 2020 relative à la modernisation des schémas de cohérence territoriale.
->
-
-> Décret n°2021-639 du 21 mai 2021 - art. 2
+> Décret n°2026-1079 du 24 novembre 2026 - art. 14
 
 ##### Article R141-14
 
@@ -350,27 +345,27 @@ I.-Font l'objet des mesures de publicité et d'information prévues à l'article
 
 2° L'arrêté préfectoral prononçant la déclaration d'utilité publique d'une opération ou, si une déclaration d'utilité publique n'est pas requise, la déclaration de projet, et mettant le schéma de cohérence territoriale en compatibilité avec cette opération dans les conditions prévues à l'article L. 143-49 ;
 
- 3° L'arrêté préfectoral mettant le schéma de cohérence territoriale en compatibilité avec une opération faisant l'objet d'une procédure intégrée mentionnée à l'article L. 300-6-1, dans les conditions prévues à l'article L. 143-49 ;
+3° L'arrêté préfectoral mettant le schéma de cohérence territoriale en compatibilité avec une opération faisant l'objet d'une procédure intégrée mentionnée à l'article L. 300-6-1, dans les conditions prévues à l'article L. 143-49 ;
 
- 4° L'arrêté préfectoral mettant le schéma de cohérence territoriale en compatibilité avec un document mentionné aux articles L. 131-4 et L. 131-5 en application des articles L. 143-42 et L. 143-43.
+4° L'arrêté préfectoral mettant le schéma de cohérence territoriale en compatibilité avec un document ou des dispositions mentionnés aux articles L. 131-1 et L. 131-2 ou les prenant en compte, ou pour permettre la réalisation d'un projet d'intérêt général postérieur à son approbation, en application de l'article L. 143-43.
 
- II. - Font l'objet des modalités de publicité sous forme électronique précisées à l'article R. 143-16 :
+II. - Font l'objet des modalités de publicité sous forme électronique précisées à l'article R. 143-16 :
 
- 1° La délibération qui prescrit l'élaboration ou la révision du schéma de cohérence territoriale et qui définit les objectifs poursuivis ainsi que les modalités de la concertation. Il en est de même, le cas échéant, de la délibération qui définit les objectifs poursuivis et les modalités de la concertation lors de la modification du schéma de cohérence territoriale, en application du quatrième alinéa de l'article L. 103-3 ;
+1° La délibération qui prescrit l'élaboration ou la révision du schéma de cohérence territoriale et qui définit les objectifs poursuivis ainsi que les modalités de la concertation. Il en est de même, le cas échéant, lors de la modification du schéma de cohérence territoriale, de la délibération qui définit les objectifs poursuivis et les modalités de la concertation en application du 3° de l'article L. 103-3, ainsi que de l'arrêté qui précise ces objectifs et modalités en application du dernier alinéa du même article ;
 
- 2° La délibération qui arrête le projet de schéma de cohérence territoriale en application de l'article L. 143-20 ;
+2° La délibération qui arrête le projet de schéma de cohérence territoriale en application de l'article L. 143-20 ;
 
- 3° La délibération décidant de maintenir en vigueur ou de mettre en révision un schéma de cohérence territoriale, en application de l'article L. 143-28 ;
+3° La délibération décidant de maintenir en vigueur ou de mettre en révision un schéma de cohérence territoriale, en application de l'article L. 143-28 ;
 
- 4° La décision ou la délibération prononçant la déclaration de projet, en application de l'article L. 143-49 ;
+4° La décision ou la délibération prononçant la déclaration de projet, en application de l'article L. 143-49 ;
 
- 5° La délibération qui approuve la modification ou la révision du schéma de cohérence territoriale en application des articles L. 143-42 et L. 143-43 ;
+5° La délibération qui approuve la modification du schéma de cohérence territoriale pour le mettre en compatibilité avec un document ou des dispositions mentionnés aux articles L. 131-1 et L. 131-2 ou les prendre en compte, ou permettre la réalisation d'un projet d'intérêt général postérieur à son approbation, dans les conditions prévues par l'article L. 143-42 ;
 
- 6° La délibération ou l'arrêté mettant le schéma en compatibilité dans le cadre d'une procédure intégrée prévue à l'article L. 300-6-1 ;
+6° La délibération ou l'arrêté mettant le schéma en compatibilité dans le cadre d'une procédure intégrée prévue à l'article L. 300-6-1 ;
 
- 7° La décision mentionnée à l'article R. 104-33, de réaliser ou non une évaluation environnementale lors de l'élaboration du projet de schéma de cohérence territorial, ou en cas de modification ou de mise en compatibilité.
+7° La décision mentionnée à l'article R. 104-33, de réaliser ou non une évaluation environnementale lors de l'élaboration du projet de schéma de cohérence territorial, ou en cas de modification ou de mise en compatibilité.
 
-> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-674 du 27 juillet 2026 - art. 12 · Code de l'urbanisme - art. R*122-14 (Ab)
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 15 · Code de l'urbanisme - art. R*122-14 (Ab)
 
 #### Article R143-15
 
