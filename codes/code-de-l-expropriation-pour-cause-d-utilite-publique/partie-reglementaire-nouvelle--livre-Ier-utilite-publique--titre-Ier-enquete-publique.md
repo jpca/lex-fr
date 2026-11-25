@@ -86,7 +86,7 @@ Lorsque la déclaration d'utilité publique est demandée en vue de la réalisat
 
 #### Article R112-5
 
-Lorsque la déclaration d'utilité publique est demandée en vue de l'acquisition d'immeubles, ou lorsqu'elle est demandée en vue de la réalisation d'une opération d'aménagement ou d'urbanisme importante et qu'il est nécessaire de procéder à l'acquisition des immeubles avant que le projet n'ait pu être établi, l'expropriant adresse au préfet du département où sont situés les immeubles, pour qu'il soit soumis à l'enquête, un dossier comprenant au moins :
+Lorsque la déclaration d'utilité publique est demandée soit en vue de l'acquisition d'immeubles pouvant être utilisés sans nécessiter la construction d'ouvrages ou la réalisation de travaux, soit en vue de la constitution d'une réserve foncière en application de l'article L. 221-1 du code de l'urbanisme, l'expropriant adresse au préfet du département où sont situés les immeubles, pour qu'il soit soumis à l'enquête, un dossier comprenant au moins :
 
 1° Une notice explicative ;
 
@@ -96,7 +96,7 @@ Lorsque la déclaration d'utilité publique est demandée en vue de l'acquisitio
 
 4° L'estimation sommaire du coût des acquisitions à réaliser.
 
-> DÉCRET n°2014-1635 du 26 décembre 2014 - art · Code de l'expropriation pour cause d'utilité pu... - art. **R11-3, al. 10 à 14 (Ab)
+> DÉCRET n°2014-1635 du 26 décembre 2014 - art · Décret n°2026-1079 du 24 novembre 2026 - art. 49 · Code de l'expropriation pour cause d'utilité pu... - art. **R11-3, al. 10 à 14 (Ab)
 
 #### Article R112-6
 
