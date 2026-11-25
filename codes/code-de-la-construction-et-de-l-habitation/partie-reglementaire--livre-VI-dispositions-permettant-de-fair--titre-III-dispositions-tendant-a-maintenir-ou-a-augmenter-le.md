@@ -3,7 +3,7 @@ code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-reglementaire — livre-VI-dispositions-permettant-de-fair — titre-III-dispositions-tendant-a-maintenir-ou-a-augmenter-le"
 version_du: 2026-10-01
-articles: 51
+articles: 47
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -46,23 +46,9 @@ En cas d'échange d'un logement dans un immeuble appartenant à un organisme d'h
 ### Section 2 : Communes où sévit une crise de logement
 
 
-#### Article R631-4
-
-Les dérogations prévues à l'article L. 631-7, alinéa 2, sont accordées par le préfet après avis du maire et du directeur départemental de l'équipement.
-
-La décision administrative prévue au même article, alinéa 3, est prise par le préfet.
-
-> Décret 78-622 1978-05-31 JORF 8 juin 1978 · Décret n°2007-1660 du 23 novembre 2007 - art. 1 () JORF 25 novembre 2007 · Code de l'urbanisme 340 al. 2, al. 3
-
-#### Article R631-5
-
-La décision d'extension à d'autres communes prévue à l'article L. 631-9 est prise par arrêté du préfet après avis du maire.
-
-> Décret 78-622 1978-05-31 JORF 8 juin 1978 · Décret n°2007-1660 du 23 novembre 2007 - art. 1 () JORF 25 novembre 2007 · Code de l'urbanisme 341
-
 #### Article R631-6
 
-La déclaration d'affectation temporaire à l'habitation de locaux régulièrement affectés à un autre usage, prévue au premier alinéa de l'article L. 631-7-1, est faite soit par le propriétaire des locaux ou son mandataire, soit par une personne justifiant d'un titre l'habilitant à affecter les locaux à l'habitation.
+La déclaration d'affectation temporaire à l'habitation de locaux régulièrement affectés à un autre usage, prévue au premier alinéa de l'article L. 631-7-1 -B, est faite soit par le propriétaire des locaux ou son mandataire, soit par une personne justifiant d'un titre l'habilitant à affecter les locaux à l'habitation. Elle est adressée au maire de la commune ou, le cas échéant, au président de l'établissement public de coopération intercommunale compétent en matière de plan local d'urbanisme.
 
 Cette déclaration comporte :
 
@@ -76,29 +62,7 @@ Cette déclaration comporte :
 
 5. L'attestation sur l'honneur par le déclarant que les locaux sont régulièrement affectés à un usage autre que l'habitation à la date de dépôt de la déclaration et que les énonciations de la déclaration sont sincères.
 
-> Décret 78-622 1978-05-31 JORF 8 JUIN 1978 · Décret n°2007-1660 du 23 novembre 2007 - art. 1 () JORF 25 novembre 2007
-
-#### Article R631-7
-
-La déclaration de retour des locaux à leur affectation antérieure, prévue au deuxième alinéa de l'article L. 631-7-1, est faite soit par le propriétaire des locaux ou son mandataire, soit par une personne justifiant d'un titre l'habilitant à redonner aux locaux leur affectation antérieure.
-
-Cette déclaration comporte :
-
-1. Le nom ou la dénomination du propriétaire et son domicile ou son siège social ;
-
-2. Si le déclarant n'est pas le propriétaire, le nom ou la dénomination du déclarant et son domicile ou son siège social, la mention de sa qualité de mandataire ou de personne justifiant d'un titre l'habilitant à redonner aux locaux leur affectation antérieure. Le mandat ou le titre est joint à la déclaration ;
-
-3. L'adresse des locaux et leur localisation dans l'immeuble. Le plan des locaux est joint à la déclaration.
-
-> Décret 78-622 1978-05-31 JORF 8 JUIN 1978 · Décret n°2007-1660 du 23 novembre 2007 - art. 1 () JORF 25 novembre 2007
-
-#### Article R631-8
-
-Les déclarations mentionnées aux articles R. 631-6 et R. 631-7 sont adressées, par pli recommandé avec avis de réception postal, au maire de la commune de situation des locaux ou déposées, contre décharge, à la mairie.
-
-Accompagnées d'une copie de cet avis de réception postal ou de cette décharge, elles sont adressées, par pli recommandé avec avis de réception postal, au préfet du département de situation des locaux ou déposées contre décharge à la préfecture. Elles sont réputées faites à la date de la réception du pli recommandé par le préfet ou de la décharge donnée par la préfecture.
-
-> Décret 78-622 1978-05-31 JORF 8 JUIN 1978 · Décret n°2007-1660 du 23 novembre 2007 - art. 1 () JORF 25 novembre 2007
+> Décret n° 78-622 du 31 mai 1978 · Décret n°2026-1079 du 24 novembre 2026 - art. 22
 
 ### Section 3 : Résidences hôtelières à vocation sociale
 

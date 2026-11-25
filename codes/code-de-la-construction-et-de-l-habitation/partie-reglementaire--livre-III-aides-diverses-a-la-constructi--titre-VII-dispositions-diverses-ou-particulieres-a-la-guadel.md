@@ -261,13 +261,16 @@ Les arrêtés mentionnés dans le présent article sont pris par les ministres c
 
 ##### Article R372-8
 
-Si les travaux ne sont pas commencés dans un délai de dix-huit mois à compter de la date de la décision favorable, le représentant de l'Etat dans le département peut rapporter cette décision.
+Dans un délai de sept ans à compter de la date de notification de la décision favorable, le bénéficiaire est tenu de justifier au représentant de l'Etat dans le département que la déclaration d'achèvement des travaux prévue à l'article L. 462-1 du code de l'urbanisme a été déposée. Dans le cas de travaux d'amélioration, le bénéficiaire est tenu de déclarer l'achèvement des travaux au représentant de l'Etat dans le département dans le même délai. Une prorogation de ce délai, qui ne pourra être supérieure à deux ans, peut être accordée par le représentant de l'Etat dans le département.
 
- Dans un délai de quatre ans à compter de la date de la décision favorable, le bénéficiaire est tenu de justifier au représentant de l'Etat dans le département que la déclaration d'achèvement des travaux prévue à l'article L. 462-1 du code de l'urbanisme a été déposée. Dans le cas de travaux d'amélioration, le bénéficiaire est tenu de déclarer l'achèvement des travaux au représentant de l'Etat dans le département dans le même délai. Une prorogation de ce délai, qui ne pourra être supérieure à deux ans, peut être accordée par le représentant de l'Etat dans le département.
+La non-observation de ces dispositions entraîne la caducité de la décision favorable.
 
- La non-observation de ces dispositions entraîne la caducité de la décision favorable.
+**Notes :**
 
-> Décret 78-622 1978-05-31 JORF 8 JUIN 1978 · Décret n°2007-18 du 5 janvier 2007 - art. 16 () JORF 6 janvier 2007 en vigueur le 1er octobre 2007
+> Conformément au II de l'article 17 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue du I de l'article 17 du décret précité, sont applicables aux décisions favorables notifiées avant l'entrée en vigueur dudit décret et qui n'ont pas été rapportées à cette date, à savoir le 26 novembre 2026.
+>
+
+> Décret n° 78-622 du 31 mai 1978 · Décret n°2026-1079 du 24 novembre 2026 - art. 17 (V)
 
 ### Section 2 : Dispositions applicables aux subventions de l'Etat
 
