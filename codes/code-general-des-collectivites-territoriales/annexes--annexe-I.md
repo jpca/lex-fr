@@ -1045,6 +1045,12 @@ Décision du conseil d'administration.
 
 (15) Lorsque les conventions, accords collectifs de travail, conventions de branche, accords professionnels ou contrats de travail ne définissent pas les modalités de liquidation des primes et accessoires au salaire, une décision du conseil d'administration doit en préciser les modalités.
 
+ 210227. Congé de maladie ordinaire
+
+ Certificat administratif attestant du congé de maladie ordinaire bénéficiant à l'agent, précisant la date de début et de fin du congé de maladie ordinaire ainsi que le pourcentage de rémunération afférent (15 bis).
+
+ (15 bis) : Le certificat administratif peut établir la liste des agents concernés, précisant pour chaque agent, la date de début et de fin du congé de maladie ordinaire ainsi que le pourcentage de rémunération afférent.
+
 211. Avantages accessoires
 
 2111. Frais de représentation (16)
@@ -1741,7 +1747,13 @@ Décompte précisant notamment le nombre de jours convertis en indemnité et la 
 
 Etat détaillant la liquidation de l'indemnisation.
 
-221. Rémunérations des personnels religieux et extérieurs à l'établissement
+ 220230. Congé de maladie ordinaire
+
+ Certificat administratif attestant du congé de maladie ordinaire bénéficiant à l'agent, précisant la date de début et de fin du congé de maladie ordinaire ainsi que le pourcentage de rémunération afférent (35 bis).
+
+ (35 bis) : Le certificat administratif peut établir la liste des agents concernés, précisant pour chaque agent, la date de début et de fin du congé de maladie ordinaire ainsi que le pourcentage de rémunération afférent.
+
+21. Rémunérations des personnels religieux et extérieurs à l'établissement
 
 2211. Allocation des avantages en nature et paiement des indemnités au personnel congréganiste
 
@@ -2259,12 +2271,7 @@ Décompte.
 
 2. Etats liquidatifs.
 
-**Notes :**
-
-> Conformément à l'article 89 du décret n° 2022-1605 du 22 décembre 2022, ces dispositions sont applicables à compter du 1er janvier 2023 dans les conditions fixées aux II à IV dudit article.
->
-
-> Décret n°2022-1605 du 22 décembre 2022 - art. 50
+> Décret n°2026-1080 du 24 novembre 2026 - art. 2
 
 ## Article Rubrique 3
 

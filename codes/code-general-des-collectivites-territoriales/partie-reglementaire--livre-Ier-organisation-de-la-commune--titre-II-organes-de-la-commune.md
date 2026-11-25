@@ -750,15 +750,15 @@ Pour l'application du second alinéa de l'article L. 2123-18-2, la délibératio
 
 La délibération établit les conditions permettant à la commune :
 
-1° De s'assurer que la garde dont le remboursement est demandé concerne bien des enfants de moins de seize ans, des personnes âgées, des personnes en situation de handicap, ou des personnes ayant besoin d'une aide personnelle dont la garde par les membres du conseil municipal à leur domicile est empêchée par la participation à une des réunions mentionnées à l'article L. 2123-1, par le biais de pièces justificatives ;
+1° De s'assurer que la garde dont le remboursement est demandé concerne bien des enfants de moins de seize ans, des personnes âgées, des personnes en situation de handicap, ou des personnes ayant besoin d'une aide personnelle dont la garde par les membres du conseil municipal à leur domicile est empêchée par la participation aux séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 2123-1 et par l'accomplissement des missions mentionnées au 6° du même article ainsi qu'en cas de prescriptions de mesures de sûreté visées au II de ce même article, par le biais de pièces justificatives ;
 
-2° De s'assurer que la garde ou l'assistance a eu lieu au moment de la tenue séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 2123-1 et pour accomplir les missions mentionnées au 6° du même article ainsi qu'en cas de prescriptions de mesures de sûreté visées au II de ce même article ;
+2° De s'assurer que la garde ou l'assistance a eu lieu au moment de la tenue des séances, réunions et événements mentionnés du 1° au 5° du I de l'article L. 2123-1 et pour accomplir les missions mentionnées au 6° du même article ainsi qu'en cas de prescriptions de mesures de sûreté visées au II de ce même article ;
 
 3° De s'assurer du caractère régulier et déclaré de la prestation des personnes physiques ou morales intervenant, sur la base des pièces justificatives fournies ;
 
 4° De s'assurer, à l'appui d'une déclaration sur l'honneur signée de l'élu, du caractère subsidiaire du remboursement : son montant ne peut excéder le reste à charge réel, déduction faite de toutes aides financières et de tout crédit ou réduction d'impôts dont l'élu bénéficie par ailleurs.
 
-> Décret n°2026-800 du 17 août 2026 - art. 4
+> Décret n°2026-1078 du 23 novembre 2026 - art. 2
 
 ###### Article D2123-22-4
 

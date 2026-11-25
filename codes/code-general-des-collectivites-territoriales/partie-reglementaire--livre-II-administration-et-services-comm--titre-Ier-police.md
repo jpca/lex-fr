@@ -3,7 +3,7 @@ code: "Code général des collectivités territoriales"
 cid_texte: LEGITEXT000006070633
 section: "partie-reglementaire — livre-II-administration-et-services-comm — titre-Ier-police"
 version_du: 2026-10-01
-articles: 77
+articles: 76
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -508,9 +508,9 @@ Le 1° et 2° ne sont applicables que si le premier décès intervient au plus t
 
 La fermeture du cercueil est autorisée par le maire du lieu de décès ou, en cas d'application du premier alinéa de l'article R. 2213-7, par le maire du lieu de dépôt du corps, dans le respect des dispositions de l'article L. 2223-42.
 
-L'autorisation, établie sur papier libre et sans frais, est délivrée sur présentation du certificat de décès établi par le professionnel de santé mentionné au premier alinéa de l'article L. 2223-42 ayant constaté le décès et attestant que celui-ci ne pose pas de problème médico-légal.
+L'autorisation, établie par tout moyen, est délivrée sur présentation du certificat de décès établi par le professionnel de santé mentionné au premier alinéa de l'article L. 2223-42 ayant constaté le décès et attestant que celui-ci ne pose pas de problème médico-légal.
 
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2025-370 du 22 avril 2025 - art. 1 · CODE DES COMMUNES. - art. R363-18 (M)
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 3 · CODE DES COMMUNES. - art. R363-18 (M)
 
 ###### Article R2213-18
 
@@ -542,40 +542,37 @@ Après accomplissement des formalités prescrites aux articles 78,79 et 80 du co
 
 ###### Article R2213-21
 
-Après fermeture du cercueil, le corps d'une personne décédée ne peut être transporté dans une commune autre que celle où cette opération a eu lieu, sans une déclaration préalable effectuée, par tout moyen écrit, auprès du maire de la commune du lieu de fermeture du cercueil, quelle que soit la commune de destination à l'intérieur du territoire métropolitain ou d'un département d'outre-mer.
+Après fermeture du cercueil, le corps d'une personne décédée sur le territoire français ne peut être transporté dans une commune autre que celle où cette opération a eu lieu, sans une déclaration préalable effectuée, par tout moyen, auprès du maire de la commune du lieu de fermeture du cercueil, quelle que soit la commune de destination à l'intérieur du territoire français.
 
- La déclaration préalable au transport indique la date et l'heure présumée de l'opération, le nom et l'adresse de l'opérateur dûment habilité qui procède à celle-ci, ainsi que le lieu de départ et le lieu d'arrivée du cercueil.
+La déclaration préalable au transport indique la date et l'heure présumée de l'opération, le nom et l'adresse de l'opérateur dûment habilité qui procède à celle-ci, ainsi que le lieu de départ et le lieu d'arrivée du cercueil.
 
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2011-121 du 28 janvier 2011 - art. 22 · CODE DES COMMUNES. - art. R363-22 (Ab)
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 4 · CODE DES COMMUNES. - art. R363-22 (Ab)
 
 ###### Article R2213-22
 
-Lorsque le corps est transporté en dehors du territoire métropolitain ou d'un département d'outre-mer, l'autorisation est donnée par le préfet du département où a lieu la fermeture du cercueil.
+Lorsque le corps est transporté en dehors du territoire français, l'autorisation est donnée par le préfet du département ou le représentant de l'Etat dans la collectivité où a lieu la fermeture du cercueil.
 
-> Décret 2000-318 2000-04-07 · Décret n°2006-938 du 27 juillet 2006 - art. 1 () JORF 29 juillet 2006 · CODE DES COMMUNES. - art. R363-23 (M)
+L'autorisation mentionnée au premier alinéa peut également être délivrée lorsque le transport du corps à l'intérieur du territoire français nécessite un passage en transit en dehors du territoire français.
+
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 5 · CODE DES COMMUNES. - art. R363-23 (M)
 
 ###### Article R2213-23
 
-L'entrée sur le territoire métropolitain, d'un département d'outre-mer ou d'une collectivité d'outre-mer du corps d'une personne décédée dans une autre collectivité d'outre-mer ou en Nouvelle-Calédonie et son transfert au lieu de sépulture ou de crémation sont effectués au vu d'une autorisation délivrée par le représentant de l'Etat dans cette collectivité ou en Nouvelle-Calédonie.
+L'entrée sur le territoire français du corps d'une personne décédée à l'étranger et son transfert au lieu de sépulture ou de crémation, ainsi que le passage en transit sur le territoire français, sont effectués au vu d'une autorisation délivrée par le représentant consulaire français.
 
-L'entrée en France du corps d'une personne décédée à l'étranger et son transfert au lieu de sépulture ou de crémation, ainsi que le passage en transit sur le territoire français, sont effectués au vu d'une autorisation délivrée par le représentant consulaire français.
+Cependant, quand le décès s'est produit dans un pays étranger adhérent à un arrangement international pour le transport des corps, l'entrée du corps sur le territoire français s'effectue au vu d'un laissez-passer spécial délivré par l'autorité compétente pour le lieu d'exhumation lorsqu'il s'agit de restes déjà inhumés.
 
-Cependant, quand le décès s'est produit dans un pays étranger adhérent à un arrangement international pour le transport des corps, l'entrée du corps en France s'effectue au vu d'un laissez-passer spécial délivré par l'autorité compétente pour le lieu d'exhumation lorsqu'il s'agit de restes déjà inhumés.
+Lorsque le décès s'est produit à bord d'un navire au cours d'un voyage, l'entrée du corps sur le territoire français s'effectue au vu de la déclaration maritime de santé établie par le capitaine du navire et contresignée, le cas échéant, par le médecin du bord. Dans ce cas, le corps est placé dans un cercueil répondant aux conditions prévues à l'article R. 2213-27.
 
-Lorsque le décès s'est produit à bord d'un navire au cours d'un voyage, l'entrée du corps en France s'effectue au vu de la déclaration maritime de santé établie par le capitaine du navire et contresignée, le cas échéant, par le médecin du bord. Dans ce cas, le corps est placé dans un cercueil répondant aux conditions prévues à l'article R. 2213-27.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-790 du 10 juillet 2024, ces dispositions sont applicables aux opérations funéraires relatives à des personnes décédées postérieurement à leur entrée en vigueur.
->
-
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2024-790 du 10 juillet 2024 - art. 1 · CODE DES COMMUNES. - art. R363-24 (Ab)
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 6 · CODE DES COMMUNES. - art. R363-24 (Ab)
 
 ###### Article R2213-24
 
-L'autorisation de transport de cendres en dehors du territoire métropolitain ou d'un département d'outre-mer est délivrée par le préfet du département du lieu de crémation du défunt ou du lieu de résidence du demandeur.
+L'autorisation de transport de cendres en dehors du territoire français est délivrée par le préfet du département ou le représentant de l'Etat dans la collectivité du lieu de crémation du défunt ou du lieu de résidence du demandeur.
 
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2011-121 du 28 janvier 2011 - art. 24 · CODE DES COMMUNES. - art. R363-25 (Ab)
+L'autorisation mentionnée au premier alinéa peut également être délivrée lorsque le transport de cendres à l'intérieur du territoire français nécessite un passage en transit en dehors du territoire français.
+
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 7 · CODE DES COMMUNES. - art. R363-25 (Ab)
 
 ###### Article R2213-25
 
@@ -663,12 +660,6 @@ Le dépôt d'un cercueil hermétique dans un dépositoire ne peut excéder six m
 
 > Décret n° 2000-318 du 7 avril 2000 · Décret n°2020-352 du 27 mars 2020 - art. 8 · CODE DES COMMUNES. - art. R363-34 (Ab)
 
-###### Article R2213-30
-
-Sous réserve des dispositions de l'article R. 2213-26, le corps est placé, quel que soit le lieu du dépôt temporaire, dans un cercueil d'un modèle prévu au premier alinéa de l'article R. 2213-25.
-
-> Décret 2000-318 2000-04-07 · Décret n°2006-938 du 27 juillet 2006 - art. 1 () JORF 29 juillet 2006 · CODE DES COMMUNES. - art. R363-35 (Ab)
-
 ##### Paragraphe 7 : Inhumation (R)
 
 
@@ -692,22 +683,15 @@ L'inhumation ou le dépôt en caveau provisoire a lieu :
 
 -au moins vingt-quatre heures après le décès et, au plus tard, le quatorzième jour calendaire suivant celui du décès ; ou
 
--dans le cas prévu au premier alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré sur le territoire métropolitain, d'un département d'outre-mer ou d'une collectivité d'outre-mer ; ou
+-dans le cas prévu au premier alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré sur le territoire français.
 
--dans le cas prévu au deuxième alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré en France.
+Dans le cas où le décès pose un problème médico-légal, l'inhumation ou le dépôt en caveau provisoire a lieu au plus tard le quatorzième jour calendaire suivant celui où le procureur de la République a délivré l'autorisation d'inhumation.
 
-En cas de problème médico-légal, l'inhumation ou le dépôt en caveau provisoire a lieu au plus tard le quatorzième jour calendaire suivant celui où le procureur de la République a délivré l'autorisation d'inhumation.
+Des dérogations individuelles aux délais prévus aux deuxième et troisième alinéas peuvent être accordées dans des circonstances particulières de nature à faire obstacle au respect de ces délais par le préfet du département ou le représentant de l'Etat dans la collectivité du lieu de l'inhumation, qui prescrit toutes dispositions nécessaires. Lorsque le corps est transporté en dehors du territoire français, les dérogations individuelles sont accordées par le préfet du département ou le représentant de l'Etat dans la collectivité du lieu de fermeture du cercueil.
 
-Des dérogations individuelles aux délais prévus aux deuxième, troisième et quatrième alinéas peuvent être accordées dans des circonstances particulières par le préfet du département du lieu de l'inhumation, qui prescrit toutes dispositions nécessaires. Lorsque le corps est transporté en dehors du territoire métropolitain ou d'un département d'outre-mer, les dérogations individuelles sont accordées par le préfet du département du lieu de fermeture du cercueil.
+ En raison de circonstances locales particulières de nature à faire obstacle au respect des délais prévus aux deuxième et troisième alinéas, le préfet du département ou le représentant de l'Etat dans la collectivité peut déroger, pour les inhumations prévues sur le territoire du département ou de la collectivité et pour une durée maximale d'un mois renouvelable, à ces délais. Le délai dérogatoire ne peut alors dépasser vingt-et-un jours calendaires suivant celui du décès ou de l'entrée du corps sur le territoire français dans le cas prévu au premier alinéa de l'article R. 2213-23.
 
-En raison de circonstances locales particulières, le préfet peut déroger, pour les inhumations prévues sur le territoire du département et pour une durée maximale d'un mois renouvelable, aux délais prévus aux deuxième, troisième et quatrième alinéas. Le délai dérogatoire ne peut alors dépasser vingt-et-un jours calendaires suivant celui du décès ou de l'entrée du corps sur le territoire dans les cas prévus aux premier et deuxième alinéas de l'article R. 2213-23.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-790 du 10 juillet 2024, ces dispositions sont applicables aux opérations funéraires relatives à des personnes décédées postérieurement à leur entrée en vigueur.
->
-
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2024-790 du 10 juillet 2024 - art. 1 · CODE DES COMMUNES. - art. R361-13 (Ab)
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 8 · CODE DES COMMUNES. - art. R361-13 (Ab)
 
 ##### Paragraphe 8 : Crémation (R)
 
@@ -756,22 +740,15 @@ La crémation a lieu :
 
 -au moins vingt-quatre heures après le décès et, au plus tard, le quatorzième jour calendaire suivant celui du décès ; ou
 
--dans le cas prévu au premier alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré sur le territoire métropolitain, d'un département d'outre-mer ou d'une collectivité d'outre-mer ; ou
+-dans le cas prévu au premier alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré sur le territoire français.
 
--dans le cas prévu au deuxième alinéa de l'article R. 2213-23, au plus tard le quatorzième jour calendaire suivant celui où le corps est entré en France.
+Dans le cas où le décès pose un problème médico-légal, la crémation a lieu au plus tard le quatorzième jour calendaire suivant celui où le procureur de la République a délivré l'autorisation de crémation.
 
-En cas de problème médico-légal, la crémation a lieu au plus tard le quatorzième jour calendaire suivant celui où le procureur de la République a délivré l'autorisation de crémation.
+Des dérogations individuelles aux délais prévus aux deuxième et troisième alinéas peuvent être accordées, en raison de circonstances particulières de nature à faire obstacle au respect de ces délais, par le préfet du département ou le représentant de l'Etat dans la collectivité du lieu du décès ou de la crémation, lequel prescrit éventuellement toutes dispositions nécessaires.
 
-Des dérogations individuelles aux délais prévus aux deuxième, troisième et quatrième alinéas peuvent être accordées, en raison de circonstances particulières, par le préfet du département du lieu du décès ou de la crémation, lequel prescrit éventuellement toutes dispositions nécessaires.
+ En raison de circonstances locales particulières de nature à faire obstacle au respect aux délais prévus aux deuxième et troisième alinéas, le préfet du département ou le représentant de l'Etat dans la collectivité peut déroger, pour les crémations prévues sur le territoire du département ou de la collectivité, et pour une durée maximale d'un mois renouvelable, à ces délais. Le délai dérogatoire ne peut alors dépasser vingt-et-un jours calendaires suivant celui du décès ou de l'entrée du corps sur le territoire français dans le cas prévu au premier alinéa de l'article R. 2213-23.
 
-En raison de circonstances locales particulières, le préfet peut déroger, pour les crémations prévues sur le territoire du département et pour une durée maximale d'un mois renouvelable, aux délais prévus aux deuxième, troisième et quatrième alinéas. Le délai dérogatoire ne peut alors dépasser vingt-et-un jours calendaires suivant celui du décès ou de l'entrée du corps sur le territoire dans les cas prévus aux premier et deuxième alinéa de l'article R. 2213-23.
-
-**Notes :**
-
-> Conformément à l'article 3 du décret n° 2024-790 du 10 juillet 2024, ces dispositions sont applicables aux opérations funéraires relatives à des personnes décédées postérieurement à leur entrée en vigueur.
->
-
-> Décret n° 2000-318 du 7 avril 2000 · Décret n°2024-790 du 10 juillet 2024 - art. 1 · CODE DES COMMUNES. - art. R361-43 (M)
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 9 · CODE DES COMMUNES. - art. R361-43 (M)
 
 ###### Article R2213-36
 

@@ -53,13 +53,13 @@ Le mandat des représentants des collectivités territoriales et de leurs groupe
 
 – en ce qui concerne ceux d'une commune lors du renouvellement intégral du conseil municipal ;
 
-– en ce qui concerne ceux d'un département lors de chaque renouvellement triennal du conseil départemental ou en cas de dissolution ;
+– en ce qui concerne ceux d'un département lors de chaque renouvellement intégral du conseil départemental ;
 
 – en ce qui concerne ceux d'une région, lors du renouvellement intégral du conseil régional ;
 
 – en ce qui concerne ceux d'un groupement, lors du renouvellement partiel ou intégral de l'assemblée délibérante du groupement.
 
-> Décret n°85-491 du 9 mai 1985 - art. 2 (Ab) · Décret n° 2000-318 du 7 avril 2000 · Décret n°2013-938 du 18 octobre 2013 - art. 1 (VD)
+> Décret n°85-491 du 9 mai 1985 - art. 2 (Ab) · Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1079 du 24 novembre 2026 - art. 11
 
 ### Article R1524-4
 
