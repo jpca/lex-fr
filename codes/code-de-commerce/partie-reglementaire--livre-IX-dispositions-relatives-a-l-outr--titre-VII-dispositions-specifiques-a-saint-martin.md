@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-IX-dispositions-relatives-a-l-outr — titre-VII-dispositions-specifiques-a-saint-martin"
 version_du: 2026-10-01
-articles: 5
+articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -27,18 +27,6 @@ Pour l'application de la section 4 du chapitre III du titre II du livre Ier, les
 
 ## Chapitre III : Dispositions d'adaptation du livre III
 
-
-### Article R973-1
-
-Pour l'application de l'article R. 310-3 à Saint-Martin, les mots : " chambre de commerce et d'industrie territoriale " sont remplacés par les mots : " chambre consulaire interprofessionnelle de Saint-Martin ".
-
-> Décret n°2014-571 du 2 juin 2014 - art. 1
-
-### Article R973-2
-
-Pour l'application des articles R. 310-2 à R. 310-7 à Saint-Martin, les mots : " maire de la commune " et le mot : " maire " sont remplacés par les mots : " président du conseil territorial ".
-
-> Décret n°2014-571 du 2 juin 2014 - art. 1
 
 ## Chapitre VI : Dispositions spécifiques au livre VI
 

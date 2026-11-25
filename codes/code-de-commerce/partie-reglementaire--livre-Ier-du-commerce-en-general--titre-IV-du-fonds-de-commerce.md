@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-Ier-du-commerce-en-general — titre-IV-du-fonds-de-commerce"
 version_du: 2026-10-01
-articles: 62
+articles: 63
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -673,6 +673,15 @@ Les informations mentionnées aux 1° et 2° de l'article L. 145-40-2 sont commu
 Lorsqu'en application des articles L. 145-4, L. 145-10, L. 145-12, L. 145-18, L. 145-19, L. 145-47, L. 145-49 et L. 145-55, une partie a recours à la lettre recommandée avec demande d'avis de réception, la date de notification à l'égard de celui qui y procède est celle de l'expédition de la lettre et, à l'égard de celui à qui elle est faite, la date de première présentation de la lettre. Lorsque la lettre n'a pas pu être présentée à son destinataire, la démarche doit être renouvelée par acte extrajudiciaire.
 
 > Décret n°2016-296 du 11 mars 2016 - art. 15
+
+### Section 7 : Du droit de préférence commercial
+
+
+#### Article R145-39
+
+Pour l'application de l'article L. 145-46-1, constitue un local à usage artisanal, tout local destiné à l'exercice, à titre principal, d'une activité artisanale mentionnée sur la liste figurant à l'article R. 111-1 du code de l'artisanat.
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 30
 
 ## Chapitre VI : Des gérants-mandataires
 

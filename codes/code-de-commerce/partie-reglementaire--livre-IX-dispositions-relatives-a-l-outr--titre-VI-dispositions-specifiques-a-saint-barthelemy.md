@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-IX-dispositions-relatives-a-l-outr — titre-VI-dispositions-specifiques-a-saint-barthelemy"
 version_du: 2026-10-01
-articles: 8
+articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -54,18 +54,6 @@ Pour l'application des articles R. 221-3, R. 221-4, R. 223-26, R. 225-20, R. 225
 
 ## Chapitre III : Dispositions d'adaptation du livre III
 
-
-### Article R963-1
-
-Pour l'application de l'article R. 310-3 à Saint-Barthélemy, les mots : " chambre de commerce et d'industrie territoriale " sont remplacés par les mots : " chambre économique multiprofessionnelle de Saint-Barthélemy ".
-
-> Décret n°2014-571 du 2 juin 2014 - art. 1
-
-### Article R963-2
-
-Pour l'application des articles R. 310-2 à R. 310-7 à Saint-Barthélemy, les mots : " maire de la commune " et le mot : " maire " sont remplacés par les mots : " président du conseil territorial ".
-
-> Décret n°2014-571 du 2 juin 2014 - art. 1
 
 ## Chapitre V : Dispositions d'adaptation du livre V
 

@@ -4190,9 +4190,14 @@ En application de l'article L. 22-10-21-1, afin de garantir l'identification et 
 
 ##### Article R22-10-20
 
-L'insertion complémentaire de l'avis de convocation mentionné à l'article R. 225-67 au Bulletin des annonces légales obligatoires est applicable aux sociétés dont les actions sont admises aux négociations sur un marché réglementé.
+Par dérogation au premier alinéa de l'article R. 225-67, lorsque les actions de la société sont admises aux négociations sur un marché réglementé, l'avis de convocation prévu à l'article R. 225-66 est inséré au seul Bulletin des annonces légales obligatoires.
 
-> Décret n°2020-1742 du 29 décembre 2020 - art. 9
+**Notes :**
+
+> Conformément à l'article 59 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 52 dudit décret, entrent en vigueur le 1er janvier 2027.
+>
+
+> Décret n°2026-1079 du 24 novembre 2026 - art. 52
 
 ##### Article R22-10-21
 

@@ -458,9 +458,9 @@ La première déclaration de programme annuel peut être effectuée en même tem
 
 ### Article R762-9
 
-En cas d'absence de dépôt de la déclaration complète dans les délais prévus à l'article R. 762-5, les manifestations commerciales qui se tiennent dans le parc sont assujetties, suivant le cas, au régime de déclaration prévu aux articles R. 762-10 à R. 762-12, ou aux demandes d'autorisation prévues au I de l'article L. 310-2. Dans ce cas, l'exploitant du parc d'exposition informe par voie électronique avant le 1er novembre de l'année précédant la tenue des manifestations commerciales les organisateurs de celles pour lesquelles il n'a pas obtenu de récépissé de déclaration.
+En cas d'absence de dépôt de la déclaration complète dans les délais prévus à l'article R. 762-5, les manifestations commerciales qui se tiennent dans le parc sont assujetties, suivant le cas, au régime de déclaration prévu aux articles R. 762-10 à R. 762-12. Dans ce cas, l'exploitant du parc d'exposition informe par voie électronique avant le 1er novembre de l'année précédant la tenue des manifestations commerciales les organisateurs de celles pour lesquelles il n'a pas obtenu de récépissé de déclaration.
 
-> Décret n°2007-431 du 25 mars 2007 · Décret n°2018-81 du 9 février 2018 - art. 1
+> Décret n°2007-431 du 25 mars 2007 · Décret n°2026-1079 du 24 novembre 2026 - art. 29
 
 ### Article R762-10
 

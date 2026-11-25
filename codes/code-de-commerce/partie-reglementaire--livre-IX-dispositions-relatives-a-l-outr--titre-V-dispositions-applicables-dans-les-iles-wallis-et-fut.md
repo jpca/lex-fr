@@ -412,8 +412,7 @@ Décret n° 2007-431 du 27 mars 2007
 
 Article R. 123-96
 
- |
-Décret n° 2019-987 du 25 septembre 2019
+ | Décret n° 2019-987 du 25 septembre 2019
 
  |
 
@@ -1222,8 +1221,7 @@ Article R. 141-2
 
 Article R. 141-6
 
- |
-Décret n° 2021-1887 du 29 décembre 2021
+ | Décret n° 2021-1887 du 29 décembre 2021
 
  |
 
@@ -1589,7 +1587,7 @@ L'article R. 247-2 est applicable dans sa rédaction résultant du décret n° 2
 
 L'article R. 210-21 est applicable dans sa rédaction résultant du décret n° 2021-669 du 27 mai 2021.
 
-Les articles R. 22-10-1 à R. 22-10-17, R. 22-10-18, R. 22-10-19, R. 22-10-20 à R. 22-10-22, R. 22-10-24 à R. 22-10-29, R. 22-10-30, R. 22-10-31, R. 22-10-33 à R. 22-10-40 sont applicables dans leur rédaction résultant du décret n° 2020-1742 du 29 décembre 2020.
+Les articles R. 22-10-1 à R. 22-10-17, R. 22-10-18, R. 22-10-19, R. 22-10-21, R. 22-10-22, R. 22-10-24 à R. 22-10-29, R. 22-10-30, R. 22-10-31, R. 22-10-33 à R. 22-10-40 sont applicables dans leur rédaction résultant du décret n° 2020-1742 du 29 décembre 2020. L'article R. 22-10-20 est applicable dans sa version résultant du décret n° 2026-1079 du 24 novembre 2026 ;
 
 Les articles R. 22-10-17-1, R. 22-10-19-1 et R. 22-10-29-1 sont applicables dans leur rédaction résultant du décret n° 2024-904 du 8 octobre 2024.
 
@@ -1599,7 +1597,7 @@ L'article R. 22-10-28 est applicable dans sa rédaction résultant du décret n�
 
 Les articles R. 22-10-30-1 et R. 22-10-32 sont applicables dans leur rédaction résultant du décret n° 2025-1198 du 11 décembre 2025.
 
-3° Le livre III, à l'exception des articles R. 321-1 à R. 321-73 ;
+3° Le livre III, à l'exception des articles R. 321-1 à R. 321-73, dans sa rédaction issue du décret n° 2026-1079 du 24 novembre 2026 ;
 
 4° Les dispositions du livre IV mentionnées dans la colonne de gauche du tableau ci-après sont applicables dans les îles Wallis et Futuna dans leur rédaction indiquée dans la colonne de droite du même tableau.
 
@@ -1641,15 +1639,13 @@ décret n° 2019-339 du 18 avril 2019
 
 Articles R. 430-5, R. 430-6, R. 430-7, R. 430-9 et R. 430-10
 
- |
-décret n° 2009-139 du 10 février 2009
+ | décret n° 2009-139 du 10 février 2009
 
  |
 
 Article D. 430-8
 
- |
-décret n° 2009-186 du 17 février 2009
+ | décret n° 2009-186 du 17 février 2009
 
  |
 
@@ -1673,8 +1669,7 @@ Article D. 440-1
 
 Article D. 440-2
 
- |
-décret n° 2022-483 du 4 avril 2022
+ | décret n° 2022-483 du 4 avril 2022
 
  |
 
@@ -1698,15 +1693,13 @@ Décret n° 2016-230 du 26 février 2016
 
 Article R. 444-11-1
 
- |
-Décret n° 2016-1369 du 12 octobre 2016
+ | Décret n° 2016-1369 du 12 octobre 2016
 
  |
 
 Articles R. 444-3, R. 444-9, R. 444-15, R. 444-20, R. 444-72 à R. 444-76
 
- |
-Décret n° 2017-862 du 9 mai 2017
+ | Décret n° 2017-862 du 9 mai 2017
 
  | Article R. 444-18
  | Décret n° 2025-553 du 18 juin 2025
@@ -1715,15 +1708,13 @@ Décret n° 2017-862 du 9 mai 2017
 
 Article R. 444-71
 
- |
-Décret n° 2018-200 du 23 mars 2018
+ | Décret n° 2018-200 du 23 mars 2018
 
  |
 
 Articles R. 444-2, R. 444-5 à R. 444-7, R. 444-10, R. 444-10-1, R. 444-12-1, R. 444-17, R. 444-21, R. 444-39 et R. 444-43
 
- |
-Décret n° 2020-179 du 28 février 2020
+ | Décret n° 2020-179 du 28 février 2020
 
  |
 
@@ -1733,8 +1724,7 @@ Décret n° 2020-179 du 28 février 2020
  |
 
  Article R. 450-1
- |
-décret n° 2022-973 du 1er juillet 2022
+ | décret n° 2022-973 du 1er juillet 2022
 
  |
 
@@ -1746,8 +1736,7 @@ Article R. 450-2
 
 Articles R. 450-2-1 à R. 450-2-5
 
- |
-décret n° 2021-1302 du 7 octobre 2021
+ | décret n° 2021-1302 du 7 octobre 2021
 
  |
 
@@ -1758,8 +1747,7 @@ décret n° 2021-1302 du 7 octobre 2021
 
 Article R. 461-10
 
- |
-décret 2019-169 du 6 mars 2019
+ | décret 2019-169 du 6 mars 2019
 
  |
 
@@ -1850,8 +1838,7 @@ décret n° 2021-715 du 2 juin 2021
 
 Articles R. 463-15-1
 
- |
-décret n° 2009-142 du 10 février 2009
+ | décret n° 2009-142 du 10 février 2009
 
  |
 
@@ -1901,22 +1888,19 @@ décret n° 2009-312 du 20 mars 2009
 
 Article R. 464-9-1
 
- |
-Décret n° 2022-1701 du 29 décembre 2022
+ | Décret n° 2022-1701 du 29 décembre 2022
 
  |
 
 Art. R. 464-9-2 et R. 464-9-3
 
- |
-décret n° 2009-140 du 10 février 2009
+ | décret n° 2009-140 du 10 février 2009
 
  |
 
 Article R. 464-9-4
 
- |
-décret n° 2014-1109 du 30 septembre 2014
+ | décret n° 2014-1109 du 30 septembre 2014
 
  |
 
@@ -1954,8 +1938,7 @@ Article R. 464-20
 
 Article R. 464-21
 
- |
-décret n° 2012-840 du 29 juin 2012
+ | décret n° 2012-840 du 29 juin 2012
 
  |
 
@@ -2019,8 +2002,7 @@ Article R. 464-28
 
 Article R. 464-29
 
- |
-décret n° 2015-521 du 11 mai 2015
+ | décret n° 2015-521 du 11 mai 2015
 
  |
 
@@ -2051,8 +2033,7 @@ décret n° 2017-305 du 9 mars 2017
 
 Articles R. 483-11 à R. 483-14
 
- |
-décret n° 2017-305 du 9 mars 2017
+ | décret n° 2017-305 du 9 mars 2017
 
  |
 
@@ -2683,8 +2664,7 @@ Décret n° 2020-100 du 7 février 2020
  |
 
  R. 621-3
- |
-Décret n° 2021-1354 du 16 octobre 2021
+ | Décret n° 2021-1354 du 16 octobre 2021
 
  |
 
@@ -2773,8 +2753,7 @@ Décret n° 2016-1851 du 23 décembre 2016 relatif à la désignation des huissi
  |
 
  R. 621-14
- |
-Décret n° 2021-1218 du 23 septembre 2021
+ | Décret n° 2021-1218 du 23 septembre 2021
 
  |
 
@@ -2900,8 +2879,7 @@ Décret n° 2022-890 du 14 juin 2022
 Décret n° 2007-431 du 25 mars 2007
 
  | R. 624-15
- |
-Décret n° 2023-369 du 11 mai 2023
+ | Décret n° 2023-369 du 11 mai 2023
 
  |
 
@@ -3754,8 +3732,7 @@ Décret n° 2020-100 du 7 février 2020
 Décret n° 2016-230 du 26 février 2016
 
  | R. 663-9 et R. 663-10
- |
-Décret n° 2023-434 du 3 juin 2023
+ | Décret n° 2023-434 du 3 juin 2023
 
  | R. 663-11 et R. 663-12
  | Décret n° 2016-230 du 26 février 2016
@@ -3987,12 +3964,10 @@ Décret n° 2016-400 du 1er avril 2016
 Décret n° 2018-262 du 11 avril 2018
 
  | R. 811-28-1 et R. 811-28-2
- |
-Décret n° 2018-262 du 11 avril 2018
+ | Décret n° 2018-262 du 11 avril 2018
 
  | R. 811-28-3 et R. 811-28-4
- |
-Décret n° 2016-400 du 1er avril 2016
+ | Décret n° 2016-400 du 1er avril 2016
 
  | R. 811-28-5 à R. 811-28-7
  | Décret n° 2018-262 du 11 avril 2018
@@ -4083,8 +4058,7 @@ Décret n° 2016-109 du 3 février 2016 relatif à la Commission nationale d'ins
 Décret n° 2007-431 du 25 mars 2007
 
  | Article R. 811-48
- |
-Décret n° 2018-1126 du 11 décembre 2018
+ | Décret n° 2018-1126 du 11 décembre 2018
 
  |
 
@@ -4327,7 +4301,7 @@ Les articles R. 822-77 et R. 822-108 sont applicables dans les îles Wallis et F
 > Conformément au 1° de l'article 21 du décret n° 2026-683 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er octobre 2026.
 >
 
-> Décret n°2026-683 du 27 juillet 2026 - art. 20
+> Décret n°2026-1079 du 24 novembre 2026 - art. 57
 
 ## Article D950-1-1
 

@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-VII-des-juridictions-commerciales — titre-V-de-l-amenagement-commercial"
 version_du: 2026-10-01
-articles: 102
+articles: 101
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -29,14 +29,7 @@ Dans chaque département, un arrêté préfectoral, publié au recueil des actes
 
 4° Les personnalités qualifiées mentionnées au 2° du II, au 2° du III et au 2° du IV de l'article L. 751-2. Leur mandat de trois ans est renouvelable. Si elles perdent la qualité en vertu de laquelle elles ont été désignées, ou en cas de démission, de décès ou de déménagement hors des frontières du département, leur remplaçant est désigné, sans délai, pour la durée du mandat restant à courir.
 
-5° Les personnalités qualifiées mentionnées au 3° du II, au 3° du III et au 3° du IV de l'article L. 751-2. Leur mandat de trois ans est renouvelable. Si elles perdent la qualité en vertu de laquelle elles ont été désignées, ou en cas de démission, de décès ou de déménagement hors des frontières du département, leur remplaçant est désigné sans délai, pour la durée du mandat restant à courir. Sur les territoires où les intérêts du commerce, de l'industrie, des services, des métiers, des professions libérales et de l'agriculture sont regroupés au sein de chambres consulaires communes, les personnalités qualifiées mentionnées au 3° du II, au 3° du III et au 3° du IV de l'article L. 751-2 peuvent être issues de la même chambre.
-
-**Notes :**
-
-> Par décision n° 431724 du 22 novembre 2021 du Conseil d’Etat statuant au contentieux, ECLI:FR:CECHR:2021:431724.20211122, l’article 1er du décret n° 2019-331 du 17 avril 2019 relatif à la composition et au fonctionnement des commissions départementales d’aménagement commercial et aux demandes d’autorisation d’exploitation commerciale (NOR : ECOI1905098D) est annulé en tant qu’il s’applique aux personnalités qualifiées désignées par la chambre de commerce et d’industrie et la chambre de métiers et de l’artisanat.
->
-
-> Décret n°2019-331 du 17 avril 2019 - art. 1 · Décision n°431724 du 22 novembre 2021, v. init
+> Décret n°2026-1079 du 24 novembre 2026 - art. 27
 
 #### Article R751-2
 
@@ -519,12 +512,6 @@ Pour tout projet d'équipement commercial portant sur une surface de vente compr
 
 #### Sous-section 3 : Du dépôt des demandes d'autorisation d'exploitation commerciale ne nécessitant pas un permis de construire
 
-
-##### Article R752-11
-
-Pour les projets ne nécessitant pas de permis de construire, la demande accompagnée du dossier est adressée au secrétariat de la commission départementale en deux exemplaires, dont un sur support dématérialisé. Elle est soit adressée par lettre recommandée avec demande d'avis de réception, soit déposée contre décharge, soit envoyée par voie électronique. Dans ce dernier cas, l'accusé de réception électronique est adressé sans délai.
-
-> DÉCRET n°2015-165 du 12 février 2015 - art. 1
 
 ##### Article R752-12
 
@@ -1295,8 +1282,6 @@ Le refus de certification est motivé.
 
 Le préfet transmet sans délai, par voie électronique, le certificat de conformité pour information au maire de la commune d'implantation et au président de l'établissement public de coopération intercommunale à fiscalité propre dont la commune d'implantation est membre.
 
-Le préfet transmet, sans délai, par voie électronique, le certificat de conformité au service de l'Etat chargé de la réalisation d'études économiques en matière de commerce mentionné à l'article L. 751-9.
-
 Le certificat de conformité est accompagné du tableau mentionné aux articles R. 752-16 et R. 752-38. La transmission des annexes n'est pas obligatoire.
 
 **Notes :**
@@ -1304,7 +1289,7 @@ Le certificat de conformité est accompagné du tableau mentionné aux articles 
 > Conformément au II de l'article 7 du décret n° 2019-563 du 7 juin 2019, ces dispositions s'appliquent aux équipements commerciaux dont l'autorisation d'exploitation commerciale intervient à compter du 1er janvier 2020 ou, pour les projets relevant de l'article L. 752-1-1, dont l'ouverture au public est prévue à compter de cette même date.
 >
 
-> Décret n°2019-563 du 7 juin 2019 - art. 4
+> Décret n°2026-1079 du 24 novembre 2026 - art. 25
 
 #### Sous-section 4 : De la publicité des projets relevant d'opérations de revitalisation de territoire
 
