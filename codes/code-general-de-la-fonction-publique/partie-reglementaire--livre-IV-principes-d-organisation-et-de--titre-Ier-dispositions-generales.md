@@ -67,1515 +67,1571 @@ Les fonctions exécutives de haut niveau mentionnées au deuxième alinéa de l'
 
  |
 
-Etablissements publics
+ Etablissements publics
  |
 
-Emplois
+ Emplois
  |
 
-Domaine d'attribution
+ Domaine d'attribution
 
  |
 
-Académie de France à Rome
+ Académie de France à Rome
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Agence de gestion et de recouvrement des avoirs saisis et confisqués
+ Agence de gestion et de recouvrement des avoirs saisis et confisqués
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Justice
+ Justice
 
  |
 
-Agence de la biomédecine
+ Agence de la biomédecine
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Affaires sociales
+ Affaires sociales
 
  |
 
-Agence de l'eau Adour-Garonne
+ Agence de l'eau Adour-Garonne
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de l'eau Artois-Picardie
+ Agence de l'eau Artois-Picardie
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de l'eau Loire-Bretagne
+ Agence de l'eau Loire-Bretagne
  |
 
-Directeur général adjoint
-Secrétaire général
+ Directeur général adjoint
+
+ Secrétaire général
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de l'eau Rhin-Meuse
+ Agence de l'eau Rhin-Meuse
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de l'eau Rhône-Méditerranée- Corse
+ Agence de l'eau Rhône-Méditerranée- Corse
  |
 
-Directeur général adjoint
-Secrétaire général
+ Directeur général adjoint
+
+ Secrétaire général
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de l'eau Seine-Normandie
+ Agence de l'eau Seine-Normandie
  |
+
+ Directeur général adjoint
 
-Directeur général adjoint
-Directeur territorial Seine francilienne
+ Directeur territorial Seine francilienne
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence de services et de paiement
+ Agence de services et de paiement
  |
+
+ Directeur général délégué
+
+ Directeur des soutiens directs à l'agriculture
+
+ Directeur du développement rural et de la pêche
+
+ Directeur de l'emploi, de l'environnement et des politiques sociales
 
-Directeur général délégué
-Directeur des soutiens directs à l'agriculture
-Directeur du développement rural et de la pêche
-Directeur de l'emploi, de l'environnement et des politiques sociales
-Directeur de l'informatique et des technologies
-Secrétaire général
+ Directeur de l'informatique et des technologies
+
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Agence française de développement
+ Agence française de développement
  |
+
+ Directeur général adjoint
 
-Directeur général adjoint
-Directeur général délégué
+ Directeur général délégué
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Agence française d'expertise technique internationale (Expertise France)
+ Agence française d'expertise technique internationale (Expertise France)
  |
 
-Directeurs généraux adjoints
+ Directeurs généraux adjoints
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail
+ Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail
  |
 
-Directeur général délégué
-Directeur général adjoint
+ Directeur général délégué
+
+ Directeur général adjoint
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Agence nationale de la cohésion des territoires
+ Agence nationale de la cohésion des territoires
  |
+
+ Directeur général délégué
 
-Directeur général délégué
-Directeurs de programme
+ Directeurs de programme
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence nationale de la recherche
+ Agence nationale de la recherche
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Recherche
+ Recherche
 
  |
 
-Agence nationale de l'habitat
+ Agence nationale de l'habitat
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence nationale de sécurité du médicament et des produits de santé
+ Agence nationale de sécurité du médicament et des produits de santé
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Solidarités et santé
+ Solidarités et santé
 
  |
 
-Agence nationale des fréquences
+ Agence nationale des fréquences
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Economie et finances
+ Economie et finances
 
  |
 
-Agence nationale des titres sécurisés
+ Agence nationale des titres sécurisés
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Agence nationale de traitement automatisé des infractions
+ Agence nationale de traitement automatisé des infractions
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Agence nationale pour la formation professionnelle des adultes
+ Agence nationale pour la formation professionnelle des adultes
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Travail et emploi
+ Travail et emploi
 
  |
 
-Agence nationale pour la rénovation urbaine
+ Agence nationale pour la rénovation urbaine
  |
 
-Directeur général adjoint
-Secrétaire général
+ Directeur général adjoint
+
+ Secrétaire général
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Agence pour l'enseignement français à l'étranger
+ Agence pour l'enseignement français à l'étranger
  |
+
+ Directeur adjoint
 
-Directeur adjoint
-Secrétaire général
-Secrétaire général adjoint
+ Secrétaire général
+
+ Secrétaire général adjoint
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Agence publique pour l'immobilier de la justice
+ Agence publique pour l'immobilier de la justice
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Justice
+ Justice
 
  |
 
-Agences régionales de santé
+ Agences régionales de santé
  |
 
-Emplois de direction des agences régionales de santé
+ Emplois de direction des agences régionales de santé
  |
 
-Affaires sociales
+ Affaires sociales
 
  |
 
-Bibliothèque nationale de France
+ Bibliothèque nationale de France
  |
+
+ Directeur général
 
-Directeur général
-Directeur général adjoint, directeur des services et des réseaux
-Directeur général adjoint, directeur des collections
-Directeur général adjoint, directeur de l'administration et du personnel
+ Directeur général adjoint, directeur des services et des réseaux
+
+ Directeur général adjoint, directeur des collections
+
+ Directeur général adjoint, directeur de l'administration et du personnel
  |
 
-Culture
+ Culture
 
  |
 
-Bibliothèque publique d'information
+ Bibliothèque publique d'information
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Business France
+ Business France
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Economie et finances
+ Economie et finances
 
  |
 
-Caisse nationale militaire de sécurité sociale
+ Caisse nationale militaire de sécurité sociale
  |
+
+ Directeur adjoint (soutien)
 
-Directeur adjoint (soutien)
-Directeur adjoint (métier)
+ Directeur adjoint (métier)
  |
 
-Armées
+ Armées
 
  |
 
-Campus France
+ Campus France
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Centre de coopération international en recherche agronomique pour le développement (CIRAD)
+ Centre de coopération international en recherche agronomique pour le développement (CIRAD)
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Centre des monuments nationaux
+ Centre des monuments nationaux
  |
 
-Directeur général
-Directeur général adjoint
+ Directeur général
+
+ Directeur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Centre d'études et de recherche sur les qualifications
+ Centre d'études et de recherche sur les qualifications
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Affaires sociales / Education
+ Affaires sociales / Education
 
  |
 
-Centre d'études et d'expertise sur les risques l'environnement la mobilité et l'aménagement
+ Centre d'études et d'expertise sur les risques l'environnement la mobilité et l'aménagement
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Centre national d'art et de culture Georges-Pompidou
+ Centre national d'art et de culture Georges-Pompidou
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Centre national de la danse
+ Centre national de la danse
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Centre national de la musique
+ Centre national de la musique
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
-Centre national de la recherche scientifique
+ Centre national de la recherche scientifique
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Recherche
+ Recherche
 
  |
 
-Centre national d'enseignement à distance
+ Centre national d'enseignement à distance
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Education
+ Education
 
  |
 
-Centre national des œuvres universitaires et scolaires
+ Centre national des œuvres universitaires et scolaires
  |
+
+ Directeur général délégué
 
-Directeur général délégué
-Sous-directeur
+ Sous-directeur
  |
 
-Enseignement supérieur et recherche
+ Enseignement supérieur et recherche
 
  |
 
-Centre national du cinéma et de l'image animée
+ Centre national du cinéma et de l'image animée
  |
+
+ Directeur général délégué
+
+ Secrétaire général
 
-Directeur général délégué
-Secrétaire général
-Directeur financier et juridique
+ Directeur financier et juridique
  |
 
-Culture
+ Culture
 
  |
 
-Centre national du livre
+ Centre national du livre
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Centre scientifique et technique du bâtiment
+ Centre scientifique et technique du bâtiment
  |
 
-Directeur général adjoint
-Directeur général délégué
+ Directeur général adjoint
+
+ Directeur général délégué
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Chaillot - Théâtre national de la danse
+ Chaillot - Théâtre national de la danse
  |
+
+ Directeur délégué
 
-Directeur délégué
-Administrateur
+ Administrateur
  |
 
-Culture
+ Culture
 
  |
 
-Cité de la musique - Philharmonie de Paris
+ Cité de la musique - Philharmonie de Paris
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Cité de l'architecture et du patrimoine
+ Cité de l'architecture et du patrimoine
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
  |
 
-Comédie-Française
+ Comédie-Française
  |
 
-Directeur général des services
+ Directeur général des services
  |
 
-Culture
+ Culture
 
  |
 
-Conseil national des activités privées de sécurité
+ Conseil national des activités privées de sécurité
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Conservatoire de l'espace littoral et des rivages lacustres
+ Conservatoire de l'espace littoral et des rivages lacustres
  |
 
-Directeur général adjoint
-Délégué de rivages
+ Directeur général adjoint
+
+ Délégué de rivages
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Conservatoire national supérieur de musique et de danse de Lyon
+ Conservatoire national supérieur de musique et de danse de Lyon
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Conservatoire national supérieur de musique et de danse de Paris
+ Conservatoire national supérieur de musique et de danse de Paris
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Domaine national de Chambord
+ Domaine national de Chambord
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Ecole de l'air et de l'espace
+ Ecole de l'air et de l'espace
  |
 
-Directeur des services
+ Directeur des services
  |
 
-Armées
+ Armées
 
  |
 
-Ecole du Louvre
+ Ecole du Louvre
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale de l'administration pénitentiaire
+ Ecole nationale de l'administration pénitentiaire
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Justice
+ Justice
 
  |
 
-Ecole nationale de l'aviation civile
+ Ecole nationale de l'aviation civile
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Ecole nationale des travaux publics de l'Etat
+ Ecole nationale des travaux publics de l'Etat
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Ecole nationale du génie de l'eau et de l'environnement de Strasbourg
+ Ecole nationale du génie de l'eau et de l'environnement de Strasbourg
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale supérieure d'architecture de Paris-Belleville
+ Ecole nationale supérieure d'architecture de Paris-Belleville
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale supérieure de création industrielle
+ Ecole nationale supérieure de création industrielle
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale supérieure de formation de l'enseignement agricole
+ Ecole nationale supérieure de formation de l'enseignement agricole
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale supérieure de la police
+ Ecole nationale supérieure de la police
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Ecole nationale supérieure de techniques avancées
+ Ecole nationale supérieure de techniques avancées
  |
+
+ Directeur général délégué
 
-Directeur général délégué
-Directeur général des services
+ Directeur général des services
  |
 
-Armées
+ Armées
 
  |
 
-Ecole nationale supérieure des arts décoratifs
+ Ecole nationale supérieure des arts décoratifs
  |
 
-Directeur général des services
+ Directeur général des services
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale supérieure des beaux-arts de Paris
+ Ecole nationale supérieure des beaux-arts de Paris
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale supérieure des métiers de l'image et du son (La Femis)
+ Ecole nationale supérieure des métiers de l'image et du son (La Femis)
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Ecole nationale supérieure des Mines de Paris (Mines Paris)
+ Ecole nationale supérieure des Mines de Paris (Mines Paris)
  |
 
-Directeur délégué
+ Directeur délégué
  |
 
-Economie et finances
+ Economie et finances
 
  |
 
-Ecole nationale supérieure des officiers de sapeurs-pompiers
+ Ecole nationale supérieure des officiers de sapeurs-pompiers
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Ecole nationale supérieure des sciences agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro)
+ Ecole nationale supérieure des sciences agronomiques de Bordeaux Aquitaine (Bordeaux Sciences Agro)
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale supérieure du paysage de Versailles
+ Ecole nationale supérieure du paysage de Versailles
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes atlantique (ONIRIS)
+ Ecole nationale vétérinaire, agroalimentaire et de l'alimentation, Nantes atlantique (ONIRIS)
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale vétérinaire d'Alfort
+ Ecole nationale vétérinaire d'Alfort
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole nationale vétérinaire de Toulouse
+ Ecole nationale vétérinaire de Toulouse
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Ecole polytechnique
+ Ecole polytechnique
  |
 
-Directeur général des services
-Directeur de l'enseignement et de la recherche
+ Secrétaire général
+
+ Directeur général adjoint à l'enseignement et la recherche
  |
 
-Armées
+ Armées
 
  |
 
-Etablissement de communication et de production audiovisuelle de la défense
+ Etablissement de communication et de production audiovisuelle de la défense
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Etablissement français du sang
+ Etablissement français du sang
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Solidarités et santé
+ Solidarités et santé
 
  |
 
-Etablissement national des invalides de la marine
+ Etablissement national des invalides de la marine
  |
+
+ Directeur adjoint
 
-Directeur adjoint
-Sous-directeur des politiques sociales maritimes
+ Sous-directeur des politiques sociales maritimes
  |
 
-Mer
+ Mer
 
  |
 
-Etablissement national des produits de l'agriculture et de la mer (FranceAgriMer)
+ Etablissement national des produits de l'agriculture et de la mer (FranceAgriMer)
  |
+
+ Directeur général adjoint
+
+ Directeur des interventions
 
-Directeur général adjoint
-Directeur des interventions
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris
+ Etablissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public de la réunion des musées nationaux et du grand palais des Champs-Elysées
+ Etablissement public de la réunion des musées nationaux et du grand palais des Champs-Elysées
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du château de Fontainebleau
+ Etablissement public du château de Fontainebleau
  |
 
-Administrateur général
+ Administrateur général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du château, du musée et du domaine national de Versailles
+ Etablissement public du château, du musée et du domaine national de Versailles
  |
 
-Administrateur général
-Administrateur général adjoint
+ Administrateur général
+
+ Administrateur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du Mont-Saint-Michel
+ Etablissement public du Mont-Saint-Michel
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du musée des arts asiatiques Guimet
+ Etablissement public du musée des arts asiatiques Guimet
  |
 
-Administrateur général
+ Administrateur général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du musée d'Orsay et du musée de l'orangerie - Valéry Giscard d'Estaing
+ Etablissement public du musée d'Orsay et du musée de l'orangerie - Valéry Giscard d'Estaing
  |
 
-Administrateur général
-Administrateur général adjoint
+ Administrateur général
+
+ Administrateur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du musée du Louvre
+ Etablissement public du musée du Louvre
  |
+
+ Administrateur général
 
-Administrateur général
-Administrateur général adjoint
+ Administrateur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du musée du quai Branly - Jacques Chirac
+ Etablissement public du musée du quai Branly - Jacques Chirac
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
  |
 
-Etablissement public du musée national Jean-Jacques Henner et du musée national Gustave Moreau
+ Etablissement public du musée national Jean-Jacques Henner et du musée national Gustave Moreau
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du palais de la Découverte et de la Cité des sciences et de l'industrie (Universcience)
+ Etablissement public du palais de la Découverte et de la Cité des sciences et de l'industrie (Universcience)
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du palais de la porte Dorée
+ Etablissement public du palais de la porte Dorée
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissement public du parc et de la grande halle de la Villette
+ Etablissement public du parc et de la grande halle de la Villette
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Etablissements publics à caractère scientifique, culturel et professionnel ou écoles nationales d'ingénieurs
+ Etablissements publics à caractère scientifique, culturel et professionnel ou écoles nationales d'ingénieurs
  |
 
-Directeur général des services
+ Directeur général des services
  |
 
-Education
+ Education
 
  |
 
-France Education international
+ France Education international
  |
 
-Directeur général adjoint
-Secrétaire général
+ Directeur général adjoint
+
+ Secrétaire général
  |
 
-Education
+ Education
 
  |
 
-Groupe des écoles nationales d'économie et de statistique
+ Groupe des écoles nationales d'économie et de statistique
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Economie et finances
+ Economie et finances
 
  |
 
-Groupe des instituts du service public
+ Groupe des instituts du service public
  |
 
-Directeur
+ Directeur
  |
 
-Fonction publique
+ Fonction publique
 
  |
 
-Institution de gestion sociale des armées
+ Institution de gestion sociale des armées
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Armées
+ Armées
 
  |
 
-Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement (Vet Agro Sup)
+ Institut d'enseignement supérieur et de recherche en alimentation, santé animale, sciences agronomiques et de l'environnement (Vet Agro Sup)
  |
+
+ Secrétaire général
 
-Secrétaire général
-Directeur de l'ENSV
+ Directeur de l'ENSV
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institut de recherche pour le développement
+ Institut de recherche pour le développement
  |
 
-Directeur général délégué
-Secrétaire général
+ Directeur général délégué
+
+ Secrétaire général
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Institut des hautes études de défense nationale
+ Institut des hautes études de défense nationale
  |
+
+ Directeur adjoint
 
-Directeur adjoint
-Secrétaire général
+ Secrétaire général
  |
 
-Service du Premier ministre
+ Service du Premier ministre
 
  |
 
-Institut français
+ Institut français
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Affaires étrangères
+ Affaires étrangères
 
  |
 
-Institut français du cheval et de l'équitation
+ Institut français du cheval et de l'équitation
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institution nationale des Invalides
+ Institution nationale des Invalides
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Institut Mines-Télécom
+ Institut Mines-Télécom
  |
 
-Directeur des écoles de l'institut
+ Directeur des écoles de l'institut
  |
 
-Economie et finances
+ Economie et finances
 
  |
 
-Institut national de formation du personnel du ministère de l'agriculture
+ Institut national de formation du personnel du ministère de l'agriculture
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institut national de la santé et de la recherche médicale (INSERM)
+ Institut national de la santé et de la recherche médicale (INSERM)
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Recherche
+ Recherche
 
  |
 
-Institut national de l'audiovisuel
+ Institut national de l'audiovisuel
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Institut national de l'information géographique et forestière (IGN)
+ Institut national de l'information géographique et forestière (IGN)
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Institut national de l'origine et de la qualité (INAO)
+ Institut national de l'origine et de la qualité (INAO)
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institut national d'enseignement supérieur pour l'agriculture, l'alimentation et l'environnement (l'Institut Agro)
+ Institut national d'enseignement supérieur pour l'agriculture, l'alimentation et l'environnement (l'Institut Agro)
  |
 
-Secrétaire général
-Directeur des écoles internes
+ Secrétaire général
+
+ Directeur des écoles internes
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institut national de recherche en informatique et en automatique (INRIA)
+ Institut national de recherche en informatique et en automatique (INRIA)
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Recherche
+ Recherche
 
  |
 
-Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE)
+ Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (INRAE)
  |
 
-Directeur général délégué
+ Directeur général délégué
  |
 
-Recherche
+ Recherche
 
  |
 
-Institut national de recherches archéologiques préventives
+ Institut national de recherches archéologiques préventives
  |
+
+ Directeur général délégué
 
-Directeur général délégué
-Directeur général délégué adjoint
+ Directeur général délégué adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Institut national des sciences et industries du vivant et de l'environnement (AgroParisTech)
+ Institut national des sciences et industries du vivant et de l'environnement (AgroParisTech)
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Institut national d'histoire de l'art
+ Institut national d'histoire de l'art
  |
 
-Directeur général des services
+ Directeur général des services
  |
 
-Culture
+ Culture
 
  |
 
-Institut national du patrimoine
+ Institut national du patrimoine
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Culture
+ Culture
 
  |
 
-Institut national du service public
+ Institut national du service public
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Fonction publique
+ Fonction publique
 
  |
 
-Institut national du sport, de l'expertise et de la performance
+ Institut national du sport, de l'expertise et de la performance
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Sport
+ Sport
 
  |
 
-Institut supérieur de l'aéronautique et de l'espace
+ Institut supérieur de l'aéronautique et de l'espace
  |
 
-Directeur adjoint
+ Directeur adjoint
  |
 
-Armées
+ Armées
 
  |
 
-Météo-France
+ Météo-France
  |
+
+ Directeur général adjoint
+
+ Secrétaire général
 
-Directeur général adjoint
-Secrétaire général
-Directeurs du siège
-Directeurs territoriaux
+ Directeurs du siège
+
+ Directeurs territoriaux
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Mobilier national - Musée national de céramique - Musée national Adrien Dubouché - Manufactures nationales de Sèvres, des Gobelins, de Beauvais et de la Savonnerie - Atelier de recherche et de création - Ateliers de dentelles d'Alençon et du Puy-en-Velay
+ Mobilier national - Musée national de céramique - Musée national Adrien Dubouché - Manufactures nationales de Sèvres, des Gobelins, de Beauvais et de la Savonnerie - Atelier de recherche et de création - Ateliers de dentelles d'Alençon et du Puy-en-Velay
  |
 
-Administrateur général
+ Administrateur général
  |
 
-Culture
+ Culture
 
  |
 
-Musée de l'air et de l'espace
+ Musée de l'air et de l'espace
  |
+
+ Directeur adjoint
 
-Directeur adjoint
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Musée de l'Armée
+ Musée de l'Armée
  |
 
-Directeur adjoint
-Secrétaire général
+ Directeur adjoint
+
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Musée des civilisations de l'Europe et de la méditerranée (MuCEM)
+ Musée des civilisations de l'Europe et de la méditerranée (MuCEM)
  |
 
-Administrateur général
+ Administrateur général
  |
 
-Culture
+ Culture
 
  |
 
-Musée national de la marine
+ Musée national de la marine
  |
+
+ Directeur adjoint
 
-Directeur adjoint
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Musée national Picasso-Paris
+ Musée national Picasso-Paris
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Office français de la biodiversité
+ Office français de la biodiversité
  |
 
-Directeur général adjoint
-Directeur général délégué
-Directeurs du siège
+ Directeur général adjoint
+
+ Directeur général délégué
+
+ Directeurs du siège
  |
 
-Transition écologique
+ Transition écologique
 
  |
 
-Office français de l'immigration et de l'intégration
+ Office français de l'immigration et de l'intégration
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Office français de protection des réfugiés et apatrides
+ Office français de protection des réfugiés et apatrides
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Intérieur
+ Intérieur
 
  |
 
-Office national des combattants et des victimes de guerre
+ Office national des combattants et des victimes de guerre
  |
+
+ Directeur général adjoint
+
+ DP Harkis
 
-Directeur général adjoint
-DP Harkis
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Office national des forêts
+ Office national des forêts
  |
+
+ Directeur général adjoint
+
+ Directeur des forêts et des risques naturels
+
+ Directeur commercial bois et services
+
+ Inspecteur général
 
-Directeur général adjoint
-Directeur des forêts et des risques naturels
-Directeur commercial bois et services
-Inspecteur général
-Directeurs territoriaux
+ Directeurs territoriaux
  |
 
-Agriculture
+ Agriculture
 
  |
 
-Office national d'études et de recherches aérospatiales
+ Office national d'études et de recherches aérospatiales
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Office national d'information sur les enseignements et les professions
+ Office national d'information sur les enseignements et les professions
  |
 
-Directeur adjoint
-Secrétaire général
+ Directeur adjoint
+
+ Secrétaire général
  |
 
-Education
+ Education
 
  |
 
-Opéra national de Paris
+ Opéra national de Paris
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Culture
+ Culture
 
  |
 
-Opérateur du patrimoine et des projets immobiliers de la culture
+ Opérateur du patrimoine et des projets immobiliers de la culture
  |
 
-Directeur général
+ Directeur général
  |
 
-Culture
+ Culture
 
  |
 
-Ordre de la Libération (Conseil national des communes « Compagnon de la Libération »)
+ Ordre de la Libération (Conseil national des communes Compagnon de la Libération )
  |
 
-Secrétaire général
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Réseau Canopé
+ Réseau Canopé
  |
+
+ Directeur général adjoint
 
-Directeur général adjoint
-Secrétaire général
+ Secrétaire général
  |
 
-Education
+ Education
 
  |
 
-Santé publique France
+ Santé publique France
  |
 
-Directeur général adjoint
+ Directeur général adjoint
  |
 
-Solidarités et santé
+ Solidarités et santé
 
  |
 
-Service hydrographique et océanographique de la marine (SHOM)
+ Service hydrographique et océanographique de la marine (SHOM)
  |
 
-Directeur général adjoint
-Secrétaire général
+ Directeur général adjoint
+
+ Secrétaire général
  |
 
-Armées
+ Armées
 
  |
 
-Théâtre national de la Colline
+ Théâtre national de la Colline
  |
 
-Administrateur
+ Administrateur
  |
 
-Culture
+ Culture
 
  |
 
-Théâtre national de l'Odéon
+ Théâtre national de l'Odéon
  |
 
-Administrateur
+ Administrateur
  |
 
-Culture
+ Culture
 
  |
 
-Théâtre national de l'Opéra-Comique
+ Théâtre national de l'Opéra-Comique
  |
+
+ Directeur délégué
 
-Directeur délégué
-Administrateur
+ Administrateur
  |
 
-Culture
+ Culture
 
  |
 
-Théâtre national de Strasbourg
+ Théâtre national de Strasbourg
  |
 
-Administrateur
+ Administrateur
  |
 
-Culture
+ Culture
 
  |
 
-Voies navigables de France
+ Voies navigables de France
  |
 
-Directeur général délégué
-Directeur général adjoint
-Directeur délégué Sécurité ouvrage hydraulique
-Directeurs de siège
-Directeurs territoriaux
- |
+ Directeur général délégué
+
+ Directeur général adjoint
 
-Transition écologique
+ Directeur délégué Sécurité ouvrage hydraulique
 
-**Notes :**
+ Directeurs de siège
+
+ Directeurs territoriaux
+ |
 
-> Conformément au premier alinéa de l'article 65 du décret n° 2026-366 du 7 mai 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication.
->
+ Transition écologique
 
-> Décret n°2022-760 du 29 avril 2022 - art. 3, al. 6 (VT) · Décret n°2022-760 du 29 avril 2022 - art. Annexe I (VT) · Décret n°2026-366 du 7 mai 2026 - art
+> Décret n°2022-760 du 29 avril 2022 - art. 3, al. 6 (VT) · Décret n°2022-760 du 29 avril 2022 - art. Annexe I (VT) · Décret n°2026-366 du 7 mai 2026 - art · Décret n°2026-1081 du 25 novembre 2026 - art. 46
 
 ##### Paragraphe 2 : Fonctions supérieures de direction, d'encadrement, d'expertise ou de contrôle
 
