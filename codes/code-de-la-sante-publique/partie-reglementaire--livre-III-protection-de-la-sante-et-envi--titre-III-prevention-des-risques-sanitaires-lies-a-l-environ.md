@@ -2757,9 +2757,14 @@ I.-Les distributeurs, fournisseurs et fabricants de produits de construction con
 
 II.-L'indice de concentration d'activité (I) est calculé en appliquant la formule suivante :
 
-Vous pouvez consulter l'intégralité du texte avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible en bas de page
+I = (CRa226 / 300 Bq. kg-1) + (CTh232 / 200 Bq. kg-1) + (CK40 / 3000 Bq. kg-1)
 
 Où CRa226, CTh232 et CK40 sont les concentrations d'activités en Bq. kg-1 des radionucléides correspondant dans le matériau de construction.
+
+**Notes :**
+
+> Vous pouvez consulter l'intégralité du décret n° 2018-431 du 4 juin 2014 avec ses images à partir de l'extrait du Journal officiel électronique authentifié accessible au lien suivant : https://www.legifrance.gouv.fr/download/pdf?id=jThXZhuFlj4dsu38Owr58DM5VKCZLl68KFGbm3pJWps=
+>
 
 > Décret n°2003-462 du 21 mai 2003 · Décret n°2018-434 du 4 juin 2018 - art. 1 · Code de la santé publique - art. R43-36 (Ab)
 
