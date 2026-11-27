@@ -67,7 +67,7 @@ Doivent être enregistrés dans le délai d'un mois à compter de leur date :
 
 7° Les actes portant cession d'actions, de parts de fondateurs ou de parts bénéficiaires ou cession de parts sociales dans les sociétés dont le capital n'est pas divisé en actions ;
 
-7° bis Les actes portant cession de participations dans des personnes morales à prépondérance immobilière au sens du troisième alinéa du 2° du I de l'article 726 , y compris lorsque ces cessions sont réalisées à l'étranger et quelle que soit la nationalité des parties ;
+7° bis Les actes portant cession de participations dans des personnes morales à prépondérance immobilière au sens du troisième alinéa du 2° du I de l'article 726, y compris lorsque ces cessions sont réalisées à l'étranger et quelle que soit la nationalité des parties ;
 
 8° et 9° (Abrogés) ;
 
@@ -373,7 +373,7 @@ Sous réserve de dispositions particulières, sont passibles des droits d'enregi
 
 2° Les actes visés aux 1°, 5°, 7° et 7° bis du 2 de l'article 635 et à l'article 636 et généralement tous les actes soumis volontairement à la formalité de l'enregistrement ;
 
-3° Les mutations résultant de conventions verbales visées aux articles 638,639 et 640 ;
+3° Les mutations résultant de conventions verbales visées aux articles 638, 639 et 640 ;
 
 4° Les mutations par décès.
 
@@ -1143,7 +1143,7 @@ Sans préjudice des dispositions de l'article 1655 ter, les cessions d'actions o
 
 ###### Article 729
 
-Les conventions qui portent sur des parts ou actions et qui sont considérées au regard des droits d'enregistrement comme translatives à titre onéreux de propriété immobilière en vertu des articles 727,728 et 1655 ter sont soumises à ces droits selon le tarif prévu en ce qui concerne les mutations à titre onéreux d'immeubles ou de droits immobiliers qui donnent lieu au paiement de la taxe de publicité foncière.
+Les conventions qui portent sur des parts ou actions et qui sont considérées au regard des droits d'enregistrement comme translatives à titre onéreux de propriété immobilière en vertu des articles 727, 728 et 1655 ter sont soumises à ces droits selon le tarif prévu en ce qui concerne les mutations à titre onéreux d'immeubles ou de droits immobiliers qui donnent lieu au paiement de la taxe de publicité foncière.
 
 ###### Article 730 bis
 
