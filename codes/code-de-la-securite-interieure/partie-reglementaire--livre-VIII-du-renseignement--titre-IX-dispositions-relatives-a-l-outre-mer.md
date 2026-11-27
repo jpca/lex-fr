@@ -50,7 +50,7 @@ R. 811-1
 
  |
 
- Résultant du décret n° 2015-1185 du 28 septembre 2015 portant désignation des services spécialisés de renseignement
+ Résultant du décret n° 2015-1185 du 28 septembre 2015portant désignation des services spécialisés de renseignement
 
  |
 
@@ -67,12 +67,12 @@ Au titre II
  | R. 821-1
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 823-1 et R. 823-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  |
 
@@ -86,7 +86,7 @@ R. 841-2
 
  |
 
-Résultant du décret n° 2026-125 du 24 février 2026
+Résultant du décret n° 2026-1089 du 26 novembre 2026
 
  |
 
@@ -147,19 +147,19 @@ Au titre VII
  | R. 871-1 à R. 871-5
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 872-1 à R. 872-6
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 873-1 et R. 873-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
-> Décret n°2026-125 du 24 février 2026 - art. 1
+> Décret n°2026-1089 du 26 novembre 2026 - art. 2
 
 ## Chapitre VI : Dispositions applicables en Nouvelle-Calédonie
 
@@ -210,7 +210,7 @@ Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de r
  | R. 823-1 et R. 823-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  |
 
@@ -221,7 +221,7 @@ Au titre IV
  | R. 841-2
  |
 
-Résultant du décret n° 2026-125 du 24 février 2026
+Résultant du décret n° 2026-1089 du 26 novembre 2026
 
  |
 
@@ -255,7 +255,7 @@ I des articles R. 853-1, R. 853-2 et R. 853-3
 
  |
 
- Résultant du décret n° 2015-1185 du 28 septembre 2015 portant désignation des services spécialisés de renseignement
+ Résultant du décret n° 2015-1185 du 28 septembre 2015portant désignation des services spécialisés de renseignement
 
  |
 
@@ -284,19 +284,19 @@ Au titre VII
  | R. 871-1 à R. 871-5
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 872-1 à R. 872-6
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 873-1 et R. 873-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
-> Décret n°2026-125 du 24 février 2026 - art. 1
+> Décret n°2026-1089 du 26 novembre 2026 - art. 2
 
 ## Chapitre VII : Dispositions applicables à Wallis-et-Futuna
 
@@ -322,7 +322,7 @@ Sont applicables à Wallis-et-Futuna les dispositions du présent livre mentionn
  R. 811-1
  |
 
- Résultant du décret n° 2015-1185 du 28 septembre 2015 portant désignation des services spécialisés de renseignement
+ Résultant du décret n° 2015-1185 du 28 septembre 2015portant désignation des services spécialisés de renseignement
 
  |
 
@@ -350,7 +350,7 @@ Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de r
  | R. 841-2
  |
 
-Résultant du décret n° 2026-125 du 24 février 2026
+Résultant du décret n° 2026-1089 du 26 novembre 2026
 
  |
 
@@ -408,14 +408,14 @@ Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de r
  | R. 872-1 à R. 872-6
  |
 
-Résultant du décret n° 2016-67 u 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 u 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 873-1 et R. 873-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
-> Décret n°2026-125 du 24 février 2026 - art. 1
+> Décret n°2026-1089 du 26 novembre 2026 - art. 2
 
 ## Chapitre VIII : Dispositions applicables dans les Terres australes et antarctiques françaises
 
@@ -456,12 +456,12 @@ Sont applicables dans les Terres australes et antarctiques françaises les dispo
  | R. 821-1
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 823-1 et R. 823-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | Au titre IV
  |
@@ -469,7 +469,7 @@ Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de r
  | R. 841-2
  |
 
-Résultant du décret n° 2026-125 du 24 février 2026
+Résultant du décret n° 2026-1089 du 26 novembre 2026
 
  |
 
@@ -484,7 +484,7 @@ Résultant du décret n° 2023-1013 du 2 novembre 2023
  | R. 851-5 à R. 851-10
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 852-1 à R. 852-4
  |
@@ -496,7 +496,7 @@ Résultant du décret n° 2023-1013 du 2 novembre 2023
  I des articles R. 853-1, R. 853-2 et R. 853-3
  |
 
- Résultant du décret n° 2015-1185 du 28 septembre 2015 portant désignation des services spécialisés de renseignement
+ Résultant du décret n° 2015-1185 du 28 septembre 2015portant désignation des services spécialisés de renseignement
 
  | II des articles R. 853-1, R. 853-2 et R. 853-3
  |
@@ -517,16 +517,16 @@ Résultant du décret n° 2019-1503 du 30 décembre 2019
  | R. 871-1 à R. 871-5
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 872-1 à R. 872-6
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
  | R. 873-1 et R. 873-2
  |
 
-Résultant du décret n° 2016-67 du 29 janvier 2016 relatif aux techniques de recueil de renseignement
+Résultant du décret n° 2016-67 du 29 janvier 2016relatif aux techniques de recueil de renseignement
 
-> Décret n°2026-125 du 24 février 2026 - art. 1
+> Décret n°2026-1089 du 26 novembre 2026 - art. 2
