@@ -77,7 +77,7 @@ Les changements affectant la situation au regard de l'inscription ou du classeme
 
 1° L'exercice de toute activité professionnelle, même occasionnelle ou réduite et quelle que soit sa durée ;
 
-2° Toute période d'indisponibilité due à une maladie, une maternité, à un accident de travail, une incorporation dans le cadre du service national ou une incarcération ;
+2° Toute période d'indisponibilité due à une maladie, une maternité, une paternité, une adoption, à un accident de travail, une incorporation dans le cadre du service national ou une incarcération ;
 
 3° La participation à une action de formation, rémunérée ou non ;
 
@@ -85,7 +85,7 @@ Les changements affectant la situation au regard de l'inscription ou du classeme
 
 5° Pour le travailleur étranger, l'échéance de son document de séjour, de son document provisoire délivré à l'occasion de sa première demande ou d'une demande de renouvellement de titre de séjour ou de son autorisation provisoire de séjour.
 
-> Décret n°2026-308 du 24 avril 2026 - art. 3 · Code du travail - art. R311-3-2 al 1 à 6 (Ab)
+> Décret n°2026-1090 du 24 novembre 2026 - art. 1 · Code du travail - art. R311-3-2 al 1 à 6 (Ab)
 
 #### Article R5411-7
 
@@ -106,14 +106,11 @@ Les changements de situation mentionnés à l'article R. 5411-6 sont portés par
 
 #### Article R5411-8
 
-Les personnes mentionnées à l'article L. 5411-1 informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement.
+Les personnes mentionnées à l'article L. 5411-1, à l'exception des bénéficiaires du revenu de solidarité active, informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement.
 
-**Notes :**
+Pour les bénéficiaires du revenu de solidarité active, la déclaration de changement de domicile est effectuée dans les conditions prévues à l'article R. 262-37 du code de l'action sociale et des familles.
 
-> Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.
->
-
-> Décret n°2024-1242 du 30 décembre 2024 - art. 1 · Code du travail - art. R311-3-2 al 8 et 9 (Ab)
+> Décret n°2026-1090 du 24 novembre 2026 - art. 1 · Code du travail - art. R311-3-2 al 8 et 9 (Ab)
 
 ### Section 2 bis : Orientation des demandeurs d'emploi
 
@@ -164,16 +161,9 @@ Est réputée immédiatement disponible pour occuper un emploi, au sens de l'art
 
 4° Est en congé de maladie ou en incapacité temporaire de travail, pour une durée n'excédant pas quinze jours ;
 
-5° Est incarcérée pour une durée n'excédant pas quinze jours ;
+5° Est incarcérée pour une durée n'excédant pas quinze jours.
 
-6° Bénéficie d'un congé de paternité.
-
-**Notes :**
-
-> Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.
->
-
-> Décret n°2024-1242 du 30 décembre 2024 - art. 1 · Code du travail - art. R311-3-3 al 2 à 8 (Ab)
+> Décret n°2026-1090 du 24 novembre 2026 - art. 1 · Code du travail - art. R311-3-3 al 2 à 8 (Ab)
 
 #### Sous-section 2 : Obligation d'actes positifs de recherche d'emploi
 

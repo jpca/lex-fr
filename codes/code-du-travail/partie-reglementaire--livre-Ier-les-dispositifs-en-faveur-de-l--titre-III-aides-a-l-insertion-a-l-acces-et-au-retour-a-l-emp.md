@@ -187,7 +187,7 @@ Le plan d'action prévu au contrat peut être modifié en fonction des évaluati
 > Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.
 >
 
-> Décret n°2024-1242 du 30 décembre 2024 - art. 1 · Code du travail - art. R5131-10 (T) · Code du travail - art. R5131-14 (V)
+> Décret n°2024-1242 du 30 décembre 2024 - art. 1 · Code du travail - art. R5131-10 (T) · Code du travail - art. R5131-14 (Ab)
 
 ##### Article R5131-13
 
