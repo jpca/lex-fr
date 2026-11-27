@@ -23,4 +23,4 @@ La déclaration attestant l'achèvement et la conformité des travaux prévue à
 
 Ce modèle de formulaire peut être obtenu auprès des mairies ou des services départementaux de l'Etat chargés de l'urbanisme et est disponible sur le site internet officiel de l'administration française : http://www.service-public.fr/.
 
-> Décret n°77-38 du 3 janvier 1977 · DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (V)
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT)

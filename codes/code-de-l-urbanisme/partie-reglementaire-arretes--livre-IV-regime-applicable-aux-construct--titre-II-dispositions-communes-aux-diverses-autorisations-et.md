@@ -359,7 +359,7 @@ La déclaration d'ouverture de chantier prévue à l'article R. 424-16 est étab
 
 Ce modèle de formulaire peut être obtenu auprès des mairies ou des services départementaux de l'Etat chargés de l'urbanisme et est disponible sur le site internet officiel de l'administration française : http://www.service-public.fr.
 
-> Décret n°77-38 du 3 janvier 1977 · DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (V)
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT)
 
 ### Section 4 : Dispositions propres à la détermination des coûts prévisionnels de démolition et de remise en état du terrain exposé au recul du trait de côte
 

@@ -18,7 +18,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 La demande de permis de démolir prévue aux articles R. 421-26 à R. 421-28 est établie conformément au formulaire enregistré par le secrétariat général pour la modernisation de l'action publique sous le numéro Cerfa 13405.
 
-> Décret n°77-38 du 3 janvier 1977 · DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (V)
+> Décret n°77-38 du 3 janvier 1977 · DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (VT)
 
 ### Article A451-2
 

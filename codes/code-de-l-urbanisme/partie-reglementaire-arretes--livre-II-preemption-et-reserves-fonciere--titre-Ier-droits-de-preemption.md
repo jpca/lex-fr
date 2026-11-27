@@ -50,6 +50,6 @@ Les déclarations prévues par les articles L. 213-2, R. 213-5 et R. 213-15 doiv
 
 La déclaration préalable prévue par les articles L. 214-1 et R. 214-4 doit être établie conformément au formulaire enregistré par le secrétariat général pour la modernisation de l'action publique sous le numéro Cerfa 13644*01 et disponible sur le site internet du ministère de l'écologie, du développement et de l'aménagement durables : http://www.developpement-durable.gouv.fr.
 
-> DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (V)
+> DÉCRET n°2015-1165 du 21 septembre 2015 - art. 8 (VT)
 
 ## Chapitre V : Dispositions applicables aux zones à urbaniser en priorité

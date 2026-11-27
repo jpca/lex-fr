@@ -3,7 +3,7 @@ code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-arretes — livre-IV-regime-applicable-aux-construct — titre-III-dispositions-propres-aux-constructions"
 version_du: 2026-09-01
-articles: 12
+articles: 9
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -26,7 +26,7 @@ La déclaration préalable portant sur un projet de construction prévue aux art
 > Conformément à l’article 2 de l’arrêté du 18 octobre 2024 (NOR : LRUL2418037A), ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du 1er janvier 2025.
 >
 
-> Décret n°77-38 du 3 janvier 1977 · Arrêté du 18 octobre 2024 - art. 1
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT) · Arrêté du 18 octobre 2024 - art. 1
 
 #### Article A431-2
 
@@ -40,28 +40,6 @@ Le récépissé de déclaration préalable portant sur un projet de construction
 
 > Arrêté 2007-06-06 art. 2 JORF 21 juin 2007 en vigueur le 1er octobre 2007
 
-#### Article A431-3-1
-
-La demande de modification d'une non-opposition à déclaration préalable en cours de validité ou de régularisation est établie conformément au formulaire enregistré par la direction interministérielle de la transformation publique sous le numéro Cerfa 16700.
-
-**Notes :**
-
-> Conformément à l’article 2 de l’arrêté du 18 octobre 2024 (NOR : LRUL2418037A), ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du 1er janvier 2025.
->
-
-> Arrêté du 18 octobre 2024 - art. 1
-
-#### Article A431-3-2
-
-La demande de transfert d'une non-opposition à déclaration préalable en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation publique sous le numéro Cerfa 16701.
-
-**Notes :**
-
-> Conformément à l’article 2 de l’arrêté du 18 octobre 2024 (NOR : LRUL2418037A), ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du 1er janvier 2025.
->
-
-> Arrêté du 18 octobre 2024 - art. 1
-
 ### Section 2 : Permis de construire
 
 
@@ -73,7 +51,7 @@ a) Sous le numéro Cerfa 13406 lorsque la demande porte sur une maison individue
 
 b) Sous le numéro Cerfa 13409 lorsque la demande porte sur une construction autre qu'une maison individuelle ou ses annexes.
 
-> Décret n°77-38 du 3 janvier 1977 · Arrêté du 17 avril 2023 - art. 1
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT) · Arrêté du 17 avril 2023 - art. 1
 
 #### Article A431-5
 
@@ -96,18 +74,7 @@ La demande de modification d'un permis de construire en cours de validité ou de
 > Conformément à l’article 2 de l’arrêté du 18 octobre 2024 (NOR : LRUL2418037A), ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du 1er janvier 2025.
 >
 
-> Décret n°77-38 du 3 janvier 1977 · Arrêté du 18 octobre 2024 - art. 1
-
-#### Article A431-8
-
-La demande de transfert d'un permis de construire en cours de validité est établie conformément au formulaire enregistré par la direction interministérielle de la transformation publique sous le numéro Cerfa 16701.
-
-**Notes :**
-
-> Conformément à l’article 2 de l’arrêté du 18 octobre 2024 (NOR : LRUL2418037A), ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du 1er janvier 2025.
->
-
-> Décret n°77-38 du 3 janvier 1977 · Arrêté du 18 octobre 2024 - art. 1
+> Décret n°77-38 du 3 janvier 1977 · Décret n°2015-1165 du 21 septembre 2015 - art. 8 (VT) · Arrêté du 18 octobre 2024 - art. 1
 
 ### Section 3 : Dispositions communes
 
