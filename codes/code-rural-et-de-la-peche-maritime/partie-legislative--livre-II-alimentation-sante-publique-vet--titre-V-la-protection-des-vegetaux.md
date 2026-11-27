@@ -1061,7 +1061,7 @@ Le plan d'action national prévu au premier alinéa du présent article présent
 
 L'importation, la détention en vue de la vente, la mise en vente, la vente, la distribution à titre gratuit ou l'utilisation, sous quelque dénomination que ce soit sur le territoire national, d'une matière fertilisante, d'un adjuvant pour matières fertilisantes ou d'un support de culture définis à la section 1 du présent chapitre est subordonnée à l'obtention d'une autorisation de mise sur le marché délivrée selon les conditions posées à l'article L. 255-7.
 
-> LOI n° 2003-591 du 2 juillet 2003 · ORDONNANCE n°2015-615 du 4 juin 2015 - art. 1 · Code rural L955-2 · Ordonnance 2000-550 2000-06-22
+> Code rural L955-2 · LOI n° 2003-591 du 2 juillet 2003 · ORDONNANCE n°2015-615 du 4 juin 2015 - art. 1 · Ordonnance 2000-550 2000-06-22
 
 #### Article L255-3
 

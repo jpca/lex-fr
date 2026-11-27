@@ -890,7 +890,7 @@ Les échanges peuvent comporter des soultes, déterminées par accord amiable en
 
 Les projets d'échanges mentionnés au premier alinéa peuvent comporter des cessions de petites parcelles réalisées dans les conditions prévues à l'article L. 121-24 ainsi que des usucapions constatées selon la procédure prévue à l'article L. 121-25.
 
-> Loi n°92-1283 du 11 décembre 1992 · LOI n°2013-403 du 17 mai 2013 - art. 1 (V) · Code rural 38-1
+> Code rural 38-1 · Loi n° 92-1283 du 11 décembre 1992 · LOI n°2013-403 du 17 mai 2013 - art. 1 (V)
 
 #### Article L124-4
 
