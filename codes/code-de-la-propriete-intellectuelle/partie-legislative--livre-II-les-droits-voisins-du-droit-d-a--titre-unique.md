@@ -3,7 +3,7 @@ code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-legislative — livre-II-les-droits-voisins-du-droit-d-a — titre-unique"
 version_du: 2025-03-13
-articles: 59
+articles: 64
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -647,20 +647,19 @@ Les dispositions du II ne s'appliquent pas aux droits dont est cessionnaire un o
 
 I.-On entend par publication de presse au sens du présent chapitre une collection composée principalement d'œuvres littéraires de nature journalistique, qui peut également comprendre d'autres œuvres ou objets protégés, notamment des photographies ou des vidéogrammes, et qui constitue une unité au sein d'une publication périodique ou régulièrement actualisée portant un titre unique, dans le but de fournir au public des informations sur l'actualité ou d'autres sujets publiées, sur tout support, à l'initiative, sous la responsabilité éditoriale et sous le contrôle des éditeurs de presse ou d'une agence de presse.
 
- Les périodiques qui sont publiés à des fins scientifiques ou universitaires, tels que les revues scientifiques, ne sont pas couverts par la présente définition.
+Les publications de presse et les services de presse en ligne inscrits sur les registres de la commission paritaire des publications et agences de presse sont, sauf preuve contraire, présumés constituer une publication de presse au sens du présent I.
 
- II.-On entend par agence de presse au sens du présent chapitre toute entreprise mentionnée à l'article 1er de l'ordonnance n° 45-2646 du 2 novembre 1945 portant réglementation des agences de presse ayant pour activité principale la collecte, le traitement et la mise en forme, sous sa propre responsabilité, de contenus journalistiques.
+ L'Autorité de régulation de la communication audiovisuelle et numérique peut être saisie pour avis par un éditeur de presse, par une agence de presse ou par un service de communication au public en ligne de toute question relative à la détermination des publications relevant du champ des publications de presse au sens du présent I.
 
- III.-On entend par éditeur de presse au sens du présent chapitre la personne physique ou morale qui édite une publication de presse ou un service de presse en ligne au sens de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse.
+Les périodiques qui sont publiés à des fins scientifiques ou universitaires, tels que les revues scientifiques, ne sont pas couverts par la présente définition.
 
- IV.-Le présent chapitre s'applique aux éditeurs de presse et agences de presse établis sur le territoire d'un Etat membre de l'Union européenne.
+II.-On entend par agence de presse au sens du présent chapitre toute entreprise mentionnée à l'article 1er de l'ordonnance n° 45-2646 du 2 novembre 1945 portant réglementation des agences de presse ayant pour activité principale la collecte, le traitement et la mise en forme, sous sa propre responsabilité, de contenus journalistiques.
 
-**Notes :**
+III.-On entend par éditeur de presse au sens du présent chapitre la personne physique ou morale qui édite une publication de presse ou un service de presse en ligne au sens de la loi n° 86-897 du 1er août 1986 portant réforme du régime juridique de la presse.
 
-> Conformément à l'article 14 de la loi n° 2019-775 du 24 juillet 2019 tendant à créer un droit voisin au profit des agences de presse et des éditeurs de presse, cette disposition ne s'applique pas aux publications de presse publiées pour la première fois avant la date d'entrée en vigueur de la directive du Parlement européen et du Conseil sur le droit d'auteur dans le marché unique numérique.
->
+IV.-Le présent chapitre s'applique aux éditeurs de presse et agences de presse établis sur le territoire d'un Etat membre de l'Union européenne.
 
-> LOI n°2019-775 du 24 juillet 2019 - art. 4
+> LOI n°2026-1086 du 26 novembre 2026 - art. 2
 
 ### Article L218-2
 
@@ -692,18 +691,77 @@ La rémunération due au titre des droits voisins pour la reproduction et la com
 
 La fixation du montant de cette rémunération prend en compte des éléments tels que les investissements humains, matériels et financiers réalisés par les éditeurs et les agences de presse, la contribution des publications de presse à l'information politique et générale et l'importance de l'utilisation des publications de presse par les services de communication au public en ligne.
 
-Les services de communication au public en ligne sont tenus de fournir aux éditeurs de presse et aux agences de presse tous les éléments d'information relatifs aux utilisations des publications de presse par leurs usagers ainsi que tous les autres éléments d'information nécessaires à une évaluation transparente de la rémunération mentionnée au premier alinéa du présent article et de sa répartition.
+L'Autorité de régulation de la communication audiovisuelle et numérique détermine les conditions d'application du présent article, après consultation des services de communication au public en ligne, des éditeurs de presse et des agences de presse concernés.
 
-**Notes :**
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
 
-> Conformément à l'article 14 de la loi n° 2019-775 du 24 juillet 2019 tendant à créer un droit voisin au profit des agences de presse et des éditeurs de presse, cette disposition ne s'applique pas aux publications de presse publiées pour la première fois avant la date d'entrée en vigueur de la directive du Parlement européen et du Conseil sur le droit d'auteur dans le marché unique numérique.
->
+### Article L218-4-1
 
-> LOI n°2019-775 du 24 juillet 2019 - art. 4
+I. - Les services de communication au public en ligne fournissent aux éditeurs de presse et aux agences de presse les informations relatives aux utilisations des publications de presse par leurs usagers ainsi que les informations nécessaires à l'évaluation de la rémunération mentionnée à l'article L. 218-4 et de sa répartition.
+
+ Les services de communication au public en ligne veillent à l'exhaustivité, à la fiabilité et à l'objectivité des informations qu'ils fournissent aux éditeurs de presse et aux agences de presse, qui peuvent leur adresser des demandes d'informations complémentaires. Les informations sont actualisées chaque année.
+
+ Si les informations ne sont pas transmises dans un délai de trente jours à compter de la demande d'un éditeur de presse ou d'une agence de presse ou si elles ne répondent pas aux exigences mentionnées aux deux premiers alinéas du présent I, les éditeurs de presse ou les agences de presse concernés peuvent saisir l'Autorité de régulation de la communication audiovisuelle et numérique.
+
+ L'autorité se prononce dans un délai de deux mois à compter de sa saisine.
+
+ II. - Après avoir mis les intéressés à même de présenter leurs observations, l'Autorité de régulation de la communication audiovisuelle et numérique rend une décision motivée de rejet de la demande ou émet une injonction établissant la liste des éléments d'information devant être communiqués et prescrivant les modalités selon lesquelles le service de communication au public en ligne doit effectuer cette communication. L'injonction est décidée par une formation restreinte composée de quatre membres de l'autorité, à l'exception de son président. La formation restreinte ne délibère que si au moins trois membres sont présents.
+
+ III. - L'Autorité de régulation de la communication audiovisuelle et numérique peut prononcer, dans les conditions prévues à l'article 42-7 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, une sanction pécuniaire en cas d'inexécution de l'injonction mentionnée au II du présent article. La sanction peut porter sur les mêmes faits ou couvrir la même période que ceux ayant fait l'objet de l'injonction. Elle est prononcée par une formation composée des cinq autres membres de l'autorité, qui ne délibère que si au moins quatre de ses membres sont présents.
+
+ Le montant de la sanction tient compte de l'importance du préjudice causé à l'éditeur de presse ou à l'agence de presse demandeur, de la situation du service de communication au public en ligne sanctionné et de la réitération du comportement ayant fait l'objet d'une injonction. La sanction est déterminée individuellement et motivée.
+
+ Le montant maximal de la sanction est, pour un service de communication au public en ligne, de 1 % du montant du chiffre d'affaires mondial hors taxes calculé sur la base du dernier exercice clos.
+
+ IV. - Les décisions de l'Autorité de régulation de la communication audiovisuelle et numérique sont notifiées aux intéressés et peuvent être déférées au Conseil d'Etat.
+
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
+
+### Article L218-4-2
+
+La négociation entre les services de communication au public en ligne et les éditeurs de presse ou les agences de presse aux fins de déterminer le montant de la rémunération mentionnée à l'article L. 218-4 satisfait aux exigences de la bonne foi.
+
+ Pendant la période de négociation, les services de communication au public en ligne ne limitent ni la visibilité ni les modalités d'affichage des publications de presse des éditeurs de presse ou des agences de presse concernés.
+
+ Sans préjudice du droit des parties d'agir en justice, si, dans un délai de trois mois à compter de la date de demande de négociation, les parties ne sont pas parvenues à un accord sur le montant de la rémunération mentionnée au même article L. 218-4, l'une d'elles peut saisir l'Autorité de régulation de la communication audiovisuelle et numérique, qui recueille leurs observations et étudie leurs propositions. Dans un délai de deux mois à compter de sa saisine, soit l'autorité décide laquelle des propositions est conforme audit article L. 218-4, soit, si aucune proposition n'a été formulée ou si aucune proposition n'est conforme au même article L. 218-4, elle fixe le montant de la rémunération.
+
+ La décision de l'autorité fixant le montant de la rémunération est notifiée aux parties, qui peuvent introduire un recours devant la cour d'appel de Paris. Ce recours n'est pas suspensif. Toutefois, le premier président de la cour d'appel saisi de ce recours peut ordonner qu'il soit sursis à l'exécution de la décision si celle-ci est susceptible d'entraîner des conséquences manifestement excessives.
+
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
+
+### Article L218-4-3
+
+I. - L'Autorité de régulation de la communication audiovisuelle et numérique peut recueillir auprès des intéressés tous les éléments qu'elle estime nécessaires à l'exercice des missions prévues aux articles L. 218-4-1 et L. 218-4-2, sans que puisse lui être opposé le secret des affaires. Elle peut entendre toute personne dont l'audition lui paraît utile.
+
+ II. - L'Autorité de régulation de la communication audiovisuelle et numérique peut recourir à l'expertise du service administratif de l'Etat mentionné au I de l'article 36 de la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique et s'adjoindre les services et les compétences techniques, économiques ou juridiques extérieures nécessaires pour mener à bien l'exercice des missions mentionnées aux articles L. 218-4-1 et L. 218-4-2 du présent code. L'autorité peut, par décision motivée, mettre tout ou partie des frais ainsi engagés à la charge du service de communication au public en ligne, en tenant compte de l'absence de réponse à ses demandes d'information, des manœuvres du service de communication au public en ligne visant à retarder délibérément la fixation du montant de la rémunération due au titre des droits voisins et de toute autre manœuvre visant à faire obstacle à l'exercice de ses missions.
+
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
+
+### Article L218-4-4
+
+L'Autorité de régulation de la communication audiovisuelle et numérique saisit l'Autorité de la concurrence des pratiques prohibées par les articles L. 420-1, L. 420-2 et L. 420-5 du code de commerce dont elle a connaissance. Elle peut lui demander de prendre des mesures conservatoires dans les conditions prévues à l'article L. 464-1 du même code.
+
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
+
+### Article L218-4-5
+
+Pour accomplir les missions mentionnées aux articles L. 218-4-1 et L. 218-4-2, l'Autorité de régulation de la communication audiovisuelle et numérique peut mettre en œuvre des méthodes de collecte automatisée de données publiquement accessibles n'utilisant aucun système de reconnaissance biométrique, y compris lorsque l'accès à ces données nécessite la connexion à un compte. Ces collectes de données s'effectuent nonobstant les conditions générales d'utilisation ou les licences des services des opérateurs concernés ou de leurs applications mettant lesdites données à la disposition du public.
+
+ Ces collectes de données sont strictement nécessaires et proportionnées et mises en œuvre par des agents de l'autorité mentionnés à l'article L. 331-14.
+
+ Lorsqu'elles sont de nature à concourir à l'accomplissement des missions mentionnées au premier alinéa du présent article, les données sont conservées pour une période maximale de deux ans à compter de leur collecte et supprimées au terme de cette période. Toutefois, lorsqu'elles sont utilisées dans le cadre d'une procédure pouvant conduire au prononcé d'une sanction, les données nécessaires peuvent être conservées jusqu'au terme de la procédure et jusqu'à l'expiration des voies de recours.
+
+ Les données mentionnées à l'article 9 du règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données) manifestement sans lien avec la réalisation des missions mentionnées au premier alinéa du présent article sont détruites au plus tard cinq jours ouvrés après leur collecte.
+
+ Les modalités d'application du présent article sont précisées par un décret en Conseil d'Etat pris après avis de la Commission nationale de l'informatique et des libertés.
+
+> LOI n°2026-1086 du 26 novembre 2026 - art. 1
 
 ### Article L218-5
 
 I.-Les journalistes professionnels ou assimilés, au sens des articles L. 7111-3 à L. 7111-5 du code du travail, et les autres auteurs des œuvres présentes dans les publications de presse mentionnées à l'article L. 218-1 du présent code ont droit à une part appropriée et équitable de la rémunération mentionnée à l'article L. 218-4. Cette part ainsi que les modalités de sa répartition entre les auteurs concernés sont fixées dans des conditions déterminées par un accord d'entreprise ou, à défaut, par tout autre accord collectif au sens de l'article L. 2222-1 du code du travail. S'agissant des autres auteurs, cette part est déterminée par un accord spécifique négocié entre, d'une part, les organisations professionnelles d'entreprises de presse et d'agences de presse représentatives et, d'autre part, les organisations professionnelles d'auteurs ou les organismes de gestion collective mentionnés au titre II du livre III de la présente partie. Dans tous les cas, cette rémunération complémentaire n'a pas le caractère de salaire.
+
+I bis. - Aux fins de la conclusion des accords mentionnés au I du présent article, les éditeurs de presse et les agences de presse, au sens de l'article L. 218-1, sont tenus de fournir aux organisations parties à la négociation représentant les journalistes professionnels ou assimilés et les autres auteurs le montant des rémunérations versées par les services de communication au public en ligne en application de l'article L. 218-4.
 
 II.-A défaut d'accord dans un délai de six mois à compter de la publication de la loi n° 2019-775 du 24 juillet 2019 tendant à créer un droit voisin au profit des agences de presse et des éditeurs de presse et en l'absence de tout autre accord applicable, l'une des parties à la négociation de l'accord d'entreprise ou de l'accord spécifique mentionnés au I du présent article peut saisir la commission prévue au III. La commission recherche avec les parties une solution de compromis afin de parvenir à un accord. En cas de désaccord persistant, elle fixe la part appropriée prévue au I ainsi que les modalités de sa répartition entre les auteurs concernés.
 
@@ -717,12 +775,7 @@ IV.-Les journalistes professionnels ou assimilés et les autres auteurs mentionn
 
 V.-Un décret en Conseil d'Etat fixe les conditions d'application du présent article, notamment la composition et les modalités de saisine et de fonctionnement de la commission, les voies de recours juridictionnel contre ses décisions et leurs modalités de publicité.
 
-**Notes :**
-
-> Conformément à l'article 14 de la loi n° 2019-775 du 24 juillet 2019 tendant à créer un droit voisin au profit des agences de presse et des éditeurs de presse, cette disposition ne s'applique pas aux publications de presse publiées pour la première fois avant la date d'entrée en vigueur de la directive du Parlement européen et du Conseil sur le droit d'auteur dans le marché unique numérique.
->
-
-> LOI n°2019-775 du 24 juillet 2019 - art. 4
+> LOI n°2026-1086 du 26 novembre 2026 - art. 3
 
 ## Chapitre IX: Dispositions applicables à certains fournisseurs de services de partage de contenus en ligne
 
