@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-II-mobilites"
 version_du: 2026-09-01
-articles: 156
+articles: 155
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -32,23 +32,6 @@ Les véhicules de catégorie M1 qui ne sont pas des véhicules de tourisme en ap
 2° Les véhicules faisant l'objet d'une adaptation réversible, dans les conditions prévues par arrêté du ministre chargé de l'environnement, en vue d'un usage utilitaire.
 
 > Décret n°2025-749 du 1er août 2025 - art. 1
-
-###### Article D421-1
-
-Les véhicules de tourisme de catégorie N1 mentionnés au 2° de l'article L. 421-2 sont les suivants :
-
-1° Ceux dont la carrosserie est " Camion pick-up " et qui comportent au moins cinq places assises, sous réserve de l'article D. 421-2 ;
-
-1° bis ceux dont la carrosserie est “ Camion ”, qui sont classés hors route et comprennent au moins cinq places assises, sous réserve du même article D. 421-2 ;
-
-2° Ceux dont la carrosserie est " Camionnette " et qui comportent, ou sont susceptibles de comporter après une manipulation aisée, au moins trois rangs de places assises.
-
-**Notes :**
-
-> Conformément à l'article 2 du décret n° 2025-749 du 1er août 2025, ces dispositions, dans leur rédaction issue du 2° de l'article 1er du décret précité entrent en vigueur le 1er janvier 2026.
->
-
-> Décret n°2024-610 du 26 juin 2024 - art · Décret n°2025-749 du 1er août 2025 - art. 1
 
 ###### Article D421-2
 

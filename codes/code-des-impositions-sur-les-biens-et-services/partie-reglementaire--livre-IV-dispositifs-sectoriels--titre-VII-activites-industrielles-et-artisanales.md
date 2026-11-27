@@ -3,7 +3,7 @@ code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-reglementaire — livre-IV-dispositifs-sectoriels — titre-VII-activites-industrielles-et-artisanales"
 version_du: 2026-09-01
-articles: 108
+articles: 107
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -915,12 +915,6 @@ Supérieur à 1000 euros
  |
 
 Mois civil
-
-> Décret n°2024-610 du 26 juin 2024 - art
-
-#### Article D471-26
-
-La taxe est acquittée au moyen d'un paiement en ligne ou par chèque.
 
 > Décret n°2024-610 du 26 juin 2024 - art
 
