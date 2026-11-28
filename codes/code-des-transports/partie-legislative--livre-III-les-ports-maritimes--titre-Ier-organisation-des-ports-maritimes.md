@@ -660,7 +660,7 @@ Par dérogation aux articles L. 5314-1, L. 5314-2, L. 5314-4, L. 5314-5 et L. 53
 
 Lorsqu'un port relevant de l'Etat a fait l'objet d'un transfert de compétences au profit d'une collectivité territoriale ou d'un groupement de collectivités territoriales, la convention alors conclue ou l'arrêté du représentant de l'Etat dans le département pris en l'absence d'une telle convention précise les conditions dans lesquelles sont mis gratuitement à la disposition de l'Etat les installations et aménagements nécessaires au fonctionnement des services chargés de la police et de la sécurité.
 
-> Loi n°2004-809 du 13 août 2004 - art. 30 (VT), alinéa 10, paragraphe III · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. Annexe
+> Loi n°2004-809 du 13 août 2004 - art. 30 (VT), alinéa 10, paragraphe III · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. Annexe · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)
 
 ### Article L5314-10
 
