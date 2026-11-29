@@ -49,7 +49,7 @@ fi
 
 # python a fini proprement mais n'a rien écrit : ni digest, ni trace de
 # travail dans le log stderr -> suspicion d'échec silencieux (lock, etc.)
-if ! grep -qE '(aucun changement|mis à jour|poussés|terminée)' "$ERRLOG" 2>/dev/null; then
+if ! grep -qE '(aucune nouvelle archive|aucun changement|mis à jour|pouss|terminée)' "$ERRLOG" 2>/dev/null; then
   echo "ALERTE lex-fr: passe nocturne sans résultat — voir \$HERMES_HOME/cache/lexfr/logs/update-$STAMP.err ($(tail -1 "$ERRLOG" 2>/dev/null || echo vide))"
 fi
 exit 0

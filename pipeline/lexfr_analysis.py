@@ -231,7 +231,7 @@ def analyze_commit(item, repo, logf=log):
 
 
 def _cache_path(repo):
-    return Path(repo).parent / "analysis_cache.json"
+    return Path(repo).resolve().parent / "analysis_cache.json"
 
 
 def load_cache(repo):
