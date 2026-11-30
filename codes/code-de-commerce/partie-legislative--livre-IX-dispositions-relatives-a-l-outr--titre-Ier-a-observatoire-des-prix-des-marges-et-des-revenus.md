@@ -49,14 +49,9 @@ III. ― Les membres de chaque observatoire exercent leurs fonctions à titre gr
 
 Chaque observatoire se réunit au moins une fois par an. Il se réunit également à la demande d'un tiers au moins de ses membres. Il peut constituer en son sein des commissions spécialisées.
 
-Le secrétariat de chaque observatoire est assuré par les services de l'Etat présents dans la collectivité concernée.
+Le secrétariat de chaque observatoire, disposant des moyens nécessaires à l'exercice de ses missions, est assuré par les services de l'Etat présents dans la collectivité concernée.
 
-**Notes :**
-
-> Conformément à l'article 23 IV de la loi n° 2012-1270 du 20 novembre 2012, le présent article entre en vigueur à la date de publication du décret prévu à l'article L. 910-1 J du code de commerce (Décret n° 2013-608 du 9 juillet 2013).
->
-
-> LOI n°2012-1270 du 20 novembre 2012 - art. 23 (V)
+> LOI n°2026-1097 du 27 novembre 2026 - art. 4
 
 ## Article L910-1 E
 
@@ -97,25 +92,17 @@ Sauf disposition législative contraire, les administrations de l'Etat et les é
 
 Les observatoires recueillent les données nécessaires à l'exercice de leurs missions auprès de l'établissement mentionné à l'article L. 621-1 du code rural et de la pêche maritime et du service statistique public.
 
-**Notes :**
+L'observatoire peut saisir les agents de la concurrence, de la consommation et de la répression des fraudes aux fins de vérification des informations qui lui sont transmises. Ces agents peuvent faire usage dans ce cadre des pouvoirs mentionnés au titre V du livre IV du présent code.
 
-> Conformément à l'article 23 IV de la loi n° 2012-1270 du 20 novembre 2012, le présent article entre en vigueur à la date de publication du décret prévu à l'article L. 910-1 J du code de commerce (Décret n° 2013-608 du 9 juillet 2013).
->
-
-> LOI n°2012-1270 du 20 novembre 2012 - art. 23 (V)
+> LOI n°2026-1097 du 27 novembre 2026 - art. 4
 
 ## Article L910-1 I
 
-Chaque observatoire rend un rapport annuel, qui peut être assorti d'avis et de propositions. Ce rapport est adressé au Parlement et aux ministres chargés des outre-mer, de l'économie, des finances et de l'emploi.
+Chaque observatoire rend un rapport annuel, qui peut être assorti d'avis et de propositions. Ce rapport est adressé au Parlement et aux ministres chargés des outre-mer, de l'économie, des finances et de l'emploi. L'Etat en assure la publication.
 
 Il peut également, à la demande de son président ou du tiers de ses membres, rendre des rapports sur des sujets particuliers.
 
-**Notes :**
-
-> Conformément à l'article 23 IV de la loi n° 2012-1270 du 20 novembre 2012, le présent article entre en vigueur à la date de publication du décret prévu à l'article L. 910-1 J du code de commerce (Décret n° 2013-608 du 9 juillet 2013).
->
-
-> LOI n°2012-1270 du 20 novembre 2012 - art. 23 (V)
+> LOI n°2026-1097 du 27 novembre 2026 - art. 4
 
 ## Article L910-1 J
 

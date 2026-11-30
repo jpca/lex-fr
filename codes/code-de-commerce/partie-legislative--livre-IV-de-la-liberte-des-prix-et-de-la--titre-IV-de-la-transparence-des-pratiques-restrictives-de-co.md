@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-IV-de-la-liberte-des-prix-et-de-la — titre-IV-de-la-transparence-des-pratiques-restrictives-de-co"
 version_du: 2026-10-01
-articles: 40
+articles: 41
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -155,6 +155,12 @@ Tout prestataire de services est tenu, à l'égard de tout destinataire de prest
 Cette obligation ne s'applique pas aux services mentionnés aux livres Ier à III et au titre V du livre V du code monétaire et financier ainsi qu'aux opérations pratiquées par les entreprises régies par le code des assurances, par les fonds de retraite professionnelle supplémentaire mentionnés à l'article L. 381-1 du même code, par les mutuelles ou unions mentionnées à l'article L. 214-1 du code de la mutualité, par les institutions de retraite professionnelle supplémentaire mentionnées à l'article L. 942-1 du code de la sécurité sociale, par les mutuelles et unions régies par le livre II du code de la mutualité et par les institutions de prévoyance et unions régies par le titre III du livre IX du code de la sécurité sociale.
 
 > Ordonnance 86-1243 1986-12-01 art. 28 · Ordonnance n°86-1243 du 1 décembre 1986 - art. 28 (Ab) · Ordonnance n°2019-359 du 24 avril 2019 - art. 1
+
+#### Article L441-2-1
+
+Dans les collectivités relevant de l'article 73 de la Constitution et dans les collectivités d'outre-mer de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon et de Wallis-et-Futuna, les conditions générales de vente établies au niveau national entre un fournisseur, un distributeur ou un prestataire de services et définies à la présente section s'appliquent de plein droit, de façon transparente et non discriminatoire.
+
+> LOI n°2026-1097 du 27 novembre 2026 - art. 5
 
 ### Section 2 : La négociation et la formalisation de la relation commerciale
 

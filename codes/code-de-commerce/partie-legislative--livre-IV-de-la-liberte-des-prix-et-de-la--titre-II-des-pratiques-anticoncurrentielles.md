@@ -61,36 +61,39 @@ Est nul tout engagement, convention ou clause contractuelle se rapportant à une
 
 ## Article L420-4
 
-I.-Ne sont pas soumises aux dispositions des articles L. 420-1 et L. 420-2 les pratiques :
+I. - Ne sont pas soumises aux dispositions des articles L. 420-1 et L. 420-2 les pratiques :
 
 1° Qui résultent de l'application d'un texte législatif ou d'un texte réglementaire pris pour son application ;
 
 2° Dont les auteurs peuvent justifier qu'elles ont pour effet d'assurer un progrès économique, y compris par la création ou le maintien d'emplois, et qu'elles réservent aux utilisateurs une partie équitable du profit qui en résulte, sans donner aux entreprises intéressées la possibilité d'éliminer la concurrence pour une partie substantielle des produits en cause. Ces pratiques qui peuvent consister à organiser, pour les produits agricoles ou d'origine agricole, sous une même marque ou enseigne, les volumes et la qualité de production ainsi que la politique commerciale, y compris en convenant d'un prix de cession commun ne doivent imposer des restrictions à la concurrence, que dans la mesure où elles sont indispensables pour atteindre cet objectif de progrès.
 
-II.-Certaines catégories d'accords ou certains accords, notamment lorsqu'ils ont pour objet d'améliorer la gestion des entreprises moyennes ou petites, peuvent être reconnus comme satisfaisant à ces conditions par décret pris après avis conforme de l'Autorité de la concurrence.
+II. - Certaines catégories d'accords ou certains accords, notamment lorsqu'ils ont pour objet d'améliorer la gestion des entreprises moyennes ou petites, peuvent être reconnus comme satisfaisant à ces conditions par décret pris après avis conforme de l'Autorité de la concurrence.
 
-III.-Ne sont pas soumis aux dispositions des articles L. 420-2-1 et L. 420-2-2 les accords ou pratiques dont les auteurs peuvent justifier qu'ils sont fondés sur des motifs objectifs tirés de l'efficacité économique et qui réservent aux consommateurs une partie équitable du profit qui en résulte.
+III. - Ne sont pas soumis aux dispositions des articles L. 420-2-1 et L. 420-2-2 les accords ou pratiques dont les auteurs peuvent justifier qu'ils sont fondés sur des motifs objectifs tirés de l'efficacité économique et qui réservent aux consommateurs une partie équitable du profit qui en résulte.
 
 Certaines catégories d'accords ou de pratiques, certains accords ou certaines pratiques, notamment lorsqu'ils ont pour objet de favoriser l'apparition d'un nouveau service, peuvent être reconnus comme satisfaisant aux conditions mentionnées au premier alinéa du présent III, par arrêté conjoint des ministres chargés de l'économie et des transports, pris après avis conforme de l'Autorité de la concurrence et pour une durée ne pouvant excéder cinq ans.
 
-> Ordonnance n°86-1243 du 1 décembre 1986 - art. 10 (M) · Ordonnance n°86-1243 du 1 décembre 1986 - art. 10 (Ab) · LOI n°2016-1920 du 29 décembre 2016 - art. 3 (V)
+IV. - Pour les accords ou les pratiques concertées en cours, lorsqu'une infraction à l'article L. 420-2-1 est constatée, les entreprises concernées peuvent bénéficier d'une indemnisation du préjudice causé par les entreprises auteures, même partiellement, de la rupture de la relation commerciale en l'absence d'un préavis écrit. Cette indemnisation tient compte notamment de la durée de la relation commerciale, en référence aux usages du commerce ou aux accords interprofessionnels, et, pour la détermination du prix applicable durant sa durée, des conditions économiques du marché sur lequel opèrent les parties.
+
+En cas de litige entre les parties sur la durée du préavis, la responsabilité de l'auteur de la rupture ne peut être engagée du chef d'une durée insuffisante s'il a respecté un préavis de dix-huit mois.
+
+L'indemnisation prévue au premier alinéa du présent IV prend en compte notamment les charges salariales afférentes, les atteintes à la valeur du fonds de commerce, les frais d'établissement et l'amortissement des biens d'équipement, autres que les immeubles d'habitation, les chantiers et les locaux servant à l'exercice de la profession, acquis ou fabriqués à compter de la conclusion du contrat commercial.
+
+> Ordonnance n°86-1243 du 1 décembre 1986 - art. 10 (M) · Ordonnance n°86-1243 du 1 décembre 1986 - art. 10 (Ab) · LOI n°2026-1097 du 27 novembre 2026 - art. 3
 
 ## Article L420-5
 
 Sont prohibées les offres de prix ou pratiques de prix de vente aux consommateurs abusivement bas par rapport aux coûts de production, de transformation et de commercialisation, dès lors que ces offres ou pratiques ont pour objet ou peuvent avoir pour effet d'éliminer d'un marché ou d'empêcher d'accéder à un marché une entreprise ou l'un de ses produits.
 
-En Guadeloupe, en Guyane, en Martinique, à La Réunion et dans le Département-Région de Mayotte, lorsque des denrées alimentaires identiques ou similaires à celles qui sont produites et commercialisées localement sont proposées aux consommateurs à des prix manifestement inférieurs à ceux pratiqués dans l'hexagone, la conclusion d'un accord entre les acteurs de l'importation et de la distribution, d'une part, et ceux de la production et de la transformation locales, d'autre part, peut être rendue obligatoire par le représentant de l'Etat dans le territoire. Celui-ci prend en compte les volumes de produits concernés, la situation économique des producteurs locaux et l'intérêt des consommateurs à très faibles revenus. Cet accord, dont la négociation est conduite sous l'égide de l'Etat et des collectivités compétentes en matière de développement économique, doit mentionner les opérations continues menées par la distribution afin d'offrir au consommateur des denrées produites localement ainsi que la politique menée par les producteurs locaux afin de satisfaire au mieux les besoins des consommateurs. L'accord est rendu public par arrêté préfectoral. En l'absence d'accord dans le délai de dix jours ouvrables à compter de l'ouverture des négociations, le représentant de l'Etat dans le territoire prend par arrêté toute mesure relevant de sa compétence et permettant de répondre aux objectifs précités.
+En Guadeloupe, en Guyane, en Martinique, à La Réunion et dans le Département-Région de Mayotte, lorsque des denrées alimentaires identiques ou similaires ou présentant des caractéristiques comparables à celles qui sont produites et commercialisées localement sont proposées aux consommateurs à des prix manifestement inférieurs à ceux pratiqués dans l'hexagone, la conclusion d'un accord entre les acteurs de l'importation et de la distribution, d'une part, et ceux de la production et de la transformation locales, d'autre part, peut être rendue obligatoire par le représentant de l'Etat dans le territoire. Celui-ci prend en compte les volumes de produits concernés, la situation économique des producteurs locaux et l'intérêt des consommateurs à très faibles revenus. Cet accord, dont la négociation est conduite sous l'égide de l'Etat et des collectivités compétentes en matière de développement économique, doit mentionner les opérations continues menées par la distribution afin d'offrir au consommateur des denrées produites localement ainsi que la politique menée par les producteurs locaux afin de satisfaire au mieux les besoins des consommateurs. L'accord est rendu public par arrêté préfectoral. En l'absence d'accord dans le délai de dix jours ouvrables à compter de l'ouverture des négociations, le représentant de l'Etat dans le territoire prend par arrêté toute mesure relevant de sa compétence et permettant de répondre aux objectifs précités.
 
 Les coûts de commercialisation comportent également et impérativement tous les frais résultant des obligations légales et réglementaires liées à la sécurité des produits.
 
 Les premier et troisième alinéas du présent article ne sont pas applicables en cas de revente en l'état, à l'exception des enregistrements sonores reproduits sur supports matériels et des vidéogrammes destinés à l'usage privé du public.
 
-**Notes :**
+Un décret précise les critères permettant de définir la comparabilité des denrées alimentaires au sens du présent article, en tenant compte notamment de leur nature, de leur mode de production, de leurs usages et de leur effet sur la concurrence avec les produits issus de la production locale.
 
-> Conformément au VII de l'article 52 de la loi n° 2025-797 du 11 août 2025, ces dispositions, dans leur rédaction résultant du titre VI de ladite loi, entrent en vigueur à une date fixée par décret, et au plus tard le 1er janvier 2026.
->
-
-> Ordonnance n°86-1243 du 1 décembre 1986 - art. 10-1 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · LOI n°2025-797 du 11 août 2025 - art. 52 (V)
+> Ordonnance n°86-1243 du 1 décembre 1986 - art. 10-1 (Ab) · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · LOI n°2026-1097 du 27 novembre 2026 - art. 4
 
 ## Article L420-6
 

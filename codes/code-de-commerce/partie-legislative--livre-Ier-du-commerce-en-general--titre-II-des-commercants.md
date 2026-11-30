@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-Ier-du-commerce-en-general — titre-II-des-commercants"
 version_du: 2026-10-01
-articles: 133
+articles: 134
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -190,6 +190,14 @@ A la demande de tout intéressé ou du ministère public, le président du tribu
  Le président peut, dans les mêmes conditions et à cette même fin, désigner un mandataire chargé d'effectuer ces formalités.
 
 > Ordonnance 2000-912 2000-09-18 · Loi n°2001-420 du 15 mai 2001 - art. 123 () JORF 16 mai 2001 · Loi 2003-7 2003-01-03 art. 50 I (ratification)
+
+##### Article L123-5-1-1
+
+Dans les collectivités relevant de l'article 73 de la Constitution et dans les collectivités d'outre-mer de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon et de Wallis-et-Futuna, à la demande du représentant de l'Etat, le président du tribunal, statuant en référé, peut enjoindre sous astreinte au dirigeant de toute personne morale de procéder au dépôt des pièces et des actes au registre du commerce et des sociétés auquel celle-ci est tenue par des dispositions législatives ou réglementaires.
+
+Le montant de cette astreinte ne peut excéder 1 000 euros par jour de retard à compter de la date fixée par l'injonction.
+
+> LOI n°2026-1097 du 27 novembre 2026 - art. 1
 
 ##### Article L123-5-2
 
