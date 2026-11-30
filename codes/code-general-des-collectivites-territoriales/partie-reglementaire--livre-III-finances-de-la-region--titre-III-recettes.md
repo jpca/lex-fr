@@ -264,9 +264,9 @@ Pour l'application de ces dispositions à la région, la référence au départe
 
 ### Article R4333-1
 
-Les dispositions des articles R. 2336-1 à R. 2336-7 sont applicables à la région.
+Les dispositions des articles R. 2337-1 à R. 2337-7 sont applicables à la région.
 
-> Décret 2000-318 2000-04-07 · Décret 2000-318 2000-04-07 jorf 9 avril 2000
+> Décret n° 2000-318 du 7 avril 2000 · Décret n°2026-1099 du 27 novembre 2026 - art. 6
 
 ## CHAPITRE IV : Redevances
 

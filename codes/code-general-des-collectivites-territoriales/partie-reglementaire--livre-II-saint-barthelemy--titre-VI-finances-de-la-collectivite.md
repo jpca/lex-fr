@@ -645,9 +645,9 @@ Les articles R. 3334-8, R. 3334-8-1 et R. 3334-9 sont applicables à la collecti
 
 ### Article D6264-9
 
-Les articles R. 2336-1 à R. 2336-7 sont applicables à la collectivité.
+Pour l'application de l'article L. 6264-9, les articles R. 2336-1 à R. 2336-7 sont applicables à la collectivité.
 
-> Décret n°2007-1847 du 26 décembre 2007 - art. (V)
+> Décret n°2026-1099 du 27 novembre 2026 - art. 1
 
 ## CHAPITRE V : Dispositions relatives à la comptabilité
 

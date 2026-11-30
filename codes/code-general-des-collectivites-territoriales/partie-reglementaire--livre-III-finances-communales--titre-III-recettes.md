@@ -3527,21 +3527,19 @@ IV. – Les reversements individuels déterminés pour chaque commune sont réal
 
 #### Article R2337-1
 
-Les avances mentionnées à l'article L. 2336-1 ne peuvent être accordées qu'aux communes et établissements publics communaux qui justifient :
+Les avances mentionnées à l'article L. 2337-1 ne peuvent être accordées qu'aux communes et établissements publics communaux qui justifient :
 
 – que leur situation de caisse compromet le règlement de dépenses indispensables et urgentes ;
 
 – que cette situation n'est pas due à une insuffisance des ressources affectées à la couverture définitive de leurs charges et en particulier à un déséquilibre budgétaire.
 
-> Décret n°2012-717 du 7 mai 2012 - art. 2 · Code général des collectivités territoriales - art. R2336-1 (T)
+> Décret n°2026-1099 du 27 novembre 2026 - art. 6 · Code général des collectivités territoriales - art. R2336-1 (T)
 
 #### Article R2337-2
 
-Par exception aux dispositions de l'article R. 2336-1, des avances peuvent être accordées pour couvrir les dépenses supplémentaires imposées au cours d'un exercice par des circonstances qui ne pouvaient être prévues lors de l'établissement des prévisions de recettes.
+Par exception aux dispositions de l'article R. 2337-1, des avances peuvent être accordées pour couvrir les dépenses supplémentaires imposées au cours d'un exercice par des circonstances qui ne pouvaient être prévues lors de l'établissement des prévisions de recettes. Dans ce cas, l'emprunteur prend l'engagement de créer au cours de l'exercice suivant les ressources nécessaires à la couverture de ces dépenses et au remboursement des avances.
 
-Dans ce cas, l'emprunteur prend l'engagement de créer au cours de l'exercice suivant les ressources nécessaires à la couverture de ces dépenses et au remboursement des avances.
-
-> Décret n°2012-717 du 7 mai 2012 - art. 2 · Code général des collectivités territoriales - art. R2336-2 (T)
+> Décret n°2026-1099 du 27 novembre 2026 - art. 6 · Code général des collectivités territoriales - art. R2336-2 (T)
 
 #### Article R2337-3
 
@@ -3555,11 +3553,9 @@ Le montant total des avances accordées ne peut dépasser le maximum ci-après :
 
 #### Article R2337-4
 
-Les avances accordées en application des articles R. 2336-1 à R. 2336-3 sont remboursées dans le délai maximum de deux ans.
+Les avances accordées en application des articles R. 2337-1 à R. 2337-3 sont remboursées dans le délai maximum de deux ans. Le délai effectif de remboursement et le taux des intérêts sont fixés par le ministre des finances.
 
-Le délai effectif de remboursement et le taux des intérêts sont fixés par le ministre des finances.
-
-> Décret n°2012-717 du 7 mai 2012 - art. 2 · Code général des collectivités territoriales - art. R2336-4 (T)
+> Décret n°2026-1099 du 27 novembre 2026 - art. 6 · Code général des collectivités territoriales - art. R2336-4 (T)
 
 #### Article R2337-5
 
@@ -3569,7 +3565,7 @@ Les demandes d'avances sont appuyées de toutes pièces propres à justifier les
 
 #### Article R2337-6
 
-Les pièces mentionnées à l'article R. 2336-5 comprennent notamment :
+Les pièces mentionnées à l'article R. 2337-5 comprennent notamment :
 
 1° Le budget de l'exercice en cours et les actes qui l'ont complété ;
 
@@ -3585,12 +3581,7 @@ Les pièces mentionnées à l'article R. 2336-5 comprennent notamment :
 
 7° L'avis motivé du trésorier-payeur général ou du contrôleur budgétaire.
 
-**Notes :**
-
-> Conformément à l’article 13 du décret n°2025-1428 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur à compter de l'exercice budgétaire 2026, soit le 1er janvier 2026.
->
-
-> Décret n°2025-1428 du 30 décembre 2025 - art. 1 · Code général des collectivités territoriales - art. R2336-6 (T)
+> Décret n°2026-1099 du 27 novembre 2026 - art. 6 · Code général des collectivités territoriales - art. R2336-6 (T)
 
 #### Article R2337-7
 

@@ -66,8 +66,3 @@ Les dispositions du présent titre s'appliquent aux établissements publics de l
 Pour l'application de ces dispositions aux établissements publics de la collectivité et aux sociétés d'économie mixte locales, le président du conseil territorial s'entend du président ou du directeur de l'établissement public ou de la société d'économie mixte.
 
 > Décret n°2013-258 du 26 mars 2013 - art. 1
-
-## SEPTIEME PARTIE : AUTRES COLLECTIVITÉS RÉGIES PAR L'ARTICLE 73 DE LA CONSTITUTION
-
-
-### LIVRE Ier : COLLECTIVITÉ TERRITORIALE DE GUYANE
