@@ -1,5 +1,5 @@
 {
- "articles": 476,
+ "articles": 479,
  "cid": "LEGITEXT000006069576",
  "etat": "VIGUEUR",
  "fichiers": 14,
@@ -8,8 +8,6 @@
  "nature": "CODE",
  "titre": "Code général des impôts, annexe IV, CGIANIV",
  "titrefull": "Code général des impôts, annexe IV",
- "version_du": "2026-09-10",
- "versions_a_venir": [
-  "2026-12-01"
- ]
+ "version_du": "2026-12-01",
+ "versions_a_venir": []
 }
