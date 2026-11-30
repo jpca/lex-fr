@@ -2,8 +2,8 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-VII-dispositions-applicables-en-nouvelle-caledonie"
-version_du: 2026-08-19
-articles: 78
+version_du: 2026-12-01
+articles: 79
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -657,6 +657,112 @@ Pour son application en Nouvelle-Calédonie, le premier alinéa de l'article D. 
 Pour son application en Nouvelle-Calédonie, à l'alinéa 4 de l'article D. 216-24, les mots : " appartenant à un service de protection maternelle et infantile " sont supprimés.
 
 > Décret n°2021-666 du 26 mai 2021 - art. 1 (V) · Code pénitentiaire - art. D773-13 (V) · Code pénitentiaire - art. D773-15 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 7
+
+### Article D773-10
+
+Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables en Nouvelle-Calédonie dans leur rédaction résultant du décret n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :
+
+ |
+
+Articles applicables
+
+ | Dans leur rédaction résultant du décret
+
+ |
+
+D. 211-2 et D. 211-3
+
+ |
+
+ |
+
+D. 211-4
+
+ |
+Décret n° 2025-620 du 8 juillet 2025
+
+ |
+
+D. 211-5 à D. 212-4
+
+ |
+
+ |
+
+D. 212-5
+
+ | Décret n° 2022-1261 du 28 septembre 2022
+
+ |
+
+D. 212-6 à D. 214-2
+
+ |
+
+ |
+
+D. 214-2-1
+
+ | Décret n° 2026-1032 du 3 novembre 2026
+
+ |
+
+D. 214-3
+
+ |
+Décret n° 2024-852 du 25 juillet 2024
+
+ |
+
+D. 214-4 à D. 214-17
+
+ |
+
+ |
+
+D. 214-20 à D. 214-23-1
+
+ |
+Décret n° 2022-1261 du 28 septembre 2022
+
+ |
+
+D. 214-25 à D. 215-16
+
+ |
+
+ |
+
+D. 215-17
+
+ |
+Décret n° 2024-852 du 25 juillet 2024
+
+ |
+
+D. 215-18 à D. 216-21
+
+ |
+
+ |
+
+D. 216-22 à D. 216-23
+
+ |
+Décret n° 2023-1044 du 16 novembre 2023
+
+ |
+
+D. 216-24 à D. 234-11
+
+ |
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1032 du 3 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le premier jour du mois suivant sa publication, soit le 1er décembre 2026.
+>
+
+> Code pénitentiaire - art. D773-11 (T) · Décret n°2026-1032 du 3 novembre 2026 - art. 2
 
 ## Chapitre IV : DISPOSITIONS SPÉCIFIQUES RELATIVES AU LIVRE III
 

@@ -2,7 +2,7 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-legislative — livre-IV-aide-a-la-reinsertion-des-perso — titre-Ier-activites-en-detention"
-version_du: 2026-08-19
+version_du: 2026-12-01
 articles: 77
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,8 +2,8 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-II-detention-en-etablissement-peni — titre-Ier-prise-en-charge-des-personnes-detenues"
-version_du: 2026-08-19
-articles: 168
+version_du: 2026-12-01
+articles: 169
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -888,6 +888,21 @@ Les actes réalisés par les agents de l'administration pénitentiaire sont enre
 Outre les écritures exigées pour l'entrée en détention ou la libération et la mention des ordonnances prévues par les dispositions des articles 133, 145, 148 et 179 du code de procédure pénale, ainsi que des jugements ou arrêts prévus par les dispositions des articles 213, 464-1 et 569 du code de procédure pénale, des indications doivent être portées pour prévenir les fraudes, fixer l'identité des personnes détenues et faire connaître les modifications subies par la situation pénale ou administrative de celles-ci pendant leur détention ou au moment de leur mise en liberté.
 
 > Décret n°2022-479 du 30 mars 2022 - art · Code de procédure pénale - art. D150 (Ab)
+
+#### Article D214-2-1
+
+Lorsqu'une juridiction prononce, à l'encontre d'une personne détenue, une décision ayant une incidence sur sa situation pénale, il est dressé une feuille d'audience comportant les informations indispensables permettant à l'administration pénitentiaire de connaître sa situation pénale dès l'issue de l'audience.
+
+La feuille d'audience est signée par le président et le greffier de l'audience. Lorsqu'elle est établie sous format numérique, elle fait l'objet, pour chacun des signataires, d'une signature sous forme numérique, dans les conditions prévues à l'article 801-1 du code de procédure pénale.
+
+Elle est transmise sans délai au greffe de l'établissement pénitentiaire dans lequel la personne est détenue selon des modalités garantissant l'intégrité et la sécurité des informations transmises.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1032 du 3 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le premier jour du mois suivant sa publication, soit le 1er décembre 2026.
+>
+
+> Décret n°2026-1032 du 3 novembre 2026 - art. 1
 
 #### Article D214-3
 

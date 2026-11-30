@@ -2,8 +2,8 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-V-dispositions-applicables-dans-les-iles-wallis-et-fut"
-version_du: 2026-08-19
-articles: 52
+version_du: 2026-12-01
+articles: 53
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -717,6 +717,63 @@ Dans la mesure du possible, les auteurs du compte rendu d'incident et du rapport
 Pour leur application dans les îles Wallis et Futuna, aux articles R. 234-15, R. 234-16, R. 234-17, R. 234-26 et R. 235-10, les dispositions applicables aux avocats sont également applicables aux personnes agréées qui assistent une personne détenue en application de l'article 23-4 de l'ordonnance n° 92-1147 du 12 octobre 1992.
 
 > Code pénitentiaire - art. R753-7 (T) · Décret n°2022-1287 du 4 octobre 2022 - art. 2
+
+### Article D753-9
+
+Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :
+
+ | Articles applicables
+ | Dans leur rédaction résultant du décret
+
+ |
+
+D. 211-2 à D. 212-4
+
+ |
+
+ |
+
+D. 212-5
+
+ |
+Décret n° 2022-1261 du 28 septembre 2022
+
+ |
+
+D. 212-6 à D. 214-2
+
+ |
+
+ |
+
+D. 214-2-1
+
+ | Décret n° 2026-1032 du 3 novembre 2026
+
+ |
+
+D. 214-3 à D. 214-17
+
+ |
+
+ |
+
+D. 214-20 à D. 214-23-1
+
+ |
+Décret n° 2022-1261 du 28 septembre 2022
+
+ |
+D. 214-25 à D. 234-11
+
+ |
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1032 du 3 novembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le premier jour du mois suivant sa publication, soit le 1er décembre 2026.
+>
+
+> Code pénitentiaire - art. D753-11 (M) · Code pénitentiaire - art. R753-7 (T) · Décret n°2026-1032 du 3 novembre 2026 - art. 2
 
 ### Article R753-10
 

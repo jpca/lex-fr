@@ -2,7 +2,7 @@
 code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-legislative — livre-III-droits-et-obligations-des-pers — titre-VII-acces-aux-publications-ecrites-et-audiovisuelles"
-version_du: 2026-08-19
+version_du: 2026-12-01
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
