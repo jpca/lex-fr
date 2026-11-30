@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 473 articles en vigueur.
-- **Dernière synchronisation** : 2026-11-28T22:56:54+00:00
+- **Volume** : 76 codes, ~159 485 articles en vigueur.
+- **Dernière synchronisation** : 2026-11-30T22:57:04+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -18,7 +18,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | Code | Version du | À venir | Articles | Dossier |
 |---|---|---|---|---|
 | [Code civil](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/) | 2026-06-27 | 2026-12-31, 2027-01-06, 2029-01-01 | 2897 | [`code-civil`](codes/code-civil/) |
-| [Code de commerce](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/) | 2026-10-01 | 2027-01-01, 2027-01-06, 2029-01-01 | 7236 | [`code-de-commerce`](codes/code-de-commerce/) |
+| [Code de commerce](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/) | 2026-10-01 | 2027-01-01, 2027-01-06, 2029-01-01 | 7239 | [`code-de-commerce`](codes/code-de-commerce/) |
 | [Code de déontologie des architectes](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/) | 1992-09-23 | — | 48 | [`code-de-deontologie-des-architectes`](codes/code-de-deontologie-des-architectes/) |
 | [Code de justice administrative](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070933/) | 2026-09-01 | 2027-01-01 | 1278 | [`code-de-justice-administrative`](codes/code-de-justice-administrative/) |
 | [Code de justice militaire (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071360/) | 2025-12-01 | 2029-01-01 | 477 | [`code-de-justice-militaire-nouveau`](codes/code-de-justice-militaire-nouveau/) |
@@ -43,7 +43,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de la propriété intellectuelle](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/) | 2025-03-13 | 2026-09-01, 2029-01-01 | 1897 | [`code-de-la-propriete-intellectuelle`](codes/code-de-la-propriete-intellectuelle/) |
 | [Code de la recherche](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071190/) | 2026-09-01 | — | 1027 | [`code-de-la-recherche`](codes/code-de-la-recherche/) |
 | [Code de la route](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/) | 2026-05-01 | 2027-01-01, 2029-01-01 | 1141 | [`code-de-la-route`](codes/code-de-la-route/) |
-| [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-11-26 | 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2029-08-19, 2030-01-01, 2222-02-22 | 13541 | [`code-de-la-sante-publique`](codes/code-de-la-sante-publique/) |
+| [Code de la santé publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/) | 2026-11-30 | 2026-11-30, 2027-01-01, 2027-02-01, 2027-09-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-05-01, 2029-08-19, 2030-01-01, 2222-02-22 | 13542 | [`code-de-la-sante-publique`](codes/code-de-la-sante-publique/) |
 | [Code de la sécurité intérieure](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/) | 2026-10-01 | 2026-12-31, 2027-01-01, 2029-01-01, 2222-02-22 | 2890 | [`code-de-la-securite-interieure`](codes/code-de-la-securite-interieure/) |
 | [Code de la sécurité sociale](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/) | 2026-11-01 | 2026-12-25, 2027-01-01, 2027-09-01, 2027-12-12, 2028-01-01, 2029-01-01, 2030-01-01, 2036-03-31, 2222-02-22 | 7284 | [`code-de-la-securite-sociale`](codes/code-de-la-securite-sociale/) |
 | [Code de la voirie routière](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070667/) | 2026-01-01 | 2029-01-01 | 444 | [`code-de-la-voirie-routiere`](codes/code-de-la-voirie-routiere/) |
@@ -78,17 +78,17 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code forestier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/) | 2026-07-01 | 2029-01-01 | 1368 | [`code-forestier-nouveau`](codes/code-forestier-nouveau/) |
 | [Code général de la fonction publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/) | 2026-08-19 | 2027-01-01, 2028-01-01, 2029-01-01 | 4242 | [`code-general-de-la-fonction-publique`](codes/code-general-de-la-fonction-publique/) |
 | [Code général de la propriété des personnes publiques](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070299/) | 2026-09-01 | 2028-01-01, 2029-01-01, 2222-02-22 | 1128 | [`code-general-de-la-propriete-des-personnes-publiques`](codes/code-general-de-la-propriete-des-personnes-publiques/) |
-| [Code général des collectivités territoriales](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/) | 2026-10-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2222-02-22 | 6558 | [`code-general-des-collectivites-territoriales`](codes/code-general-des-collectivites-territoriales/) |
+| [Code général des collectivités territoriales](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070633/) | 2026-10-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2222-02-22 | 6559 | [`code-general-des-collectivites-territoriales`](codes/code-general-des-collectivites-territoriales/) |
 | [Code général des impôts](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/) | 2026-09-01 | 2027-01-01, 2028-01-01, 2029-01-01, 2030-01-01, 2030-07-01, 2031-01-01, 2222-02-22 | 1978 | [`code-general-des-impots`](codes/code-general-des-impots/) |
 | [Code général des impôts, annexe I](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069568/) | 2025-07-01 | — | 71 | [`code-general-des-impots-annexe-I`](codes/code-general-des-impots-annexe-I/) |
 | [Code général des impôts, annexe II](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069569/) | 2026-07-11 | 2027-08-01, 2030-01-01 | 669 | [`code-general-des-impots-annexe-II`](codes/code-general-des-impots-annexe-II/) |
 | [Code général des impôts, annexe III](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069574/) | 2026-03-31 | 2029-01-01 | 1108 | [`code-general-des-impots-annexe-III`](codes/code-general-des-impots-annexe-III/) |
-| [Code général des impôts, annexe IV](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/) | 2026-09-10 | 2026-12-01 | 476 | [`code-general-des-impots-annexe-IV`](codes/code-general-des-impots-annexe-IV/) |
+| [Code général des impôts, annexe IV](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069576/) | 2026-12-01 | — | 479 | [`code-general-des-impots-annexe-IV`](codes/code-general-des-impots-annexe-IV/) |
 | [Code minier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071785/) | 2017-03-02 | — | 129 | [`code-minier`](codes/code-minier/) |
 | [Code minier (nouveau)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023501962/) | 2026-05-28 | 2027-12-31, 2029-01-01 | 569 | [`code-minier-nouveau`](codes/code-minier-nouveau/) |
 | [Code monétaire et financier](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072026/) | 2026-11-20 | 2027-01-01, 2027-01-11, 2027-05-26, 2027-07-01, 2027-07-10, 2028-01-09, 2028-01-10, 2029-01-01, 2029-07-10, 2222-02-22 | 5210 | [`code-monetaire-et-financier`](codes/code-monetaire-et-financier/) |
 | [Code pénal](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/) | 2026-07-01 | 2029-01-01 | 1202 | [`code-penal`](codes/code-penal/) |
-| [Code pénitentiaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/) | 2026-08-19 | 2026-12-01, 2027-12-31, 2028-01-01, 2029-01-01 | 1786 | [`code-penitentiaire`](codes/code-penitentiaire/) |
+| [Code pénitentiaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/) | 2026-12-01 | 2027-12-31, 2028-01-01, 2029-01-01 | 1790 | [`code-penitentiaire`](codes/code-penitentiaire/) |
 | [Code rural (ancien)](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071366/) | 2013-01-01 | — | 69 | [`code-rural-ancien`](codes/code-rural-ancien/) |
 | [Code rural et de la pêche maritime](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/) | 2026-11-19 | 2027-01-01, 2027-09-01, 2027-10-01, 2027-12-31, 2028-01-01, 2029-01-01, 2029-08-18, 2030-01-01, 2222-02-22 | 9719 | [`code-rural-et-de-la-peche-maritime`](codes/code-rural-et-de-la-peche-maritime/) |
 | [Code électoral](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070239/) | 2026-07-01 | 2222-02-22 | 1189 | [`code-electoral`](codes/code-electoral/) |
