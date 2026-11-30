@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-etablissements-services-et-org — titre-II-autres-etablissements-et-services"
-version_du: 2026-11-26
-articles: 129
+version_du: 2026-11-30
+articles: 128
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1467,21 +1467,6 @@ L'établissement mentionne dans son règlement de fonctionnement le choix opér�
 >
 
 > Décret n°2021-1131 du 30 août 2021 - art. 8
-
-##### Article R2324-46-5
-
-I. - (Abrogé).
-
-II. - (Abrogé).
-
-III. - Les professionnels mentionnés au 1° de l'article R. 2324-42 peuvent être remplacés par des personnes qui justifient d'une certification au moins de niveau 3, enregistrée au répertoire national de certifications professionnelles prévu à l'article L. 6113-1 du code du travail, attestant de compétences dans le champ de l'accueil des jeunes enfants et de deux années d'expérience professionnelle, ou d'une expérience professionnelle de trois ans comme assistant maternel agréé.
-
-**Notes :**
-
-> Conformément à la décision n°504769 et 504819 du 27 mai 2026 du Conseil d’Etat statuant au contentieux (ECLI:FR:CECHR:2026:504769.20260527), le décret n° 2025-304 du 1er avril 2025 (NOR : TSSA2502550D) est annulé en tant qu’il abroge, dès le 1er septembre 2026, le III de l’article R. 2324-46-5 du code de la santé publique.
->
-
-> Décret n°2025-304 du 1er avril 2025 - art. 1 · Décision nos 504769 et 504819 du 27 mai 2026 du Conseil d'Etat statuant au contentieux
 
 #### Sous-section 6 : Jardins d'enfants
 

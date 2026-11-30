@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-protection-de-la-sante-et-envi — titre-III-prevention-des-risques-sanitaires-lies-a-l-environ"
-version_du: 2026-11-26
+version_du: 2026-11-30
 articles: 418
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

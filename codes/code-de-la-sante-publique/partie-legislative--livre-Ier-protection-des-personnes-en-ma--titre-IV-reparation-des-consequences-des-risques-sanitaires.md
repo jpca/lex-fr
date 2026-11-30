@@ -2,8 +2,8 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-Ier-protection-des-personnes-en-ma — titre-IV-reparation-des-consequences-des-risques-sanitaires"
-version_du: 2026-11-26
-articles: 54
+version_du: 2026-11-30
+articles: 55
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -483,6 +483,23 @@ Le dernier alinéa de l'article L. 1142-7 est applicable à la saisine de l'offi
 >
 
 > Ordonnance n° 2020-232 du 11 mars 2020 - art. 13
+
+#### Article L1142-24-4
+
+Un collège d'experts placé auprès de l'office procède à toute investigation utile à l'instruction de la demande, dans le respect du principe du contradictoire, et diligente, le cas échéant, une expertise, sans que puisse lui être opposé le secret professionnel ou industriel.
+
+Le collège est présidé par un magistrat de l'ordre administratif ou un magistrat de l'ordre judiciaire, en activité ou honoraire.
+
+La composition du collège d'experts et ses règles de fonctionnement, propres à garantir son indépendance et son impartialité, ainsi que la procédure suivie devant lui et les modalités d'information des organismes de sécurité sociale auxquels la victime est affiliée sont déterminées par décret en Conseil d'Etat.
+
+Les membres du collège et les personnes qui ont à connaître des documents et informations détenus par celui-ci sont tenus au secret professionnel, dans les conditions et sous les peines prévues aux articles 226-13 et 226-14 du code pénal.
+
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-642 du 20 juillet 2026, ces dispositions, dans leur rédaction issue de l'article 1 dudit décret, s'appliquent à compter du prochain renouvellement général des membres du collège d'experts. L'arrêté du 26 novembre 2026 portant nomination des membres du collège d'experts placé auprès de l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales et chargé d'instruire les demandes d'indemnisation des victimes du Benfluorex (NOR : SFHZ2631888A) a été publié au *Journal officiel *du 29 novembre 2026.
+>
+
+> Décret n°2026-642 du 20 juillet 2026 - art. 1
 
 #### Article L1142-24-5
 

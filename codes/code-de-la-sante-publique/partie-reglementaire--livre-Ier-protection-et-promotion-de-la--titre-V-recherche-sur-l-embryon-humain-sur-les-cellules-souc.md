@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-Ier-protection-et-promotion-de-la — titre-V-recherche-sur-l-embryon-humain-sur-les-cellules-souc"
-version_du: 2026-11-26
+version_du: 2026-11-30
 articles: 31
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
