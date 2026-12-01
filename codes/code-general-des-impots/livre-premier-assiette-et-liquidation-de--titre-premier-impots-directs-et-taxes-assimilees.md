@@ -22631,7 +22631,7 @@ III. - (Périmé).
 
 (4) Annexe II, art. 168.
 
-(5) Annexe II, art. 166,167 et 169.
+(5) Annexe II, art. 166, 167 et 169.
 
 > LOI n°2010-237 du 9 mars 2010 - art. 16
 
@@ -23364,7 +23364,7 @@ Les personnes physiques mentionnées au dernier alinéa du 1 du I de l'article 1
 
 Les personnes qui assurent le paiement des revenus mentionnés au premier alinéa sont tenues de produire cette attestation sur demande de l'administration.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · LOI n°2020-1721 du 29 décembre 2020 - art. 40
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · LOI n°2020-1721 du 29 décembre 2020 - art. 40
 
 #### XX bis : Déclaration des sociétés de gestion de fonds communs de placement à risques, de fonds professionnels de capital investissement, des sociétés de libre partenariat et des sociétés de capital-risque
 
@@ -23744,9 +23744,9 @@ Pour être éligibles au crédit d'impôt mentionné au premier alinéa du I, le
 
 II bis. – 1. Le bénéfice de la fraction du crédit d'impôt qui résulte de la prise en compte des dépenses prévues aux h et i du II du présent article est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
-Pour l'application du premier alinéa du présent 1, les sociétés de personnes et groupements mentionnés aux articles 8,238 bis L, 239 quater, 239 quater B et 239 quater C qui ne sont pas soumis à l'impôt sur les sociétés doivent également respecter le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 précité. La fraction du crédit d'impôt mentionnée au premier alinéa du présent 1 peut être utilisée par les associés de ces sociétés ou les membres de ces groupements proportionnellement à leurs droits dans ces sociétés ou groupements s'ils satisfont aux conditions d'application de ce même règlement et sous réserve qu'il s'agisse de redevables soumis à l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
+Pour l'application du premier alinéa du présent 1, les sociétés de personnes et groupements mentionnés aux articles 8, 238 bis L, 239 quater, 239 quater B et 239 quater C qui ne sont pas soumis à l'impôt sur les sociétés doivent également respecter le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 précité. La fraction du crédit d'impôt mentionnée au premier alinéa du présent 1 peut être utilisée par les associés de ces sociétés ou les membres de ces groupements proportionnellement à leurs droits dans ces sociétés ou groupements s'ils satisfont aux conditions d'application de ce même règlement et sous réserve qu'il s'agisse de redevables soumis à l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
-2. Le bénéfice de la fraction du crédit d'impôt qui résulte de la prise en compte des dépenses mentionnées au k du II du présent article est subordonné au respect des articles 2,25 et 30 et du 1, du a du 2 et du 3 de l'article 28 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
+2. Le bénéfice de la fraction du crédit d'impôt qui résulte de la prise en compte des dépenses mentionnées au k du II du présent article est subordonné au respect des articles 2, 25 et 30 et du 1, du a du 2 et du 3 de l'article 28 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d'aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
 3. Le bénéfice des taux majorés mentionnés au I pour le crédit d'impôt qui résulte de la prise en compte des dépenses de recherche prévues aux a à k du II exposées dans des exploitations situées dans un département d'outre-mer est subordonné au respect de l'article 15 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 précité.
 
@@ -23883,7 +23883,7 @@ Lorsque les investissements sont réalisés par les sociétés soumises au régi
 
 III. – Si, dans le délai de cinq ans de son acquisition ou de sa création ou pendant sa durée normale d'utilisation si elle est inférieure, un bien ayant ouvert droit au crédit d'impôt prévu au I est cédé ou cesse d'être affecté à l'activité pour laquelle il a été acquis ou créé, ou si l'acquéreur cesse son activité, le crédit d'impôt imputé fait l'objet d'une reprise au titre de l'exercice ou de l'année où interviennent les événements précités.
 
-Toutefois, les dispositions de l'alinéa précédent ne sont pas applicables lorsque le bien est transmis dans le cadre d'opérations placées sous les régimes prévus aux articles 41,151 octies, 151 octies A, 210 A ou 210 B si le bénéficiaire de la transmission s'engage à exploiter les biens en Corse dans le cadre d'une activité répondant aux conditions mentionnées au I pendant la fraction du délai de conservation restant à courir. L'engagement est pris dans l'acte constatant la transmission ou, à défaut, dans un acte sous seing privé ayant date certaine, établi à cette occasion.
+Toutefois, les dispositions de l'alinéa précédent ne sont pas applicables lorsque le bien est transmis dans le cadre d'opérations placées sous les régimes prévus aux articles 41, 151 octies, 151 octies A, 210 A ou 210 B si le bénéficiaire de la transmission s'engage à exploiter les biens en Corse dans le cadre d'une activité répondant aux conditions mentionnées au I pendant la fraction du délai de conservation restant à courir. L'engagement est pris dans l'acte constatant la transmission ou, à défaut, dans un acte sous seing privé ayant date certaine, établi à cette occasion.
 
 Lorsque l'investissement est réalisé par une société soumise au régime d'imposition prévu à l'article 8 ou un groupement mentionné aux articles 239 quater ou 239 quater C, les associés ou membres mentionnés au deuxième alinéa du II doivent, en outre, conserver les parts ou actions de cette société ou ce groupement pendant un délai de cinq ans à compter de la réalisation de l'investissement. A défaut, le crédit d'impôt qu'ils ont imputé fait l'objet d'une reprise au titre de l'exercice ou de l'année de la cession, du rachat ou de l'annulation de ces parts ou actions.
 
@@ -23908,16 +23908,13 @@ a) Des dépenses de formation engagées en faveur des salariés de l'entreprise 
 
 b) Des dépenses de formation engagées par l'entreprise en faveur de nouveaux salariés recrutés à la suite d'une démission ou d'un licenciement pendant un congé parental d'éducation mentionné à l'article L. 1225-47 du même code, lorsque cette formation débute dans les trois mois de l'embauche et dans les six mois qui suivent le terme de ce congé ;
 
-c) Des rémunérations versées par l'entreprise à ses salariés bénéficiant d'un congé dans les conditions prévues aux articles L. 1225-8,
-L. 1225-17, L. 1225-35 à L. 1225-38,
-L. 1225-40, L. 1225-41, L. 1225-43, L. 1225-44, L. 1225-47 à L. 1225-51 et L. 1225-61 du même code ;
+c) Des rémunérations versées par l'entreprise à ses salariés bénéficiant d'un congé dans les conditions prévues aux articles L. 1225-8, L. 1225-17, L. 1225-35 à L. 1225-38, L. 1225-40, L. 1225-41, L. 1225-43, L. 1225-44, L. 1225-47 à L. 1225-51 et L. 1225-61 du même code ;
 
 d) Des dépenses visant à indemniser les salariés de l'entreprise qui ont dû engager des frais exceptionnels de garde d'enfants à la suite d'une obligation professionnelle imprévisible survenant en dehors des horaires habituels de travail, dans la limite des frais réellement engagés.
 
 II. – Les subventions publiques reçues par les entreprises à raison des dépenses ouvrant droit au crédit d'impôt sont déduites des bases de calcul de ce crédit.
 
-III. – Le crédit d'impôt est plafonné pour chaque entreprise y compris les sociétés de personnes, à 500 000 €. Ce plafond s'apprécie en prenant en compte la fraction du crédit d'impôt correspondant aux parts des associés de sociétés de personnes mentionnées aux articles 8,238 bis L, 239 ter et 239 quater A, et aux droits des membres de groupements mentionnés aux articles 238 ter, 239 quater,
-239 quater B, 239 quater C et 239 quinquies.
+III. – Le crédit d'impôt est plafonné pour chaque entreprise y compris les sociétés de personnes, à 500 000 €. Ce plafond s'apprécie en prenant en compte la fraction du crédit d'impôt correspondant aux parts des associés de sociétés de personnes mentionnées aux articles 8, 238 bis L, 239 ter et 239 quater A, et aux droits des membres de groupements mentionnés aux articles 238 ter, 239 quater, 239 quater B, 239 quater C et 239 quinquies.
 
 Lorsque ces sociétés ou groupements ne sont pas soumis à l'impôt sur les sociétés, le crédit d'impôt peut être utilisé par les associés proportionnellement à leurs droits dans ces sociétés ou ces groupements, à condition qu'il s'agisse de redevables de l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
@@ -24296,7 +24293,7 @@ III. – Les entreprises pouvant bénéficier du crédit d'impôt sont :
 
 2° Les entreprises industrielles des secteurs de l'horlogerie, de la bijouterie, de la joaillerie, de l'orfèvrerie, de la lunetterie, des arts de la table, du jouet, de la facture instrumentale et de l'ameublement ; les nomenclatures des activités et des produits concernés sont définies par arrêté du ministre chargé de l'industrie ;
 
-3° Les entreprises portant le label " Entreprise du patrimoine vivant " au sens de l'article 23 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
+3° Les entreprises portant le label "Entreprise du patrimoine vivant" au sens de l'article 23 de la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises.
 
 IV. – Quelle que soit la date de clôture des exercices et quelle que soit leur durée, le crédit d'impôt est calculé par année civile.
 
@@ -24306,7 +24303,7 @@ VI. – Les mêmes dépenses ne peuvent entrer à la fois dans la base de calcul
 
 VI bis. – Le bénéfice du crédit d'impôt est subordonné au respect du règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 relatif à l'application des articles 107 et 108 du traité sur le fonctionnement de l'Union européenne aux aides de minimis.
 
-Pour l'application du premier alinéa, les sociétés de personnes et les groupements mentionnés aux articles 8,238 bis L, 239 quater, 239 quater A,
+Pour l'application du premier alinéa, les sociétés de personnes et les groupements mentionnés aux articles 8, 238 bis L, 239 quater, 239 quater A,
 239 quater B et 239 quater C qui ne sont pas soumis à l'impôt sur les sociétés doivent également respecter le règlement (UE) 2023/2831 de la Commission du 13 décembre 2023 précité. Le crédit d'impôt peut être utilisé par les associés de ces sociétés ou les membres de ces groupements proportionnellement à leurs droits dans ces sociétés ou groupements s'ils satisfont aux conditions d'application de ce même règlement et sous réserve qu'il s'agisse de redevables soumis à l'impôt sur les sociétés ou de personnes physiques participant à l'exploitation au sens du 1° bis du I de l'article 156.
 
 VII. – (Abrogé).
@@ -25020,7 +25017,7 @@ Le Gouvernement peut fixer par décret, dans la mesure où la législation en vi
 
 ##### Article 248 A
 
-Lorsque des actions de sociétés nationalisées figurent à l'actif d'une entreprise, la plus-value ou la moins-value résultant de l'indemnisation prévue aux articles 4,15,16 et 32 de la loi de nationalisation n° 82-155 du 11 février 1982 n'est pas prise en compte pour la détermination du résultat imposable de l'exercice en cours lors de sa réalisation. Les titres reçus en échange sont inscrits au bilan pour la même valeur comptable que celle des titres ayant ouvert droit à l'indemnisation. Lors de la cession ou du remboursement de tout ou partie des nouveaux titres, d'une part, ceux-ci sont réputés avoir été acquis à la date à laquelle les actions des sociétés nationalisées avaient été acquises par l'entreprise, d'autre part, la plus-value ou la moins-value est déterminée à partir de la valeur que les actions des sociétés nationalisées avaient du point de vue fiscal dans les écritures de l'entreprise.
+Lorsque des actions de sociétés nationalisées figurent à l'actif d'une entreprise, la plus-value ou la moins-value résultant de l'indemnisation prévue aux articles 4,15, 16 et 32 de la loi de nationalisation n° 82-155 du 11 février 1982 n'est pas prise en compte pour la détermination du résultat imposable de l'exercice en cours lors de sa réalisation. Les titres reçus en échange sont inscrits au bilan pour la même valeur comptable que celle des titres ayant ouvert droit à l'indemnisation. Lors de la cession ou du remboursement de tout ou partie des nouveaux titres, d'une part, ceux-ci sont réputés avoir été acquis à la date à laquelle les actions des sociétés nationalisées avaient été acquises par l'entreprise, d'autre part, la plus-value ou la moins-value est déterminée à partir de la valeur que les actions des sociétés nationalisées avaient du point de vue fiscal dans les écritures de l'entreprise.
 
 **Notes :**
 
@@ -25056,7 +25053,7 @@ Les obligations de la caisse nationale de l'industrie et de la caisse nationale 
 
  (1) Décret n° 82-401 du 13 mai 1982 (JO du 14).
 
-> Décret 82-881 1982-10-15 · Edition du 1er septembre 1982 · Loi n°82-155 du 11 février 1982 - art. 50 (V) JORF 13 février 1982
+> Décret 82-881 1982-10-15 · Loi n°82-155 du 11 février 1982 - art. 50 (V) JORF 13 février 1982 · Edition du 1er septembre 1982
 
 #### 4° : Redevances versées par les sociétés nationalisées
 
