@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-III-service-public-de-l-emploi-et — titre-Ier-le-service-public-de-l-emploi"
 version_du: 2026-11-01
-articles: 53
+articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -72,31 +72,6 @@ Des décrets en Conseil d'Etat déterminent les conditions d'application du pré
 
 ### Section 1 : Missions, composition et patrimoine commun du réseau pour l'emploi
 
-
-#### Article L5311-7
-
-I.-Le réseau pour l'emploi met en œuvre, dans le cadre du service public de l'emploi pour ce qui relève des missions de celui-ci, les missions d'accueil, d'orientation, d'accompagnement, de formation, d'insertion et de placement des personnes à la recherche d'un emploi ou rencontrant des difficultés sociales et professionnelles ainsi que, s'il y a lieu, de versement de revenus de remplacement, d'allocations ou d'aides aux demandeurs d'emploi. Il apporte une réponse aux besoins des employeurs en matière de recrutement, de mise en relation entre les offres et les demandes d'emploi et d'information sur la situation du marché du travail et sur l'évolution des métiers, des parcours professionnels et des compétences. Les missions du réseau sont mises en œuvre, le cas échéant, en lien avec les acteurs du service public de l'éducation.
-
-II.-Le réseau pour l'emploi est constitué :
-
-1° De l'Etat, des régions, des départements, des communes et des groupements de communes disposant d'une compétence au titre de l'une des missions prévues au I ;
-
-2° De l'opérateur France Travail ;
-
-3° D'opérateurs spécialisés :
-
-a) Les missions locales mentionnées à l'article L. 5314-1 ;
-
-b) Les organismes de placement spécialisés dans l'insertion professionnelle des personnes en situation de handicap mentionnés à l'article L. 5214-3-1.
-
-III.-Les personnes morales mentionnées aux 1°, 2° et 3° de l'article L. 5311-4 et à l'article L. 5316-1, les structures mentionnées à l'article L. 5213-13, les établissements et services mentionnés à l'article L. 344-2 du code de l'action sociale et des familles et au b du 5° du I de l'article L. 312-1 du même code, les organismes chargés de la mise en œuvre des plans mentionnés à l'article L. 5131-2 du présent code, les organismes mentionnés à l'article L. 5313-1, les groupements mentionnés au troisième alinéa de l'article L. 1253-1, les autorités et les organismes délégataires du conseil départemental mentionnés au 3° du IV de l'article L. 5411-5-1, les organismes débiteurs de prestations familiales chargés du service du revenu de solidarité active mentionnés à l'article L. 262-16 du code de l'action sociale et des familles et les structures dont l'objet est l'accompagnement à la création d'entreprises pour les personnes à la recherche d'un emploi peuvent participer au réseau pour l'emploi.
-
-**Notes :**
-
-> Conformément au IV de l’article 4 de la loi n° 2023-1196 du 18 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> LOI n°2023-1196 du 18 décembre 2023 - art. 4 (V)
 
 #### Article L5311-8
 
@@ -167,68 +142,8 @@ Les actes mentionnés aux 5° et 6° du même I sont approuvés par les ministre
 
 > LOI n°2023-1196 du 18 décembre 2023 - art. 4 (V)
 
-#### Article L5311-10
-
-I.-Des comités territoriaux pour l'emploi sont institués :
-
-1° Au niveau régional, au sein du comité régional de l'emploi, de la formation et de l'orientation professionnelles mentionné à l'article L. 6123-3, dans les conditions prévues au cinquième alinéa du même article L. 6123-3.
-
-Par dérogation au premier alinéa du présent 1°, sous réserve de l'accord du représentant de l'Etat dans la région et du président du conseil régional, le comité mentionné à l'article L. 6123-3 prend la dénomination de comité régional pour l'emploi. Il exerce l'ensemble des missions et des attributions mentionnées au premier alinéa du même article L. 6123-3 et au II du présent article ;
-
-2° Au niveau départemental ;
-
-3° Au niveau local, dans les limites géographiques arrêtées par le représentant de l'Etat dans le département en fonction des caractéristiques de chaque territoire, après concertation avec le président du conseil régional et les présidents des conseils départementaux concernés. Le cas échéant, le représentant de l'Etat dans le département peut prendre en compte les propositions formulées par le comité mentionné au 1° du présent I ou par le comité mentionné au 2° du même I.
-
-II.-Les comités mentionnés au I ont pour missions et attributions :
-
-1° De piloter, de coordonner et d'adapter aux situations régionale, départementale et locale la mise en œuvre des orientations stratégiques arrêtées par le comité mentionné à l'article L. 5311-9 ;
-
-2° De veiller à la mise en œuvre des actions prévues à l'article L. 5311-8.
-
-Le comité départemental peut faire procéder à des audits des opérateurs du réseau pour l'emploi mentionnés aux 2° et 3° du II de l'article L. 5311-7, afin notamment de s'assurer du respect des missions qui leur sont confiées en application de l'article L. 5311-8 et de la qualité de l'offre de services. Il peut faire procéder à de tels audits des organismes délégataires des collectivités territoriales ou de leurs groupements mettant en œuvre les missions du réseau pour l'emploi, sous réserve de l'accord de la collectivité concernée ou du groupement concerné sur le principe et les modalités de l'audit. Lorsqu'un comité mentionné au 3° du I du présent article constate des manquements, il peut saisir le comité départemental en vue de la réalisation d'un audit ;
-
-3° De participer au suivi de l'exécution des conventions conclues entre l'Etat et les régions en application du II de l'article L. 6122-1 ou de toute convention conclue entre l'Etat et les départements dans le champ des missions du réseau pour l'emploi. Les comités compétents peuvent être associés par les parties, selon des modalités définies par ces dernières, à la préparation de ces conventions ;
-
-4° De réunir des conférences de financeurs pour l'insertion sociale et professionnelle afin de recenser les ressources mobilisables, les conditions de mobilisation et d'adaptation de ces ressources en fonction des résultats constatés et des priorités établies en matière de retour à l'emploi, dans le respect des compétences de chaque financeur.
-
-III.-Les comités mentionnés au I du présent article sont présidés conjointement par le représentant de l'Etat dans le ressort territorial concerné et :
-
-1° Au niveau régional, par le président du conseil régional ou son représentant ;
-
-2° Au niveau départemental, par le président du conseil départemental ou son représentant ;
-
-3° Au niveau local, par un ou plusieurs représentants de collectivités territoriales ou de groupements de collectivités territoriales, désignés par le représentant de l'État dans le département, après avis des représentants des collectivités territoriales membres du comité local.
-
-**Notes :**
-
-> Conformément au IV de l’article 4 de la loi n° 2023-1196 du 18 décembre 2023, ces dispositions entrent en vigueur à une date prévue par décret, et au plus tard le 1er janvier 2025.
->
-> Conformément au I de l’article 6 du décret n° 2024-560 du 18 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-
-> LOI n°2023-1196 du 18 décembre 2023 - art. 4 (V)
-
 ### Section 3 : Dispositions d'application
 
-
-#### Article L5311-11
-
-Un décret en Conseil d'Etat détermine les modalités d'application du présent chapitre, notamment :
-
-[Dispositions déclarées non conformes à la Constitution par la décision du Conseil constitutionnel n° 2023-858 DC du 14 décembre 2023.]
-
-2° La composition et les modalités d'organisation et de fonctionnement du Comité national pour l'emploi et des commissions pouvant être instituées en son sein ainsi que, le cas échéant, les attributions du comité susceptibles d'être exercées par ces dernières ;
-
-3° La composition et les modalités d'organisation et de fonctionnement des comités territoriaux pour l'emploi ;
-
-4° Les conditions de réalisation des audits prévus aux articles L. 5311-9 et L. 5311-10.
-
-**Notes :**
-
-> Conformément au IV de l’article 4 de la loi n° 2023-1196 du 18 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> LOI n°2023-1196 du 18 décembre 2023 - art. 4 (V)
 
 ## Chapitre II : Placement et accompagnement des demandeurs d'emploi
 
