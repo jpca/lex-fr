@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-principes-generaux-et-organisa — titre-II-role-des-regions-de-l-etat-et-des-institutions-de-l"
 version_du: 2026-11-01
-articles: 77
+articles: 83
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -995,7 +995,7 @@ I. - Le conseil d'administration délibère sur :
 
 11° La conclusion d'emprunts, dont le terme ne peut être supérieur à douze mois, à partir d'un seuil défini par le règlement du conseil ;
 
-12° Les marchés et autres contrats comportant, de la part de l'établissement, un engagement financier dont la valeur excède un seuil défini par le règlement du conseil ou pris au titre du 4° et du 14° de l'article L. 6123-5 ;
+12° Les marchés et autres contrats qui comportent, de la part de l'établissement, un engagement financier supérieur à un seuil défini par le règlement intérieur du conseil, à l'exception du marché mentionné à l'article L. 6111-6, ainsi que ceux qui sont passés au titre du 14° de l'article L. 6123-5 ;
 
 13° L'acquisition ou l'aliénation des biens immobiliers ;
 
@@ -1013,7 +1013,9 @@ I. - Le conseil d'administration délibère sur :
 
 20° Le règlement du conseil d'administration, les règlements intérieurs de la commission en charge de la certification professionnelle prévue à l'article L. 6113-6 et de la commission mentionnée à l'article L. 6123-7-1, et la charte déontologique applicable aux membres du conseil d'administration, des commissions mentionnées aux articles L. 6113-6 et L. 6123-7-1 et des commissions spécialisées mentionnées au 21° du présent I, ainsi qu'au personnel de l'établissement ;
 
-21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs.
+21° La création de commissions spécialisées au sein de l'établissement et leurs règlements intérieurs ;
+
+22° Les orientations stratégiques du service de conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5, fondées sur les recommandations formulées par la commission mentionnée à l'article L. 6123-7-1.
 
 II. - Le conseil d'administration est tenu informé :
 
@@ -1035,7 +1037,11 @@ II. - Le conseil d'administration est tenu informé :
 
 9° De l'état d'avancement du schéma pluriannuel de stratégie immobilière, du schéma directeur des systèmes d'information et du plan d'actions achats ;
 
-> Décret n°2026-1027 du 4 novembre 2026 - art. 1
+10° Des décisions d'attribution du marché mentionné à l'article L. 6111-6 ;
+
+11° Du bilan de la mise en œuvre du conseil en évolution professionnelle mentionné au 4° de l'article L. 6123-5.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
 
 ###### Article R6123-9
 
@@ -1107,7 +1113,7 @@ Le directeur général :
 
 6° Préside les instances de dialogue social de l'établissement ;
 
-7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration ;
+7° Négocie et conclut les conventions et marchés se rapportant aux missions de l'établissement dans les limites fixées, le cas échéant, par le conseil d'administration. Dans le respect des orientations stratégiques arrêtées par le conseil d'administration en application du 22° du I de l'article R. 6123-8, il conduit la procédure de passation du marché public mentionné à l'article L. 6111-6 et conclut ce marché ;
 
 8° Représente l'établissement en justice et dans les actes de la vie civile dans les conditions prévues le cas échéant par le conseil d'administration ;
 
@@ -1117,11 +1123,17 @@ Le directeur général :
 
 11° (Abrogé) ;
 
-12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article L. 6123-8.
+12° Rend compte de sa gestion au conseil d'administration et au ministre chargé de la formation professionnelle. Il rend également compte de sa gestion devant le Parlement en application de l'article L. 6123-8 ;
+
+13° Informe la commission chargée du conseil en évolution professionnelle prévue à l'article L. 6123-7-1 des conditions de mise en œuvre, du suivi et de l'évaluation du conseil en évolution professionnelle délivré par les opérateurs sélectionnés par France compétences mentionnés à l'article L. 6111-6.
 
 Il peut déléguer sa signature aux personnels placés sous son autorité.
 
-> Décret n°2021-1916 du 30 décembre 2021 - art. 1
+Lorsqu'il se trouve dans une situation de conflit d'intérêts au titre d'une attribution mentionnée au présent article, le directeur général en informe sans délai le président du conseil d'administration.
+
+Le directeur général est alors suppléé par un directeur général adjoint ou, à défaut, par un agent exerçant des fonctions de direction au sein de l'établissement.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
 
 ##### Paragraphe 4 : Médiateur
 
@@ -1135,6 +1147,88 @@ Il établit un rapport annuel dans lequel il formule les propositions qui lui pa
 La saisine du Défenseur des droits, dans son champ de compétences, met fin à la procédure de réclamation introduite auprès du médiateur.
 
 > Décret n°2026-1027 du 4 novembre 2026 - art. 1
+
+##### Paragraphe 5 : Commission chargée du conseil en évolution professionnelle
+
+
+###### Sous-Paragraphe 1 : Composition
+
+
+###### Article R6123-14-1
+
+La commission chargée du conseil en évolution professionnelle prévue à l'article L. 6123-7-1 est composée des membres suivants, nommés pour une durée de trois ans par arrêté du ministre chargé de la formation professionnelle :
+
+1° Trois représentants de l'Etat ;
+
+2° Un représentant de chaque organisation syndicale de salariés représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ;
+
+3° Un représentant de chaque organisation professionnelle d'employeurs représentative au niveau national et interprofessionnel, sur proposition de leur organisation respective ;
+
+4° Deux représentants des conseils régionaux et des assemblées délibérantes ultramarines exerçant les compétences dévolues aux conseils régionaux en matière de formation professionnelle, sur proposition de l'association Régions de France.
+
+Pour chaque membre titulaire, un membre suppléant est nommé dans les mêmes conditions. Un membre suppléant ne peut siéger qu'en l'absence du membre titulaire qu'il remplace.
+
+L'arrêté mentionné au premier alinéa désigne, parmi les représentants de l'Etat, le président de la commission.
+
+Lorsque le président ne peut prendre part à l'examen d'un point inscrit à l'ordre du jour, la séance est présidée, pour l'examen de ce point, par un membre désigné par la commission selon les conditions fixées par son règlement intérieur.
+
+La commission peut associer à ses travaux, à titre consultatif, toute personne ou tout organisme reconnu pour son expertise dans les domaines de l'orientation, de l'emploi, de la formation professionnelle, de la santé au travail ou de la qualité de vie au travail.
+
+Lorsqu'un membre de la commission quitte ses fonctions avant le terme de son mandat, son successeur est nommé, dans les mêmes conditions, pour la durée du mandat restant à courir.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
+
+###### Sous-Paragraphe 2 : Missions
+
+
+###### Article R6123-14-2
+
+La commission formule des recommandations relatives :
+
+1° Aux orientations à retenir en matière de conseil en évolution professionnelle, notamment pour la définition de l'offre de service des opérateurs régionaux mentionnés à l'article L. 6111-6 ;
+
+2° Aux modalités de suivi et d'évaluation du conseil en évolution professionnelle délivré par ces opérateurs ;
+
+3° A toute autre question relative au conseil en évolution professionnelle relevant de la compétence du conseil d'administration de France compétences.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
+
+###### Sous-Paragraphe 3 : Organisation et fonctionnement
+
+
+###### Article R6123-14-3
+
+La commission chargée du conseil en évolution professionnelle se réunit au moins une fois par an, sur convocation de son président, qui fixe l'ordre du jour de chaque séance.
+
+Elle peut être saisie par le président du conseil d'administration, par le directeur général ou par au moins deux tiers de ses membres. Toute question dont elle est saisie est inscrite à l'ordre du jour d'une séance dans les conditions fixées dans son règlement intérieur.
+
+La commission est animée conjointement par les services de France compétences et de l'instance paritaire nationale mentionnée à l'article L. 6323-17-5-1.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
+
+###### Article R6123-14-4
+
+Les recommandations de la commission sont adoptées à la majorité simple des voix exprimées. Chaque membre dispose d'une voix. Le président a voix prépondérante en cas de partage égal des voix.
+
+Le quorum est atteint lorsque la moitié au moins des membres composant la commission sont présents ou représentés.
+
+Lorsque le quorum n'est pas atteint, la commission est à nouveau convoquée sur le même ordre du jour. Elle délibère alors valablement sans condition de quorum.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
+
+###### Article R6123-14-5
+
+Lorsqu'un membre empêché n'est pas remplacé par son suppléant, il peut donner mandat à un autre membre ayant voix délibérative. Nul ne peut détenir plus d'un mandat. Le mandat n'est valable que pour la séance pour laquelle il a été donné.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
+
+###### Article R6123-14-6
+
+Le règlement intérieur de la commission précise, notamment, les modalités de saisine, les délais d'examen, les règles de prévention des conflits d'intérêts applicables aux membres et aux personnes associées aux travaux, ainsi que les modalités d'organisation de ses travaux, de préparation des séances et de diffusion des convocations, documents de travail et comptes rendus.
+
+Le règlement intérieur est approuvé par le conseil d'administration de France compétences.
+
+> Décret n°2026-1110 du 30 novembre 2026 - art. 1
 
 #### Sous-section 3 : Règles financières et comptables
 
