@@ -980,7 +980,7 @@ VIII. – Pour les parcs naturels régionaux dont le classement ou le renouvelle
 > Conformément à l’article 7 de l’ordonnance n° 2020-745 du 17 juin 2020, ces dispositions sont applicables aux schémas de cohérence territoriale, aux plans locaux d'urbanisme, aux documents en tenant lieu et aux cartes communales dont l'élaboration ou la révision est engagée à compter du 1er avril 2021.
 >
 
-> Ordonnance n°2020-745 du 17 juin 2020 - art. 3 · Code rural - art. L244-1 (Ab) · Code rural L244-1
+> Ordonnance n°2020-745 du 17 juin 2020 - art. 3 · Code rural L244-1 · Code rural - art. L244-1 (Ab)
 
 ### Article L333-2
 
