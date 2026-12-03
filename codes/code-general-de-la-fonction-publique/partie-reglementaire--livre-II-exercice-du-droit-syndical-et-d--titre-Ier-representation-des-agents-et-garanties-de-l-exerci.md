@@ -2167,7 +2167,7 @@ Les représentants du personnel au sein d'une commission administrative paritair
 > Conformément au premier alinéa de l'article 30 du décret n° 2024-1038 du 6 novembre 2024, ces dispositions entrent en vigueur le premier jour du troisième mois qui suit celui de sa publication, soit le 1er février 2025.
 >
 
-> Loi n° 84-16 du 11 janvier 1984 - art. 14, alinéa 3 (M) · Loi n° 84-53 du 26 janvier 1984 - art. 29, alinéa 4 (M) · Loi n° 86-33 du 9 janvier 1986 - art. 20 (Ab) · Décret n°2024-1038 du 6 novembre 2024 - art
+> Loi n° 84-16 du 11 janvier 1984 - art. 14 (M) · Décret n°2024-1038 du 6 novembre 2024 - art · Loi n° 84-16 du 11 janvier 1984 - art. 14, alinéa 3 (M) · Loi n° 84-53 du 26 janvier 1984 - art. 29, alinéa 4 (M) · Loi n° 86-33 du 9 janvier 1986 - art. 20 (Ab)
 
 #### Sous-section 2 : Date des élections
 
