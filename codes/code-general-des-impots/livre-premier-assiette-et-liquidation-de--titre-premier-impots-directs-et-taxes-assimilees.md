@@ -8559,7 +8559,7 @@ Les avantages résultant des rabais sur les prix de cession, de la distribution 
 
 Cette exonération s'applique sous réserve des dispositions de l'article 150-0 D pour les avantages accordés à l'occasion des opérations de privatisation décidées par la loi n° 93-923 du 19 juillet 1993.
 
-> Loi - art. 94 (V) JORF 31 décembre 1999 en vigueur le 1er janvier 2000 · Edition du 31 mars 2000
+> Edition du 31 mars 2000 · Loi - art. 94 (V) JORF 31 décembre 1999 en vigueur le 1er janvier 2000
 
 ###### Article 163 bis E
 
@@ -20563,7 +20563,7 @@ Les réclamations sont adressées au service des impôts dans le délai prévu a
 > Loi n° 2011-1977 du 28 décembre 2011, article 2 III A : Le I est applicable à compter de l'imposition des revenus de l'année 2011 et jusqu'à l'imposition des revenus de l'année au titre de laquelle le déficit public des administrations publiques est nul . Ce déficit est constaté dans les conditions prévues au deuxième alinéa de l'article 3 du règlement (CE) n° 479/2009 du Conseil, du 25 mai 2009, relatif à l'application du protocole sur la procédure concernant les déficits excessifs annexé au traité instituant la Communauté européenne.
 >
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ### Section 0I bis : Contribution différentielle applicable à certains contribuables titulaires de hauts revenus
 
@@ -21469,7 +21469,7 @@ I.-Le bénéficiaire des produits et sommes soumis aux retenues à la source pr�
 > Conformément au III de l'article 24 de la loi n° 2021-1900 du 30 décembre 2021, ces dispositions s'appliquent aux retenues à la source dont le fait générateur intervient à compter du 1er janvier 2022.
 >
 
-> Décret 82-881 1982-10-15 Décret 89-801 1989-10-27 · LOI n°2021-1900 du 30 décembre 2021 - art. 24 (V)
+> LOI n°2021-1900 du 30 décembre 2021 - art. 24 (V) · Décret 82-881 1982-10-15 Décret 89-801 1989-10-27
 
 ### Section II : Impôt sur le revenu et impôt sur les sociétés
 
