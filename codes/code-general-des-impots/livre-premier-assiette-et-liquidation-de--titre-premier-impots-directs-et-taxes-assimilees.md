@@ -14915,7 +14915,7 @@ Le crédit d'impôt défini à l'article 244 quater J est imputé sur l'impôt s
 > Ces dispositions s'appliquent aux avances remboursables émises entre le 1er février 2005 et le 31 décembre 2009.
 >
 
-> Loi n°2004-1484 du 30 décembre 2004 - art. 93 (V) JORF 31 décembre 2004 · Edition du 1er janvier 2005
+> Edition du 1er janvier 2005 · Loi n°2004-1484 du 30 décembre 2004 - art. 93 (V) JORF 31 décembre 2004
 
 #### Article 220 M
 
@@ -14977,7 +14977,7 @@ Le crédit d'impôt défini à l'article 220 septdecies est imputé sur l'impôt
 
 Le crédit d'impôt défini à l'article 220 nonies est imputé sur l'impôt sur les sociétés dû par la société nouvelle au titre des exercices au cours desquels les intérêts d'emprunt ont été comptabilisés. Les intérêts d'emprunt s'entendent des intérêts dus sur les emprunts contractés par la société nouvelle en vue du rachat. L'excédent éventuel est remboursé.
 
-> Loi n°2006-1770 du 30 décembre 2006 - art. 38 () JORF 31 décembre 2006 · Edition du 1er janvier 2007
+> Edition du 1er janvier 2007 · Loi n°2006-1770 du 30 décembre 2006 - art. 38 () JORF 31 décembre 2006
 
 #### Article 220 S
 
@@ -15953,9 +15953,9 @@ Les sociétés, entreprises et associations visées à l'article 206 sont tenues
 
 #### Article 222 bis
 
-A l'exception de ceux mentionnés au 3 de l'article 200, les organismes qui délivrent des reçus, des attestations ou tous autres documents par lesquels ils indiquent à un contribuable qu'il est en droit de bénéficier des réductions d'impôt prévues aux articles 200,238 bis et 978 sont tenus de déclarer chaque année à l'administration fiscale, dans les délais prévus à l'article 223, le montant global des dons et versements mentionnés sur ces documents et perçus au cours de l'année civile précédente ou au cours du dernier exercice clos s'il ne coïncide pas avec l'année civile ainsi que le nombre de documents délivrés au cours de cette période ou de cet exercice.
+A l'exception de ceux mentionnés au 3 de l'article 200, les organismes qui délivrent des reçus, des attestations ou tous autres documents par lesquels ils indiquent à un contribuable qu'il est en droit de bénéficier des réductions d'impôt prévues aux articles 200, 238 bis et 978 sont tenus de déclarer chaque année à l'administration fiscale, dans les délais prévus à l'article 223, le montant global des dons et versements mentionnés sur ces documents et perçus au cours de l'année civile précédente ou au cours du dernier exercice clos s'il ne coïncide pas avec l'année civile ainsi que le nombre de documents délivrés au cours de cette période ou de cet exercice.
 
- Le modèle de cette déclaration est fixé par l'administration.
+Le modèle de cette déclaration est fixé par l'administration.
 
 **Notes :**
 
@@ -16101,15 +16101,15 @@ II. – La liste des Etats ou territoires qui ont adopté une réglementation re
 
 ##### Article 223 A
 
-I. – Une société, ci-après désignée par les mots : " société mère ", peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même et les sociétés dont elle détient 95 % au moins du capital de manière continue au cours de l'exercice, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les mots : " sociétés du groupe ", ou de sociétés ou d'établissements stables, ci-après désignés par les mots : " sociétés intermédiaires ", détenus à 95 % au moins par la société mère de manière continue au cours de l'exercice, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires.
+I. – Une société, ci-après désignée par les mots : "société mère", peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même et les sociétés dont elle détient 95 % au moins du capital de manière continue au cours de l'exercice, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les mots : "sociétés du groupe", ou de sociétés ou d'établissements stables, ci-après désignés par les mots : "sociétés intermédiaires", détenus à 95 % au moins par la société mère de manière continue au cours de l'exercice, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires.
 
-Une société, également désignée par les mots : " société mère ", dont le capital est détenu, de manière continue au cours de l'exercice, à 95 % au moins par une société ou un établissement stable soumis à un impôt équivalent à l'impôt sur les sociétés dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, ci-après désigné par les mots : " entité mère non résidente ", directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables détenus à 95 % au moins par l'entité mère non résidente et soumis à un impôt équivalent à l'impôt sur les sociétés dans les mêmes Etats, ci-après désignés par les mots : " sociétés étrangères ", peut aussi se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même et les sociétés détenues par l'entité mère non résidente dans les conditions prévues au premier alinéa du présent I, directement ou indirectement par l'intermédiaire de la société mère, de sociétés étrangères, de sociétés intermédiaires ou de sociétés membres du groupe.
+Une société, également désignée par les mots : "société mère", dont le capital est détenu, de manière continue au cours de l'exercice, à 95 % au moins par une société ou un établissement stable soumis à un impôt équivalent à l'impôt sur les sociétés dans un Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales, ci-après désigné par les mots : "entité mère non résidente", directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables détenus à 95 % au moins par l'entité mère non résidente et soumis à un impôt équivalent à l'impôt sur les sociétés dans les mêmes Etats, ci-après désignés par les mots : "sociétés étrangères", peut aussi se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même et les sociétés détenues par l'entité mère non résidente dans les conditions prévues au premier alinéa du présent I, directement ou indirectement par l'intermédiaire de la société mère, de sociétés étrangères, de sociétés intermédiaires ou de sociétés membres du groupe.
 
 Le capital de la société mère mentionnée au même premier alinéa ne doit pas être détenu à 95 % au moins, directement ou indirectement, par une autre personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun ou selon les modalités prévues à l'article 214. Le capital de l'entité mère non résidente ne doit pas être détenu à 95 % au moins, directement ou indirectement, par une autre personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun ou selon les modalités prévues au même article 214 ou par une autre personne morale soumise à un impôt équivalent à l'impôt sur les sociétés dans un Etat mentionné au deuxième alinéa du présent I. Le capital de la société mère mentionnée au même deuxième alinéa ne doit pas être détenu indirectement par l'entité mère non résidente par l'intermédiaire de sociétés ou d'établissements stables qui peuvent eux-mêmes se constituer seuls redevables de l'impôt sur les sociétés dans les conditions décrites audit deuxième alinéa. Toutefois, le capital de la société mère mentionnée au premier alinéa du présent I peut être détenu indirectement à 95 % ou plus par une autre personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun ou selon les modalités prévues à l'article 214, par l'intermédiaire d'une ou plusieurs personnes morales non soumises à cet impôt dans ces mêmes conditions ou par l'intermédiaire d'une ou plusieurs personnes morales qui y sont soumises dans ces mêmes conditions et dont le capital n'est pas détenu, directement ou indirectement, par cette autre personne morale à 95 % au moins. Le capital de l'entité mère non résidente peut être détenu indirectement à 95 % ou plus par une autre personne morale soumise à un impôt équivalent à l'impôt sur les sociétés dans un Etat mentionné au deuxième alinéa du présent I ou par une autre personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun ou selon les modalités prévues à l'article 214, par l'intermédiaire d'une ou plusieurs personnes morales qui ne sont soumises ni à cet impôt dans ces mêmes conditions, ni à un impôt équivalent dans un Etat mentionné au deuxième alinéa du présent I, ou par l'intermédiaire d'une ou plusieurs personnes morales qui y sont soumises dans ces mêmes conditions et dont le capital n'est pas détenu, directement ou indirectement, par cette autre personne morale à 95 % au moins.
 
-Par exception au premier alinéa, lorsqu'une personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun établit des comptes combinés en application de l'article L. 345-2 du code des assurances, de l'article L. 212-7 du code de la mutualité ou de l'article L. 931-34 du code de la sécurité sociale en tant qu'entreprise combinante, elle peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même, les personnes morales soumises à l'impôt sur les sociétés dans les conditions de droit commun dénuées de capital qui sont membres du périmètre de combinaison et qui ont avec elle, en vertu d'un accord, soit une direction commune, soit des services communs assez étendus pour engendrer un comportement commercial, technique ou financier commun, soit des liens importants et durables en vertu de dispositions réglementaires, statutaires ou contractuelles, et les sociétés dont elle et les personnes morales combinées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les termes : " sociétés du groupe ", ou de sociétés ou d'établissements stables, ci-après désignés par les termes : " sociétés intermédiaires ", dont la société mère et ces mêmes personnes morales combinées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires. Les conditions relatives aux liens entre les personnes morales mentionnées à la phrase précédente et à la détention des sociétés membres du groupe par ces personnes morales s'apprécient de manière continue au cours de l'exercice. Les autres dispositions des premier et troisième alinéas du présent I s'appliquent à la société mère du groupe formé dans les conditions prévues au présent alinéa.
+Par exception au premier alinéa, lorsqu'une personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun établit des comptes combinés en application de l'article L. 345-2 du code des assurances, de l'article L. 212-7 du code de la mutualité ou de l'article L. 931-34 du code de la sécurité sociale en tant qu'entreprise combinante, elle peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même, les personnes morales soumises à l'impôt sur les sociétés dans les conditions de droit commun dénuées de capital qui sont membres du périmètre de combinaison et qui ont avec elle, en vertu d'un accord, soit une direction commune, soit des services communs assez étendus pour engendrer un comportement commercial, technique ou financier commun, soit des liens importants et durables en vertu de dispositions réglementaires, statutaires ou contractuelles, et les sociétés dont elle et les personnes morales combinées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les termes : "sociétés du groupe", ou de sociétés ou d'établissements stables, ci-après désignés par les termes : "sociétés intermédiaires", dont la société mère et ces mêmes personnes morales combinées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires. Les conditions relatives aux liens entre les personnes morales mentionnées à la phrase précédente et à la détention des sociétés membres du groupe par ces personnes morales s'apprécient de manière continue au cours de l'exercice. Les autres dispositions des premier et troisième alinéas du présent I s'appliquent à la société mère du groupe formé dans les conditions prévues au présent alinéa.
 
-Par exception au premier alinéa, lorsqu'une personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun est un organe central mentionné à l'article L. 511-30 du code monétaire et financier ou une caisse départementale ou interdépartementale mentionnée à l'article L. 512-55 du même code titulaire d'un agrément collectif délivré par l'Autorité de contrôle prudentiel et de résolution pour elle-même et pour les caisses locales qui la détiennent, elle peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même, les banques, caisses et sociétés mentionnées aux articles L. 512-11, L. 512-20, L. 512-55, L. 512-60, L. 512-69 et L. 512-86 du même code soumises à l'impôt sur les sociétés dans les conditions de droit commun qui lui sont affiliées au sens de l'article L. 511-31 du même code ou bénéficiant d'un même agrément collectif délivré par l'Autorité de contrôle prudentiel et de résolution, et les sociétés dont elle et les banques, caisses et sociétés précitées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les termes : " sociétés du groupe ", ou de sociétés ou d'établissements stables, ci-après désignés par les termes : " sociétés intermédiaires ", dont la société mère et ces mêmes banques, caisses et sociétés détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires. Les conditions relatives aux liens entre les personnes morales mentionnées à la première phrase et à la détention des sociétés membres du groupe par ces personnes morales s'apprécient de manière continue au cours de l'exercice. Les autres dispositions des premier et troisième alinéas du présent I s'appliquent à la société mère du groupe formé dans les conditions prévues au présent alinéa.
+Par exception au premier alinéa, lorsqu'une personne morale soumise à l'impôt sur les sociétés dans les conditions de droit commun est un organe central mentionné à l'article L. 511-30 du code monétaire et financier ou une caisse départementale ou interdépartementale mentionnée à l'article L. 512-55 du même code titulaire d'un agrément collectif délivré par l'Autorité de contrôle prudentiel et de résolution pour elle-même et pour les caisses locales qui la détiennent, elle peut se constituer seule redevable de l'impôt sur les sociétés dû sur l'ensemble des résultats du groupe formé par elle-même, les banques, caisses et sociétés mentionnées aux articles L. 512-11, L. 512-20, L. 512-55, L. 512-60, L. 512-69 et L. 512-86 du même code soumises à l'impôt sur les sociétés dans les conditions de droit commun qui lui sont affiliées au sens de l'article L. 511-31 du même code ou bénéficiant d'un même agrément collectif délivré par l'Autorité de contrôle prudentiel et de résolution, et les sociétés dont elle et les banques, caisses et sociétés précitées détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés ou d'établissements stables membres du groupe, ci-après désignés par les termes : "sociétés du groupe", ou de sociétés ou d'établissements stables, ci-après désignés par les termes : "sociétés intermédiaires", dont la société mère et ces mêmes banques, caisses et sociétés détiennent 95 % au moins du capital, directement ou indirectement par l'intermédiaire de sociétés du groupe ou de sociétés intermédiaires. Les conditions relatives aux liens entre les personnes morales mentionnées à la première phrase et à la détention des sociétés membres du groupe par ces personnes morales s'apprécient de manière continue au cours de l'exercice. Les autres dispositions des premier et troisième alinéas du présent I s'appliquent à la société mère du groupe formé dans les conditions prévues au présent alinéa.
 
 Pour le calcul du taux de détention du capital, il est fait abstraction, dans la limite de 10 % du capital de la société, des titres émis dans les conditions prévues aux articles L. 225-177 à L. 225-184, L. 225-197-1 à L. 225-197-5, L. 22-10-56 et L. 22-10-59 du code de commerce et aux articles L. 3332-18 à L. 3332-24 du code du travail ou par une réglementation étrangère équivalente ainsi que des titres attribués, après rachat, dans les mêmes conditions, par une société à ses salariés non mandataires. Ce mode particulier de calcul ne s'applique plus à compter de l'exercice au cours duquel le détenteur des titres émis ou attribués dans les conditions qui précèdent cède ses titres ou cesse toute fonction dans la société ou, le cas échéant, dans le groupe de sociétés incluses dans le périmètre du plan d'émission ou d'attribution de ces titres, défini aux articles L. 225-180 ou L. 225-197-2 du code de commerce, aux deuxième à dernier alinéas de l'article L. 3344-1 du code du travail ou par une réglementation étrangère équivalente. Ce mode particulier de calcul cesse également de s'appliquer à compter de l'exercice au cours duquel le détenteur des titres cesse ses fonctions dans une société incluse dans ce périmètre pour les exercer dans une autre société initialement incluse dans ce même périmètre mais qui ne l'est plus au cours de cet exercice. Ce mode particulier de calcul cesse également de s'appliquer à compter de l'exercice au cours duquel la société qui emploie le détenteur des titres sort du périmètre du plan d'émission ou d'attribution des titres défini à la deuxième phrase du présent alinéa. Toutefois, lorsque le mode particulier de calcul du taux de détention du capital cesse de s'appliquer dans les conditions prévues au présent alinéa et qu'il en résulte une participation dans le capital d'une société filiale réduite à moins de 95 %, ce capital est néanmoins réputé avoir été détenu selon les modalités fixées au premier, au deuxième, au quatrième ou au cinquième alinéas du présent I si le pourcentage de 95 % est à nouveau atteint à l'expiration du délai prévu au deuxième alinéa du 1 de l'article 223 pour le dépôt de la déclaration de résultat de l'exercice. Si la cessation de fonction intervient au cours de la période de conservation prévue au septième alinéa du I de l'article L. 225-197-1 du code de commerce ou par une réglementation étrangère équivalente, il continue à être fait abstraction des actions dont la conservation est requise dans les conditions qui précèdent, jusqu'à l'expiration de la période précitée. Pour l'application du présent article, la détention de 95 % au moins du capital d'une société s'entend de la détention en pleine propriété de 95 % au moins des droits à dividendes et de 95 % au moins des droits de vote attachés aux titres émis par cette société. Toutefois, les titres que le constituant a transférés dans un patrimoine fiduciaire dans les conditions prévues à l'article 238 quater B sont également pris en compte pour l'appréciation du seuil de détention du capital à condition que ces titres soient assortis de droits à dividendes et de droits de vote et que le constituant conserve l'exercice des droits de vote ou que le fiduciaire exerce ces droits dans le sens déterminé par le constituant, sous réserve des éventuelles limitations convenues par les parties au contrat établissant la fiducie pour protéger les intérêts financiers du ou des créanciers bénéficiaires de la fiducie.
 
@@ -18885,159 +18885,159 @@ I.-Par dérogation à l'article 223 WA bis, pour les exercices ouverts à compte
 
  |
 
- Exercice ouvert à compter du 31 décembre de l'année
+Exercice ouvert à compter du 31 décembre de l'année
  |
 
- Taux applicable
-
- |
-
- 2023
- |
-
- 10 %
+Taux applicable
 
  |
 
- 2024
+2023
  |
 
- 9,8 %
-
- |
-
- 2025
- |
-
- 9,6 %
+10 %
 
  |
 
- 2026
+2024
  |
 
- 9,4 %
-
- |
-
- 2027
- |
-
- 9,2 %
+9,8 %
 
  |
 
- 2028
+2025
  |
 
- 9,0 %
-
- |
-
- 2029
- |
-
- 8,2 %
+9,6 %
 
  |
 
- 2030
+2026
  |
 
- 7,4 %
-
- |
-
- 2031
- |
-
- 6,6 %
+9,4 %
 
  |
 
- 2032
+2027
  |
 
- 5,8 %
+9,2 %
+
+ |
+
+2028
+ |
+
+9,0 %
+
+ |
+
+2029
+ |
+
+8,2 %
+
+ |
+
+2030
+ |
+
+7,4 %
+
+ |
+
+2031
+ |
+
+6,6 %
+
+ |
+
+2032
+ |
+
+5,8 %
 
  II.-Par dérogation à l'article 223 WA ter, pour les exercices ouverts à compter du 31 décembre des années mentionnées au second alinéa du présent II, le taux de la déduction pour actifs corporels est fixé comme suit :
 
  |
 
- Exercice ouvert à compter du 31 décembre de l'année
+Exercice ouvert à compter du 31 décembre de l'année
  |
 
- Taux applicable
-
- |
-
- 2023
- |
-
- 8 %
+Taux applicable
 
  |
 
- 2024
+2023
  |
 
- 7,8 %
-
- |
-
- 2025
- |
-
- 7,6 %
+8 %
 
  |
 
- 2026
+2024
  |
 
- 7,4 %
-
- |
-
- 2027
- |
-
- 7,2 %
+7,8 %
 
  |
 
- 2028
+2025
  |
 
- 7,0 %
-
- |
-
- 2029
- |
-
- 6,6 %
+7,6 %
 
  |
 
- 2030
+2026
  |
 
- 6,2 %
-
- |
-
- 2031
- |
-
- 5,8 %
+7,4 %
 
  |
 
- 2032
+2027
  |
 
- 5,4 %
+7,2 %
+
+ |
+
+2028
+ |
+
+7,0 %
+
+ |
+
+2029
+ |
+
+6,6 %
+
+ |
+
+2030
+ |
+
+6,2 %
+
+ |
+
+2031
+ |
+
+5,8 %
+
+ |
+
+2032
+ |
+
+5,4 %
 
 **Notes :**
 
@@ -19168,11 +19168,11 @@ Lorsqu'un impôt complémentaire additionnel est affecté à une entité constit
 
 ##### Article 223 WD
 
-Par dérogation au paragraphe 1 de la sous-section 3 de la section III et aux sous-sections 1,2,3 et 5 de la présente section, sur option de l'entité constitutive déclarante au titre d'un exercice, l'impôt complémentaire dû à raison des entités constitutives situées dans un Etat ou territoire est nul si les conditions cumulatives suivantes sont réunies :
+Par dérogation au paragraphe 1 de la sous-section 3 de la section III et aux sous-sections 1, 2, 3 et 5 de la présente section, sur option de l'entité constitutive déclarante au titre d'un exercice, l'impôt complémentaire dû à raison des entités constitutives situées dans un Etat ou territoire est nul si les conditions cumulatives suivantes sont réunies :
 
- 1° La moyenne des chiffres d'affaires cumulés de l'ensemble des entités constitutives situées dans cet Etat ou ce territoire, réduits ou augmentés de tout ajustement effectué conformément à la sous-section 1 de la section III, au titre de cet exercice et des deux exercices précédents, est inférieure à dix millions d'euros ;
+1° La moyenne des chiffres d'affaires cumulés de l'ensemble des entités constitutives situées dans cet Etat ou ce territoire, réduits ou augmentés de tout ajustement effectué conformément à la sous-section 1 de la section III, au titre de cet exercice et des deux exercices précédents, est inférieure à dix millions d'euros ;
 
- 2° Et la moyenne des bénéfices qualifiés nets ou des pertes qualifiées nettes de cet Etat ou ce territoire, au sens du 1° de l'article 223 VK, au titre de cet exercice et des deux exercices précédents, est une perte ou un bénéfice inférieur à un million d'euros.
+2° Et la moyenne des bénéfices qualifiés nets ou des pertes qualifiées nettes de cet Etat ou ce territoire, au sens du 1° de l'article 223 VK, au titre de cet exercice et des deux exercices précédents, est une perte ou un bénéfice inférieur à un million d'euros.
 
 **Notes :**
 
@@ -19296,7 +19296,7 @@ A défaut de désignation d'une entité redevable dans les conditions prévues a
 
 Les entités d'investissement et les entités d'investissement d'assurance mentionnées à l'article 223 WT ainsi que les véhicules de titrisation sont exonérés de l'impôt national complémentaire si aucune entité constitutive du groupe autre qu'une entité d'investissement, qu'une entité d'investissement d'assurance ou qu'un véhicule de titrisation n'est située en France.
 
-V. - Lorsqu'un impôt complémentaire additionnel est appliqué conformément à la sous-section 3 de la section IV à des entités constitutives mentionnées au I du présent article, cet impôt est dû par chaque entité constitutive pour la part qui lui revient conformément aux règles d'affectation prévues au IV du présent article . Cet impôt est considéré comme un impôt national complémentaire pour l'application de l'article 223 WH bis et du premier alinéa de l'article 223 WB bis.
+V. - Lorsqu'un impôt complémentaire additionnel est appliqué conformément à la sous-section 3 de la section IV à des entités constitutives mentionnées au I du présent article, cet impôt est dû par chaque entité constitutive pour la part qui lui revient conformément aux règles d'affectation prévues au IV du présent article. Cet impôt est considéré comme un impôt national complémentaire pour l'application de l'article 223 WH bis et du premier alinéa de l'article 223 WB bis.
 
 VI. - Les coentreprises et leurs filiales au sens de l'article 223 WO sont redevables de l'impôt national complémentaire comme s'il s'agissait d'entités constitutives d'un groupe d'entreprises multinationales ou d'un groupe national distinct. L'impôt national complémentaire est déterminé dans les conditions prévues à l'article 223 WO ter.
 
@@ -22952,7 +22952,7 @@ En cas de sortie anticipée du régime fiscal des sociétés de personnes, quel 
 > Conformément au III B de l’article 12 de la loi n° 2019-486 du 22 mai 2019, ces dispositions s'appliquent aux exercices ouverts à compter du 1er janvier 2019.
 >
 
-> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (V) · LOI n°2019-486 du 22 mai 2019 - art. 12 (V)
+> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (M) · LOI n°2019-486 du 22 mai 2019 - art. 12 (V)
 
 #### XIII : Régime fiscal des sociétés civiles ayant pour objet la construction d'immeubles en vue de la vente
 
