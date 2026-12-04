@@ -104,7 +104,7 @@ II. – (Abrogé)
 
 III. – La part du produit de l'accise sur les énergies mentionnée à l'article L. 312-1 du code des impositions sur les biens et services affectée à chaque région et à la collectivité territoriale de Corse, en application du I de l'article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finances pour 2005 et du I de l'article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, est versée mensuellement à raison d'un douzième de son droit à compensation.
 
-> LOI n°2020-1721 du 29 décembre 2020 - art. 8 (V) · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2020-1721 du 29 décembre 2020 - art. 8 (M) · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Article L4331-3
 
