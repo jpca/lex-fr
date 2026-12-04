@@ -3101,7 +3101,7 @@ d) Un inspecteur de l'agence régionale de santé ayant la qualité de pharmacie
 
 2° Quatre représentants des vétérinaires et des pharmaciens :
 
-a) Deux pharmaciens désignés par le directeur général de l'agence régionale de santé sur proposition, pour l'un, du conseil compétent de l'ordre des pharmaciens, pour l'autre, de l'association de pharmacie rurale ;
+a) Deux pharmaciens désignés par le directeur général de l'agence régionale de santé sur proposition du conseil de l'ordre des pharmaciens territorialement compétent ;
 
 b) Deux vétérinaires désignés par le préfet de région sur proposition du conseil régional de l'ordre des vétérinaires ;
 
@@ -3111,7 +3111,7 @@ Des suppléants des membres désignés aux 2° et 3° sont choisis dans les mêm
 
 Le secrétariat de la commission est assuré par la direction régionale de l'alimentation, de l'agriculture et de la forêt.
 
-> Décret n°2011-1193 du 26 septembre 2011 - art. 1
+> Décret n°2026-1116 du 2 décembre 2026 - art. 1
 
 #### Article D5143-9
 

@@ -7728,7 +7728,7 @@ Le site internet de l'ordre national des pharmaciens et celui du ministère char
 
 > Décret n°2026-137 du 27 février 2026 - art. 1
 
-## Chapitre VI
+## Chapitre VI : Pharmacies à usage intérieur
 
 
 ### Section 1 : Dispositions générales relatives aux pharmacies à usage intérieur
@@ -7748,20 +7748,17 @@ a) Les établissements assurant l'hébergement de personnes âgées dans les con
 
 b) Les établissements assurant l'hébergement des personnes handicapées mineures ou adultes mentionnés aux 2° et 7° du même article ;
 
-c) Les structures dénommées : “ lits halte soins santé ” et “ lits d'accueil médicalisés ” mentionnées au 9° du même article ;
+c) Les structures dénommées : "lits halte soins santé" et "lits d'accueil médicalisés" mentionnées au 9° du même article ;
 
-4° Les groupements de coopération sociale et médico-sociale mentionnés à l' article L. 312-7 du code de l'action sociale et des familles et constitués d'au moins un établissement ou service mentionné au 3° ;
+4° Les groupements de coopération sociale et médico-sociale mentionnés à l'article L. 312-7 du code de l'action sociale et des familles et constitués d'au moins un établissement ou service mentionné au 3° ;
 
-5° Les services d'incendie et de secours mentionnés à l' article R. 1424-1 du code général des collectivités territoriales , le bataillon de marins-pompiers de Marseille mentionné à l'article R. 2513-5 du même code et la brigade de sapeurs-pompiers de Paris mentionné à l' article R. 1321-19 du code de la défense ;
+5° Les services d'incendie et de secours mentionnés à l'article R. 1424-1 du code général des collectivités territoriales, le bataillon de marins-pompiers de Marseille mentionné à l'article R. 2513-5 du même code et la brigade de sapeurs-pompiers de Paris mentionné à l'article R. 1321-19 du code de la défense ;
 
-6° La Pharmacie centrale des armées.
+6° La Pharmacie centrale des armées ;
 
-**Notes :**
+7° Les titulaires de l'autorisation d'activité de médecine nucléaire autres que les établissements, services ou organismes mentionnés au 1°.
 
-> Conformément au I de l'article 2 du décret n° 2021-1954 du 31 décembre 2021, les présentes dispositions entrent en vigueur le 1er juin 2023. Se reporter aux modalités d'application prévues audit article 2.
->
-
-> Décret n°2021-1954 du 31 décembre 2021 - art. 1 · Code de la santé publique - art. R5104-8 (Ab) · Code de la santé publique - art. R5104-8 (M)
+> Décret n°2026-1115 du 2 décembre 2026 - art. 1 · Code de la santé publique - art. R5104-8 (Ab) · Code de la santé publique - art. R5104-8 (M)
 
 #### Sous-section 1 : Dispositions relatives à l'exercice au sein des pharmacies à usage intérieur
 
@@ -8008,14 +8005,14 @@ Les pharmaciens exerçant dans les pharmacies à usage intérieur des établisse
 
 > Décret n°2019-489 du 21 mai 2019 - art. 1 · Code de la santé publique - art. R5104-23 (Ab) · Code de la santé publique - art. R5104-23 (M)
 
-### Section 2 : Dispositions relatives aux pharmacies à usage intérieur des établissements de santé, des hôpitaux des armées, de l'Institution nationale des invalides, des groupements de coopération sanitaire, des installations de chirurgie esthétique, des établissements et services médico-sociaux et des groupements de coopération sociale et médico-sociale
+### Section 2 : Dispositions relatives aux pharmacies à usage intérieur des établissements de santé, des hôpitaux des armées, de l'Institution nationale des invalides, des groupements de coopération sanitaire, des installations de chirurgie esthétique, des titulaires de l'autorisation d'activité de médecine nucléaire, des établissements et services médico-sociaux et des groupements de coopération sociale et médico-sociale
 
 
 #### Article R5126-18
 
-Les dispositions de la présente section sont applicables aux pharmacies à usage intérieur des établissements, services ou organismes mentionnés au 1°, 2°, 3° et 4° de l'article R. 5126-1.
+Les dispositions de la présente section sont applicables aux pharmacies à usage intérieur des établissements, services ou organismes mentionnés au 1°, 2°, 3°, 4° et 7° de l'article R. 5126-1.
 
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2019-489 du 21 mai 2019 - art. 1 · Code de la santé publique - art. R5104-24 (Ab) · Code de la santé publique - art. R5104-24 (M)
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1115 du 2 décembre 2026 - art. 1 · Code de la santé publique - art. R5104-24 (Ab) · Code de la santé publique - art. R5104-24 (M)
 
 #### Sous-section 1 : Missions et activités
 
@@ -8024,9 +8021,11 @@ Les dispositions de la présente section sont applicables aux pharmacies à usag
 
 Les pharmacies à usage intérieur des établissements, services ou organismes mentionnés aux 3° et 4° de l'article R. 5126-1 ne peuvent être autorisées qu'à assurer les activités mentionnées aux 1° et 2° du I de l'article R. 5126-9.
 
- Les pharmacies à usage intérieur des installations mentionnées au 2° de l'article R. 5126-1 ne peuvent être autorisées qu'à assurer les activités mentionnées aux 1°, 2° et 10° du I de l'article R. 5126-9.
+Les pharmacies à usage intérieur des installations mentionnées au 2° de l'article R. 5126-1 ne peuvent être autorisées qu'à assurer les activités mentionnées aux 1°, 2° et 10° du I de l'article R. 5126-9.
 
-> Décret n°2019-489 du 21 mai 2019 - art. 1 · Code de la santé publique - art. R5104-25 (Ab) · Code de la santé publique - art. R5104-25 (M)
+Les pharmacies à usage intérieur des personnes mentionnées au 7° de l'article R. 5126-1 ne peuvent être autorisées qu'à assurer les activités mentionnées aux 1° à 4°, 6° et 7° du I de l'article R. 5126-9.
+
+> Décret n°2026-1115 du 2 décembre 2026 - art. 1 · Code de la santé publique - art. R5104-25 (Ab) · Code de la santé publique - art. R5104-25 (M)
 
 ##### Article R5126-20
 
@@ -8141,7 +8140,7 @@ Elle est accompagnée d'un dossier comportant les renseignements suivants :
 
 ##### Article R5126-28
 
-I.-Pour les établissements, les services ou les organismes mentionnés aux 1°, 2°, 3° ou 4° de l'article R. 5126-1, à l'exception des hôpitaux des armées et de l'Institution nationale des invalides, la demande prévue à l'article R. 5126-27 est adressée, par tout moyen donnant date certaine à la réception de la demande, au directeur général de l'agence régionale de santé territorialement compétente.
+I.-Pour les établissements, les services ou les organismes mentionnés aux 1°, 2°, 3°, 4° et 7° de l'article R. 5126-1, à l'exception des hôpitaux des armées et de l'Institution nationale des invalides, la demande prévue à l'article R. 5126-27 est adressée, par tout moyen donnant date certaine à la réception de la demande, au directeur général de l'agence régionale de santé territorialement compétente.
 
 L'autorisation est délivrée par ce dernier après avis du conseil central compétent de l'ordre national des pharmaciens. Le conseil compétent est saisi par tout moyen donnant date certaine à la réception de la saisine. Si l'ordre national des pharmaciens n'a pas donné son avis dans un délai de trois mois à compter de la date de réception de la saisine, le directeur général de l'agence régionale de santé peut statuer.
 
@@ -8161,12 +8160,7 @@ II.-L'autorisation mentionne :
 
 6° Le cas échéant, la durée de l'autorisation pour les missions mentionnées au I de l'article L 5126-8 dans le respect des dispositions de l'article R 5126-35.
 
-**Notes :**
-
-> Conformément au I de l'article 2 du décret n° 2021-1954 du 31 décembre 2021, les présentes dispositions entrent en vigueur le 1er juin 2023. Se reporter aux modalités d'application prévues audit article 2.
->
-
-> Décret n°2004-802 du 29 juillet 2004 · Décret n°2021-1954 du 31 décembre 2021 - art. 1 · Code de la santé publique - art. R5104-33 (Ab) · Code de la santé publique - art. R5104-33 (M)
+> Décret n°2004-802 du 29 juillet 2004 · Décret n°2026-1115 du 2 décembre 2026 - art. 1 · Code de la santé publique - art. R5104-33 (Ab) · Code de la santé publique - art. R5104-33 (M)
 
 ##### Article R5126-29
 
@@ -8379,7 +8373,7 @@ Sous réserve des dispositions de l'article R. 5126-46, le pharmacien chargé de
 
 > Décret n°2004-802 du 29 juillet 2004 · Décret n°2019-489 du 21 mai 2019 - art. 1 · Code de la santé publique - art. R5104-52 (Ab) · Code de la santé publique - art. R5104-52 (M)
 
-##### Paragraphe 3 : Etablissements de santé privés, établissements médico-sociaux privés, installations de chirurgie esthétique et groupements de coopération sanitaire, groupements de coopération sociale et médico-sociale dotés de la personnalité morale de droit privé
+##### Paragraphe 3 : Etablissements de santé privés, établissements médico-sociaux privés, installations de chirurgie esthétique et groupements de coopération sanitaire, autres personnes privées titulaires de l'autorisation d'activité de médecine nucléaire, groupements de coopération sociale et médico-sociale dotés de la personnalité morale de droit privé
 
 
 ###### Article R5126-49
