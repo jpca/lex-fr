@@ -193,7 +193,7 @@ IV.-Une personne ne peut bénéficier de l'exonération mentionnée au I pendant
 > Conformément au B du V de l'article 23 de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant du A du II du même article, entrent en vigueur le 1er janvier 2026 et s'appliquent aux cotisations et contributions dues au titre des périodes d'activités courant à compter de cette date.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 23 (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 23 (M)
 
 #### Article L131-6-5
 
