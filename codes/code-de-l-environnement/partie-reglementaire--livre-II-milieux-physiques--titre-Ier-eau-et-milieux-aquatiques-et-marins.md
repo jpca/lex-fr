@@ -5689,7 +5689,7 @@ Le préfet coordonnateur de bassin peut déléguer sa compétence à un préfet 
 
 III.-Le préfet coordonnateur de bassin pilote et coordonne également une stratégie précisant l'opportunité de mener, sur certains des sous-bassins ou fractions de sous-bassins mentionnés au II, des évaluations des volumes pouvant être disponibles pour les usages anthropiques hors période de basses eaux, au regard du régime hydrologique et dans le respect du bon fonctionnement des milieux aquatiques, des équilibres naturels et des objectifs du schéma directeur d'aménagement et de gestion des eaux. Lorsque qu'elles sont réalisées, ces évaluations respectent les conditions méthodologiques d'élaboration, de révision et de gouvernance précisées au II.
 
-> Code rural R213-14 · Décret n°2005-636 du 30 mai 2005 - art. 3, v. init · Décret n°2005-636 du 30 mai 2005 - art. 3 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2022-1078 du 29 juillet 2022 - art. 3 · Code rural - art. R*213-14 (Ab)
+> Décret n°2005-636 du 30 mai 2005 - art. 3, v. init · Décret n°2005-636 du 30 mai 2005 - art. 3 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2022-1078 du 29 juillet 2022 - art. 3 · Code rural - art. R*213-14 (Ab) · Code rural R213-14
 
 #### Article R213-15
 
