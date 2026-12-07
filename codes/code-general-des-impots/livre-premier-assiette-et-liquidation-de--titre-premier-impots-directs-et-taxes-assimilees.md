@@ -5330,7 +5330,7 @@ Les pertes subies lors des cessions définies à l'article 124 B sont exclusivem
 > Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, art. 17 III : Ces dispositions s'appliquent aux gains réalisés et aux distributions perçues à compter du 1er janvier 2013.
 >
 
-> CGI 94 B al. 2 · CGI 94 C · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> CGI 94 B al. 2 · CGI 94 C · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### Article 124 D
 
@@ -9934,7 +9934,7 @@ Sont considérés comme étant à la charge du contribuable, que celle-ci soit e
 
 Tout contribuable peut considérer comme étant à sa charge, au sens de l'article 196, à la condition qu'elles vivent sous son toit, les personnes titulaires de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.
 
-> Décret 2001-435 2001-06-21 · LOI n°2016-1321 du 7 octobre 2016 - art. 107 (V)
+> LOI n°2016-1321 du 7 octobre 2016 - art. 107 (V) · Décret 2001-435 2001-06-21
 
 ##### Article 196 B
 
@@ -10443,7 +10443,7 @@ Les dispositions du 5 du I de l'article 197 sont applicables.
 > (1) Ces dispositions s'appliquent pour l'imposition des revenus des années 2003 et suivantes.
 >
 
-> Loi - art. 30 (V) JORF 31 décembre 2002 · Loi 2002-1576 2002-12-30 art. 30 VIII · Edition du 1er janvier 2003 · Instruction 2000-02-04 5B-8-00
+> Loi - art. 30 (V) JORF 31 décembre 2002 · Edition du 1er janvier 2003 · Instruction 2000-02-04 5B-8-00 · Loi 2002-1576 2002-12-30 art. 30 VIII
 
 ##### 9° : Réduction d'impôt accordée au titre de certaines primes d'assurances
 
@@ -10934,8 +10934,7 @@ b) A la somme des réductions d'impôt sur le revenu mentionnées aux articles 1
 
 ###### Article 199 undecies E
 
-Les présidents des conseils régionaux d'outre-mer, de l'assemblée territoriale de Wallis-et-Futuna, du conseil départemental de Mayotte, des conseils territoriaux de Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin et des gouvernements de la Nouvelle-Calédonie et de la Polynésie française sont informés, par les personnes qui réalisent sur le territoire de leur collectivité territoriale des investissements bénéficiant des dispositions prévues aux articles 199 undecies A,
-199 undecies B, 199 undecies C, 217 undecies , 217 duodecies, 244 quater W, 244 quater X et 244 quater Y de la nature, du lieu de situation, des modalités de financement et des conditions d'exploitation de ces investissements. Ils peuvent émettre un avis simple sur les opérations d'investissement qui nécessitent un agrément préalable du ministre chargé du budget. Lorsque les investissements sont réalisés par des personnes morales en vue d'être donnés en location, la déclaration indique l'identité du locataire et, dans les cas prévus par la loi, le montant de la fraction de l'aide fiscale rétrocédée à ce dernier.
+Les présidents des conseils régionaux d'outre-mer, de l'assemblée territoriale de Wallis-et-Futuna, du conseil départemental de Mayotte, des conseils territoriaux de Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin et des gouvernements de la Nouvelle-Calédonie et de la Polynésie française sont informés, par les personnes qui réalisent sur le territoire de leur collectivité territoriale des investissements bénéficiant des dispositions prévues aux articles 199 undecies A, 199 undecies B, 199 undecies C, 217 undecies , 217 duodecies, 244 quater W, 244 quater X et 244 quater Y de la nature, du lieu de situation, des modalités de financement et des conditions d'exploitation de ces investissements. Ils peuvent émettre un avis simple sur les opérations d'investissement qui nécessitent un agrément préalable du ministre chargé du budget. Lorsque les investissements sont réalisés par des personnes morales en vue d'être donnés en location, la déclaration indique l'identité du locataire et, dans les cas prévus par la loi, le montant de la fraction de l'aide fiscale rétrocédée à ce dernier.
 
 **Notes :**
 
@@ -11139,7 +11138,7 @@ I. - L'article 199 terdecies-0 A s'applique, sous réserve des II à IV du prés
 
 2° Des sociétés mentionnées au premier alinéa du D du I de l'article 199 terdecies-0 A qui souscrivent au capital des entreprises mentionnées au 1° du présent I.
 
-Il s'applique également, dans les mêmes conditions, aux souscriptions en numéraire de parts de fonds communs de placement dans l'innovation mentionnés à l'Ancrearticle L. 214-30 du code monétaire et financierAncre ou d'un organisme similaire d'un autre Etat membre de l'Union européenne ou d'un Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales qui sont investies en titres d'entreprises mentionnées au 1° du présent I et qui remplissent les conditions prévues aux 1° à 3° du A et aux C à E du VI de l'article 199 terdecies-0 A.
+Il s'applique également, dans les mêmes conditions, aux souscriptions en numéraire de parts de fonds communs de placement dans l'innovation mentionnés à l'article L. 214-30 du code monétaire et financier ou d'un organisme similaire d'un autre Etat membre de l'Union européenne ou d'un Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales qui sont investies en titres d'entreprises mentionnées au 1° du présent I et qui remplissent les conditions prévues aux 1° à 3° du A et aux C à E du VI de l'article 199 terdecies-0 A.
 
 II. - A. - Par dérogation au A du I de l'article 199 terdecies-0 A, le taux de la réduction d'impôt est porté à 30 % pour les souscriptions mentionnées au I du présent article.
 
@@ -11475,7 +11474,7 @@ I. Les versements de sommes d'argent et l'attribution de biens ou de droits effe
 
 La réduction d'impôt est égale à 25 % du montant des versements effectués, des biens ou des droits attribués, retenu pour la valeur fixée dans la convention de divorce par consentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats, déposé au rang des minutes d'un notaire, ou dans la convention de divorce homologuée par le juge ou par le jugement de divorce, et dans la limite d'un plafond égal à 30 500 € apprécié par rapport à la période mentionnée au premier alinéa.
 
-Lorsque la prestation compensatoire prend la forme d'une rente conformément aux dispositions des articles 276,278 et 279-1 du code civil, la substitution d'un capital aux arrérages futurs, versé ou attribué sur une période au plus égale à douze mois à compter de la date à laquelle le jugement prononçant la conversion est passé en force de chose jugée, ouvre également droit à la réduction d'impôt. Son assiette est alors égale au capital total reconstitué limité à 30 500 € et retenu dans la proportion qui existe entre le capital dû à la date de la conversion et le capital total reconstitué à cette même date. Le capital total reconstitué s'entend de la valeur du capital versé ou attribué à la date de conversion, majoré de la somme des rentes versées jusqu'au jour de la conversion et revalorisées en fonction de la variation de l'indice moyen annuel des prix à la consommation constatée entre l'année de versement de la rente et celle de la conversion.
+Lorsque la prestation compensatoire prend la forme d'une rente conformément aux dispositions des articles 276, 278 et 279-1 du code civil, la substitution d'un capital aux arrérages futurs, versé ou attribué sur une période au plus égale à douze mois à compter de la date à laquelle le jugement prononçant la conversion est passé en force de chose jugée, ouvre également droit à la réduction d'impôt. Son assiette est alors égale au capital total reconstitué limité à 30 500 € et retenu dans la proportion qui existe entre le capital dû à la date de la conversion et le capital total reconstitué à cette même date. Le capital total reconstitué s'entend de la valeur du capital versé ou attribué à la date de conversion, majoré de la somme des rentes versées jusqu'au jour de la conversion et revalorisées en fonction de la variation de l'indice moyen annuel des prix à la consommation constatée entre l'année de versement de la rente et celle de la conversion.
 
 Lorsque le versement des sommes d'argent, l'attribution de biens ou de droits s'effectuent sur l'année au cours de laquelle la convention de divorce par consentement mutuel prenant la forme d'un acte sous signature privée contresigné par avocats, déposé au rang des minutes d'un notaire, a acquis force exécutoire ou de l'année au cours de laquelle le jugement de divorce, que celui-ci résulte ou non d'une demande conjointe, ou le jugement prononçant la conversion de rente en capital, sont passés en force de chose jugée et l'année suivante, le montant ouvrant droit à réduction d'impôt au titre de la première année ne peut excéder le montant du plafond mentionné au deuxième alinéa multiplié par le rapport existant entre le montant des versements de sommes d'argent, des biens ou des droits attribués au cours de l'année considérée, et le montant total du capital tel que celui-ci a été fixé dans le jugement de divorce ou le jugement prononçant la conversion que le débiteur de la prestation compensatoire s'est engagé à effectuer sur la période mentionnée au premier alinéa.
 
@@ -12301,7 +12300,7 @@ Sous réserve des dérogations prévues à l'article 204 C, donnent lieu à l'ap
 > Conformément au II de l'article 3 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions s'appliquent aux revenus perçus à compter du 1er janvier 2023.
 >
 
-> Décret n°92-836 du 27 août 1992 · LOI n°2022-1726 du 30 décembre 2022 - art. 3 (V)
+> Décret n° 92-836 du 27 août 1992 · LOI n°2022-1726 du 30 décembre 2022 - art. 3 (V)
 
 #### Article 204 C
 
@@ -13184,7 +13183,7 @@ b. Des produits ou avances qu'elles consentent à ces mêmes sociétés. Toutefo
 > Les dispositions du II sont applicables aux exercices clos à compter du 31 décembre 1985.
 >
 
-> Edition du 15 juillet 1985 · Loi n°84-1208 du 29 décembre 1984 - art. 11 (V) JORF 30 décembre 1984 en vigueur le 1er janvier 1985 · Décret 85-1007 1985-09-24
+> Loi n°84-1208 du 29 décembre 1984 - art. 11 (V) JORF 30 décembre 1984 en vigueur le 1er janvier 1985 · Décret 85-1007 1985-09-24 · Edition du 15 juillet 1985
 
 ##### Article 208 C
 
@@ -13528,10 +13527,8 @@ II. – Le résultat imposable provenant des opérations directement liées à l
  |
 
 TONNAGE
-
- (en unités du système de
-
- jaugeage universel)
+(en unités du système de
+jaugeage universel)
 
  |
 
@@ -13552,8 +13549,7 @@ Plus de 25 000
  |
 
 Montant
-
- (en euros)
+(en euros)
 
  |
 
@@ -14793,8 +14789,9 @@ Par dérogation aux dispositions de l'article 219, le taux de l'impôt sur les s
 
 a. Les produits des titres de créances mentionnés au premier alinéa de l'article 124 B ;
 
-b. Les revenus des titres émis à compter du 1er janvier 1987 tels qu'ils sont définis aux articles 118,119,
-238 septies A, 238 septies B et 238 septies E.
+b. Les revenus des titres émis à compter du 1er janvier 1987 tels qu'ils sont définis aux articles 118, 119,
+238 septies A,
+238 septies B et 238 septies E.
 
 2° Ce taux est fixé à 15 % pour les dividendes.
 
