@@ -3,7 +3,7 @@ code: "Code de l'organisation judiciaire"
 cid_texte: LEGITEXT000006071164
 section: "partie-reglementaire — livre-Ier-dispositions-communes-aux-juri — titre-II-regles-generales-d-organisation-et-de-fonctionnemen"
 version_du: 2026-09-01
-articles: 62
+articles: 64
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -857,3 +857,27 @@ L'assemblée générale de la juridiction d'outre-mer ou de Corse, et de la juri
 Un bilan annuel des délégations décidées par le premier président ou le procureur général est communiqué au garde des sceaux, ministre de la justice.
 
 > Décret n°2024-637 du 28 juin 2024 - art. 15
+
+### Article R125-3
+
+Lorsqu'en application de l'article L. 125-2, un moyen de communication audiovisuelle est mis en œuvre pour la tenue d'une audience ou d'un délibéré, la répartition des diligences du service de greffe est fixée conjointement par le premier président de la cour d'appel dans le ressort de laquelle est située la juridiction depuis laquelle le magistrat temporairement affecté participe à l'audience ou au délibéré, le procureur général près cette cour, le président du tribunal supérieur d'appel de Saint-Pierre-et-Miquelon et le procureur de la République près ce tribunal. Ces derniers déterminent également, chacun pour ce qui le concerne, les modalités de l'installation du matériel nécessaire à la transmission.
+
+Tout magistrat temporairement affecté qui participe à une audience ou à un délibéré par un moyen de communication audiovisuelle se trouve, selon le cas, dans une salle d'audience ou dans une salle de délibéré. Il dispose des pièces du dossier qu'il estime nécessaires au jugement de l'affaire.
+
+Les deuxième à quatrième alinéas de l'article R. 111-7 sont applicables.
+
+Les fonctionnaires du ministère de la justice et autres agents titulaires et contractuels mentionnés au quatrième alinéa de l'article R. 111-7 n'assistent pas au délibéré.
+
+> Décret n°2026-1121 du 3 décembre 2026 - art. 1
+
+### Article R125-4
+
+Les procédures d'urgence mentionnées au b du 2° du I de l'article L. 125-2 sont :
+
+1° Les procédures de référé ;
+
+2° Les procédures à jour fixe et les procédures accélérées au fond dans lesquelles l'assignation à heure indiquée a été autorisée en application du 5° de l'article 481-1 du code de procédure civile ;
+
+3° Les procédures dans lesquelles le juge est tenu de statuer dans un délai qui n'excède pas trois mois.
+
+> Décret n°2026-1121 du 3 décembre 2026 - art. 1
