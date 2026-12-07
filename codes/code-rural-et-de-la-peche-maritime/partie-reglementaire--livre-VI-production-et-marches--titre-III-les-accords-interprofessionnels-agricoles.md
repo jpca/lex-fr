@@ -120,18 +120,15 @@ Le médiateur en transmet une copie au président du comité.
 
 ###### Article R631-4-5
 
-A peine d'irrecevabilité, les parties doivent saisir le comité dans un délai d'un mois franc à compter de la réception de la notification du constat d'échec de la médiation.
+Sous peine d'irrecevabilité, les parties doivent saisir le comité dans le délai d'un mois franc prévu par l'article L. 631-28.
 
-**Notes :**
+Le premier alinéa s'applique aux saisines effectuées en application du II bis de l'article L. 631-24, même si le délai de quinze jours est dépassé.
 
-> Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.
->
-
-> Décret n°2026-578 du 30 juin 2026 - art. 5
+> Décret n°2026-1122 du 3 décembre 2026 - art. 1
 
 ###### Article R631-4-6
 
-La recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties.
+Sauf lorsque la saisine est effectuée en application du II bis de l'article L. 631-24, la recevabilité de la saisine du comité est subordonnée à l'information préalable, par la partie qui en est l'auteure, des autres parties.
 
 L'information préalable est faite par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de la date de réception de cette information. La condition de recevabilité énoncée à l'alinéa précédent est satisfaite dès l'envoi de cette information préalable par la partie qui saisit le comité.
 
@@ -139,12 +136,7 @@ Si le comité a été saisi avant l'envoi de cette information, l'enregistrement
 
 Le président du comité informe le médiateur de cette saisine par tout moyen permettant d'attester de la date de réception de cette information.
 
-**Notes :**
-
-> Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.
->
-
-> Décret n°2026-578 du 30 juin 2026 - art. 5
+> Décret n°2026-1122 du 3 décembre 2026 - art. 1
 
 ###### Article R631-4-7
 
@@ -309,14 +301,9 @@ Dans ce cas, la partie qui a invoqué le secret met à la disposition des autres
 
 ###### Article R631-4-17
 
-Le comité réuni pour statuer sur un litige est composé de ses cinq membres titulaires. En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.
+Le comité délibère dans les conditions prévues au deuxième alinéa de l'article L. 631-28-2. En cas d'indisponibilité d'un membre titulaire, ou si celui-ci est tenu de se déporter en raison d'un risque de conflit d'intérêts, il est remplacé par son suppléant.
 
-**Notes :**
-
-> Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.
->
-
-> Décret n°2026-578 du 30 juin 2026 - art. 5
+> Décret n°2026-1122 du 3 décembre 2026 - art. 1
 
 ###### Article R631-4-18
 
@@ -383,12 +370,9 @@ Les décisions du comité sont motivées
 
 Elles sont notifiées aux parties et au médiateur par lettre recommandée avec demande d'avis de réception ou par tout autre moyen permettant d'attester de leur date de réception.
 
-**Notes :**
+Elles sont notifiées aux ministres chargés de l'agriculture et de l'économie. Le comité peut également les notifier aux représentants de l'Etat dans la région et dans le département dans lesquels les parties sont domiciliées.
 
-> Conformément au I de l'article 6 du décret n° 2026-578 du 30 juin 2026, ces dispositions, dans leur rédaction résultant du présent décret s'appliquent aux saisines du comité de règlement des différends commerciaux agricoles résultant d'un constat d'échec de la médiation opérée par le médiateur des relations commerciales agricoles à une date postérieure à la publication dudit décret.
->
-
-> Décret n°2026-578 du 30 juin 2026 - art. 5
+> Décret n°2026-1122 du 3 décembre 2026 - art. 1
 
 ###### Article R631-4-23
 
