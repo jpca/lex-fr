@@ -4701,7 +4701,7 @@ L'état écologique, apprécié pour chaque catégorie de masses d'eau de surfac
 
 L'état chimique des eaux de surface est considéré comme bon lorsque les concentrations en polluants ne dépassent pas les normes de qualité environnementale.
 
-> Décret 2005-475 2005-05-16 art. 10 · Décret n°2005-475 du 16 mai 2005 - art. 10 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2018-847 du 4 octobre 2018 - art. 5 · Code rural R212-10 · Code rural - art. R*212-10 (Ab)
+> Décret 2005-475 2005-05-16 art. 10 · Décret n°2005-475 du 16 mai 2005 - art. 10 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2018-847 du 4 octobre 2018 - art. 5 · Code rural - art. R*212-10 (Ab) · Code rural R212-10
 
 ##### Article R212-11
 
@@ -5689,7 +5689,7 @@ Le préfet coordonnateur de bassin peut déléguer sa compétence à un préfet 
 
 III.-Le préfet coordonnateur de bassin pilote et coordonne également une stratégie précisant l'opportunité de mener, sur certains des sous-bassins ou fractions de sous-bassins mentionnés au II, des évaluations des volumes pouvant être disponibles pour les usages anthropiques hors période de basses eaux, au regard du régime hydrologique et dans le respect du bon fonctionnement des milieux aquatiques, des équilibres naturels et des objectifs du schéma directeur d'aménagement et de gestion des eaux. Lorsque qu'elles sont réalisées, ces évaluations respectent les conditions méthodologiques d'élaboration, de révision et de gouvernance précisées au II.
 
-> Décret n°2005-636 du 30 mai 2005 - art. 3, v. init · Décret n°2005-636 du 30 mai 2005 - art. 3 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2022-1078 du 29 juillet 2022 - art. 3 · Code rural - art. R*213-14 (Ab) · Code rural R213-14
+> Code rural R213-14 · Décret n°2005-636 du 30 mai 2005 - art. 3, v. init · Décret n°2005-636 du 30 mai 2005 - art. 3 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2022-1078 du 29 juillet 2022 - art. 3 · Code rural - art. R*213-14 (Ab)
 
 #### Article R213-15
 
