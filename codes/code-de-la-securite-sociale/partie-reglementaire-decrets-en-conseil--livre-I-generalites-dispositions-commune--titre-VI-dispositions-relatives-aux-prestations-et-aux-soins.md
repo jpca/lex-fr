@@ -2870,16 +2870,11 @@ b) Un membre suppléant appelé à remplacer un des membres titulaires mentionn�
 
 3° Six membres ayant voix consultative :
 
-a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de l'offre de soins, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
+a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de la recherche, de l'innovation et du numérique en santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
 
 b) Les directeurs de la Caisse nationale de l'assurance maladie, de la Caisse centrale de la mutualité sociale agricole et de l'Union nationale des caisses d'assurance maladie, ou leurs représentants, qu'ils désignent.
 
-**Notes :**
-
-> Conformément à l'article 2 I du décret n° 2018-444 du 4 juin 2018, les présentes dispositions s'appliquent à compter du prochain renouvellement de la commission d'évaluation économique et de santé publique suivant la publication dudit décret.
->
-
-> Décret n°2020-1090 du 25 août 2020 - art. 1 · Code de la sécurité sociale. - art. R161-71-3 (M)
+> Décret n°2026-1127 du 4 décembre 2026 - art. 2 · Code de la sécurité sociale. - art. R161-71-3 (M)
 
 ##### Article R161-71-2
 
@@ -8590,18 +8585,13 @@ b) Un membre suppléant appelé à remplacer un des membres titulaires mentionn�
 
 3° Six membres ayant une voix consultative :
 
-a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de l'offre de soins, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
+a) Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de la recherche, de l'innovation et du numérique en santé, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
 
 b) Les directeurs de la Caisse nationale de l'assurance maladie et de la caisse centrale de la Mutualité sociale agricole, ou leurs représentants, qu'ils désignent.
 
 II.-La commission peut également entendre toute personne qualifiée ou tout expert dont elle juge l'audition utile.
 
-**Notes :**
-
-> Conformément à l'article 2 III du décret n° 2018-444 du 4 juin 2018, les présentes dispositions s'appliquent à compter du prochain renouvellement de la commission de la transparence suivant la publication dudit décret.
->
-
-> Décret n°2020-1090 du 25 août 2020 - art. 1 · Code de la sécurité sociale. - art. R163-10 (M) · Code de la sécurité sociale. - art. R163-10 (T) · Code de la sécurité sociale. - art. R163-13 (T) · Code de la sécurité sociale. - art. R163-17 (T) · Code de la sécurité sociale. - art. R163-17 (V)
+> Décret n°2026-1127 du 4 décembre 2026 - art. 2 · Code de la sécurité sociale. - art. R163-10 (M) · Code de la sécurité sociale. - art. R163-10 (T) · Code de la sécurité sociale. - art. R163-13 (T) · Code de la sécurité sociale. - art. R163-17 (T) · Code de la sécurité sociale. - art. R163-17 (V)
 
 #### Article R163-16
 
@@ -9728,7 +9718,7 @@ b) Un membre suppléant appelé à remplacer le membre titulaire mentionné au 2
 
 C.-Sept membres ayant une voix consultative :
 
-1° Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de l'offre de soins et le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
+1° Le directeur de la sécurité sociale, le directeur général de la santé, le directeur général de la recherche, de l'innovation et du numérique en santé et le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, ou leurs représentants, qu'ils désignent, chacun d'eux pouvant se faire accompagner par une personne de ses services ;
 
 2° Les directeurs de la Caisse nationale de l'assurance maladie, de la Caisse centrale de la mutualité sociale agricole et de l'Union nationale des caisses d'assurance maladie, ou leurs représentants, qu'ils désignent.
 
@@ -9740,12 +9730,7 @@ B.-Le directeur central du service de santé des armées, lorsque la commission 
 
 III.-La commission entend, chaque fois que de besoin, un représentant du laboratoire national d'essai ou du centre d'études et de recherche sur l'appareillage des handicapés. Elle peut également entendre toute personne qualifiée ou tout expert dont elle juge l'audition utile.
 
-**Notes :**
-
-> Conformément à l'article 2 IV du décret n° 2018-444 du 4 juin 2018, les présentes dispositions s'appliquent à compter du prochain renouvellement de la commission nationale d'évaluation des dispositifs médicaux et des technologies de santé suivant la publication dudit décret.
->
-
-> Décret n°81-460 du 8 mai 1981 - art. 18 (Ab) · Décret n°2020-1090 du 25 août 2020 - art. 1
+> Décret n°81-460 du 8 mai 1981 - art. 18 (Ab) · Décret n°2026-1127 du 4 décembre 2026 - art. 2
 
 #### Article R165-19
 
