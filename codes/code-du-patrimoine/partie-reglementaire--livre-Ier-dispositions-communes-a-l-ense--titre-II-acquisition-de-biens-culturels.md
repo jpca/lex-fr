@@ -3,7 +3,7 @@ code: "Code du patrimoine"
 cid_texte: LEGITEXT000006074236
 section: "partie-reglementaire — livre-Ier-dispositions-communes-a-l-ense — titre-II-acquisition-de-biens-culturels"
 version_du: 2025-09-01
-articles: 22
+articles: 26
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074236/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -199,6 +199,60 @@ Dans les cas prévus aux articles R. 123-6 et R. 123-7, il est fait mention de c
 
 ## Chapitre IV : Annulation de l'acquisition d'un bien culturel en raison de son origine illicite
 
+
+### Article R124-1
+
+Lorsqu'une personne publique autre que l'Etat entend introduire l'action en nullité prévue à l'article L. 124-1, elle saisit pour avis préalable le ministre chargé de la culture.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 3
+
+### Article R124-2
+
+Préalablement à l'introduction de toute action en nullité sur le fondement de l'article L. 124-1, le ministre chargé de la culture en informe :
+
+1° L'Etat d'origine du bien culturel concerné, par voie diplomatique ;
+
+2° Le cas échéant, la personne qu'il regarde comme le propriétaire légitime du bien culturel concerné.
+
+Il informe également les personnes mentionnées aux 1° et 2° de la faculté dont elles disposent de demander à la personne publique propriétaire du bien de solliciter du juge qui, le cas échéant, sera saisi de la demande de nullité prévue à l'article L. 124-1, d'ordonner la restitution de ce bien sur le fondement du deuxième alinéa de ce même article.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 3
+
+### Article R124-3
+
+I. − La demande de restitution d'un bien culturel formée sur le fondement du deuxième alinéa de l'article L. 124-1 comporte :
+
+1° La désignation du bien culturel qui en est l'objet et le lieu de sa conservation ;
+
+2° Tout élément de nature établir que les conditions mentionnées à l'article L. 124-1 sont réunies.
+
+II. − La demande est adressée au ministre chargé de la culture, qui la transmet, le cas échéant :
+
+1° A la personne publique, autre que l'Etat, propriétaire du bien ;
+
+2° Selon le cas, au ministre ayant autorité sur le service affectataire du bien ou au ministre de tutelle de l'établissement public affectataire de ce bien.
+
+Lorsque la demande émane d'un Etat, elle est transmise par la voie diplomatique.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 3
+
+### Article R124-4
+
+I. − La personne publique propriétaire du bien concerné autre que l'Etat associe à l'examen des conditions d'appropriation de ce bien le ministre chargé de la culture, ainsi que, le cas échéant, l'affectataire du bien.
+
+A l'issue de cet examen, le ministre chargé de la culture émet un avis qu'il communique à la personne publique propriétaire du bien et, le cas échéant, au ministre de tutelle de l'établissement public propriétaire du bien.
+
+Dans le cas où la personne publique propriétaire du bien décide d'introduire l'action en nullité prévue à l'article L. 124-1 ou lorsqu'elle décide de s'en abstenir, elle en informe le ministre chargé de la culture.
+
+II. - Dans le cas où l'Etat est propriétaire du bien concerné, le ministre chargé de la culture associe à l'examen des conditions d'appropriation du bien, selon le cas, le ministre ayant autorité sur le service affectataire ou l'établissement public affectataire et le ministre de tutelle de cet établissement.
+
+III. − L'avis et la décision mentionnés respectivement aux deuxième et troisième alinéas du I sont notifiés par le ministre chargé de la culture :
+
+1° A l'Etat d'origine du bien culturel concerné, par voie diplomatique ;
+
+2° Le cas échéant, à la personne qu'il regarde comme son propriétaire légitime.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 3
 
 ## Chapitre V : Transfert de propriété de biens culturels entre personnes publiques
 

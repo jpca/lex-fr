@@ -3,7 +3,7 @@ code: "Code du patrimoine"
 cid_texte: LEGITEXT000006074236
 section: "partie-reglementaire — livre-Ier-dispositions-communes-a-l-ense — titre-Ier-protection-des-biens-culturels"
 version_du: 2025-09-01
-articles: 132
+articles: 136
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074236/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1423,6 +1423,53 @@ Tout décret en Conseil d'Etat pris sur le fondement de l'article L. 115-8, ou t
 Le rapport du comité scientifique est rendu public sous réserve de l'accord de l'Etat demandeur. Cette publication s'effectue sur le site internet du ministère chargé de la culture, dans un délai de deux mois à compter de la notification prévue à l'article R. 115-13. Les éléments permettant d'identifier les personnes physiques mentionnées dans l'avis sont occultés si leur divulgation est de nature à porter atteinte au respect de la vie privée de ces personnes ou de leur entourage.
 
 > Décret n°2024-632 du 28 juin 2024 - art. 1
+
+### Section 4 : Biens culturels ayant fait l'objet d'une appropriation illicite
+
+
+#### Article R115-15
+
+La demande de restitution d'un bien culturel formée par un Etat étranger sur le fondement de l'article L. 115-10 est adressée au ministre chargé de la culture et transmise par la voie diplomatique.
+
+L'Etat étranger indique dans sa demande :
+
+1° La désignation et le lieu de conservation du bien dont la restitution est demandée ainsi que tout élément permettant de préciser l'objet de la demande ;
+
+2° Tout élément utile à l'instruction de la demande et à la vérification de la réunion des conditions mentionnées à l'article L. 115-11.
+
+Dans le cas où le bien culturel concerné relève des collections conservées par le service d'un ministère autre que le ministère chargé de la culture, par un établissement public national ou dans le cas où il appartient à une personne publique autre que l'Etat, le ministre chargé de la culture informe, dans les meilleurs délais, selon le cas, le ministre ayant autorité sur le service affectataire, le ou les ministres de tutelle de l'établissement public ou la personne publique concernée.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 1
+
+#### Article R115-16
+
+I. - La demande est instruite par le ministre chargé de la culture.
+
+La personne publique propriétaire ou affectataire du bien culturel concerné est associée à cette instruction ainsi que, le cas échéant, les ministres intéressés. Le ministre chargé de la culture peut demander à la personne publique propriétaire ou affectataire du bien concerné la transmission, dans un délai qu'il fixe, de tout élément en sa possession permettant d'apprécier si les conditions mentionnées à l'article L. 115-11 sont réunies.
+
+II. - Le comité scientifique prévu à l'article L. 115-13 est constitué en concertation avec l'Etat demandeur afin de représenter les deux Etats de manière équilibrée. Les membres sont choisis en raison de leur compétence scientifique et muséale et en fonction de la nature des travaux à conduire. Ceux désignés par le Gouvernement français le sont par le ministre chargé de la culture, après consultation, le cas échéant, du ministre ayant autorité sur le service affectataire du bien ou du ou des ministres de tutelle de l'établissement public affectataire. Le cas échéant, il peut comprendre également un représentant de la personne publique autre que l'Etat propriétaire du bien concerné.
+
+Le comité fixe les lignes directrices de ses travaux, leurs modalités d'organisation et de déroulement et, à titre indicatif, leur date prévisionnelle d'achèvement. Il conduit tous les travaux documentaires, archivistiques et scientifiques, nécessaires à l'accomplissement de sa mission.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 1
+
+#### Article R115-17
+
+Dans le cas où la restitution du bien concerné est décidée, le décret en Conseil d'Etat qui la prononce conformément aux dispositions de l'article L. 115-14 est publié au Journal officiel de la République française.
+
+Il est notifié à l'Etat demandeur par la voie diplomatique, ainsi que, le cas échéant, à la personne publique autre que l'Etat propriétaire du bien concerné.
+
+Dans le cas où il n'est pas fait droit à la demande de restitution du bien, cette décision est portée à la connaissance de l'Etat demandeur par la voie diplomatique. Le cas échéant, elle est communiquée à la personne publique autre que l'Etat propriétaire du bien concerné.
+
+Les modalités et délais de remise matérielle du bien sont arrêtés d'un commun accord avec l'Etat bénéficiaire de sa restitution.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 1
+
+#### Article R115-18
+
+Dans le cas où le rapport du comité scientifique prévu au troisième alinéa de l'article L. 115-13 est rendu public aux conditions prévues par ces mêmes dispositions, sa publication s'effectue sur le site internet du ministère chargé de la culture. Les éléments permettant d'identifier les personnes physiques mentionnées dans le rapport sont occultés si leur divulgation est de nature à porter atteinte à la dignité et au respect de la vie privée de ces personnes ou de leur entourage.
+
+> Décret n°2026-1128 du 2 décembre 2026 - art. 1
 
 ## Chapitre VI : Fonds régionaux d'art contemporain
 
