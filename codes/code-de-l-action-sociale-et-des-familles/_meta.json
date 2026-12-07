@@ -1,5 +1,5 @@
 {
- "articles": 3660,
+ "articles": 3657,
  "cid": "LEGITEXT000006074069",
  "etat": "VIGUEUR",
  "fichiers": 69,
@@ -8,10 +8,11 @@
  "nature": "CODE",
  "titre": "Code de l'action sociale et des familles",
  "titrefull": "Code de l'action sociale et des familles",
- "version_du": "2026-07-23",
+ "version_du": "2026-12-06",
  "versions_a_venir": [
   "2027-01-01",
   "2027-07-01",
+  "2027-09-01",
   "2028-01-01",
   "2028-12-01",
   "2029-01-01",

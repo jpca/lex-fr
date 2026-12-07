@@ -2,8 +2,8 @@
 code: "Code de l'action sociale et des familles"
 cid_texte: LEGITEXT000006074069
 section: "partie-reglementaire — livre-III-action-sociale-et-medico-socia — titre-IV-dispositions-specifiques-a-certaines-categories-d-e"
-version_du: 2026-07-23
-articles: 100
+version_du: 2026-12-06
+articles: 97
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074069/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -19,11 +19,11 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 #### Article D341-1
 
-Les dispositions du présent chapitre s'appliquent à tous les enfants âgés de moins de trois ans confiés à l'aide sociale à l'enfance, accueillis dans un établissement hébergeant des mineurs en internat collectif et mentionné au 1° du I de l'article L. 312-1, à l'exception des associations gestionnaires des villages d'enfants autorisés en application de l'article L. 312-1.
+Les dispositions du présent chapitre s'appliquent à tous les enfants âgés de moins de trois ans confiés à l'aide sociale à l'enfance, accueillis dans un établissement hébergeant des mineurs en internat collectif et mentionné au 1° du I de l'article L. 312-1, à l'exception des associations gestionnaires des villages d'enfants autorisés en application de l'article L. 312-1 et des unités en établissement collectif spécialisées dans l'accueil de fratries.
 
 Elles s'appliquent sans préjudice des dispositions de la section 1 du chapitre IV du titre II du livre III du code de la santé publique.
 
-> Décret n°2004-1136 du 21 octobre 2004 · Décret n°2025-900 du 5 septembre 2025 - art. 1 · Décret n°74-58 du 15 janvier 1974 - art. 1 (Ab)
+> Décret n°2004-1136 du 21 octobre 2004 · Décret n°2026-1125 du 3 décembre 2026 - art. 1 · Décret n°74-58 du 15 janvier 1974 - art. 1 (Ab)
 
 #### Article D341-2
 
@@ -285,36 +285,6 @@ Le psychologue mentionné au 3° du I de l'article D. 341-16 assure le suivi psy
 
 ### Section 5 : Cadre de vie et locaux
 
-
-#### Article D341-22
-
-La pouponnière est organisée de manière à proposer un cadre de vie et des accompagnements répondant aux besoins fondamentaux et au développement des enfants.
-
-Les locaux et leur aménagement permettent la mise en œuvre du projet d'établissement mentionné à l'article L. 311-8.
-
-Le personnel de l'établissement y accomplit ses tâches en respectant les conditions de sécurité et d'hygiène et en organisant les réponses adaptées au besoin de sécurité des enfants qui comprend notamment la santé, la protection, et le maintien des liens affectifs et relationnels.
-
-L'aménagement intérieur de la pouponnière garantit l'accueil des titulaires de l'autorité parentale ou représentants légaux.
-
-La pouponnière dispose d'un espace extérieur accessible aux enfants accueillis.
-
-> Décret n°2025-900 du 5 septembre 2025 - art. 1
-
-#### Article D341-23
-
-Tout établissement comprend une ou plusieurs unités de vie.
-
-Une unité de vie est un espace aménagé pour offrir de façon autonome aux enfants qui y sont accueillis l'ensemble des prestations et des activités prévues par le projet d'établissement. La composition des groupes est adaptée afin de répondre aux besoins des enfants accueillis.
-
-> Décret n°2025-900 du 5 septembre 2025 - art. 1
-
-#### Article D341-24
-
-Sans préjudice de la visite de conformité prévue à l'article L. 313-6, une visite sur place de l'établissement ou du service peut être effectuée préalablement par le médecin responsable du service départemental de protection maternelle et infantile mentionné à l'article L. 2112-1 du code de la santé publique ou, par délégation, par un professionnel qualifié dans le domaine de la petite enfance, appartenant à ce service.
-
-Cette visite a pour objet d'évaluer si les locaux et leur aménagement répondent aux besoins des enfants accueillis en tenant compte de leur âge notamment en termes d'accès et de sécurité de la pouponnière, de matériel et d'équipement ainsi qu'en termes d'aménagement de l'espace intérieur et extérieur.
-
-> Décret n°2025-900 du 5 septembre 2025 - art. 1
 
 ## Chapitre II : Hébergement de personnes âgées
 
