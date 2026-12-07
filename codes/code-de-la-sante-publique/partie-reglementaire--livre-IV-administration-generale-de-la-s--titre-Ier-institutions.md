@@ -895,9 +895,9 @@ Le collège est composé, outre le président et le vice-président élus dans l
 
 1° En qualité de personnalités qualifiées, du président de chaque commission spécialisée et de chaque comité technique permanent, que ce comité soit rattaché au collège ou à une commission spécialisée, ainsi que de cinq personnes nommées par le ministre chargé de la santé pour leurs compétences dans les domaines d'expertise du Haut Conseil ;
 
-2° En qualité de membres de droit, du directeur général de la santé, du directeur général de l'offre de soins, du directeur général de la cohésion sociale, du directeur de la sécurité sociale, du directeur de la recherche, des études, de l'évaluation et des statistiques, du directeur de l'Union nationale des caisses d'assurance maladie, du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, du président de la Conférence nationale de santé, du président du collège de la Haute Autorité de santé, du président de l'Autorité de sûreté nucléaire et de radioprotection, du directeur général de l'Agence nationale de santé publique, du président-directeur général de l'Institut national de la santé et de la recherche médicale, du président du Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur, du secrétaire général des ministères chargés des affaires sociales et d'un directeur général d'agence régionale de santé nommé par le ministre ainsi que son suppléant ; ces membres de droit autres que le directeur général d'agence régionale de santé peuvent se faire représenter.
+2° En qualité de membres de droit, du directeur général de la santé, du directeur général de l'offre de soins, du directeur général de la cohésion sociale, du directeur de la sécurité sociale, du directeur général de la recherche, de l'innovation et du numérique en santé, du directeur de la recherche, des études, de l'évaluation et des statistiques, du directeur de l'Union nationale des caisses d'assurance maladie, du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, du président de la Conférence nationale de santé, du président du collège de la Haute Autorité de santé, du président de l'Autorité de sûreté nucléaire et de radioprotection, du directeur général de l'Agence nationale de santé publique, du président-directeur général de l'Institut national de la santé et de la recherche médicale, du président du Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur, du secrétaire général des ministères chargés des affaires sociales et d'un directeur général d'agence régionale de santé nommé par le ministre ainsi que son suppléant ; ces membres de droit autres que le directeur général d'agence régionale de santé peuvent se faire représenter.
 
-> Décret n°2024-1240 du 30 décembre 2024 - art. 1
+> Décret n°2026-1127 du 4 décembre 2026 - art. 1
 
 ###### Article R1411-48
 
@@ -1073,6 +1073,8 @@ III. - Prennent également part aux réunions du comité, s'ils le souhaitent, e
 
 4° Le directeur général de la cohésion sociale ;
 
+4° bis Le directeur général de la recherche, de l'innovation et du numérique en santé ;
+
 5° Le directeur général de l'alimentation ;
 
 6° Le directeur général de la concurrence, de la consommation et de la répression des fraudes ;
@@ -1101,7 +1103,7 @@ IV. - Le président peut inviter, en tant que de besoin, au regard de l'ordre du
 
 V. - Les membres mentionnés aux I à III peuvent se faire représenter par une personne faisant partie de la direction de l'organisme concerné ou, le cas échéant, de son collège. Le membre mentionné au 16° du III peut être suppléé par un autre représentant nommé dans les conditions prévues au même alinéa.
 
-> Décret n°2024-1240 du 30 décembre 2024 - art. 1
+> Décret n°2026-1127 du 4 décembre 2026 - art. 1
 
 ##### Article R1411-58-2
 

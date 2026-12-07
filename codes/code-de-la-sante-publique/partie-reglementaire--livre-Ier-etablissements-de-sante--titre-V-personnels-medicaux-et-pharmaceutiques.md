@@ -1929,17 +1929,15 @@ Le conseil de discipline comprend :
 
 2° Six membres titulaires et six membres suppléants représentant l'administration dont :
 
-a) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de la santé ;
+a) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de l'offre de soins ;
 
-b) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général de l'offre de soins ;
+b) Un membre titulaire et un membre suppléant, membres de l'inspection générale des affaires sociales, nommés sur proposition du chef de l'inspection générale des affaires sociales ;
 
-c) Un membre titulaire et un membre suppléant, membres de l'inspection générale des affaires sociales, nommés sur proposition du chef de l'inspection générale des affaires sociales ;
+c) Un membre titulaire et un membre suppléant, membres du corps des médecins inspecteurs de santé publique ou du corps des pharmaciens inspecteurs de santé publique, désignés par le ministre chargé de la santé ;
 
-d) Un membre titulaire et un membre suppléant, membres du corps des médecins inspecteurs de santé publique ou du corps des pharmaciens inspecteurs de santé publique, désignés par le ministre chargé de la santé ;
+d) Un membre titulaire et un membre suppléant, membres du corps des personnels de direction des établissements mentionnés aux 1° et 2° de l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, nommés sur proposition de l'organisation la plus représentative des établissements mentionnés à ce même article 2 ;
 
-e) Un membre titulaire et un membre suppléant, membres du corps des personnels de direction des établissements mentionnés aux 1° et 2° de l'article 2 de la loi n° 86-33 du 9 janvier 1986 portant dispositions statutaires relatives à la fonction publique hospitalière, nommés sur proposition de l'organisation la plus représentative des établissements mentionnés à ce même article 2 ;
-
-f) Un membre titulaire et un membre suppléant, nommés sur proposition du directeur général du Centre national de gestion ;
+e) Deux membres titulaires et deux membres suppléants, nommés sur proposition du directeur général du Centre national de gestion ;
 
 Pour la désignation des représentants de l'administration, le conseil de discipline a vocation à assurer la représentation équilibrée de la répartition entre les femmes et les hommes.
 
@@ -1963,7 +1961,7 @@ Pour chacune de ces sections, il est constitué un collège unique des praticien
 
 Les membres du conseil de discipline sont nommés par arrêté du directeur général du Centre national de gestion publié sur le site internet de ce centre. L'arrêté fixe la date d'effet du mandat des membres élus de la commission.
 
-> Décret n°85-1295 du 4 décembre 1985 - art. 2 (M) · Décret n°85-1295 du 4 décembre 1985 - art. 2 (Ab) · Décret n°2022-134 du 5 février 2022 - art. 9
+> Décret n°85-1295 du 4 décembre 1985 - art. 2 (M) · Décret n°85-1295 du 4 décembre 1985 - art. 2 (Ab) · Décret n°2026-1127 du 4 décembre 2026 - art. 1
 
 ###### Article R6152-319
 

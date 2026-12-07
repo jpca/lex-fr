@@ -1426,7 +1426,7 @@ g) Un sous-directeur de la direction générale de l'offre de soins, désigné p
 
 h) Le directeur général d'une agence régionale de santé ou son représentant désigné par le secrétaire général des ministères chargés des affaires sociales ;
 
-i) Le délégué ministériel au numérique en santé ou son représentant ;
+i) Le directeur général de la recherche, de l'innovation et du numérique en santé ou son représentant ;
 
 2° Trois personnalités qualifiées dans les domaines de compétence de l'agence, désignées par arrêté conjoint des ministres chargés de la santé, des affaires sociales et de la sécurité sociale ;
 
@@ -1438,7 +1438,7 @@ i) Le délégué ministériel au numérique en santé ou son représentant ;
 
 Le président et les membres mentionnés aux 2°, 3° et 4° sont désignés pour une durée de trois ans renouvelable.
 
-> Décret n°2022-1722 du 29 décembre 2022 - art. 1 · Code de la santé publique - art. R710-5-27 (Ab) · Code de la santé publique - art. R710-5-27 (M)
+> Décret n°2026-1127 du 4 décembre 2026 - art. 1 · Code de la santé publique - art. R710-5-27 (Ab) · Code de la santé publique - art. R710-5-27 (M)
 
 ##### Article R6113-38
 

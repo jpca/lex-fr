@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-II-dispositifs-medicaux-dispositif — titre-Ier-dispositifs-medicaux"
 version_du: 2026-11-30
-articles: 81
+articles: 85
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -918,7 +918,10 @@ En cas d'urgence, le directeur général de l'Agence nationale de sécurité du 
 ## Chapitre V : Lutte contre les ruptures d'approvisionnement de dispositifs médicaux
 
 
-### Article R5215-1
+### Section 1 : Modalités d'information et adoption des décisions de l'Agence nationale de sécurité du médicament et des produits de santé
+
+
+#### Article R5215-1
 
 L'information relative à un projet d'interruption ou de cessation de la fourniture de certains dispositifs prévue en application des 1 et 3 de l'article 10 bis du règlement (UE) 2017/745 est effectuée, selon les cas, auprès :
 
@@ -926,9 +929,9 @@ L'information relative à un projet d'interruption ou de cessation de la fournit
 
 2° Des opérateurs économiques, des établissements de santé et des professionnels de santé, par tout moyen permettant d'en accuser réception. Cette information précise le nom, la classe, l'indication et la dénomination commerciale du dispositif concerné, le nom du fabricant, les motifs ainsi que la durée estimée de cette interruption ou de cette cessation.
 
-> Décret n°2026-730 du 1er août 2026 - art. 4
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
 
-### Article R5215-2
+#### Article R5215-2
 
 Préalablement à l'adoption d'une des décisions mentionnées au 3° de l'article L. 5215-1-A, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé met la personne physique ou morale concernée à même de présenter ses observations écrites et, le cas échéant, sur sa demande, orales, en l'informant de la possibilité de se faire assister par un conseil.
 
@@ -936,10 +939,47 @@ Il fixe à la personne concernée un délai pour présenter ses observations qui
 
 Les décisions prises en application du 3° de l'article L. 5215-1 A par le directeur général de l'Agence sont publiées sur le site internet de celle-ci.
 
-> Décret n°2026-730 du 1er août 2026 - art. 4
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
 
-### Article R5215-3
+#### Article R5215-3
 
 Le fabricant ou, le cas échéant, son mandataire est tenu de répondre dans un délai de huit jours aux demandes d'informations formulées, par tout moyen permettant d'en accuser réception, par l'agence en application du dernier alinéa de l'article L. 5215-1 A. Ce délai peut être réduit à vingt-quatre heures en cas d'urgence.
 
-> Décret n°2026-730 du 1er août 2026 - art. 4
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
+
+### Section 2 : Prise en charge dérogatoire temporaire de certains dispositifs médicaux à usage individuel
+
+
+#### Article R5215-4
+
+Pour l'application de l'article L. 5215-1, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé propose aux ministres chargés de la santé et de la sécurité sociale, dans un délai de 15 jours à compter de la date à laquelle il est informé de l'interruption ou de la cessation attendue de la fourniture d'un dispositif médical, un ou plusieurs dispositifs médicaux alternatifs et les indications correspondantes.
+
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
+
+#### Article R5215-5
+
+Les ministres chargés de la santé et de la sécurité sociale informent le cas échéant l'exploitant du dispositif médical alternatif mentionné à l'article R. 5215-4 qu'il peut leur adresser une demande afin de bénéficier d'une prise en charge financière dérogatoire temporaire.
+
+ Cette demande précise :
+
+ 1° Les quantités du dispositif médical susceptibles d'être fournies ;
+
+ 2° La période pendant laquelle l'approvisionnement peut être assuré.
+
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
+
+#### Article R5215-6
+
+L'arrêté mentionné à l'article L. 5215-1 accorde la prise en charge financière dérogatoire temporaire en précisant sa durée pour chaque indication concernée et fixe les quantités du dispositif médical alternatif devant être fournies par l'exploitant. Cette prise en charge peut être renouvelée dans les mêmes conditions. Sa durée totale ne peut être supérieure à un an.
+
+ Les ministres chargés de la santé et de la sécurité sociale fixent un tarif de responsabilité qui ne peut être supérieur à celui du dispositif médical indisponible et, le cas échéant, un prix limite de vente, dans les conditions prévues aux troisième et quatrième alinéas du I et selon les critères mentionnés au II de l'article L. 165-2 du code de la sécurité sociale et aux troisième et quatrième alinéas de l'article L. 165-3 de ce code. S'il y a lieu, les différences de conditionnement entre le dispositif médical indisponible et le dispositif médical alternatif sont prises en compte pour la détermination du tarif de responsabilité et du prix limite de vente. Pour la prise en charge du dispositif médical alternatif, il est fait application des modalités de participation de l'assuré, définies en application de l'article R. 160-5 du code de la sécurité sociale, applicables au dispositif médical indisponible.
+
+ Lorsque la durée de la prise en charge dérogatoire temporaire excède six mois, l'exploitant informe les ministres chargés de la santé et de la sécurité sociale de son intention de déposer une demande d'inscription du dispositif médical, et le cas échéant les prestations associées, sur la liste mentionnée à l'article L. 165-1 du code de la sécurité sociale.
+
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
+
+#### Article R5215-7
+
+L'Agence nationale de sécurité du médicament et des produits de santé informe les ministres chargés de la santé et de la sécurité sociale de tout nouveau dispositif médical alternatif dont elle aurait connaissance et de tout autre élément susceptible de justifier l'arrêt de la prise en charge à titre dérogatoire.
+
+> Décret n°2026-1124 du 3 décembre 2026 - art. 1
