@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-reglementaire — livre-II-des-societes-commerciales-et-de — titre-II-dispositions-particulieres-aux-diverses-societes-co"
 version_du: 2026-10-01
-articles: 401
+articles: 400
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -4187,17 +4187,6 @@ En application de l'article L. 22-10-21-1, afin de garantir l'identification et 
 
 #### Sous-section 3 : Des assemblées d'actionnaires
 
-
-##### Article R22-10-20
-
-Par dérogation au premier alinéa de l'article R. 225-67, lorsque les actions de la société sont admises aux négociations sur un marché réglementé, l'avis de convocation prévu à l'article R. 225-66 est inséré au seul Bulletin des annonces légales obligatoires.
-
-**Notes :**
-
-> Conformément à l'article 59 du décret n° 2026-1079 du 24 novembre 2026, ces dispositions, dans leur rédaction issue de l'article 52 dudit décret, entrent en vigueur le 1er janvier 2027.
->
-
-> Décret n°2026-1079 du 24 novembre 2026 - art. 52
 
 ##### Article R22-10-21
 
