@@ -585,7 +585,7 @@ Pour déterminer la valeur de la nue-propriété, il n'est tenu compte que des u
 
 II. – L'usufruit constitué pour une durée fixe est estimé à 23 % de la valeur de la propriété entière pour chaque période de dix ans de la durée de l'usufruit, sans fraction et sans égard à l'âge de l'usufruitier.
 
-> Edition du 1er janvier 2004 · Loi - art. 28 () JORF 31 décembre 2003 · Loi 2003-1311 2003-12-30 art. 19 1° Finances pour 2004 JORF 31 décembre 2003 · Loi de finances pour 2004 (n° 2003-1311 du 30 d... - art. 19
+> Loi - art. 28 () JORF 31 décembre 2003 · Loi 2003-1311 2003-12-30 art. 19 1° Finances pour 2004 JORF 31 décembre 2003 · Loi de finances pour 2004 (n° 2003-1311 du 30 d... - art. 19 · Edition du 1er janvier 2004
 
 ###### Article 670
 

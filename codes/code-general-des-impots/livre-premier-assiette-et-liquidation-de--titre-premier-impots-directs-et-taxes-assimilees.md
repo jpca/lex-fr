@@ -3839,7 +3839,7 @@ Les recettes réalisées par les sociétés et groupements non soumis à l'impô
 
 1. En ce qui concerne les bois, oseraies, aulnaies et saussaies situés en France, le bénéfice agricole imposable provenant des coupes de bois est fixé à une somme égale au revenu ayant servi de base à la taxe foncière établie sur ces propriétés au titre de l'année de l'imposition.
 
-Le régime prévu au premier alinéa est également applicable au bénéfice agricole provenant de la captation de carbone additionnelle réalisée dans le cadre de projets forestiers admis au label “ bas-carbone ” mentionné à l'article L. 121-2 du code forestier et qui sont mis en œuvre pour assurer le boisement ou la reconstitution de peuplements forestiers dégradés.
+Le régime prévu au premier alinéa est également applicable au bénéfice agricole provenant de la captation de carbone additionnelle réalisée dans le cadre de projets forestiers admis au label "bas-carbone" mentionné à l'article L. 121-2 du code forestier et qui sont mis en œuvre pour assurer le boisement ou la reconstitution de peuplements forestiers dégradés.
 
 Le bénéfice qui résulte de la récolte de produits tels que les fruits, l'écorce ou la résine, en vue de la vente desquels les bois sont exploités, ainsi que le bénéfice résultant d'opérations de transformations des bois coupés par le propriétaire lui-même, lorsque ces transformations ne présentent pas un caractère industriel, sont imposés selon les régimes définis aux articles 64 bis ou 69.
 
@@ -4332,7 +4332,7 @@ Lorsque les bénéficiaires de traitements et salaires optent pour le régime de
 
 Lorsque les bénéficiaires mentionnés au huitième alinéa ne font pas application dudit barème, les frais réels déductibles, autres que les frais de péage, de garage ou de parking et d'intérêts annuels afférents à l'achat à crédit du véhicule utilisé, ne peuvent excéder le montant qui serait admis en déduction en application du barème précité, à distance parcourue identique, pour un véhicule de la puissance administrative maximale retenue par le barème.
 
-Les frais, droits et intérêts d'emprunt versés pour acquérir ou souscrire des parts ou des actions d'une société ayant une activité industrielle, commerciale, artisanale, agricole ou libérale dans laquelle le salarié ou le dirigeant exerce son activité professionnelle principale sont admis, sur justificatifs, au titre des frais professionnels réels dès lors que ces dépenses sont utiles à l'acquisition ou à la conservation de ses revenus. Les intérêts admis en déduction sont ceux qui correspondent à la part de l'emprunt dont le montant est proportionné à la rémunération annuelle perçue ou escomptée au moment où l'emprunt est contracté. La rémunération prise en compte s'entend des revenus mentionnés à l'article 79 et imposés sur le fondement de cet article. La fraction des versements effectués au titre des souscriptions ou acquisitions de titres donnant lieu aux réductions d'impôt prévues aux articles 199 terdecies-0A, 199 terdecies-0 AB ou 199 terdecies-0 B, ainsi que les souscriptions et acquisitions de titres figurant dans un plan d'épargne en actions défini à l'article 163 quinquies D ou dans un plan d'épargne salariale prévu au titre III du livre III de la troisième partie du code du travail, ne peuvent donner lieu à aucune déduction d'intérêts d'emprunt.
+Les frais, droits et intérêts d'emprunt versés pour acquérir ou souscrire des parts ou des actions d'une société ayant une activité industrielle, commerciale, artisanale, agricole ou libérale dans laquelle le salarié ou le dirigeant exerce son activité professionnelle principale sont admis, sur justificatifs, au titre des frais professionnels réels dès lors que ces dépenses sont utiles à l'acquisition ou à la conservation de ses revenus. Les intérêts admis en déduction sont ceux qui correspondent à la part de l'emprunt dont le montant est proportionné à la rémunération annuelle perçue ou escomptée au moment où l'emprunt est contracté. La rémunération prise en compte s'entend des revenus mentionnés à l'article 79 et imposés sur le fondement de cet article. La fraction des versements effectués au titre des souscriptions ou acquisitions de titres donnant lieu aux réductions d'impôt prévues aux articles 199 terdecies-0 A, 199 terdecies-0 AB ou 199 terdecies-0 B, ainsi que les souscriptions et acquisitions de titres figurant dans un plan d'épargne en actions défini à l'article 163 quinquies D ou dans un plan d'épargne salariale prévu au titre III du livre III de la troisième partie du code du travail, ne peuvent donner lieu à aucune déduction d'intérêts d'emprunt.
 
 **Notes :**
 
@@ -4462,7 +4462,7 @@ Un décret (1) détermine les conditions d'application des articles 79 à 89.
 
 1° Les produits des opérations de bourse effectuées dans des conditions analogues à celles qui caractérisent une activité exercée par une personne se livrant à titre professionnel à ce type d'opérations ;
 
-1° bis Les produits des opérations d'achat, de vente et d'échange de crypto-actifs effectuées dans des conditions analogues a ̀ celles qui caractérisent une activité exercée par une personne se livrant a ̀ titre professionnel a ̀ ce type d'opérations ;
+1° bis Les produits des opérations d'achat, de vente et d'échange de crypto-actifs effectuées dans des conditions analogues a ̀ celles qui caractérisent une activité exercée par une personne se livrant à titre professionnel à ce type d'opérations ;
 
 2° Les produits de droits d'auteurs perçus par les écrivains ou compositeurs et par leurs héritiers ou légataires ;
 
@@ -4470,7 +4470,7 @@ Un décret (1) détermine les conditions d'application des articles 79 à 89.
 
 4° Les remises allouées pour la vente de tabacs fabriqués ;
 
-5° Les produits des opérations réalisées à titre habituel, directement, par personne interposée ou par l'intermédiaire d'une fiducie, sur des contrats financiers, également dénommés " instruments financiers à terme ”, mentionnés au III de l'article L. 211-1 du code monétaire et financier, lorsque l'option prévue au 8° du I de l'article 35 n'était pas ouverte au contribuable ou lorsqu'il ne l'a pas exercée ;
+5° Les produits des opérations réalisées à titre habituel, directement, par personne interposée ou par l'intermédiaire d'une fiducie, sur des contrats financiers, également dénommés "instruments financiers à terme", mentionnés au III de l'article L. 211-1 du code monétaire et financier, lorsque l'option prévue au 8° du I de l'article 35 n'était pas ouverte au contribuable ou lorsqu'il ne l'a pas exercée ;
 
 6° Les sommes et indemnités perçues par les arbitres ou juges au titre de la mission arbitrale mentionnée à l'article L. 223-1 du code du sport ;
 
@@ -5023,7 +5023,7 @@ V.-Le prélèvement prévu au I n'est pas libératoire de l'impôt sur le revenu
 
  Ce prélèvement s'impute sur l'impôt sur le revenu dû au titre de l'année au cours de laquelle il a été opéré. S'il excède l'impôt dû, l'excédent est restitué.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### 2 : Revenus des obligations
 
@@ -5057,12 +5057,11 @@ Le revenu est déterminé :
 
 ###### Article 119 bis
 
-1. Les revenus de capitaux mobiliers entrant dans les prévisions des articles 118,119,
-238 septies B et 1678 bis donnent lieu à l'application d'une retenue à la source dont le taux est fixé par le 1 de l'article 187, lorsqu'ils bénéficient à des personnes qui ont leur siège en France ou à l'étranger ou qui n'ont pas leur domicile fiscal en France.
+1. Les revenus de capitaux mobiliers entrant dans les prévisions des articles 118, 119, 238 septies B et 1678 bis donnent lieu à l'application d'une retenue à la source dont le taux est fixé par le 1 de l'article 187, lorsqu'ils bénéficient à des personnes qui ont leur siège en France ou à l'étranger ou qui n'ont pas leur domicile fiscal en France.
 
 Toutefois, les produits des titres de créances mentionnés au premier alinéa de l'article 124 B sont placés en dehors du champ d'application de la retenue à la source. Il en est de même pour la prime de remboursement visée à l'article 238 septies A.
 
-Les revenus des titres émis à compter du 1er janvier 1987, tels qu'ils sont définis aux articles 118,119 et 238 septies B, sont placés hors du champ d'application de la retenue à la source.
+Les revenus des titres émis à compter du 1er janvier 1987, tels qu'ils sont définis aux articles 118, 119 et 238 septies B, sont placés hors du champ d'application de la retenue à la source.
 
 2. Les produits visés aux articles 108 à 117 bis donnent lieu à l'application d'une retenue à la source dont le taux est fixé par l'article 187 lorsque leurs bénéficiaires effectifs sont des personnes qui n'ont pas leur domicile fiscal ou leur siège en France, autres que des organismes de placement collectif constitués sur le fondement d'un droit étranger situés dans un Etat membre de l'Union européenne ou dans un autre Etat ou territoire ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales et qui satisfont aux deux conditions suivantes :
 
@@ -5244,7 +5243,7 @@ Lorsque ces produits sont attachés à des bons ou contrats souscrits auprès d'
 
 Les gains de cession des bons ou contrats sont déterminés par application des règles prévues à l'article 124 C.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### Article 123
 
@@ -5315,7 +5314,7 @@ Les dispositions du premier alinéa s'appliquent aux cessions de parts des fonds
 
 Sous réserve de l'article 150-0 A, ces dispositions s'appliquent également aux cessions de tout autre bon ou contrat dont les revenus sont visés à l'article 124 ou au I de l'article 125-0 A.
 
-> CGI 94 B al. 1 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> CGI 94 B al. 1 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### Article 124 C
 
@@ -5338,7 +5337,7 @@ Les titres de créances mentionnées au premier alinéa de l'article 124 B doive
 
 Les personnes mentionnées à l'article 242 ter doivent alors fournir à l'administration tous renseignements nécessaires à l'établissement de l'impôt, les contribuables devant, par ailleurs, leur communiquer le montant des cessions qu'ils effectuent.
 
-> CGI 94 D · Décret n°86-1086 du 7 octobre 1986 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> CGI 94 D · Décret n°86-1086 du 7 octobre 1986 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### Article 124 E
 
@@ -5799,7 +5798,7 @@ III. Un décret fixe les obligations fiscales des gérants des fonds communs de 
 > Conformément au II de l'article 21 de la loi n° 2021-1900 du 30 décembre 2021, ces dispositions s'appliquent aux scissions réalisées à compter de l'entrée en vigueur du I de l'article 77 de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 >
 
-> Décret n° 50-478 du 6 avril 1950 - art. Annexe · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · LOI n°2021-1900 du 30 décembre 2021 - art. 21 (V)
+> Décret n° 50-478 du 6 avril 1950 - art. Annexe · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · LOI n°2021-1900 du 30 décembre 2021 - art. 21 (V)
 
 ###### 14° bis : Fonds de placement immobilier
 
@@ -5974,7 +5973,7 @@ Sont affranchis de la retenue à la source prévue au 1 de l'article 119 bis et 
 
 ###### Article 150 ter
 
-1. Sous réserve des dispositions propres aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices agricoles, les profits nets réalisés, directement, par personne interposée ou par l'intermédiaire d'une fiducie, lors du dénouement ou de la cession à titre onéreux de contrats financiers, également dénommés " instruments financiers à terme ”, mentionnés au III de l'article L. 211-1 du code monétaire et financier, par des personnes physiques fiscalement domiciliées en France au sens de l'article 4 B du présent code sont imposés dans les conditions prévues aux 1 ou 2 de l'article 200 A.
+1. Sous réserve des dispositions propres aux bénéfices industriels et commerciaux, aux bénéfices non commerciaux et aux bénéfices agricoles, les profits nets réalisés, directement, par personne interposée ou par l'intermédiaire d'une fiducie, lors du dénouement ou de la cession à titre onéreux de contrats financiers, également dénommés "instruments financiers à terme", mentionnés au III de l'article L. 211-1 du code monétaire et financier, par des personnes physiques fiscalement domiciliées en France au sens de l'article 4 B du présent code sont imposés dans les conditions prévues aux 1 ou 2 de l'article 200 A.
 
 Les pertes nettes sont soumises au 11 de l'article 150-0 D.
 
@@ -5995,11 +5994,11 @@ Le premier alinéa du présent 3 n'est pas applicable si le contribuable démont
 > Conformément aux dispositions du IV de l'article 31 de la loi n° 2018-898 du 23 octobre 2018, ces dispositions telles qu'elles résultent du I dudit article s'appliquent à compter du premier jour du deuxième mois qui suit la publication de ladite loi.
 >
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · LOI n°2018-898 du 23 octobre 2018 - art. 31 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · LOI n°2018-898 du 23 octobre 2018 - art. 31 (V)
 
 ###### Article 150 duodecies
 
-En cas de donation de titres prévue au I de l'article 978 , le gain net correspondant à la différence entre la valeur des titres retenue pour la détermination de l'avantage fiscal prévu à ce même I et leur valeur d'acquisition est imposé à l'impôt sur le revenu, lors de la donation, selon les règles prévues aux articles 150-0 A et suivants.
+En cas de donation de titres prévue au I de l'article 978, le gain net correspondant à la différence entre la valeur des titres retenue pour la détermination de l'avantage fiscal prévu à ce même I et leur valeur d'acquisition est imposé à l'impôt sur le revenu, lors de la donation, selon les règles prévues aux articles 150-0 A et suivants.
 
 **Notes :**
 
@@ -6269,7 +6268,7 @@ I. – L'imposition des plus-values retirées de la cession à titre onéreux ou
 
 II. – Le bénéfice du report d'imposition est subordonné au respect des conditions suivantes.
 
-A. – La société ou le fonds mentionné au I appartient à la classe " monétaire " ou à la classe " monétaire à court terme ". Cette classification est attestée par les documents mentionnés aux articles L. 214-23 et L. 214-24-62 du code monétaire et financier.
+A. – La société ou le fonds mentionné au I appartient à la classe "monétaire" ou à la classe "monétaire à court terme". Cette classification est attestée par les documents mentionnés aux articles L. 214-23 et L. 214-24-62 du code monétaire et financier.
 
 B. – Le contribuable verse le prix de cession ou de rachat ou le montant des sommes qui lui sont attribuées lors de la dissolution, net des prélèvements sociaux dus au titre de ces opérations, dans le délai d'un mois à compter de la date de cet événement, sur un plan d'épargne en actions destiné au financement des petites et moyennes entreprises et des entreprises de taille intermédiaire, défini à l'article L. 221-32-1 du même code.
 
@@ -6323,7 +6322,7 @@ IV. – Pour l'application du présent article, le transfert par le titulaire du
 
 2° Aux plus-values latentes constatées à la date du transfert du domicile fiscal sur les titres ou droits inscrits dans le compte. Ces plus-values sont imposables dans les conditions de droit commun prévues au 1 du I de l'article 167 bis.
 
-> LOI n°2016-1918 du 29 décembre 2016 - art. 31 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · LOI n°2018-1203 du 22 décembre 2018 - art. 26 (V) · Décret n°2019-559 du 6 juin 2019 - art. 1
+> LOI n°2016-1918 du 29 décembre 2016 - art. 31 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · LOI n°2018-1203 du 22 décembre 2018 - art. 26 (V) · Décret n°2019-559 du 6 juin 2019 - art. 1
 
 ###### Article 150-0 C
 
@@ -6685,7 +6684,7 @@ Les gains nets et les distributions mentionnés aux I et II de l'article 150-0 A
 
 Sous réserve des dispositions du 4 ter du II de l'article 150-0 A, les plus-values mentionnées au 3° du II de l'article L. 214-81 du code monétaire et financier, distribuées par un fonds de placement immobilier mentionné à l'article 239 nonies, sont imposées dans les conditions prévues aux 1 ou 2 de l'article 200 A.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### 2. Biens et droits mobiliers ou immobiliers
 
@@ -6763,7 +6762,7 @@ En cas d'acquisitions successives, les engagements souscrits par le cessionnaire
 
 Le présent 7° ne s'applique pas à la création de logements sociaux ou à l'affectation de surfaces à de tels logements dans les quartiers faisant l'objet d'une convention prévue à l'article 10-3 de la loi n° 2003-710 du 1er août 2003 d'orientation et de programmation pour la ville et la rénovation urbaine ;
 
-8° Qui sont cédés jusqu'au 31 décembre 2025 à une collectivité territoriale, à un établissement public de coopération intercommunale compétent ou à un établissement public foncier mentionné aux articles L. 321-1 et L. 324-1 du code de l'urbanisme en vue de leur cession selon les modalités prévues au a et au quatrième alinéa du 7° du présent II.
+8° Qui sont cédés jusqu'au 31 décembre 2027 à une collectivité territoriale, à un établissement public de coopération intercommunale compétent ou à un établissement public foncier mentionné aux articles L. 321-1 et L. 324-1 du code de l'urbanisme en vue de leur cession selon les modalités prévues au a et au quatrième alinéa du 7° du présent II.
 
 L'exonération est calculée au prorata de la surface habitable des logements sociaux ou intermédiaires destinés à être construits ou des surfaces destinées à être affectées à de tels logements conformément au cinquième alinéa du même 7°.
 
@@ -6911,7 +6910,7 @@ Le premier alinéa du présent III n'est pas applicable aux biens ou aux droits 
 
 ###### Article 150 VC
 
-I. - La plus-value brute réalisée sur les biens ou droits mentionnés aux articles 150 U , 150 UB et 150 UC est réduite d'un abattement fixé à :
+I. - La plus-value brute réalisée sur les biens ou droits mentionnés aux articles 150 U, 150 UB et 150 UC est réduite d'un abattement fixé à :
 
 - 6 % pour chaque année de détention au-delà de la cinquième ;
 
@@ -7140,7 +7139,7 @@ II. (Abrogé)
 
 Sont exonérées de la taxe :
 
-1° Les cessions réalisées au profit d'un musée auquel a été attribuée l'appellation " musée de France " prévue à l'article L. 441-1 du code du patrimoine ou d'un musée d'une collectivité territoriale ;
+1° Les cessions réalisées au profit d'un musée auquel a été attribuée l'appellation "musée de France" prévue à l'article L. 441-1 du code du patrimoine ou d'un musée d'une collectivité territoriale ;
 
 2° Les cessions réalisées au profit de la Bibliothèque nationale de France ou d'une autre bibliothèque de l'Etat, d'une collectivité territoriale ou d'une autre personne publique ;
 
@@ -8064,7 +8063,7 @@ II. – Des charges ci-après lorsqu'elles n'entrent pas en compte pour l'évalu
 
 1° quater (sans objet).
 
-2° Arrérages de rentes payés par lui à titre obligatoire et gratuit constituées avant le 2 novembre 1959 ; pensions alimentaires répondant aux conditions fixées par les articles 205 à 211,367 et 767 du code civil à l'exception de celles versées aux ascendants quand il est fait application des dispositions prévues aux 1 et 2 de l'article 199 sexdecies ; versements de sommes d'argent mentionnés à l'article 275 du code civil lorsqu'ils sont effectués sur une période supérieure à douze mois à compter de la date à laquelle la convention de divorce par consentement mutuel mentionnée à l'article 229-1 du même code a acquis force exécutoire ou le jugement de divorce, que celui-ci résulte ou non d'une demande conjointe, est passé en force de chose jugée et les rentes versées en application des articles 276,278 ou 279-1 du même code en cas de séparation de corps ou de divorce, ou en cas d'instance en séparation de corps ou en divorce et lorsque le conjoint fait l'objet d'une imposition séparée, les pensions alimentaires versées en vertu d'une convention de divorce mentionnée à l'article 229-1 du même code ou d'une décision de justice et en cas de révision amiable de ces pensions, le montant effectivement versé dans les conditions fixées par les articles 208 et 371-2 du code civil ; contribution aux charges du mariage définie à l'article 214 du code civil, à condition que les époux fassent l'objet d'une imposition séparée ; dans la limite de 2 700 € et, dans les conditions fixées par un décret en Conseil d'Etat, les versements destinés à constituer le capital de la rente prévue à l'article 373-2-3 du code civil.
+2° Arrérages de rentes payés par lui à titre obligatoire et gratuit constituées avant le 2 novembre 1959 ; pensions alimentaires répondant aux conditions fixées par les articles 205 à 211,367 et 767 du code civil à l'exception de celles versées aux ascendants quand il est fait application des dispositions prévues aux 1 et 2 de l'article 199 sexdecies ; versements de sommes d'argent mentionnés à l'article 275 du code civil lorsqu'ils sont effectués sur une période supérieure à douze mois à compter de la date à laquelle la convention de divorce par consentement mutuel mentionnée à l'article 229-1 du même code a acquis force exécutoire ou le jugement de divorce, que celui-ci résulte ou non d'une demande conjointe, est passé en force de chose jugée et les rentes versées en application des articles 276, 278 ou 279-1 du même code en cas de séparation de corps ou de divorce, ou en cas d'instance en séparation de corps ou en divorce et lorsque le conjoint fait l'objet d'une imposition séparée, les pensions alimentaires versées en vertu d'une convention de divorce mentionnée à l'article 229-1 du même code ou d'une décision de justice et en cas de révision amiable de ces pensions, le montant effectivement versé dans les conditions fixées par les articles 208 et 371-2 du code civil ; contribution aux charges du mariage définie à l'article 214 du code civil, à condition que les époux fassent l'objet d'une imposition séparée ; dans la limite de 2 700 € et, dans les conditions fixées par un décret en Conseil d'Etat, les versements destinés à constituer le capital de la rente prévue à l'article 373-2-3 du code civil.
 
 Le contribuable ne peut opérer aucune déduction pour ses descendants mineurs lorsqu'ils sont pris en compte pour la détermination de son quotient familial.
 
@@ -8318,7 +8317,7 @@ f. Abrogé ;
 
 4° Les dispositions du 2° sont également applicables pour la part des revenus de la nature et de l'origine de ceux mentionnés au 2°, sous réserve du 3°, prélevés sur des bénéfices n'ayant pas supporté l'impôt sur les sociétés ou un impôt équivalent, distribués ou répartis par :
 
-a) Les organismes de placement collectif de droit français relevant de la section 1, des paragraphes 1,2 et 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1 du paragraphe 1 de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier ;
+a) Les organismes de placement collectif de droit français relevant de la section 1, des paragraphes 1, 2 et 6 de la sous-section 2, du paragraphe 2 ou du sous-paragraphe 1 du paragraphe 1 de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier ;
 
 b) Les organismes comparables à ceux mentionnés au a, constitués sur le fondement d'un droit étranger et établis dans un autre Etat membre de l'Union européenne ou dans un autre Etat partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales ;
 
@@ -8388,7 +8387,7 @@ Ces dispositions ne sont pas applicables aux rentes correspondant aux cotisation
 
 6 bis. Lorsqu'ils sont pris en compte dans l'assiette du revenu net global dans les conditions prévues au 2 de l'article 200 A :
 
-1° Les gains nets mentionnés à l'article 150-0 A ainsi que les distributions mentionnées aux 7,7 bis, 8 et 9 du II du même article 150-0 A sont déterminés conformément aux articles 150-0 A à 150-0 E ;
+1° Les gains nets mentionnés à l'article 150-0 A ainsi que les distributions mentionnées aux 7, 7 bis, 8 et 9 du II du même article 150-0 A sont déterminés conformément aux articles 150-0 A à 150-0 E ;
 
 2° Les profits réalisés sur les marchés d'instruments financiers et assimilés sont déterminés conformément à l'article 150 ter ;
 
@@ -8555,9 +8554,7 @@ III. - Un décret en Conseil d'Etat fixe les modalités d'application du présen
 
 ###### Article 163 bis D
 
-Les avantages résultant des rabais sur les prix de cession, de la distribution gratuite d'actions et des délais de paiement, prévus par les articles 11,12 et 13 modifiés de la loi n° 86-912 du 6 août 1986 relative aux modalités d'application des privatisations décidées par les lois n° 86-793 du 2 juillet 1986 et 93-923 du 19 juillet 1993, sont exonérés de l'impôt sur le revenu.
-
-Cette exonération s'applique sous réserve des dispositions de l'article 150-0 D pour les avantages accordés à l'occasion des opérations de privatisation décidées par la loi n° 93-923 du 19 juillet 1993.
+Les avantages résultant des rabais sur les prix de cession, de la distribution gratuite d'actions et des délais de paiement, prévus par les articles 11, 12 et 13 modifiés de la loi n° 86-912 du 6 août 1986 relative aux modalités d'application des privatisations décidées par les lois n° 86-793 du 2 juillet 1986 et 93-923 du 19 juillet 1993, sont exonérés de l'impôt sur le revenu. Cette exonération s'applique sous réserve des dispositions de l'article 150-0 D pour les avantages accordés à l'occasion des opérations de privatisation décidées par la loi n° 93-923 du 19 juillet 1993.
 
 > Edition du 31 mars 2000 · Loi - art. 94 (V) JORF 31 décembre 1999 en vigueur le 1er janvier 2000
 
@@ -8788,7 +8785,7 @@ Toutefois, l'exonération est maintenue en cas de cession des actions par le con
 > Conformément au II de l'article 8 de la loi n° 2019-1479 du 28 décembre 2019, ces dispositions s'appliquent aux gains nets réalisés et aux distributions perçues à compter du 1er janvier 2020.
 >
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · LOI n° 2019-1479 du 28 décembre 2019 - art. 8 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · LOI n° 2019-1479 du 28 décembre 2019 - art. 8 (V)
 
 ###### Article 163 quinquies C bis
 
@@ -9240,7 +9237,7 @@ La valeur de la voiture neuve avec abattement de 50 % après trois ans d'usage.
 
  |
 
-Toutefois, la base ainsi déterminée est réduite de moitié en ce qui concerne les voitures appartenant aux pensionnés de guerre bénéficiaires du statut des grands invalides, ainsi qu'aux aveugles et grands infirmes civils titulaires de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.
+Toutefois, la base ainsi déterminée est réduite de moitié en ce qui concerne les voitures appartenant aux pensionnés de guerre bénéficiaires du statut des grands invalides, ainsi qu'aux aveugles et grands infirmes civils titulaires de la carte "mobilité inclusion" portant la mention "invalidité" prévue à l'article L. 241-3 du code de l'action sociale et des familles.
 
 Elle est également réduite de moitié pour les voitures qui sont affectées principalement à un usage professionnel. Cette réduction est limitée à un seul véhicule.
 
@@ -9248,7 +9245,7 @@ Elle est également réduite de moitié pour les voitures qui sont affectées pr
 
  |
 
-5. Motocyclettes de plus de 450 cm 3
+5. Motocyclettes de plus de 450 cm3
 
  |
 
@@ -9610,7 +9607,7 @@ VI. – Le taux de la retenue est porté à 75 % pour les sommes, autres que les
 
 ##### Article 182 A ter
 
-I. – 1. Les avantages définis au I de l'article 80 bis , au I de l'article 80 quaterdecies et au I de l'article 163 bis G de source française, donnent lieu à l'application d'une retenue à la source lors de la cession des titres correspondants lorsqu'ils sont réalisés par des personnes qui ne sont pas fiscalement domiciliées en France.
+I. – 1. Les avantages définis au I de l'article 80 bis, au I de l'article 80 quaterdecies et au I de l'article 163 bis G de source française, donnent lieu à l'application d'une retenue à la source lors de la cession des titres correspondants lorsqu'ils sont réalisés par des personnes qui ne sont pas fiscalement domiciliées en France.
 
 L'avantage correspondant à la différence définie au II de l'article 80 bis, de source française, est également soumis à la retenue à la source lors de la levée des options pour les personnes qui ne sont pas fiscalement domiciliées en France au titre de l'année de ladite levée.
 
@@ -9630,7 +9627,7 @@ V. – Par dérogation au III, le taux de la retenue à la source est porté à 
 
 **Notes :**
 
-> Conformément au A du V de l'article 92 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions s'appliquent aux bons de souscription de parts de créateurs d'entreprise et aux titres souscrits en exercice de ces bons lorsque la souscription des titres est intervenue à compter du 1er janvier 2025.
+> Conformément au A du V de l'article 92 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions s'appliquent aux bons de souscription de parts de créateurs d'entreprise et aux titres souscrits en exercice de ces bons lorsque la souscription des titres est intervenue à compter du 1er janvier 2025.
 >
 
 > LOI n°2025-127 du 14 février 2025 - art. 92 (V)
@@ -9894,7 +9891,7 @@ e. Vivent seuls et ont adopté un enfant, à la condition que, si l'adoption a e
 
 f. Sont âgés de plus de 74 ans et titulaires de la carte du combattant ou d'une pension servie en vertu des dispositions du code des pensions militaires d'invalidité et des victimes de guerre ; cette disposition est également applicable aux conjoints survivants, âgés de plus de 74 ans, des personnes mentionnées ci-dessus ainsi que des personnes titulaires de la carte du combattant au moment de leur décès.
 
-2. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour chaque enfant à charge et d'un quart de part pour chaque enfant réputé à charge égale de l'un et l'autre de ses parents, titulaire de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.
+2. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour chaque enfant à charge et d'un quart de part pour chaque enfant réputé à charge égale de l'un et l'autre de ses parents, titulaire de la carte "mobilité inclusion" portant la mention "invalidité" prévue à l'article L. 241-3 du code de l'action sociale et des familles.
 
 3. Le quotient familial prévu à l'article 194 est augmenté d'une demi-part pour les contribuables mariés, lorsque l'un ou l'autre des conjoints remplit l'une des conditions fixées aux c, d et d bis du 1.
 
@@ -9932,7 +9929,7 @@ Sont considérés comme étant à la charge du contribuable, que celle-ci soit e
 
 ##### Article 196 A bis
 
-Tout contribuable peut considérer comme étant à sa charge, au sens de l'article 196, à la condition qu'elles vivent sous son toit, les personnes titulaires de la carte “ mobilité inclusion ” portant la mention “ invalidité ” prévue à l'article L. 241-3 du code de l'action sociale et des familles.
+Tout contribuable peut considérer comme étant à sa charge, au sens de l'article 196, à la condition qu'elles vivent sous son toit, les personnes titulaires de la carte "mobilité inclusion" portant la mention "invalidité" prévue à l'article L. 241-3 du code de l'action sociale et des familles.
 
 > LOI n°2016-1321 du 7 octobre 2016 - art. 107 (V) · Décret 2001-435 2001-06-21
 
@@ -10639,7 +10636,7 @@ Toutefois, n'ouvrent pas droit à la réduction d'impôt les investissements don
 
 a) Commerce ;
 
-b) Les cafés, débits de tabac et débits de boisson ainsi que la restauration, à l'exception des restaurants dont le dirigeant ou un salarié est titulaire du titre de maître-restaurateur défini à l'article L. 122-21 du code de la consommation et qui ont été contrôlés dans le cadre de la délivrance de ce titre ainsi que, le cas échéant, des restaurants de tourisme classés à la date de publication de la loi n° 2009-888 du 22 juillet 2009de développement et de modernisation des services touristiques ;
+b) Les cafés, débits de tabac et débits de boisson ainsi que la restauration, à l'exception des restaurants dont le dirigeant ou un salarié est titulaire du titre de maître-restaurateur défini à l'article L. 122-21 du code de la consommation et qui ont été contrôlés dans le cadre de la délivrance de ce titre ainsi que, le cas échéant, des restaurants de tourisme classés à la date de publication de la loi n° 2009-888 du 22 juillet 2009 de développement et de modernisation des services touristiques ;
 
 c) Conseils ou expertise ;
 
@@ -10665,7 +10662,7 @@ La réduction d'impôt prévue au premier alinéa s'applique également aux trav
 
 La réduction d'impôt prévue au premier alinéa s'applique également aux investissements affectés plus de cinq ans par le concessionnaire à l'exploitation d'une concession de service public local à caractère industriel et commercial réalisés, dans des secteurs éligibles. La réduction d'impôt prévue au premier alinéa s'applique également aux investissements portant sur des installations de production d'électricité utilisant l'énergie radiative du soleil dont la production est affectée pour au moins 80 % à l'autoconsommation par l'exploitant et dont le prix de revient hors taxes, incluant les frais de pose et d'équipement, est supérieur ou égal à 250 000 €. Par dérogation, la condition relative au montant de l'investissement mentionnée à la deuxième phrase du présent alinéa ne s'applique pas aux projets d'investissements consistant en la construction ou la réhabilitation lourde d'immeubles autres que ceux à usage d'habitation incluant l'acquisition et l'installation d'équipement portant sur des installations de production d'électricité utilisant l'énergie radiative du soleil.
 
-La réduction d'impôt est de 38,25 % du montant, hors taxes et hors frais de toute nature, notamment les commissions d'acquisition, à l'exception des frais de transport, d'installation et de mise en service amortissables, des investissements productifs, diminué de la fraction de leur prix de revient financée par une aide publique et, lorsque l'investissement a pour objet de remplacer un investissement ayant bénéficié de l'un des dispositifs définis au présent article ou aux articles 217 undecies , 244 quater W ou 244 quater Y, de la valeur réelle de l'investissement remplacé. Les projets d'investissement comportant l'acquisition, l'installation ou l'exploitation d'équipements de production d'énergie renouvelable sont pris en compte dans la limite d'un montant par watt installé fixé par arrêté conjoint des ministres chargés du budget, de l'outre-mer et de l'énergie pour chaque type d'équipement. Ce montant prend en compte les coûts d'acquisition et d'installation directement liés à ces équipements. Pour les investissements consistant en l'acquisition de véhicules de tourisme mentionnés à la troisième phrase du quatorzième alinéa du présent I, l'assiette de la réduction d'impôt prévue à la première phrase du présent alinéa est retenue dans la limite d'un montant fixé par décret, qui ne peut excéder 30 000 € par véhicule. Le taux de la réduction d'impôt est porté à 45,9 % pour les investissements réalisés, en Guyane et à Mayotte dans les limites définies par les règles communautaires relatives aux aides d'Etat, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna et en Nouvelle-Calédonie. Les taux de 38,25 % et 45,9 % susmentionnés sont respectivement portés à 45,9 % et 53,55 % pour les investissements réalisés, dans le secteur de la production d'énergie renouvelable. Le taux de la réduction d'impôt est porté à 45,9 % pour les travaux de rénovation et de réhabilitation d'hôtel, de résidence de tourisme et de village de vacances classés réalisés, en Polynésie française et dans les Terres australes et antarctiques françaises.
+La réduction d'impôt est de 38,25 % du montant, hors taxes et hors frais de toute nature, notamment les commissions d'acquisition, à l'exception des frais de transport, d'installation et de mise en service amortissables, des investissements productifs, diminué de la fraction de leur prix de revient financée par une aide publique et, lorsque l'investissement a pour objet de remplacer un investissement ayant bénéficié de l'un des dispositifs définis au présent article ou aux articles 217 undecies, 244 quater W ou 244 quater Y, de la valeur réelle de l'investissement remplacé. Les projets d'investissement comportant l'acquisition, l'installation ou l'exploitation d'équipements de production d'énergie renouvelable sont pris en compte dans la limite d'un montant par watt installé fixé par arrêté conjoint des ministres chargés du budget, de l'outre-mer et de l'énergie pour chaque type d'équipement. Ce montant prend en compte les coûts d'acquisition et d'installation directement liés à ces équipements. Pour les investissements consistant en l'acquisition de véhicules de tourisme mentionnés à la troisième phrase du quatorzième alinéa du présent I, l'assiette de la réduction d'impôt prévue à la première phrase du présent alinéa est retenue dans la limite d'un montant fixé par décret, qui ne peut excéder 30 000 € par véhicule. Le taux de la réduction d'impôt est porté à 45,9 % pour les investissements réalisés, en Guyane et à Mayotte dans les limites définies par les règles communautaires relatives aux aides d'Etat, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna et en Nouvelle-Calédonie. Les taux de 38,25 % et 45,9 % susmentionnés sont respectivement portés à 45,9 % et 53,55 % pour les investissements réalisés, dans le secteur de la production d'énergie renouvelable. Le taux de la réduction d'impôt est porté à 45,9 % pour les travaux de rénovation et de réhabilitation d'hôtel, de résidence de tourisme et de village de vacances classés réalisés, en Polynésie française et dans les Terres australes et antarctiques françaises.
 
 Le taux de la réduction d'impôt est porté à 53,55 % pour les travaux de rénovation et de réhabilitation d'hôtel, de résidence de tourisme et de village de vacances classés réalisés dans les départements d'outre-mer et à 46,9 % pour ceux réalisés à Saint-Martin. Le bénéfice de cette mesure est accordé à l'exploitant lorsqu'il prend en charge ces travaux.
 
@@ -10679,7 +10676,7 @@ Toutefois, sur demande du contribuable qui, dans le cadre de l'activité ayant o
 
 Si, dans le délai de cinq ans de son acquisition ou de sa création ou pendant sa durée normale d'utilisation si elle est inférieure ou pendant sept ans au moins lorsque sa durée normale d'utilisation est égale ou supérieure à sept ans, l'investissement ayant ouvert droit à réduction d'impôt est cédé ou cesse d'être affecté à l'activité pour laquelle il a été acquis ou créé, ou si l'acquéreur cesse son activité, la réduction d'impôt pratiquée fait l'objet d'une reprise au titre de l'année au cours de laquelle cet événement est intervenu. Ce délai est porté à quinze ans pour les investissements consistant en la construction, la rénovation ou la réhabilitation d'hôtels, de résidences de tourisme ou de villages de vacances, la construction ou la réhabilitation lourde d'immeubles autres que ceux à usage d'habitation ou en l'acquisition ou la construction d'immeubles exploités dans le cadre des activités mentionnées à la seconde phrase du g du présent I. Ce délai est porté à dix ans pour les investissements portant sur les navires de croisière neufs d'une capacité maximum de 400 passagers.
 
-Toutefois, la reprise de la réduction d'impôt n'est pas effectuée lorsque les biens ayant ouvert droit à réduction d'impôt sont transmis dans le cadre des opérations mentionnées aux articles 41 et 151 octies , au deuxième alinéa du I de l'article 151 octies A et aux articles 210 A et 210 B, si le bénéficiaire de la transmission s'engage à conserver ces biens et à maintenir leur affectation initiale pendant la fraction du délai de conservation restant à courir. L'engagement est pris dans l'acte constatant la transmission ou, à défaut, dans un acte sous seing privé ayant date certaine, établi à cette occasion. En cas de non-respect de cet engagement, le bénéficiaire de la transmission doit, au titre de l'exercice au cours duquel cet événement est intervenu, ajouter à son résultat une somme égale au triple du montant de la réduction d'impôt à laquelle les biens transmis ont ouvert droit.
+Toutefois, la reprise de la réduction d'impôt n'est pas effectuée lorsque les biens ayant ouvert droit à réduction d'impôt sont transmis dans le cadre des opérations mentionnées aux articles 41 et 151 octies, au deuxième alinéa du I de l'article 151 octies A et aux articles 210 A et 210 B, si le bénéficiaire de la transmission s'engage à conserver ces biens et à maintenir leur affectation initiale pendant la fraction du délai de conservation restant à courir. L'engagement est pris dans l'acte constatant la transmission ou, à défaut, dans un acte sous seing privé ayant date certaine, établi à cette occasion. En cas de non-respect de cet engagement, le bénéficiaire de la transmission doit, au titre de l'exercice au cours duquel cet événement est intervenu, ajouter à son résultat une somme égale au triple du montant de la réduction d'impôt à laquelle les biens transmis ont ouvert droit.
 
 Lorsque l'investissement est réalisé par une société ou un groupement visés aux dix-neuvième et vingt-septième alinéas, les associés ou membres doivent, en outre, conserver les parts ou actions de cette société ou de ce groupement pendant un délai de cinq ans à compter de la réalisation de l'investissement ou pendant la durée normale d'utilisation de l'investissement si celle-ci est inférieure. A défaut, la réduction d'impôt qu'ils ont pratiquée fait l'objet d'une reprise au titre de l'année de la cession. Les montants de cette reprise et de cette majoration sont diminués, le cas échéant, dans la proportion de leurs droits dans la société ou le groupement, des reprises et majorations déjà effectuées en application des dispositions du vingt-troisième alinéa.
 
@@ -10704,7 +10701,6 @@ Lorsque la réduction d'impôt mentionnée au présent I est acquise dans les co
 Lorsque la réduction d'impôt mentionnée au présent I est acquise dans les conditions prévues au vingt-sixième alinéa et que la fraction de la réduction d'impôt rétrocédée à l'entreprise locataire est de 56 %, les taux de 38,25 % et 45,9 % mentionnés au dix-septième alinéa sont, respectivement, portés à 44,12 % et 52,95 % et les taux de 45,9 % et 53,55 % mentionnés à la sixième phrase du même alinéa sont, respectivement, portés à 52,95 % et 61,77 %. Dans les mêmes conditions, les taux de 53,55 % et 46,9 % mentionnés au dix-huitième alinéa sont portés respectivement à 61,77 % et 52,95 %.
 
 I bis.-Pour les investissements réalisés dans le secteur du transport aérien ou maritime, le bénéfice de la réduction d'impôt prévue au I est subordonné au respect des conditions suivantes :
-
 1° Les investissements sont exploités exclusivement pour effectuer des liaisons au départ ou à destination de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion, de Mayotte, de la Polynésie française, de Saint-Barthélemy, de Saint-Martin, de Saint-Pierre-et-Miquelon, des îles Wallis et Futuna ou de la Nouvelle-Calédonie. Ces territoires ne doivent pas constituer une simple escale ;
 
 2° Des activités de maintenance des investissements sont réalisées dans l'un des territoires mentionnés au 1° du présent I bis.
@@ -10885,7 +10881,7 @@ b) La somme des réductions d'impôt sur le revenu mentionnées aux articles 199
 
 3 bis. Pour l'appréciation de la limite mentionnée au a du 1, la réduction d'impôt acquise au titre des investissements mentionnés à l'article 199 undecies C ainsi que les reports résultant d'une réduction d'impôt au titre des mêmes investissements sont retenus pour 30 % de leur montant.
 
-4. Les fractions des réductions d'impôt et des reports qui ne sont pas retenues en application des 2,3 et 3 bis peuvent être imputées dans la limite annuelle :
+4. Les fractions des réductions d'impôt et des reports qui ne sont pas retenues en application des 2, 3 et 3 bis peuvent être imputées dans la limite annuelle :
 
 – de trente-trois fois le dix-septième du montant mentionné au b du 1 pour la fraction non retenue en application du 2 ;
 
