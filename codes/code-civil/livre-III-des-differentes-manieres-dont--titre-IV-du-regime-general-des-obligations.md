@@ -467,7 +467,7 @@ La novation convenue entre le créancier et une caution ne libère pas le débit
 
 Le délégué ne peut, sauf stipulation contraire, opposer au délégataire aucune exception tirée de ses rapports avec le délégant ou des rapports entre ce dernier et le délégataire.
 
-> Loi 1804-02-07 · Ordonnance n°2016-131 du 10 février 2016 - art. 3
+> Ordonnance n°2016-131 du 10 février 2016 - art. 3 · Loi 1804-02-07
 
 #### Article 1337
 
@@ -479,7 +479,7 @@ Toutefois, le délégant demeure tenu s'il s'est expressément engagé à garant
 
 Le paiement fait par l'un des deux débiteurs libère l'autre, à due concurrence.
 
-> Loi 1804-02-07 · Ordonnance n°2016-131 du 10 février 2016 - art. 3
+> Ordonnance n°2016-131 du 10 février 2016 - art. 3 · Loi 1804-02-07
 
 #### Article 1339
 
