@@ -3,8 +3,8 @@
 76 codes législatifs et réglementaires français en vigueur, en Markdown structuré (données consolidées identiques aux PDF « dernière version » du site), synchronisé chaque soir automatiquement depuis l'open data DILA.
 
 - **Structure** : un dossier par code, **un fichier `.md` par Titre** du code (+ fichiers séparés pour les préambules et annexes).
-- **Volume** : 76 codes, ~159 498 articles en vigueur.
-- **Dernière synchronisation** : 2026-12-08T22:57:42+00:00
+- **Volume** : 76 codes, ~159 494 articles en vigueur.
+- **Dernière synchronisation** : 2026-12-09T22:57:34+00:00
 - **Source** : <https://echanges.dila.gouv.fr/OPENDATA/LEGI/> (dataset LEGI, licence ouverte) — <https://www.data.gouv.fr/fr/datasets/53ae8af9a3a729709f56d50c/>
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
@@ -26,7 +26,7 @@ La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à
 | [Code de l'artisanat](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006075116/) | 2025-12-11 | 2027-01-01 | 392 | [`code-de-l-artisanat`](codes/code-de-l-artisanat/) |
 | [Code de l'aviation civile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074234/) | 2025-02-07 | — | 12 | [`code-de-l-aviation-civile`](codes/code-de-l-aviation-civile/) |
 | [Code de l'entrée et du séjour des étrangers et du droit d'asile](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/) | 2026-08-01 | 2026-12-31, 2027-01-01, 2028-01-01, 2028-07-01, 2029-01-01, 2030-01-01 | 2466 | [`code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile`](codes/code-de-l-entree-et-du-sejour-des-etrangers-et-du-droit-d-asile/) |
-| [Code de l'environnement](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/) | 2026-09-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2030-01-01, 2222-02-22 | 7232 | [`code-de-l-environnement`](codes/code-de-l-environnement/) |
+| [Code de l'environnement](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/) | 2026-09-01 | 2027-01-01, 2027-12-31, 2028-01-01, 2029-01-01, 2030-01-01, 2222-02-22 | 7228 | [`code-de-l-environnement`](codes/code-de-l-environnement/) |
 | [Code de l'expropriation pour cause d'utilité publique](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074224/) | 2026-10-01 | — | 372 | [`code-de-l-expropriation-pour-cause-d-utilite-publique`](codes/code-de-l-expropriation-pour-cause-d-utilite-publique/) |
 | [Code de l'organisation judiciaire](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071164/) | 2026-09-01 | 2026-12-31, 2027-01-01, 2029-01-01 | 982 | [`code-de-l-organisation-judiciaire`](codes/code-de-l-organisation-judiciaire/) |
 | [Code de l'urbanisme](https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/) | 2026-09-01 | 2027-01-01, 2029-01-01, 2222-02-22 | 2441 | [`code-de-l-urbanisme`](codes/code-de-l-urbanisme/) |
