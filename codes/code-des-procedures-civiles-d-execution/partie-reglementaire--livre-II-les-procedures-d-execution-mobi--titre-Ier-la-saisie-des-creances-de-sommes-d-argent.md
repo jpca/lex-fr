@@ -1070,41 +1070,17 @@ En cas de pluralité de comptes, cette somme est imputée sur un seul d'entre eu
 
 Lorsqu'un organisme débiteur de prestations familiales agit pour le compte d'un créancier d'aliments, il notifie la demande de paiement direct au tiers mentionné à l'article L. 213-1 par lettre recommandée avec demande d'avis de réception qui comprend, à peine de nullité, les mentions prévues par le deuxième alinéa de l'article R. 213-1 ainsi que les modalités de règlement des termes échus impayés.
 
-Le règlement des sommes dues au titre des termes échus impayés est effectué par fractions mensuelles égales sur une période maximale de vingt-quatre mois selon les modalités suivantes, fixées par l'organisme débiteur des prestations familiales en tenant compte de l'exigence de célérité du paiement de la pension alimentaire et sous réserve des capacités de paiement du débiteur :
+Le règlement des sommes dues au titre des termes échus impayés est effectué par fractions mensuelles égales sur une période minimale correspondant au nombre de termes échus impayés et sur une période maximale de soixante mois selon des modalités fixées par l'organisme débiteur des prestations familiales en tenant compte de l'exigence de célérité du paiement de la pension alimentaire et des capacités de paiement du débiteur.
 
-1° Sur une période minimale correspondant au nombre de termes échus impayés ;
+Par dérogation à l'alinéa qui précède, avec l'accord du débiteur, le règlement peut être effectué en une seule fois ou mensuellement par fractions égales sur une période maximale de six mois, lorsque le montant total des sommes dues par le débiteur au titre des pensions alimentaires impayées est inférieur à un montant, arrondi à l'euro supérieur, correspondant à 1,2 fois le montant de la base mensuelle de calcul des allocations familiales fixée en application de l'article L. 551-1 du code de la sécurité sociale.
 
-2° Sur une période maximale de douze mois lorsque le nombre de termes échus impayés est inférieur ou égal à douze mois ;
-
-3° Sur une période maximale de vingt-quatre mois lorsque le nombre de termes échus impayés est supérieur à douze mois.
-
-Par dérogation aux quatre alinéas précédents, avec l'accord du débiteur, le règlement peut être effectué en une seule fois ou mensuellement par fractions égales sur une période maximale de six mois, lorsque le montant total des sommes dues par le débiteur au titre des pensions alimentaires impayées est inférieur à un montant, arrondi à l'euro supérieur, correspondant à 1,2 fois le montant de la base mensuelle de calcul des allocations familiales fixée en application de l'article L. 551-1 du code de la sécurité sociale.
-
-**Notes :**
-
-> Conformément au V de l'article 5 du décret n° 2020-1201 du 30 septembre 2020, ces dispositions entrent en vigueur à compter du 1er juin 2021.
->
-
-> Décret n°2020-1201 du 30 septembre 2020 - art. 3
+> Décret n°2026-1144 du 8 décembre 2026 - art. 1
 
 #### Article R213-12
 
-La procédure de paiement direct mise en œuvre par un organisme débiteur de prestations familiales prend fin pour les termes à échoir au plus tard à l'issue du vingt-quatrième versement mensuel effectué par le tiers saisi.
+L'organisme débiteur de prestations familiales notifie au tiers saisi la fin de la procédure de paiement direct lorsque les termes échus impayés ont été réglés par le tiers saisi ou au plus tard à l'issue du soixantième versement mensuel effectué par le tiers saisi.
 
- Sous réserve des dispositions prévues par le troisième alinéa du I de l'article R. 582-8 du code de la sécurité sociale en cas d'intermédiation financière, l'organisme débiteur de prestations familiales notifie au tiers saisi la mainlevée de la procédure de paiement direct lorsque les conditions suivantes sont cumulativement remplies :
-
- 1° Les termes échus impayés ont été réglés par le tiers saisi ;
-
- 2° Postérieurement à l'apurement des termes échus impayés, les termes courants de la pension alimentaire ont été payés pendant douze mois consécutifs sans incident de paiement imputable au débiteur ;
-
- 3° Le débiteur demande la mainlevée de la procédure à l'organisme débiteur de prestations familiales.
-
-**Notes :**
-
-> Conformément au V de l'article 5 du décret n° 2020-1201 du 30 septembre 2020, ces dispositions entrent en vigueur à compter du 1er juin 2021.
->
-
-> Décret n°2020-1201 du 30 septembre 2020 - art. 3
+> Décret n°2026-1144 du 8 décembre 2026 - art. 2
 
 #### Article R213-13
 
