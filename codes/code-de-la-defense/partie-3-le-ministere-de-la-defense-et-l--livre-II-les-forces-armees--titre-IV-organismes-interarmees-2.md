@@ -3,7 +3,7 @@ code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-3-le-ministere-de-la-defense-et-l — livre-II-les-forces-armees — titre-IV-organismes-interarmees-2"
 version_du: 2026-09-01
-articles: 37
+articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -17,46 +17,34 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ### Section 1 : Commandements de forces françaises à l'étranger
 
 
-#### Sous-section 1 : Commandement des éléments français au Sénégal
+#### Sous-section 1 : Commandement pour l'Afrique
 
 
 ##### Article D3241-1
 
-Les éléments français stationnés au Sénégal sont placés sous le commandement d'un officier qui porte le titre de commandant des éléments français au Sénégal.
+Le commandement pour l'Afrique est placé sous le commandement d'un officier général relevant directement du chef d'état-major des armées.
 
-Cet officier relève directement du chef d'état-major des armées.
+ Il est assisté d'un adjoint qui le supplée en cas d'absence ou d'empêchement.
 
-Il est assisté par un adjoint interarmées.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
+> Décret n°2026-1138 du 7 décembre 2026 - art. 1
 
 ##### Article D3241-2
 
-Le commandant des éléments français au Sénégal a autorité sur les formations des armées et des services interarmées stationnées dans les limites territoriales de son commandement.
+Pour l'exercice de ses attributions mentionnées à l'article D. 3241-3, le commandant pour l'Afrique a autorité sur des détachements français de liaison interarmées stationnés en Afrique centrale et de l'ouest, créés par décision du ministre de la défense.
 
-Il exerce par ailleurs, lorsqu'elle lui est accordée, une autorité d'emploi sur les organismes locaux relevant des autres directions et services du ministère de la défense.
+ Il exerce par ailleurs, lorsqu'elle lui est accordée, une autorité d'emploi sur les organismes locaux relevant des autres directions et services du ministère de la défense.
 
-Il peut consentir des délégations de signature à son adjoint mentionné à l'article D. 3241-1 et aux responsables locaux des organismes sur lesquels il exerce une autorité d'emploi.
+ Il peut consentir des délégations de signature à son adjoint mentionné à l'article D. 3241-1.
 
-> Décret n°2017-745 du 4 mai 2017 - art. 2
+> Décret n°2026-1138 du 7 décembre 2026 - art. 1
 
 ##### Article D3241-3
 
-Sous l'autorité du chef de la mission diplomatique française au Sénégal, le commandant des éléments français au Sénégal veille à l'application des accords relatifs à la présence et au statut des forces françaises qui stationnent au Sénégal.
+Sous l'autorité des chefs de mission diplomatique française, le commandant pour l'Afrique veille à l'application des accords relatifs à la présence et au statut des forces des détachements mentionnés à l'article D. 3241-2.
 
- Sous couvert de la même autorité, il entretient toutes relations utiles avec les autorités sénégalaises.
+ Sous l'autorité du chef d'état-major des armées, il est habilité à conduire des actions de partenariat militaire et à entretenir des relations militaires bilatérales.
 
- Sous l'autorité du chef d'état-major des armées, le commandant des éléments français au Sénégal est habilité à conduire des actions de coopération opérationnelle.
-
- A ce titre et en liaison avec les chefs des missions diplomatiques françaises concernées, il entretient toutes relations utiles avec les organes militaires de la communauté économique régionale de l'Afrique de l'Ouest, avec les organes militaires des pays qui composent cette communauté économique régionale et avec les organes militaires de la Mauritanie.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-4
-
-Le commandant des éléments français au Sénégal dispose d'une structure adaptée à sa mission de coopération.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
+> Décret n°2026-1138 du 7 décembre 2026 - art. 1
 
 #### Sous-section 2 : Commandement des forces françaises stationnées à Djibouti
 
@@ -88,42 +76,6 @@ En liaison avec les chefs des missions diplomatiques françaises concernées, le
 ##### Article D3241-8
 
 Le commandant des forces françaises stationnées à Djibouti dispose d'un état-major interarmées dont la structure et les effectifs sont fixés par le ministre de la défense.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-#### Sous-section 3 : Commandement des éléments français au Gabon
-
-
-##### Article D3241-9
-
-Les éléments français stationnés au Gabon sont placés sous le commandement d'un officier qui porte le titre de commandant des éléments français au Gabon.
-
-Cet officier relève directement du chef d'état-major des armées.
-Il est assisté par un adjoint interarmées.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-10
-
-Le commandant des éléments français au Gabon a autorité sur les formations des armées et des services interarmées stationnées dans les limites territoriales de son commandement.
-Il exerce par ailleurs, lorsqu'elle lui est accordée, une autorité d'emploi sur les organismes locaux relevant des autres directions et services du ministère de la défense.
-Il peut consentir des délégations de signature à son adjoint mentionné à l'article D. 3241-9 et aux responsables locaux des organismes sur lesquels il exerce une autorité d'emploi.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-11
-
-Sous l'autorité du chef de la mission diplomatique française auprès de la République du Gabon, le commandant des éléments français au Gabon veille à l'application des accords relatifs à la présence et au statut des forces françaises stationnées sur le territoire de la République du Gabon.
-Sous couvert de la même autorité, il entretient toutes relations utiles avec les autorités gabonaises.
-
-Sous l'autorité du chef d'état-major des armées, le commandant des éléments français au Gabon est habilité à conduire des actions de coopération opérationnelle.
-A ce titre et en liaison avec les chefs des missions diplomatiques françaises concernées, il entretient toutes relations utiles avec les organes militaires de la communauté économique régionale de l'Afrique centrale, avec les organes militaires des pays qui composent cette communauté économique régionale et avec les organes militaires du Rwanda.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-12
-
-Le commandant des éléments français au Gabon dispose d'une structure adaptée à sa mission de coopération.
 
 > Décret n°2017-745 du 4 mai 2017 - art. 2
 
@@ -196,45 +148,6 @@ Sous l'autorité du chef de la mission diplomatique française auprès des Emira
 ##### Article D3241-21
 
 Le commandant des forces françaises stationnées aux Emirats arabes unis dispose d'un état-major interarmées dont la structure et les effectifs sont fixés par le ministre de la défense.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-#### Sous-section 6 : Commandement des forces françaises stationnées en Côte d'Ivoire
-
-
-##### Article D3241-22
-
-Les forces françaises stationnées sur le territoire de la République de Côte d'Ivoire sont placés sous le commandement d'un officier qui porte le titre de commandant des forces françaises stationnées en Côte d'Ivoire.
-
- Cet officier relève directement du chef d'état-major des armées.
-
- Il est assisté par un adjoint interarmées et par un chef d'état-major interarmées.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-23
-
-Le commandant des forces françaises stationnées en Côte d'Ivoire a autorité sur les formations des armées et des services interarmées stationnées dans les limites territoriales de son commandement.
-
- Il exerce par ailleurs, lorsqu'elle lui est accordée, une autorité d'emploi sur les organismes locaux relevant des autres directions et services du ministère de la défense.
-
- Il peut consentir des délégations de signature à son adjoint et à son chef d'état-major mentionnés à l'article D. 3241-22 et aux responsables locaux des organismes sur lesquels il exerce une autorité d'emploi.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-24
-
-Sous l'autorité du chef de la mission diplomatique française auprès de la République de Côte d'Ivoire, le commandant des forces françaises veille à l'application des accords relatifs à la présence et au statut des forces françaises stationnées sur le territoire de la République de Côte d'Ivoire.
-
-Sous couvert de la même autorité, il entretient toutes relations utiles avec les autorités ivoiriennes.
-
-En liaison avec le chef de la mission diplomatique française auprès de la République de Côte d'Ivoire, il entretient toutes relations utiles avec les organes militaires de la Côte d'Ivoire, sous réserve des attributions du commandant des éléments français au Sénégal en matière de coopération opérationnelle, telles que définies à l'article D. 3241-3 du présent code.
-
-> Décret n°2017-745 du 4 mai 2017 - art. 2
-
-##### Article D3241-25
-
-Le commandant des forces françaises stationnées en Côte d'Ivoire dispose d'un état-major interarmées dont la structure et les effectifs sont fixés par le ministre de la défense.
 
 > Décret n°2017-745 du 4 mai 2017 - art. 2
 
