@@ -188,10 +188,14 @@ Sous réserve des adaptations prévues par le présent chapitre, les disposition
  | Articles applicables
  | Dans leur rédaction résultant du décret
 
+ | D. 112-1 à D. 112-3
  |
 
-D. 112-1 à D. 112-19
+ | D. 112-5
+ |
+Décret n° 2026-1140 du 8 décembre 2026
 
+ | D. 112-6 à D. 112-19
  |
 
  |
@@ -211,7 +215,8 @@ D. 112-21
 
 D. 112-21-1
 
- | Décret n° 2022-1710 du 29 décembre 2022
+ |
+Décret n° 2022-1710 du 29 décembre 2022
 
  |
 
@@ -223,7 +228,8 @@ D. 112-27
 
 D. 112-28
 
- | Décret n° 2022-1710 du 29 décembre 2022
+ |
+Décret n° 2022-1710 du 29 décembre 2022
 
  |
 
@@ -231,109 +237,61 @@ D. 112-29 à D. 112-34
 
  |
 
+ | D. 112-35 à D. 112 36
  |
-
-D. 112-35 à D. 112 36
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 112-38
  |
-
-D. 112-38
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 112-39 à D. 112-42
  |
-
-D. 112-39 à D. 112-42
- |
-
 Décret n° 2023-1122 du 30 novembre 2023
 
+ | D. 113-1
  |
 
-D. 113-1
+ | D. 113-2 à D. 113-22
  |
 
+ | D. 113-23
  |
-
-D. 113-2 à D. 113-22
- |
-
- |
-
-D. 113-23
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 113-24 à D. 113-28
  |
 
-D. 113-24 à D. 113-28
+ | D. 113-29 à D. 113-30
  |
-
- |
-
-D. 113-29 à D. 113-30
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 113-31 et D. 113-32
  |
 
-D. 113-31 et D. 113-32
+ | D. 113-33
  |
-
- |
-
-D. 113-33
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 113-34 à D. 113-39
  |
 
-D. 113-34 à D. 113-39
+ | D. 113-40
  |
-
- |
-
-D. 113-40
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 113-41
  |
 
-D. 113-41
-
+ | D. 113-42
  |
-
- |
-
-D. 113-42
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
+ | D. 113-43 et D. 113-44
  |
 
-D. 113-43 et D. 113-44
+ | D. 113-45
  |
-
- |
-
-D. 113-45
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
  |
@@ -346,7 +304,8 @@ D. 113-46 à D. 113-63
 
 D. 113-64
 
- | Décret n° 2022-1710 du 29 décembre 2022
+ |
+Décret n° 2022-1710 du 29 décembre 2022
 
  |
 
@@ -354,12 +313,8 @@ D. 113-67
 
  |
 
+ | D. 113-69
  |
-
-D. 113-69
-
- |
-
 Décret n° 2022-1288 du 4 octobre 2022
 
  |
@@ -388,10 +343,9 @@ Décret n° 2025-620 du 8 juillet 2025
  | D. 134-1 à D. 131-5
  |
 
+ | D. 134-6
  |
-
-D. 134-6
- | Décret n° 2024-1079 du 29 novembre 2024
+Décret n° 2024-1079 du 29 novembre 2024
 
  | D. 136-2
  |
@@ -404,7 +358,7 @@ D. 136-3 à D. 136-6
 
  |
 
-> Décret n°2025-620 du 8 juillet 2025 - art. 5
+> Décret n°2026-1140 du 8 décembre 2026 - art. 4
 
 ### Article D752-6
 
@@ -471,178 +425,140 @@ Pour son application dans les îles Wallis et Futuna, l'article D. 136-2 est ain
 
 Sous réserve des adaptations prévues par le présent chapitre, les dispositions suivantes sont applicables dans les îles Wallis et Futuna dans leur rédaction résultant du décret en Conseil d'Etat n° 2022-479 du 30 mars 2022 sauf mention contraire dans le tableau ci-dessous :
 
+ | Articles applicables
+ | Dans leur rédaction résultant du décret
+
+ | R. 211-1
  |
-
- Articles applicables
- |
-
- Dans leur rédaction résultant du décret
-
- |
-
- R. 211-1
- |
-
 Décret n° 2023-1169 du 12 décembre 2023
 
+ | R. 212-1 à R. 212-18
  |
 
- R. 212-1 à R. 212-18
+ | R. 212-19
  |
-
- |
-
- R. 212-19
- |
-
 Décret n° 2022-1287 du 4 octobre 2022
 
+ | R. 213-3 à R. 213-20
  |
 
- R. 213-3 à R. 213-20
+ | R. 213-21
  |
-
- |
-
- R. 213-21
- |
-
 Décret n° 2025-620 du 8 juillet 2025
 
+ | R. 213-22 à R. 213-35
  |
-
- R. 213-22 à R. 213-35
- |
-
 Décret n° 2022-1287 du 4 octobre 2022
 
+ | R. 214-1 à R. 214-24
  |
 
- R. 214-1 à R. 214-24
- |
-
- |
-
- R. 221-4 à R. 223-7
+ | R. 221-4 à R. 223-7
  |
 
  | R. 223-12 à R. 223-19
  |
 Décret n° 2026-622 du 10 juillet 2026
 
+ | R. 224 et R. 224 bis
  |
-
- R. 224 et R. 224 bis
- |
-
 Décret n° 2025-620 du 8 juillet 2025
 
+ | R. 224-1 à R. 224-25
  |
 
- R. 224-1 à R. 224-25
+ | R. 224-26 à R. 224-46
  |
-
- |
-
- R. 224-26 à R. 224-46
- |
-
 Décret n° 2025-620 du 8 juillet 2025
 
+ | R. 225-1
  |
-
- R. 225-1
- |
-
 Décret n° 2022-655 du 25 avril 2022
 
+ | R. 225-2 à R. 226-1
  |
 
- R. 225-2 à R. 226-1
+ | R. 227-1 et R. 227-2
  |
+Décret n° 2022-1287 du 4 octobre 2022
 
+ | R. 227-3
  |
+Décret n° 2026-1140 du 8 décembre 2026
 
- R. 227-1 à R. 227-5
+ | R. 227-4 et R. 227-5
  |
-
 Décret n° 2022-1287 du 4 octobre 2022
 
  | R. 227-6
  |
 Décret n° 2026-446 du 2 juin 2026
 
- | R. 227-7 à R. 227-11
+ | R. 227-7
  |
 Décret n° 2022-1287 du 4 octobre 2022
 
+ | R. 227-8
+ |
+Décret n° 2026-1140 du 8 décembre 2026
+
+ | R. 227-9
+ |
+Décret n° 2022-1287 du 4 octobre 2022
+
+ | R. 227-10
+ |
+Décret n° 2026-1140 du 8 décembre 2026
+
+ | R. 227-11
+ |
+Décret n° 2022-1287 du 4 octobre 2022
+
+ | R. 227-12 à R. 227-19
+ |
+Décret n° 2026-1140 du 8 décembre 2026
+
+ | R. 231-1 à R. 232-2
  |
 
- R. 231-1 à R. 232-2
+ | R. 232-3
  |
-
- |
-
- R. 232-3
- |
-
 Décret n° 2024-1062 du 25 novembre 2024
 
+ | R. 232-4
  |
-
- R. 232-4
- |
-
 Décret n° 2023-1169 du 12 décembre 2023
 
+ | R. 232-5 et R. 232-6
  |
-
- R. 232-5 et R. 232-6
- |
-
 Décret n° 2025-620 du 8 juillet 2025
 
+ | R. 232-7 à R. 232-13
  |
-
- R. 232-7 à R. 232-13
- |
-
 Décret n° 2024-1062 du 25 novembre 2024
 
+ | R. 233-1
  |
 
- R. 233-1
+ | R. 233-2
  |
-
- |
-
- R. 233-2
- |
-
 Décret n° 2022-655 du 25 avril 2022
 
+ | R. 234-1 à R. 234-23
  |
 
- R. 234-1 à R. 234-23
+ | R. 234-24
  |
-
- |
-
- R. 234-24
- |
-
 Décret n° 2025-620 du 8 juillet 2025
 
- |
-
- R. 234-25 à R. 235-12
+ | R. 234-25 à R. 235-12
  |
 
  | R. 240-1 à R. 240-8
  |
 Décret n° 2026-444 du 2 juin 2026
 
-> Décret n°2026-622 du 10 juillet 2026 - art. 2
+> Décret n°2026-1140 du 8 décembre 2026 - art. 4
 
 ### Article R753-2
 

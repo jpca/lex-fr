@@ -3,7 +3,7 @@ code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-II-detention-en-etablissement-peni — titre-II-maintien-de-la-securite"
 version_du: 2026-12-01
-articles: 95
+articles: 103
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -846,9 +846,12 @@ Les personnels de surveillance et de direction de l'administration pénitentiair
 ##### Article R227-3
 
 L'administration pénitentiaire peut acquérir, détenir et conserver des armes, des éléments d'armes et des munitions en vue de leur remise aux personnels de direction et aux personnels de surveillance pour l'exercice de leurs fonctions.
+
 Les conditions dans lesquelles les personnels de direction et les personnels de surveillance peuvent faire usage de leurs armes sont définies par les dispositions des articles R. 227-1 et R. 227-2.
 
-> Décret n°2011-980 du 23 août 2011 - art. 1 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
+Les conditions dans lesquelles les membres des équipes régionales d'intervention et de sécurité peuvent détenir à leur domicile et porter sur le trajet entre ce domicile et leur lieu de travail les armes de catégorie B reçues en dotation individuelle sont définies par les dispositions des articles R. 227-9 à R. 227-19.
+
+> Décret n°2011-980 du 23 août 2011 - art. 1 (Ab) · Décret n°2022-479 du 30 mars 2022 - art · Décret n°2026-1140 du 8 décembre 2026 - art. 1
 
 ##### Article R227-4
 
@@ -903,9 +906,9 @@ Pour la tenue des séances de formation au maniement des armes et au tir, les pe
 
 ##### Article R227-8
 
-Les armes dont la détention, le port et le transport sont autorisés en application des dispositions des articles R. 227-4 à R. 227-7 et les munitions correspondantes sont acquises et détenues par l'administration pénitentiaire.
+Les armes dont la détention, le port et le transport sont autorisés en application des dispositions des articles R. 227-4 à R. 227-7 et les munitions correspondantes sont acquises et détenues, sous réserve des cas prévus par les dispositions des articles R. 227-9 à R. 227-19, par l'administration pénitentiaire.
 
-> Décret n°2011-980 du 23 août 2011 - art. 6 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
+> Décret n°2011-980 du 23 août 2011 - art. 6 (Ab) · Décret n°2022-479 du 30 mars 2022 - art · Décret n°2026-1140 du 8 décembre 2026 - art. 1
 
 ##### Article R227-9
 
@@ -918,7 +921,11 @@ Le transport par la voie routière d'armes ou d'éléments d'armes classés dans
 
 Lorsqu'elles ne sont pas utilisées par les personnels pour l'exercice de leurs missions, les armes et munitions des catégories A et B doivent être stockées, munitions à part, dans l'un des sites définis par instruction de service du garde des sceaux, ministre de la justice, à l'intérieur d'un coffre-fort ou d'une armoire forte au sein d'une pièce sécurisée ou à l'intérieur d'un coffre ou d'une armoire plombés au sein d'un poste protégé.
 
-> Décret n°2011-980 du 23 août 2011 - art. 8 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
+Lorsque les conditions d'exercice de la mission, en raison de sa durée ou de sa localisation, ne permettent pas l'application des dispositions du premier alinéa, les équipes de sécurité pénitentiaire peuvent conserver les armes et munitions des catégories A et B au sein de leur lieu de repos pendant la durée de la mission, à l'intérieur de contenants sécurisés. Le matériel doit demeurer sous la surveillance constante d'un ou plusieurs agents désignés à cette fin par le responsable de la mission.
+
+ Lorsqu'une autorisation de détention d'arme à domicile a été délivrée dans les conditions prévues aux articles R. 227-12 à R. 227-19, l'arme et ses munitions doivent être conservées, munitions à part, dans un coffre-fort ou une armoire forte adaptée au nombre et au type de matériels détenus.
+
+> Décret n°2011-980 du 23 août 2011 - art. 8 (Ab) · Décret n°2022-479 du 30 mars 2022 - art · Décret n°2026-1140 du 8 décembre 2026 - art. 1
 
 ##### Article R227-11
 
@@ -927,3 +934,69 @@ Ce registre mentionne la catégorie, le modèle, la marque et, le cas échéant,
 Il est également tenu un état journalier retraçant les sorties et les réintégrations des armes et munitions figurant au registre d'inventaire. Cet état mentionne, jour par jour, l'identité de l'agent auquel l'arme et les munitions ont été remises lors de la prise de service pour l'accomplissement des missions prévues par les dispositions de l'article R. 227-5.
 
 > Décret n°2011-980 du 23 août 2011 - art. 9 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
+
+##### Article R227-12
+
+Les membres des équipes régionales d'intervention et de sécurité peuvent être autorisés, au regard des contraintes opérationnelles et des fonctions exercées, à détenir à leur domicile et à porter sur le trajet d'aller et de retour entre ce domicile et leur lieu de travail l'arme individuelle de catégorie B relevant du 1° du II de l'article R. 311-2 du code de la sécurité intérieure qui leur a été remise par l'administration, ainsi que les munitions correspondantes.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-13
+
+L'autorisation mentionnée à l'article R. 227-12 est délivrée par le directeur interrégional des services pénitentiaires sur demande écrite motivée de l'agent, comprenant :
+
+1° Une attestation de suivi d'une formation initiale portant sur le cadre juridique, les règles de sécurité, de manipulation et de stockage ainsi que les risques propres au port et à la détention d'une arme à domicile ;
+
+2° Une attestation de ce que l'agent a rempli ses obligations de tir lors de l'année précédente ;
+
+3° Une déclaration sur l'honneur de l'agent ou tout autre document attestant de sa possession des installations mentionnées au dernier alinéa de l'article R. 227-10 ;
+
+4° Un certificat médical datant de moins d'un mois, attestant de manière circonstanciée d'un état de santé physique et psychique compatible avec la détention à domicile d'une arme et établi dans les conditions fixées à l'article L. 312-6 du code de la sécurité intérieure.
+
+Cette autorisation est délivrée par écrit.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-14
+
+L'autorisation mentionnée à l'article R. 227-12 est valable pour la durée de l'affectation de l'agent au sein de l'équipe régionale d'intervention et de sécurité.
+
+Elle est retirée sans délai en cas de suspension ou cessation de ses fonctions.
+
+L'agent bénéficiaire informe dans les plus brefs délais le directeur interrégional des services pénitentiaires de tout changement de l'adresse de son domicile.
+
+En cas de changement d'affectation ou de domicile de l'agent, cette autorisation fait d'office l'objet d'un nouvel examen par l'autorité compétente, dans les mêmes conditions et selon la même procédure.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-15
+
+L'autorisation prévue à l'article R. 227-12 ne peut être délivrée à un agent dont le comportement laisse craindre une utilisation dangereuse pour lui-même ou pour autrui.
+
+Cette autorisation peut être retirée à tout moment par le directeur interrégional des services pénitentiaires pour le même motif, ainsi que pour des motifs d'ordre et de sécurité publics ou lorsque l'agent n'a pas satisfait aux obligations de formation ou de tir ou lorsqu'il n'a pas respecté les règles relatives au port et à la détention de l'arme et des munitions telles que prévues à la présente section.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-16
+
+L'agent bénéficiaire de l'autorisation mentionnée à l'article R. 227-12 est responsable en toute circonstance de l'arme qui lui a été remise et est tenu de prendre toute disposition de nature à empêcher l'usage de cette arme par un tiers.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-17
+
+L'autorisation mentionnée à l'article R. 227-12 permet le port de l'arme sur le trajet d'aller et de retour entre le domicile et le lieu de travail, à un agent circulant à pied ou par un moyen de transport individuel. Elle n'autorise pas l'agent bénéficiaire à porter son arme dans un établissement recevant du public. Au cours du trajet l'agent doit porter son arme sur lui en permanence, de façon non visible.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-18
+
+Il est dérogé pour les agents bénéficiaires de l'autorisation mentionnée à l'article R. 227-12, en application des dispositions de l'article L. 312-4-3 du code de la sécurité intérieure, à l'interdiction faite à un seul individu de détenir plusieurs armes des catégories A et B.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
+
+##### Article R227-19
+
+Le directeur interrégional des services pénitentiaires tient un registre listant les personnels de son ressort bénéficiant de l'autorisation délivrée en application de l'article R. 227-12, ainsi que, pour chacun, le type d'arme et le nombre de munitions détenus. Il est également assuré une traçabilité de la délivrance de ces autorisations tout au long de la carrière de l'agent par inscription à son dossier individuel.
+
+> Décret n°2026-1140 du 8 décembre 2026 - art. 1
