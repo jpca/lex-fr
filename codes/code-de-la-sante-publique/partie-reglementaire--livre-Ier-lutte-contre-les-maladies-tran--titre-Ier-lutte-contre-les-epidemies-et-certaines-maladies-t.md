@@ -805,7 +805,7 @@ I.-Les signalements adressés à l'agence régionale de santé ou à l'Agence na
 
 1° Les données d'identité et de contact du médecin et du service ou de l'établissement dans lequel il exerce ou, en cas de diagnostic biologique, du responsable du service ou du laboratoire de biologie médicale qui procède au signalement. Lorsque le signalement est effectué par le responsable du service ou du laboratoire de biologie médicale, sont également renseignées les données d'identité et de contact du prescripteur ;
 
-2° Le sexe, l'année de naissance ou l'âge, le code postal du domicile de la personne concernée par le signalement et un numéro non signifiant créé à partir de ses données d'identité. Pour les signalements réalisés par l'intermédiaire du système d'information mentionné à l'article R. 1413-58-1, la création de ce numéro est réalisée par codage informatique irréversible au moyen de ce système d'information. Pour les autres signalements, la création de ce numéro est assurée par le médecin signalant ou le personnel habilité de l'agence régionale de santé, ou, lorsque le diagnostic de la maladie repose sur un examen biologique, par le responsable du service ou du laboratoire de biologie médicale ;
+2° Le sexe, l'année de naissance ou l'âge, le code postal du domicile de la personne concernée par le signalement et un numéro non signifiant créé à partir de ses données d'identité. Pour les signalements réalisés par l'intermédiaire du système d'information mentionné à l'article R. 1413-58-1, la création de ce numéro est réalisée par codage informatique irréversible, à partir de son numéro d'inscription au répertoire national d'identification des personnes physiques, au moyen de ce système d'information. Pour les autres signalements, la création de ce numéro est assurée par le médecin signalant ou le personnel habilité de l'agence régionale de santé, ou, lorsque le diagnostic de la maladie repose sur un examen biologique, par le responsable du service ou du laboratoire de biologie médicale ;
 
 3° Pour les seules maladies mentionnées au I de l'article R. 3113-1, les données d'identité et de contact de la personne atteinte ou susceptible d'être atteinte par la maladie concernée et, le cas échéant, de son représentant légal ou de la personne chargée de l'exercice d'une mesure de protection juridique avec représentation relative à sa personne ;
 
@@ -817,7 +817,7 @@ Pour les maladies dont un des modes de transmission est la voie sexuelle, les m�
 
 II.-Un arrêté du ministre chargé de la santé fixe, pour chaque maladie, la liste des données mentionnées au I que doivent comporter les signalements adressés à l'agence régionale de santé ou à l'Agence nationale de santé publique. Il précise en outre, en fonction des nécessités de constatations et de suivi, la période de conservation, d'une durée maximale de cinq ans à compter de la date du signalement, des données mentionnées aux 1° à 3° du I.
 
-> Décret n°2026-1009 du 28 octobre 2026 - art. 1 · Code de la santé publique - art. R11-2 (Ab) · Code de la santé publique R11-2 I
+> Décret n°2026-1145 du 8 décembre 2026 - art. 4 · Code de la santé publique - art. R11-2 (Ab) · Code de la santé publique R11-2 I
 
 #### Article R3113-3
 

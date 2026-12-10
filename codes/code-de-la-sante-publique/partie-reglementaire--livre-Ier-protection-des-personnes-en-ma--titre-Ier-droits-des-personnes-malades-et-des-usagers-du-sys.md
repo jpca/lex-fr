@@ -3,7 +3,7 @@ code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-Ier-protection-des-personnes-en-ma — titre-Ier-droits-des-personnes-malades-et-des-usagers-du-sys"
 version_du: 2026-11-30
-articles: 250
+articles: 252
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1304,7 +1304,7 @@ Le dossier médical partagé contient :
 
 a) Les données relatives à l'identité et à l'identification du titulaire ;
 
-b) Les données relatives à la prévention, à la santé et au suivi médical, social et médico-social, afin de servir la coordination, la qualité et la continuité des soins, y compris en urgence, notamment l'état des vaccinations, les synthèses médicales et paramédicales, les lettres de liaison visées à l'article L. 1112-1, les comptes rendus de biologie médicale, d'examens d'imagerie médicale, d'actes diagnostiques et thérapeutiques, et les traitements prescrits.
+b) Les données relatives à la prévention, à la santé et au suivi médical, social et médico-social, afin de servir la coordination, la qualité et la continuité des soins, y compris en urgence, notamment l'état des vaccinations, les synthèses médicales et paramédicales, les lettres de liaison visées à l'article L. 1112-1, les comptes rendus de biologie médicale, d'examens d'imagerie médicale, d'actes diagnostiques et thérapeutiques, et les traitements prescrits, ainsi que le volet relatif à la santé au travail mentionné au troisième alinéa de l'article L. 1111-15.
 
 Ces données sont versées dans le dossier médical partagé le jour de la consultation, de l'examen ou de son résultat à l'origine de leur production et au plus tard le jour de la sortie du patient après une hospitalisation.
 
@@ -1312,7 +1312,7 @@ Ces données peuvent également être versées dans le dossier médical partagé
 
 c) Les données ajoutées dans le dossier par le titulaire lui-même ;
 
-d) Les données nécessaires à la coordination des soins issues des procédures de remboursement ou de prise en charge, détenues par l'organisme d'assurance maladie obligatoire dont relève chaque bénéficiaire. A cette fin, la Caisse nationale de l'assurance maladie met en œuvre pour l'ensemble des bénéficiaires de l'assurance maladie ayant créé un dossier médical partagé un traitement de données à caractère personnel visant à recevoir et organiser les données visées au présent point ;
+d) d) Les données et pièces nécessaires à la coordination des soins issues des procédures de remboursement ou de prise en charge, versées par l'organisme d'assurance maladie obligatoire dont relève chaque bénéficiaire ou par les professionnels, établissements et services mentionnés au premier alinéa de l'article R. 1111-46. A cette fin, la Caisse nationale de l'assurance maladie met en œuvre pour l'ensemble des bénéficiaires de l'assurance maladie ayant créé un dossier médical partagé un traitement de données à caractère personnel visant à recevoir et organiser les données visées au présent point ;
 
 e) Les données relatives à la dispensation de médicaments, issues du dossier pharmaceutique mentionné à l'article L. 1111-23 ;
 
@@ -1328,13 +1328,13 @@ h) Les informations relatives à l'implantation et, le cas échéant, à l'expla
 
 4° Les données relatives à l'identité et les coordonnées des proches du titulaire à prévenir en cas d'urgence et, le cas échéant, de l'aidant mentionné aux articles L. 113-1-3 et R. 245-7 du code de l'action sociale et des familles ;
 
-5° Les données relatives à l'identité et les coordonnées du médecin traitant mentionné à l' article L. 162-5-3 du code de la sécurité sociale ;
+5° Les données relatives à l'identité et les coordonnées du médecin traitant mentionné à l'article L. 162-5-3 du code de la sécurité sociale ;
 
 6° La liste actualisée des professionnels, établissements de santé, établissements ou services sociaux ou médico-sociaux autorisés à accéder à son dossier médical et de ceux auxquels le titulaire a interdit l'accès ;
 
 7° Les données relatives aux autorisations d'accès mentionnées au 8° de l'article R. 1111-27 du présent code.
 
-> Décret n°2026-299 du 17 avril 2026 - art. 1
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
 
 ##### Article R1111-43
 
@@ -1400,7 +1400,7 @@ Le cas échéant, un professionnel bénéficiant de l'accès au titre du deuxiè
 
 L'accès des professionnels au dossier médical partagé est, dans tous les cas, réalisé dans le respect des règles de confidentialité précisées au I de l'article L. 1110-4 et des référentiels d'interopérabilité et de sécurité mentionnés à l'article L. 1470-5.
 
-Ces professionnels ont accès aux seules données strictement nécessaires à la prise en charge du titulaire du dossier médical partagé dans le respect des règles de gestion des droits d'accès fixées par un arrêté du ministre chargé de la santé, pris après avis de la Caisse nationale de l'assurance maladie, des conseils nationaux des ordres des professionnels de santé, de l'Union nationale des associations agréées d'usagers du système de santé mentionnée à l'article L. 1114-6 et de la Commission nationale de l'informatique et des libertés.
+Ces professionnels ont accès aux seules données strictement nécessaires à la prise en charge du titulaire du dossier médical partagé dans le respect des règles de gestion des droits d'accès fixées par un arrêté du ministre chargé de la santé, pris après avis de la Caisse nationale de l'assurance maladie, des conseils nationaux des ordres des professionnels de santé, et de l'Union nationale des associations agréées d'usagers du système de santé mentionnée à l'article L. 1114-6.
 
 Les personnes exerçant sous la responsabilité d'un professionnel autorisé peuvent alimenter les dossiers médicaux partagés au nom et pour le compte de ce professionnel.
 
@@ -1415,7 +1415,7 @@ Le titulaire est informé de chaque accès par un professionnel, par un établis
 > Se reporter aux modalités d'application prévues au même article.
 >
 
-> Décret n°2022-1719 du 28 décembre 2022 - art. 3
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
 
 ##### Article R1111-47
 
@@ -1464,18 +1464,27 @@ Le titulaire peut décider que des données le concernant contenues dans son dos
 
 ##### Article R1111-50
 
-Sans préjudice des dispositions de l'article R. 1111-33, lorsque le titulaire est une personne mineure, il peut demander au professionnel ou à l'établissement de santé qui alimente son dossier médical partagé que les données relatives à l'un des actes mentionnés aux articles L. 1111-5, L. 1111-5-1, L. 2212-4, L. 2212-7 et L. 6211-3-1 ne puissent être consultées par son représentant légal.
+Sans préjudice des dispositions de l'article R. 1111-33, lorsque le titulaire est une personne mineure, il peut demander au professionnel ou à l'établissement de santé qui alimente son dossier médical partagé que les données relatives à l'un des actes mentionnés aux articles L. 1111-5, L. 1111-5-1, L. 2212-4, L. 2212-7, L. 5134-1 et L. 6211-3-1 ne puissent être consultées par son représentant légal.
 
-**Notes :**
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
 
-> Conformément aux I et II de l'article 3 du décret n° 2021-1047 du 4 août 2021 :
->
-> I. - Les dispositions du présent décret entreront en vigueur le 1er janvier 2022.
->
-> II. - Par dérogation au I, dans le cadre d'une phase dite " pilote ", les dispositions de l'article 1er du présent décret entrent en vigueur le lendemain de sa publication au Journal officiel de la République française pour les assurés sociaux rattachés aux organismes d'assurance maladie situés dans les départements de la Haute-Garonne, de la Loire-Atlantique et de la Somme.
->
+##### Article R1111-50-1
 
-> Décret n°2021-1047 du 4 août 2021 - art. 1 · Décret n°2021-1047 du 4 août 2021 - art. 2
+L'accès du médecin du travail au dossier médical partagé prévu au IV de l'article L. 1111-17 est subordonné au consentement préalable du titulaire ou de son représentant légal selon les modalités particulières suivantes.
+
+Le titulaire du dossier médical partagé est informé, lors de chaque demande d'accès du médecin du travail qui assure le suivi individuel de son état de santé, de la finalité et de la durée de cet accès, des règles qui s'appliquent à cette consultation, de son droit de s'y opposer en bénéficiant des garanties prévues à l'article L. 4624-8-1 du code du travail et de son droit à restreindre l'accès au contenu de ce dossier. Cet accès n'est permis que sous réserve de son consentement explicite, sous la forme d'une validation dans son espace numérique de santé.
+
+Le médecin du travail a accès aux seules données strictement nécessaires au suivi individuel de l'état de santé du travailleur prévu au titre II du livre VI de la quatrième partie du code du travail. L'arrêté mentionné au sixième alinéa de l'article R. 1111-46 précise les règles de gestion de ses droits d'accès.
+
+Les règles encadrant l'accès des professionnels de santé au dossier médical partagé prévues à l'article R. 1111-44, aux alinéas 5, 8 et 9 de l'article R. 1111-46 et à l'article R. 1111-49 s'appliquent.
+
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
+
+##### Article R1111-50-2
+
+Le volet relatif à la santé au travail du dossier médical partagé mentionné au troisième alinéa de l'article L. 1111-15 du présent code et à l'article L. 4624-8 du code du travail est alimenté dans les conditions prévues à l'article R. 4624-45-10 du code du travail.
+
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
 
 ##### Article R1111-51
 
@@ -1522,18 +1531,9 @@ Le titulaire peut procéder à la clôture de son dossier médical partagé selo
 
 Lorsqu'un professionnel estime qu'une donnée sur l'état de santé versée dans le dossier médical partagé ne doit pas être portée à la connaissance du patient sans accompagnement, il peut rendre cette donnée provisoirement inaccessible au titulaire du dossier en attendant qu'elle soit délivrée à ce dernier par un professionnel de santé lors d'une consultation d'annonce.
 
- Dans un délai de deux semaines suivant le versement d'une donnée inaccessible, et en l'absence de la consultation d'annonce, le patient est informé par tout moyen y compris dématérialisé d'une mise à jour de son dossier médical partagé, l'invitant à consulter un professionnel de santé, notamment son médecin traitant, pour en prendre connaissance. Si la consultation d'annonce n'a pas eu lieu un mois après le versement de la donnée dans le dossier médical partagé du patient, elle devient automatiquement accessible.
+Dans un délai de quatre semaines suivant le versement d'une donnée inaccessible, et en l'absence de la consultation d'annonce, le patient est informé par tout moyen y compris dématérialisé d'une mise à jour de son dossier médical partagé, l'invitant à consulter un professionnel de santé, notamment son médecin traitant, pour en prendre connaissance. Si la consultation d'annonce n'a pas eu lieu dans un délai de deux mois après le versement de la donnée dans le dossier médical partagé du patient, elle devient automatiquement accessible.
 
-**Notes :**
-
-> Conformément aux I et II de l'article 3 du décret n° 2021-1047 du 4 août 2021 :
->
-> I. - Les dispositions du présent décret entreront en vigueur le 1er janvier 2022.
->
-> II. - Par dérogation au I, dans le cadre d'une phase dite " pilote ", les dispositions de l'article 1er du présent décret entrent en vigueur le lendemain de sa publication au Journal officiel de la République française pour les assurés sociaux rattachés aux organismes d'assurance maladie situés dans les départements de la Haute-Garonne, de la Loire-Atlantique et de la Somme.
->
-
-> Décret n°2021-1047 du 4 août 2021 - art. 1 · Décret n°2021-1047 du 4 août 2021 - art. 2
+> Décret n°2026-1145 du 8 décembre 2026 - art. 1
 
 ##### Article R1111-54
 
@@ -1711,11 +1711,13 @@ Lorsqu'il est fait application de l'article L. 3213-1, le certificat médical ci
 
 #### Article R1112-1-2
 
-I.-Lors de la sortie de l'établissement de santé, une lettre de liaison, rédigée par le médecin de l'établissement qui l'a pris en charge, est remise au patient par ce médecin, ou par un autre membre de l'équipe de soins mentionnée au 1° de l'article L. 1110-12 qui l'a pris en charge, et qui s'assure que les informations utiles à la continuité des soins ont été comprises.
+I. - Lors de la sortie de l'établissement de santé, une lettre de liaison, rédigée par le médecin de l'établissement qui l'a pris en charge, est remise au patient par ce médecin, ou par un autre membre de l'équipe de soins mentionnée au 1° de l'article L. 1110-12 qui l'a pris en charge, et qui s'assure que les informations utiles à la continuité des soins ont été comprises.
 
-Dans le respect des dispositions des articles L. 1110-4 et L. 1111-2, la lettre de liaison est transmise le même jour, au médecin traitant et, le cas échéant, au praticien qui a adressé le patient. Elle est adressée par messagerie sécurisée répondant aux conditions prévues à l'article L. 1110-4-1, ou par tout moyen garantissant la confidentialité des informations, et versée dans le dossier médical partagé du patient si ce dossier a été créé.
+Lorsque cette lettre de liaison est dématérialisée et lorsque le patient dispose d'un espace numérique de santé, cette lettre de liaison lui est adressée par la messagerie mentionnée au a du 5° de l'article R. 1111-27 et versée dans son dossier médical partagé. Lorsque la lettre de liaison n'est pas dématérialisée, ou lorsque le patient ne dispose pas d'un espace numérique de santé, ou si, informé de cette possibilité, il en exprime la demande, cette lettre lui est remise sous la forme d'un exemplaire papier.
 
-II.-Cette lettre de liaison contient les éléments suivants :
+Dans le respect des dispositions des articles L. 1110-4 et L. 1111-2, la lettre de liaison est transmise le même jour, au médecin traitant et, le cas échéant, au praticien qui a adressé le patient. Elle est adressée par messagerie sécurisée répondant aux conditions prévues à l'article L. 1110-4-1, ou par tout moyen garantissant la confidentialité des informations.
+
+II. - Cette lettre de liaison contient les éléments suivants :
 
 1° Identification du patient, du médecin traitant, le cas échéant du praticien adresseur, ainsi que l'identification du médecin de l'établissement de santé qui a pris en charge le patient avec les dates et modalités d'entrée et de sortie d'hospitalisation ;
 
@@ -1729,7 +1731,7 @@ II.-Cette lettre de liaison contient les éléments suivants :
 
 6° Suites à donner, le cas échéant, y compris d'ordre médico-social, tels que les actes prévus et à programmer, recommandations et surveillances particulières.
 
-> Décret n°2016-995 du 20 juillet 2016 - art. 1
+> Décret n°2026-1145 du 8 décembre 2026 - art. 3
 
 #### Article R1112-2
 
