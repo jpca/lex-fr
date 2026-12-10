@@ -57,7 +57,7 @@ Le président du conseil d'administration et le directeur sont nommés par décr
 > Conformément à l'article 8 du décret n° 2022-449 du 30 mars 2022, ces dispositions sont applicables à compter du 1er septembre 2022.
 >
 
-> Loi n° 83-629 du 12 juillet 1983 - art. 33-3 (Ab) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · Ordonnance n°2022-448 du 30 mars 2022 - art. 1
+> Loi n° 83-629 du 12 juillet 1983 - art. 33-3 (Ab) · Ordonnance n°2022-448 du 30 mars 2022 - art. 1 · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 #### Article L632-3
 

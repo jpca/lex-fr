@@ -1102,12 +1102,11 @@ Résultant du décret n° 2017-1844 du 29 décembre 2017
 
  Résultant du décret n° 2018-542 du 29 juin 2018
 
- |
+ | R. 315-9
+ | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
- R. 315-9 et R. 315-10
- |
-
- Résultant du décret n° 2014-1253 du 27 octobre 2014
+ | R. 315-10
+ | Résultant du décret n° 2026-1140 du 8 décembre 2026
 
  |
 
@@ -1416,7 +1415,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
  Résultant du décret n° 2014-1253 du 27 octobre 2014
 
-> Décret n°2026-518 du 18 juin 2026 - art. 6
+> Décret n°2026-1140 du 8 décembre 2026 - art. 5
 
 ### Article D344-1-1
 
@@ -3282,12 +3281,11 @@ Résultant du décret n° 2017-1844 du 29 décembre 2017
 
  Résultant du décret n° 2018-542 du 29 juin 2018
 
- |
+ | R. 315-9
+ | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
- R. 315-9 et R. 315-10
- |
-
- Résultant du décret n° 2014-1253 du 27 octobre 2014
+ | R. 315-10
+ | Résultant du décret n° 2026-1140 du 8 décembre 2026
 
  |
 
@@ -3589,7 +3587,7 @@ Résultant du décret n° 2020-1773 du 21 décembre 2020
 
 ;
 
-> Décret n°2026-518 du 18 juin 2026 - art. 6
+> Décret n°2026-1140 du 8 décembre 2026 - art. 5
 
 ### Article D345-2
 
@@ -4170,20 +4168,21 @@ Résultant du décret n° 2020-1774 du 21 décembre 2020
 
 Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues à l'article R. 346-2-1, les dispositions du présent livre mentionnées dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
-Résultant du décret n° 2017-914 du 9 mai 2017
-
  |
 
- DISPOSITIONS APPLICABLES
+DISPOSITIONS APPLICABLES
  |
 
- DANS LEUR RÉDACTION
+DANS LEUR RÉDACTION
 
  |
 
 Au titre Ier
 
  |
+
+ | R. 315-10
+ | Résultant du décret n° 2026-1140 du 8 décembre 2026
 
  |
 
@@ -4197,62 +4196,34 @@ R. 315-11
 
  | Résultant du décret n° 2023-984 du 25 octobre 2023
 
+ | Au titre II
  |
 
- Au titre II
- |
+ | R. 321-1 et R. 321-1-1
+ | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
- |
-
- R. 321-1 et R. 321-1-1
- |
-
- Résultant du décret n° 2020-1773 du 21 décembre 2020
-
- |
-
- R. 321-5-1
+ | R. 321-5-1
  | Résultant du décret n° 2017-914 du 9 mai 2017
 
  | R. 321-5-2 à R. 321-5-4
  | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
- |
+ | R. 321-6
+ | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
-R. 321-6
- |
+ | R. 321-6-1
+ | Résultant du décret n° 2017-914 du 9 mai 2017
 
- Résultant du décret n° 2014-1253 du 27 octobre 2014
-
- |
-
-R. 321-6-1
- |
-
- Résultant du décret n° 2017-914 du 9 mai 2017
-
- |
-
- R. 321-8
+ | R. 321-8
  | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
- |
+ | R. 321-9
+ | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
-R. 321-9
- |
+ | R. 321-10
+ | Résultant du décret n° 2017-914 du 9 mai 2017
 
- Résultant du décret n° 2014-1253 du 27 octobre 2014
-
- |
-
-R. 321-10
- |
-
- Résultant du décret n° 2017-914 du 9 mai 2017
-
- |
-
- R. 321-11
+ | R. 321-11
  | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
  |
@@ -4261,31 +4232,19 @@ R. 321-12
 
  | Résultant du décret n° 2023-1013 du 2 novembre 2023
 
- |
-
- R. 321-13-2
+ | R. 321-13-2
  | Résultant du décret n° 2017-914 du 9 mai 2017
 
  | R. 321-14 et R. 321-16
  | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
- |
+ | R. 321-17
+ | Résultant du décret n° 2014-1724 du 30 décembre 2014
 
-R. 321-17
- |
+ | R. 321-18 et R. 321-19
+ | Résultant du décret n° 2017-914 du 9 mai 2017
 
- Résultant du décret n° 2014-1724 du 30 décembre 2014
-
- |
-
-R. 321-18 et R. 321-19
- |
-
- Résultant du décret n° 2017-914 du 9 mai 2017
-
- |
-
- R. 321-20 et R. 321-21
+ | R. 321-20 et R. 321-21
  | Résultant du décret n° 2014-1253 du 27 octobre 2014
 
  | R. 321-27 et R. 321-28
@@ -4300,25 +4259,17 @@ R. 321-18 et R. 321-19
  | R. 321-30-1
  | Résultant du décret n° 2017-914 du 9 mai 2017
 
- |
-
- R. 321-32
+ | R. 321-32
  | Résultant du décret n° 2017-914 du 9 mai 2017
 
  | R. 321-33 à R. 321-36
  | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
- |
-
- R. 321-36-1
+ | R. 321-36-1
  | Résultant du décret n° 2017-914 du 9 mai 2017
 
- |
-
- R. 321-36-2 et R. 321-36-4
- |
-
- Résultant du décret n° 2020-1773 du 21 décembre 2020
+ | R. 321-36-2 et R. 321-36-4
+ | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
  | R. 321-36-5 à R. 321-36-7
  | Résultant du décret n° 2017-914 du 9 mai 2017
@@ -4344,12 +4295,7 @@ R. 321-18 et R. 321-19
  | R. 324-1 et R. 324-2
  | Résultant du décret n° 2020-1773 du 21 décembre 2020
 
-**Notes :**
-
-> Conformément au I de l'article 21 du décret n° 2023-1013 du 2 novembre 2023, ces dispositions entrent en vigueur le 1er décembre 2023.
->
-
-> Décret n°2023-1013 du 2 novembre 2023 - art. 20 (V)
+> Décret n°2026-1140 du 8 décembre 2026 - art. 5
 
 ### Article D346-2
 
