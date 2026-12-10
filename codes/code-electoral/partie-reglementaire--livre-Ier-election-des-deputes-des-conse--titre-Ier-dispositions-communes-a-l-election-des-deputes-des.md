@@ -1281,14 +1281,16 @@ Dès la fin des opérations électorales, les délégués des candidats, des bin
 
 Les procurations sont établies au moyen du formulaire administratif prévu à cet effet ou d'une télé-procédure dont les modalités sont précisées par un arrêté du ministre de l'intérieur.
 
- Le recours à la télé-procédure est ouvert pour les élections, consultations et opérations référendaires prévues par le présent code, ainsi que pour l'élection du Président de la République, l'élection des représentants au Parlement européen et l'élection des conseillers des Français de l'étranger et des délégués consulaires.
+Le recours à la télé-procédure est ouvert pour les élections, consultations et opérations référendaires prévues par le présent code, ainsi que pour l'élection du Président de la République, l'élection des représentants au Parlement européen et l'élection des conseillers des Français de l'étranger et des délégués consulaires.
+
+L'électeur qui souhaite exercer son droit de vote par procuration en fait la demande au plus tard le vendredi précédant chaque tour de scrutin à minuit.
 
 **Notes :**
 
-> Conformément à l’article 27 du décret n° 2021-1740 du 22 décembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022 sur l'ensemble du territoire de la République.
+> Conformément au II de l'article 5 du décret n° 2026-1137 du 9 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 2 du décret précité, sont applicables à compter des scrutins dont le premier tour est organisé postérieurement au 1er avril 2027.
 >
 
-> Décret n°64-1087 du 27 octobre 1964 · Décret n°2021-1740 du 22 décembre 2021 - art. 1
+> Décret n°64-1087 du 27 octobre 1964 · Décret n°2026-1137 du 9 décembre 2026 - art. 2
 
 #### Article R72-1
 
