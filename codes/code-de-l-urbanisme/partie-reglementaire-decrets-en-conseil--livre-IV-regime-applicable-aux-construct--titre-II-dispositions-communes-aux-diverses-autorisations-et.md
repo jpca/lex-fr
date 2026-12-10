@@ -115,25 +115,23 @@ Sont également dispensés de toute formalité au titre du présent code, en rai
 
 > Décret 70-446 1970-05-26 ART. 4 · Décret 73-1023 1973-11-08
 
-##### Article R*421-5
+##### Article R421-5
 
 Sont dispensées de toute formalité au titre du présent code, en raison de la faible durée de leur maintien en place ou de leur caractère temporaire compte tenu de l'usage auquel elles sont destinées, les constructions implantées pour une durée n'excédant pas trois mois.
 
 Toutefois, cette durée est portée à :
 
-a) Un an en ce qui concerne les constructions nécessaires :
+a) Trois ans en ce qui concerne les constructions nécessaires au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique ;
 
-- au relogement d'urgence des personnes victimes d'un sinistre ou d'une catastrophe naturelle ou technologique ;
+b) Un an en ce qui concerne les constructions nécessaires l'hébergement d'urgence des personnes migrantes en vue de leur demande d'asile ;
 
-- à l'hébergement d'urgence des personnes migrantes en vue de leur demande d'asile ;
+c) Une année scolaire ou la durée du chantier de travaux en ce qui concerne les classes démontables installées dans les établissements scolaires ou universitaires pour pallier les insuffisances temporaires de capacités d'accueil ;
 
-b) Une année scolaire ou la durée du chantier de travaux en ce qui concerne les classes démontables installées dans les établissements scolaires ou universitaires pour pallier les insuffisances temporaires de capacités d'accueil ;
+d) La durée du chantier, en ce qui concerne les constructions temporaires directement nécessaires à la conduite des travaux ainsi que les installations liées à la commercialisation d'un bâtiment en cours de construction et pour une durée d'un an en ce qui concerne les constructions nécessaires au maintien des activités économiques ou des équipements existants, lorsqu'elles sont implantées à moins de trois cents mètres du chantier ;
 
-c) La durée du chantier, en ce qui concerne les constructions temporaires directement nécessaires à la conduite des travaux ainsi que les installations liées à la commercialisation d'un bâtiment en cours de construction et pour une durée d'un an en ce qui concerne les constructions nécessaires au maintien des activités économiques ou des équipements existants, lorsqu'elles sont implantées à moins de trois cents mètres du chantier ;
+e) La durée d'une manifestation culturelle, commerciale, touristique ou sportive, dans la limite d'un an, en ce qui concerne les constructions ou installations temporaires directement liées à cette manifestation ;
 
-d) La durée d'une manifestation culturelle, commerciale, touristique ou sportive, dans la limite d'un an, en ce qui concerne les constructions ou installations temporaires directement liées à cette manifestation ;
-
-e) Deux ans en ce qui concerne les constructions à usage :
+f) Deux ans en ce qui concerne les constructions à usage :
 
 - de résidence universitaire, telle que définie à l'article L. 631-12 du code de la construction et de l'habitation ;
 
@@ -147,17 +145,27 @@ e) Deux ans en ce qui concerne les constructions à usage :
 
 A l'issue de cette durée, le constructeur est tenu de remettre les lieux dans leur état initial.
 
-> Décret 70-446 1970-05-26 ART. 5 · Décret n°2023-894 du 22 septembre 2023 - art. 1
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1156 du 9 décembre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux constructions relevant du a du présent article dont la durée d'implantation maximale n'a pas expiré à la date de son entrée en vigueur.
+>
+
+> Décret 70-446 1970-05-26 ART. 5 · Décret n°2026-1156 du 9 décembre 2026 - art. 1
 
 ##### Article R421-5-1
 
-Le e de l'article *R. 421-5 n'est pas applicable :
+Les a et e de l'article R. 421-5 ne sont pas applicables :
 
 1° Dans les zones où les constructions sont interdites en application du 1° et 2° du II de l'article L. 562-1 du code de l'environnement pour les plans de prévention des risques naturels, ou dans les mêmes zones pour les plans de prévention des risques miniers tels que définis à l'article L. 174-5 du code minier, approuvés ou rendus immédiatement opposables en application de l'article L. 562-2 du code de l'environnement ;
 
 2° Dans les zones où les constructions sont interdites en application de l'article L. 515-16 du code de l'environnement pour les plans de prévention des risques technologiques approuvés.
 
-> Décret n°2023-894 du 22 septembre 2023 - art. 1 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 3 du décret n° 2026-1156 du 9 décmebre 2026, ces dispositions, dans leur rédaction résultant du décret précité, sont applicables aux constructions relevant du a du présent article dont la durée d'implantation maximale n'a pas expiré à la date de son entrée en vigueur.
+>
+
+> Décret 73-1023 1973-11-08 · Décret n°2026-1156 du 9 décembre 2026 - art. 2
 
 ##### Article R*421-6
 
