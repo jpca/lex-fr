@@ -153,27 +153,27 @@ Pour la mise en œuvre de l'actualisation prévue au III de l'article 1518 ter d
 
 ##### Article 368
 
-I.-Un traitement automatisé de données à caractère personnel dénommé “ Registre des trusts ” est mis en œuvre par la direction générale des finances publiques.
+I.-Un traitement automatisé de données à caractère personnel dénommé "Registre des trusts" est mis en œuvre par la direction générale des finances publiques.
 
- II.-Les informations traitées, issues du traitement dénommé “ Base nationale des données patrimoniales ”, sont les suivantes :
+II.-Les informations traitées, issues du traitement dénommé "Base nationale des données patrimoniales", sont les suivantes :
 
- 1° La dénomination du trust et son adresse ;
+1° La dénomination du trust et son adresse ;
 
- 2° La date de constitution, la date d'extinction du trust ;
+2° La date de constitution, la date d'extinction du trust ;
 
- 3° La date et la nature de la déclaration de trust mentionnée à l'article 1649 AB du code général des impôts ;
+3° La date et la nature de la déclaration de trust mentionnée à l'article 1649 AB du code général des impôts ;
 
- 4° Les éléments d'identification du constituant, du bénéficiaire, de l'administrateur du trust et, s'il diffère de ces personnes, du bénéficiaire effectif.
+4° Les éléments d'identification du constituant, du bénéficiaire, de l'administrateur du trust et, s'il diffère de ces personnes, du bénéficiaire effectif.
 
- Les éléments d'identification du constituant, du bénéficiaire et du bénéficiaire effectif sont leurs nom, prénoms, adresse, date et lieu de naissance, nationalité et, le cas échéant, date de décès.
+Les éléments d'identification du constituant, du bénéficiaire et du bénéficiaire effectif sont leurs nom, prénoms, adresse, date et lieu de naissance, nationalité et, le cas échéant, date de décès.
 
- Les éléments d'identification de l'administrateur sont ses nom, prénoms, adresse, date et lieu de naissance.
+Les éléments d'identification de l'administrateur sont ses nom, prénoms, adresse, date et lieu de naissance.
 
- Les éléments d'identification d'une personne morale sont sa dénomination sociale, l'adresse de son siège social ou de son établissement et son numéro SIREN.
+Les éléments d'identification d'une personne morale sont sa dénomination sociale, l'adresse de son siège social ou de son établissement et son numéro SIREN.
 
- III.-Les informations mentionnées au II sont conservées pendant dix ans après la date d'extinction du trust.
+III.-Les informations mentionnées au II sont conservées pendant dix ans après la date d'extinction du trust.
 
- IV.-Les consultations du traitement automatisé aux fins d'accéder aux données traitées font l'objet d'un enregistrement comprenant l'identification du consultant, la date, l'heure et l'objet de la consultation. Ces informations sont conservées pendant un délai de trois ans.
+IV.-Les consultations du traitement automatisé aux fins d'accéder aux données traitées font l'objet d'un enregistrement comprenant l'identification du consultant, la date, l'heure et l'objet de la consultation. Ces informations sont conservées pendant un délai de trois ans.
 
 > Décret n° 88-1001 du 20 octobre 1988 · CGIAN1 310 quinquies · Décret n°2021-1127 du 27 août 2021 - art. 1
 
@@ -1230,7 +1230,7 @@ d) En cas de changement de professionnel de l'expertise comptable ou d'adhésion
 
 e) En cas de démission d'un centre de gestion agréé ou d'une association agréée suivie, dans le délai maximum de trente jours, de la conclusion d'une lettre de mission avec un professionnel de l'expertise comptable ;
 
-f) En cas de signature d'une première lettre de mission avec un professionnel de l'expertise comptable avant la clôture de l'exercice comptable pour les contribuables franchissant les limites de chiffre d'affaires des régimes définis aux articles 50-0,64 bis et 102 ter du code général des impôts.
+f) En cas de signature d'une première lettre de mission avec un professionnel de l'expertise comptable avant la clôture de l'exercice comptable pour les contribuables franchissant les limites de chiffre d'affaires des régimes définis aux articles 50-0, 64 bis et 102 ter du code général des impôts.
 
 Les déclarations de résultats des clients ou adhérents mentionnés au premier alinéa sont accompagnées d'une attestation fournie par le professionnel de l'expertise comptable indiquant la date de signature de la lettre de mission spécifique et le montant de leur résultat imposable. Le professionnel de l'expertise comptable et le contribuable sont identifiés sur cette attestation. Cette attestation est dématérialisée et télétransmise aux services fiscaux selon la procédure prévue par le système de transfert des données fiscales et comptables.
 
@@ -1240,7 +1240,7 @@ Les déclarations de résultats des clients ou adhérents mentionnés au premier
 
 Pour l'application du dernier alinéa de l'article 1649 quater L du code général des impôts, les clients ou adhérents d'un professionnel de l'expertise comptable ayant signé la convention prévue à l'article 371 bis B informent leur clientèle de leur recours aux services dudit professionnel et de ses conséquences en ce qui concerne l'acceptation des règlements par carte bancaire ou par chèque selon les modalités cumulatives suivantes :
 
-1° Par apposition dans les locaux destinés à recevoir la clientèle, ainsi que dans les emplacements ou véhicules aménagés en vue d'effectuer des ventes ou des prestations de services, d'un document écrit et placé de manière à pouvoir être lu sans difficulté par cette clientèle reproduisant le texte suivant : " Client ou adhérent d'un viseur fiscal conventionné par l'administration fiscale acceptant à ce titre le règlement des honoraires par carte bancaire ou par chèques libellés à son nom " ;
+1° Par apposition dans les locaux destinés à recevoir la clientèle, ainsi que dans les emplacements ou véhicules aménagés en vue d'effectuer des ventes ou des prestations de services, d'un document écrit et placé de manière à pouvoir être lu sans difficulté par cette clientèle reproduisant le texte suivant : "Client ou adhérent d'un viseur fiscal conventionné par l'administration fiscale acceptant à ce titre le règlement des honoraires par carte bancaire ou par chèques libellés à son nom" ;
 
 2° Par la reproduction dans la correspondance et sur les documents professionnels adressés ou remis aux clients du texte mentionné au 1° ; ce texte est placé de manière à n'engendrer aucune confusion avec les titres ou qualités universitaires et professionnelles.
 

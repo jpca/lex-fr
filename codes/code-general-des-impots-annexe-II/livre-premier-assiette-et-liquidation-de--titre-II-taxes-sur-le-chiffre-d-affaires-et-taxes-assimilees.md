@@ -1237,37 +1237,37 @@ Chaque versement est accompagné d'un relevé indiquant son échéance, son mont
 
  | DATE LIMITE DE DÉPÔT
 
- de la déclaration annuelle
+de la déclaration annuelle
 
- au cours de l'année n
+au cours de l'année n
  |
 
- ACOMPTES DES ANNÉES N
+ACOMPTES DES ANNÉES N
 
- et n + 1 déterminés
+et n + 1 déterminés
 
- par cette déclaration
-
- |
-
- Janvier, février, avril, mai n
- |
-
- Juillet n, décembre n
+par cette déclaration
 
  |
 
- Juin, juillet, août, septembre, octobre n
+Janvier, février, avril, mai n
  |
 
- Décembre n, juillet n + 1
+Juillet n, décembre n
 
  |
 
- Novembre, décembre n
+Juin, juillet, août, septembre, octobre n
  |
 
- Juillet n + 1, décembre n + 1
+Décembre n, juillet n + 1
+
+ |
+
+Novembre, décembre n
+ |
+
+Juillet n + 1, décembre n + 1
 
 Lorsque deux déclarations successives déterminent des acomptes pour des mois identiques, la nouvelle périodicité se substitue à l'ancienne.
 

@@ -243,7 +243,7 @@ Les dispositions de l'article 16 C s'appliquent aux provisions constituées par 
 > Conformément à l’article 3 du décret n° 2023-449 du 7 juin 2023, ces dispositions s'appliquent aux comptes afférents aux exercices ouverts à compter du 1er janvier 2023.
 >
 
-> Décret n°92-836 du 27 août 1992 · Décret n°2023-449 du 7 juin 2023 - art. 2
+> Décret n° 92-836 du 27 août 1992 · Décret n°2023-449 du 7 juin 2023 - art. 2
 
 ###### Article 16 G
 

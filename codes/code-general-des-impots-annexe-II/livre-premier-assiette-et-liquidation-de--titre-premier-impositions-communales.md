@@ -416,7 +416,7 @@ I. - La valeur locative moyenne communale prévue au IV de l'article 1411 du cod
 
 II. - (Sans objet).
 
-> Décret 99-382 1999-05-18 · Ordonnance n°2001-766 du 29 août 2001 - art. 14 (V) · Décret 84-875 1984-10-01
+> Décret 84-875 1984-10-01 · Décret 99-382 1999-05-18 · Ordonnance n°2001-766 du 29 août 2001 - art. 14 (V)
 
 ### Section II : Cotisation foncière des entreprises
 

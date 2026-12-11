@@ -433,9 +433,9 @@ Pour les tabacs qui font l'objet des déclarations prévues à l'article 286 D l
 
 ### Article 286 H
 
-I. – 1° Par " entrepôt fiscal suspensif des droits d'accises " mentionné au III de l'article 302 G du code général des impôts, on entend chacun des lieux où sont produits, transformés, détenus, reçus ou expédiés par l'entrepositaire agréé, dans l'exercice de sa profession, les produits mentionnés audit III.
+I. – 1° Par "entrepôt fiscal suspensif des droits d'accises" mentionné au III de l'article 302 G du code général des impôts, on entend chacun des lieux où sont produits, transformés, détenus, reçus ou expédiés par l'entrepositaire agréé, dans l'exercice de sa profession, les produits mentionnés audit III.
 
-2° Après information du service des douanes et droits indirects territorialement compétent, un entrepositaire agréé peut décider que tout ou partie de ses locaux ne constituent qu'un seul entrepôt fiscal suspensif des droits d'accises, dénommé " site d'exploitation ", pour la tenue de la comptabilité matières mentionnée au III de l'article 302 G du même code, ci-après dénommée " la comptabilité matières ".
+2° Après information du service des douanes et droits indirects territorialement compétent, un entrepositaire agréé peut décider que tout ou partie de ses locaux ne constituent qu'un seul entrepôt fiscal suspensif des droits d'accises, dénommé "site d'exploitation", pour la tenue de la comptabilité matières mentionnée au III de l'article 302 G du même code, ci-après dénommée "la comptabilité matières".
 
 Cependant, dans ce cas, l'entrepositaire agréé doit pouvoir justifier à toute réquisition des agents des douanes et droits indirects des productions, des transformations, des détentions, des entrées et des sorties sur les lieux mêmes où ces opérations sont effectuées.
 
@@ -862,7 +862,7 @@ Les directeurs interrégionaux des douanes et droits indirects ou, en Guadeloupe
 
 13° Admission en décharge des quantités d'alcool ou de boissons alcooliques en cas de pertes accidentelles, prévue au deuxième alinéa de l'article 50-0 J de l'annexe IV au code général des impôts ;
 
-15° Attribution et retrait du numéro d'identification des intermédiaires, prévus au 2° du II de l'article 111-0 E de l'annexe III au code général des impôts et attribution et retrait du numéro d'identification des utilisateurs d'alcools et de boissons alcooliques en exonération de droits d'accises, prévus au 1° du I de l'article 111-0F de la même annexe ;
+15° Attribution et retrait du numéro d'identification des intermédiaires, prévus au 2° du II de l'article 111-0 E de l'annexe III au code général des impôts et attribution et retrait du numéro d'identification des utilisateurs d'alcools et de boissons alcooliques en exonération de droits d'accises, prévus au 1° du I de l'article 111-0 F de la même annexe ;
 
 17° (Sans objet) ;
 
