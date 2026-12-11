@@ -128,7 +128,6 @@ Cette déclaration indique :
 5° S'il y a lieu, le volume et le rendement minimal par hectolitre pour chaque espèce de matières à distiller ou pour chaque lot de matières de même espèce ayant un titre alcoométrique volumique différent.
 
 Les déclarations modificatives concernant la mise en oeuvre de nouvelles matières doivent être faites dans le même délai ;
-
 les autres déclarations modificatives peuvent être faites vingt-quatre heures seulement à l'avance.
 
 Les matières déclarées pour la distillation doivent être mises à part. Si les déclarations comprennent plusieurs lots d'une même espèce de matières ayant une richesse alcoolique différente, ces lots doivent également être séparés les uns des autres.
@@ -589,7 +588,7 @@ Les alcools dénaturés par le procédé général, ainsi que les produits fabri
 
 ###### Article 180
 
-Les vaisseaux servant au transport des alcools dénaturés par le procédé général doivent porter, gravés ou peints en caractère d'au moins 3 centimètres de hauteur, les mots " alcool dénaturé ". Ces mots sont également inscrits sur les étiquettes des bouteilles. Les caractéristiques des emballages utilisés pour la détention et la commercialisation des alcools dénaturés renfermant de l'alcool méthylique et des étiquettes à apposer sur ces emballages sont fixées par un arrêté pris en application de l'article L. 231-6 du code du travail.
+Les vaisseaux servant au transport des alcools dénaturés par le procédé général doivent porter, gravés ou peints en caractère d'au moins 3 centimètres de hauteur, les mots "alcool dénaturé". Ces mots sont également inscrits sur les étiquettes des bouteilles. Les caractéristiques des emballages utilisés pour la détention et la commercialisation des alcools dénaturés renfermant de l'alcool méthylique et des étiquettes à apposer sur ces emballages sont fixées par un arrêté pris en application de l'article L. 231-6 du code du travail.
 
 Les alcools dénaturés ne peuvent être soumis, en aucun lieu, à aucun coupage, à aucune décantation ou rectification, ni à aucune autre opération ayant pour but de désinfecter ou de revivifier l'alcool.
 
