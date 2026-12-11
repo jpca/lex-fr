@@ -1964,7 +1964,7 @@ Le bénéfice des dispositions du premier alinéa est subordonné au respect des
 
 ##### Article 1413
 
-I. - Les contribuables peuvent réclamer contre leur omission au rôle dans le délai prévu à l'article R. 196-2 du livre des procédures fiscales.
+I. - Les contribuables peuvent réclamer contre leur omission au rôle dans le délai prévu à l'article R.* 196-2 du livre des procédures fiscales.
 
 II. - Lorsque, au titre d'une année, une cotisation de taxe d'habitation sur les résidences secondaires a été établie au nom d'une personne autre que le redevable légal de l'impôt, l'imposition de ce dernier, au titre de la même année, est établie au profit de l'Etat dans la limite du dégrèvement accordé au contribuable imposé à tort.
 
@@ -1972,7 +1972,7 @@ Toutefois, cette cotisation est mise à la charge du propriétaire si celui-ci e
 
 III. - En cas d'inexactitude de la déclaration prévue à l'article 1418 du présent code portant sur l'identité des occupants ou la vacance d'un local imposable à la taxe d'habitation sur les résidences secondaires, le dégrèvement en résultant est à la charge de la commune ou de l'établissement public de coopération intercommunale lorsque ce local est la propriété de cette même commune ou de ce même établissement public de coopération intercommunale et qu'il est situé sur son territoire. Il s'impute sur les attributions mentionnées aux articles L. 2332-2 et L. 3662-2 du code général des collectivités territoriales.
 
- Par dérogation au II du présent article, l'imposition du redevable légal de l'impôt est établie au profit de la commune ou de l'établissement public de coopération intercommunale au titre de l'année ayant donné lieu à l'application du premier alinéa du présent III.
+Par dérogation au II du présent article, l'imposition du redevable légal de l'impôt est établie au profit de la commune ou de l'établissement public de coopération intercommunale au titre de l'année ayant donné lieu à l'application du premier alinéa du présent III.
 
 **Notes :**
 
@@ -2103,7 +2103,7 @@ e) Des sommes correspondant aux droits visés à l'article L. 3152-4 ou à l'art
 
 #### Article 1418
 
-I. - A des fins de gestion des impositions prévues aux 1406 bis, 1407 et 1407 ter, les propriétaires de locaux affectés à l'habitation sont tenus de déclarer à l'administration fiscale, avant le 1er juillet de chaque année, les informations relatives à la nature de l'occupation de ces locaux, s'ils en réservent la jouissance, ou s'ils sont occupés par des tiers.
+I. - A des fins de gestion des impositions prévues aux articles 1406 bis, 1407 et 1407 ter, les propriétaires de locaux affectés à l'habitation sont tenus de déclarer à l'administration fiscale, avant le 1er juillet de chaque année, les informations relatives à la nature de l'occupation de ces locaux, s'ils en réservent la jouissance, ou s'ils sont occupés par des tiers.
 
 Ils déclarent également les informations relatives aux caractéristiques de ces locaux, au mode d'occupation et au type de location, aux dates de début et de fin d'occupation, à l'identité du ou des occupants desdits locaux et, le cas échéant, les éléments d'identification du gestionnaire de location, défini comme étant le titulaire du bail ou de la convention de mise à disposition des locaux faisant l'objet d'une sous-location. En cas de vacance du local, le motif de celle-ci est précisé.
 

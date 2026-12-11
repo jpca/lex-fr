@@ -479,7 +479,7 @@ Sont considérés comme bénéfices industriels et commerciaux, pour l'applicati
 
 Il en est de même, dans les mêmes conditions, des bénéfices réalisés par les concessionnaires de mines, par les amodiataires et sous-amodiataires de concessions minières, par les titulaires de permis d'exploitation de mines et par les explorateurs de mines de pétrole et de gaz combustibles.
 
-Par exception aux dispositions du premier alinéa, sont classés dans la catégorie des salaires les revenus correspondant aux rémunérations dites " à la part " perçues au titre de leur travail personnel par les artisans pêcheurs, ainsi que, lorsqu'ils sont embarqués, par le ou les pêcheurs associés d'une société de pêche artisanale, telle que définie à l'article L. 931-2 du code rural et de la pêche maritime et soumise au régime d'imposition prévu à l'article 8.
+Par exception aux dispositions du premier alinéa, sont classés dans la catégorie des salaires les revenus correspondant aux rémunérations dites "à la part" perçues au titre de leur travail personnel par les artisans pêcheurs, ainsi que, lorsqu'ils sont embarqués, par le ou les pêcheurs associés d'une société de pêche artisanale, telle que définie à l'article L. 931-2 du code rural et de la pêche maritime et soumise au régime d'imposition prévu à l'article 8.
 
 **Notes :**
 
@@ -945,7 +945,7 @@ Pour la détermination de la plus-value de cession imposable lors de l'acceptati
 
 Un décret fixe les modalités d'application de cette disposition, notamment les obligations déclaratives.
 
-> Edition du 1er janvier 2006 · Loi n°2005-882 du 2 août 2005 - art. 27 () JORF 3 août 2005
+> Loi n°2005-882 du 2 août 2005 - art. 27 () JORF 3 août 2005 · Edition du 1er janvier 2006
 
 ###### Article 38 quater
 
