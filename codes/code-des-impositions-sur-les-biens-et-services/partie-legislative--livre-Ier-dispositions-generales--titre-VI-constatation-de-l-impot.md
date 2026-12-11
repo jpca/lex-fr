@@ -24,7 +24,7 @@ Les mesures d'application du présent article peuvent être adaptées en fonctio
 
 **Notes :**
 
-> Conformément à l'article 48 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1er janvier 2027.
 >
 
 > Ordonnance n°2021-1843 du 22 décembre 2021 - art · Ordonnance n°2025-1247 du 17 décembre 2025 - art. 1
