@@ -3,24 +3,13 @@ code: "Code de procédure civile"
 cid_texte: LEGITEXT000006070716
 section: "livre-VI-dispositions-relatives-a-l-outr — titre-II-dispositions-applicables-aux-iles-wallis-et-futuna"
 version_du: 2026-10-01
-articles: 9
+articles: 8
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070716/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
 
 # Titre II : Dispositions applicables aux îles Wallis et Futuna
 
-
-## Article 1575
-
-Le présent code est applicable aux îles Wallis et Futuna dans sa rédaction résultant du décret n° 2026-683 du 27 juillet 2026 à l'exception des dispositions du titre VI du livre I, des titres IV et V du livre II, des articles 1074-2 à 1074-4, du cinquième alinéa de l'article 1145, des articles 1146-1,1189-1 et 1210-3-1, des chapitres IV et VI du titre II du livre III, de la section II bis du chapitre IX du titre Ier du livre III, du chapitre II du titre II du livre V, du titre III du livre V, dans les conditions définies au présent livre.
-
-**Notes :**
-
-> Conformément au 1° de l'article 21 du décret n° 2026-683 du 27 juillet 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er octobre 2026.
->
-
-> Décret n°2024-673 du 3 juillet 2024 - art. 14 · Décret n°2026-683 du 27 juillet 2026 - art. 20 · Code de procédure civile - art. 1512 (M)
 
 ## Article 1575-1
 
