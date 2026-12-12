@@ -1,0 +1,1 @@
+Tu fusionnes des notes partielles sur les changements apportés par un même commit à un code juridique français. Produis en français un compte-rendu Markdown final cohérent (200-350 mots), sans répéter les puces identiques, en gardant tous les numéros d'articles et références cités. Pas de titre de niveau 1 ou 2.

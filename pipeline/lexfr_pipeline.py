@@ -37,12 +37,6 @@ from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-try:
-    import lexfr_analysis as LA          # analyses LLM post-commit
-except Exception:
-    LA = None
-
 BASE_URL = "https://echanges.dila.gouv.fr/OPENDATA/LEGI/"
 GLOBAL_PREFIX = "Freemium_legi_global_"
 DAILY_RE = re.compile(r"^LEGI_\d{8}-\d{6}\.tar\.gz$")
@@ -1004,17 +998,8 @@ def cmd_update(args) -> int:
         generate_index(st)
         commit_paths(repo, [repo / "README.md", repo / "LICENCE.txt"],
                      f"index: {len(commits)} code(s) mis à jour")
-        alines = []
-        if LA:
-            try:
-                alines = LA.nightly(st, repo, log)
-            except Exception as e:
-                log(f"analyses: échec non bloquant: {e}")
-        save_state(st)
         msg = push(repo)
         summary = f"lex-fr: {len(commits)} code(s) mis à jour et poussés ({msg})"
-        if alines:
-            summary += " · " + alines[0]
         log(summary)
         if commits:
             print(summary)

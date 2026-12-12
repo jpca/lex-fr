@@ -1,0 +1,133 @@
+name: nightly
+# Passe complète : flux DILA -> rendu -> commits codes sur main, puis
+# analyses LLM par profil vers leurs branches (matrix), puis digest Telegram.
+# Ne dépend d'aucune instance Hermes.
+on:
+  schedule:
+    - cron: "30 22 * * *"   # flux DILA ~21h45 UTC ; 22h30Z = 23h30 Paris hiver
+  workflow_dispatch:
+    inputs:
+      force_full_render:
+        description: "re-rendre tous les codes avant commit"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+env:
+  LEXFR_DATA: ${{ github.workspace }}/.lexfr
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: .lexfr/repo
+          fetch-depth: 100
+      - name: config git (committer du bot)
+        run: |
+          git config --global user.name "lex-fr pipeline"
+          git config --global user.email "lexfr@users.noreply.github.com"
+      - name: restaurer l'état (live/, tars/, state.json)
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ env.LEXFR_DATA }}/state.tar.gz
+          key: state-${{ github.run_id }}
+          restore-keys: state-
+      - name: dépaqueter / bootstrap si cache froid
+        run: |
+          cd "$LEXFR_DATA/repo"
+          if [ -f "$LEXFR_DATA/state.tar.gz" ]; then
+            tar -C "$LEXFR_DATA" -xzf "$LEXFR_DATA/state.tar.gz" || true
+          fi
+          if [ ! -f "$LEXFR_DATA/state.json" ] || [ ! -d "$LEXFR_DATA/live" ]; then
+            echo "::notice::cache froid — bootstrap complet (~30-45 min)"
+            python3 pipeline/lexfr_pipeline.py bootstrap --push 2>&1 | tail -20
+          fi
+      - name: update (flux + rendu + commits + push)
+        id: upd
+        run: |
+          python3 pipeline/lexfr_pipeline.py update >/tmp/digest.txt 2>>"$LEXFR_DATA/run.log" || \
+            { echo "ALERTE lex-fr: update a échoué"; tail -5 "$LEXFR_DATA/run.log"; exit 1; }
+          DIGEST=$(tr '\n' ' ' < /tmp/digest.txt)
+          echo "digest=${DIGEST}" >> "$GITHUB_OUTPUT"
+      - name: sauvegarder l'état
+        if: always()
+        run: |
+          cd "$LEXFR_DATA"
+          [ -f state.json ] || exit 0
+          tar -czf state.tar.gz \
+            $( [ -d live ] && echo live ) \
+            $( [ -d tars ] && echo tars ) \
+            state.json $( [ -f global.done ] && echo global.done ) 2>/dev/null
+      - name: capitaliser le cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ env.LEXFR_DATA }}/state.tar.gz
+          key: state-${{ github.run_id }}
+      - name: journal de bord en artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-log-${{ github.run_id }}
+          path: ${{ env.LEXFR_DATA }}/run.log
+          retention-days: 14
+    outputs:
+      digest: ${{ steps.upd.outputs.digest }}
+
+  analyse:
+    needs: mirror
+    if: needs.mirror.outputs.digest != ''
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [basique, vulgarise]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      LEXFR_MIRROR: ${{ github.workspace }}
+      LEXFR_DATA: ${{ github.workspace }}/.lexfr-analyses
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      LEXFR_LLM_MODEL: ${{ vars.LEXFR_LLM_MODEL }}
+      LEXFR_LLM_BASE: ${{ vars.LEXFR_LLM_BASE }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 100
+      - run: mkdir -p "$LEXFR_DATA"
+      - run: python3 pipeline/lexfr_analysis.py branch --profile ${{ matrix.profile }}
+
+  digest:
+    needs: [mirror, analyse]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: notifier Telegram
+        env:
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RESULT: ${{ needs.mirror.result }}
+          DIGEST: ${{ needs.mirror.outputs.digest }}
+        run: |
+          [ -n "$BOT" ] && [ -n "$CHAT" ] || { echo "secrets Telegram absents — voir GITHUB_STEP_SUMMARY"; exit 0; }
+          if [ "$RESULT" != "success" ]; then
+            TEXT="ALERTE lex-fr: passe nocturne GitHub Actions en echec — https://github.com/jpca/lex-fr/actions"
+          elif [ -n "$DIGEST" ]; then
+            TEXT="$DIGEST — Analyses: branches analyses/basique et analyses/vulgarise"
+          else
+            echo "nuit calme: rien a envoyer"; exit 0
+          fi
+          curl -s -m 30 "https://api.telegram.org/bot$BOT/sendMessage" \
+            --data-urlencode "chat_id=$CHAT" \
+            --data-urlencode "text=$TEXT" \
+            --data-urlencode "disable_web_page_preview=true" >/dev/null
+      - name: resume
+        run: echo "mirror=${{ needs.mirror.result }}" >> "$GITHUB_STEP_SUMMARY"
