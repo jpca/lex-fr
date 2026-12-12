@@ -100,7 +100,11 @@ def _chat(messages, max_tokens=1500, temperature=0.2):
         for attempt in (1, 2):
             body = json.dumps({"model": model, "messages": messages,
                                "max_tokens": max_tokens,
-                               "temperature": temperature}).encode()
+                               "temperature": temperature,
+                               # modèles « thinking » (qwen3.x, etc.) : sans
+                               # cela le raisonnement pompe tout max_tokens et
+                               # "content" revient vide
+                               "reasoning": {"effort": "none"}}).encode()
             req = urllib.request.Request(
                 base + "/chat/completions", data=body,
                 headers={"Authorization": f"Bearer {key}",
