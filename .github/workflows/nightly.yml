@@ -89,7 +89,10 @@ jobs:
 
   analyse:
     needs: mirror
-    if: needs.mirror.outputs.digest != ''
+    # toujours exécuté : le garde anti-rejeu est le cache .analysis_cache.json
+    # de chaque branche (entrées par sha + curseur last_sha) ; sauter sur
+    # "digest vide" empêchait la (re)création des branches après un échec.
+    if: always()
     strategy:
       fail-fast: false
       matrix:
