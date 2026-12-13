@@ -1,18 +1,23 @@
 #!/usr/bin/env python3
-"""lex-fr — analyses LLM des commits de codes.
+"""lex-fr — analyses LLM des diffs de commits, par profil et par branche.
 
-Après chaque commit modifiant un code (hors index/analyses/pipeline…),
-un résumé factuel du diff est produit par un LLM et consigné dans
-`Analyses/Changements_<YYYYMMDD>.md` (un fichier par jour de commits).
+Chaque profil (pipeline/profiles.json + pipeline/prompts/<profil>/*.md)
+analyse les commits de code de main et écrit ses Analyses/<AAAAMMDD>.md sur
+SA propre branche orphan (analyses/<profil>) — main ne contient jamais
+d'analyses. Le cache d'analyses (anti double-facturation LLM, reprise sur
+incident, curseur) vit dans la branche elle-même, en .analysis_cache.json.
 
-Fournisseur : endpoint compatible OpenAI (défaut : OpenRouter).
-Variables d'environnement (optionnelles, via $HERMES_HOME/.env) :
-  LEXFR_LLM_API_KEY   clé, défaut OPENROUTER_API_KEY
-  LEXFR_LLM_BASE      défaut https://openrouter.ai/api/v1
-  LEXFR_LLM_MODEL     liste séparée par virgules, défaut anthropic/claude-haiku-4.5
+Un profil peut déclarer "skip_formel": le LLM refuse alors de produire une
+analyse pour les commits purement typographiques/formels (marqueur FORMEL).
 
-Usage autonome (backfill) :
-  python3 lexfr_analysis.py backfill [--from SHA] [--push]
+Usage :
+    python3 lexfr_analysis.py branch --profile basique [--all] [--no-push]
+    python3 lexfr_analysis.py status
+    python3 lexfr_analysis.py profiles
+
+Fournisseur LLM (env ou secrets d'exécution) :
+    LEXFR_LLM_API_KEY / OPENROUTER_API_KEY ; LEXFR_LLM_BASE (défaut OpenRouter)
+    LEXFR_LLM_MODEL (liste séparée par virgules, modèle de repli)
 """
 import datetime as dt
 import json
@@ -26,6 +31,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+HERE = Path(__file__).resolve().parent
+
 # commits de service (tout le reste = commits de codes)
 EXCLUDE = re.compile(
     r"^(index|import|reindex|analyses|analysis|pipeline|renommage|bootstrap|"
@@ -35,38 +42,6 @@ CHUNK = 55_000          # caractères max par appel LLM
 MAX_CHUNKS = 6          # extraits max pour un gros diff
 MONTHS = ("janvier", "février", "mars", "avril", "mai", "juin", "juillet",
           "août", "septembre", "octobre", "novembre", "décembre")
-
-SYSTEM = (
-    "Tu es analyste juridique pour la veille du miroir git des codes "
-    "législatifs et réglementaires français en vigueur (source DILA/Légifrance).\n"
-    "On te donne un diff git de fichiers Markdown contenant des articles d'un "
-    "code. Rédige en français un compte-rendu factuel et concis (150 à 300 "
-    "mots) en Markdown :\n"
-    "- **Nature** : créations / modifications / suppressions / renumérotation "
-    "d'articles, nouvelles dispositions.\n"
-    "- **Articles concernés** : cite les numéros exacts visibles dans le diff "
-    "— ne mentionne JAMAIS un article qui n'apparaît pas dans le diff.\n"
-    "- **Contenu** : ce qui change concrètement (valeurs, délais, nouvelles "
-    "obligations), en 2-4 phrases.\n"
-    "- **Références** : lois, décrets, ordonnances, avis cités dans le diff "
-    "(numéros, dates, NOR) — uniquement s'ils y figurent.\n"
-    "Si le changement est purement formel (mise en page, en-têtes, "
-    "métadonnées), dis-le en une phrase.\n"
-    "Pas de titre de niveau 1 ou 2 : commence directement par le contenu.")
-
-SYSTEM_MAP = (
-    "Tu analyses un EXTRAIT de diff git de fichiers Markdown de codes "
-    "juridiques français. Liste en 3 à 10 puces factuelles en français ce que "
-    "cet extrait modifie : numéros d'articles exacts visibles dans le diff et "
-    "nature du changement. Aucune invention, aucun commentaire général. "
-    "Réponds seulement par les puces.")
-
-SYSTEM_REDUCE = (
-    "Tu fusionnes des notes partielles sur les changements apportés par un "
-    "même commit à un code juridique français. Produis en français un compte-"
-    "rendu Markdown final cohérent (200-350 mots), sans répéter les puces "
-    "identiques, en gardant tous les numéros d'articles et références cités. "
-    "Pas de titre de niveau 1 ou 2.")
 
 
 def log(msg):
@@ -85,6 +60,25 @@ def load_dotenv():
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
                 os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def profiles():
+    return json.loads((HERE / "profiles.json").read_text(encoding="utf8"))
+
+
+def load_prompts(profile):
+    """SYSTEM/SYSTEM_MAP/SYSTEM_REDUCE viennent de fichiers versionnés,
+    pas du code : modifier pipeline/prompts/<profil>/*.md et merger."""
+    d = HERE / "prompts" / profile
+    out = {}
+    for key, fname in (("system", "system.md"),
+                       ("system_map", "system_map.md"),
+                       ("system_reduce", "system_reduce.md")):
+        f = d / fname
+        if not f.exists():
+            raise RuntimeError(f"prompt manquant: {f}")
+        out[key] = f.read_text(encoding="utf8").strip()
+    return out
 
 
 def _chat(messages, max_tokens=1500, temperature=0.2):
@@ -138,9 +132,29 @@ def sh(repo, *args):
     return (r.stdout or b"").decode("utf8", "replace")
 
 
+def sh_ok(repo, *args):
+    r = subprocess.run(("git", "-C", str(repo)) + args,
+                       capture_output=True, timeout=180)
+    return r.returncode == 0
+
+
 def list_commits(repo, frm, to="HEAD"):
     out = sh(repo, "rev-list", "--reverse", "--format=%H\x01%ad\x01%s",
              "--date=short", f"{frm}..{to}")
+    items = []
+    for line in out.splitlines():
+        if "\x01" not in line:
+            continue
+        sha, date, subj = line.split("\x01", 2)
+        if EXCLUDE.match(subj):
+            continue
+        items.append({"sha": sha, "date": date, "subject": subj})
+    return items
+
+
+def list_commits_since(repo, to, days):
+    out = sh(repo, "rev-list", "--reverse", "--format=%H\x01%ad\x01%s",
+             "--date=short", f"--since={days} days ago", to)
     items = []
     for line in out.splitlines():
         if "\x01" not in line:
@@ -175,9 +189,9 @@ def _diff_text(repo, sha):
 
 def _chunks(text):
     parts = text.split("\ndiff --git ")
-    segs = [parts[0]] + ["diff --git " + p for p in parts[1:]]
     packed = []
-    for s in segs:
+    for p in parts:
+        s = p if parts.index(p) == 0 else "diff --git " + p
         while len(s) > CHUNK:
             packed.append(s[:CHUNK])
             s = s[CHUNK:]
@@ -188,45 +202,60 @@ def _chunks(text):
             out.append(cur)
             cur = s
         else:
-            cur = cur + ("\ndiff --git " if cur and not s.startswith("diff --git") else "") + s
+            cur = (cur + ("\ndiff --git " if cur and not s.startswith("diff --git") else "")
+                   + s) or s
     if cur.strip():
         out.append(cur)
     return out
 
 
-def analyze_commit(item, repo, logf=log):
+def _is_formel(body):
+    up = body.strip().upper()
+    return up.startswith("FORMEL") and len(up) < 40
+
+
+def analyze_commit(item, repo, prof, logf=log):
+    """retourne {"md","model"} ou {"skip":true,"model"}."""
     sha = item["sha"]
     title = re.split(r":\s*version du|^Code \(|:", item["subject"], maxsplit=1)[0].strip()
     if not title or len(title) < 4:
         title = item["subject"][:70]
     slug, nf, na, nm, nd = _file_stats(repo, sha)
     d = _diff_text(repo, sha)
+    temp = prof.get("temperature", 0.2)
     note = ""
     if len(d) <= CHUNK:
         body, model = _chat([
-            {"role": "system", "content": SYSTEM},
+            {"role": "system", "content": prof["system"]},
             {"role": "user", "content":
              f"Commit {sha[:8]} du {item['date']} — {item['subject']}\n"
              f"Code: {title} (dossier codes/{slug})\n"
-             f"Fichiers : {nf} ({na} ajoutés, {nm} modifiés, {nd} supprimés)\n\n{d}"}])
+             f"Fichiers : {nf} ({na} ajoutés, {nm} modifiés, {nd} supprimés)\n\n{d}"}],
+            temperature=temp)
     else:
         chunks = [c for c in _chunks(d) if c.strip()][:MAX_CHUNKS]
         notes = []
         model = "cartographie"
         for i, c in enumerate(chunks, 1):
             t, _ = _chat([
-                {"role": "system", "content": SYSTEM_MAP},
+                {"role": "system", "content": prof["system_map"]},
                 {"role": "user", "content":
                  f"Extrait {i}/{len(chunks)} du commit {sha[:8]} — {title}\n\n{c}"}],
-                max_tokens=700)
+                max_tokens=700, temperature=temp)
             notes.append(t)
-        body, _ = _chat([
-            {"role": "system", "content": SYSTEM_REDUCE},
-            {"role": "user", "content":
-             f"Commit {sha[:8]} du {item['date']} — {item['subject']}\n\n"
-             + "\n---\n".join(notes)}])
+        if all(_is_formel(t) for t in notes):
+            body, model = "FORMEL", "cartographie"
+        else:
+            body, _ = _chat([
+                {"role": "system", "content": prof["system_reduce"]},
+                {"role": "user", "content":
+                 f"Commit {sha[:8]} du {item['date']} — {item['subject']}\n\n"
+                 + "\n---\n".join(notes)}], temperature=temp)
         note = (f"\n> *Diff volumineux ({len(d)} caractères, {nf} fichiers) : "
                 f"synthèse établie sur {len(chunks)} extrait(s).*")
+    if prof.get("skip_formel") and _is_formel(body):
+        logf(f"{sha[:8]} {slug}: formel → ignoré (profil {prof['name']})")
+        return {"skip": True, "model": model}
     md = (f"### {title}\n"
           f"`codes/{slug}` · commit `{sha[:8]}` du {item['date']} · "
           f"{nf} fichier(s) ({na} aj., {nm} mod., {nd} sup.)\n\n{body}{note}\n")
@@ -234,60 +263,31 @@ def analyze_commit(item, repo, logf=log):
     return {"md": md, "model": model}
 
 
-def _cache_path(repo):
-    return Path(repo).resolve().parent / "analysis_cache.json"
-
-
-def load_cache(repo):
-    p = _cache_path(repo)
-    try:
-        return json.loads(p.read_text(encoding="utf8"))
-    except Exception:
-        return {}
-
-
-def save_cache(repo, cache):
-    p = _cache_path(repo)
-    tmp = Path(str(p) + ".tmp")
-    tmp.write_text(json.dumps(cache, ensure_ascii=False, indent=0), encoding="utf8")
-    os.replace(tmp, p)
-
-
-def process(repo, items, logf=log):
-    """analyse les commits non encore en cache, met à jour le cache (reprise)."""
-    cache = load_cache(repo)
-    for it in items:
-        if it["sha"] in cache:
-            continue
-        try:
-            cache[it["sha"]] = analyze_commit(it, repo, logf)
-        except Exception as e:
-            logf(f"{it['sha'][:8]}: échec analyse ({e})")
-            cache[it["sha"]] = {"md": (f"### {it['subject'][:70]}\n"
-                                        f"`commit {it['sha'][:8]}` du {it['date']}\n\n"
-                                        f"⚠️ Analyse indisponible : {e}\n"),
-                                 "model": "?"}
-        save_cache(repo, cache)
-    return cache
-
-
-def write_daily(repo, items, cache):
+def write_daily(adir, items, cache, prof):
+    """écrit un Changements_<date>.md par jour avec >=1 analyse non-formelle."""
     days = {}
     for it in items:
         days.setdefault(it["date"], []).append(it)
-    adir = Path(repo) / "Analyses"
-    adir.mkdir(exist_ok=True)
+    adir = Path(adir)
+    adir.mkdir(parents=True, exist_ok=True)
     written = []
     for date, its in sorted(days.items()):
+        keep = [i for i in its
+                if not cache["entries"].get(i["sha"], {}).get("skip")]
+        if not keep:
+            continue
         y, m, dd = date.split("-")
-        models = sorted({cache[i["sha"]]["model"] for i in its if i["sha"] in cache} - {"?"})
-        lines = [f"# Changements du {int(dd)} {MONTHS[int(m) - 1]} {y} — miroir lex-fr\n",
-                 ("> Résumé automatique des modifications de codes publiées ce "
-                  "jour (flux DILA), analysées par LLM"
+        models = sorted({cache["entries"][i["sha"]]["model"] for i in keep
+                         if i["sha"] in cache["entries"]} - {"?"})
+        lines = [f"# Changements du {int(dd)} {MONTHS[int(m) - 1]} {y} — "
+                 f"miroir lex-fr · profil « {prof['name']} »\n",
+                 (f"> {prof.get('description', '')} Résumé automatique des "
+                  "modifications de codes publiées ce jour (flux DILA), "
+                  "analysées par LLM"
                   + (f" ({', '.join(models)})" if models else "") + ".\n")]
-        for it in its:
-            if it["sha"] in cache:
-                lines.append(cache[it["sha"]]["md"])
+        for it in keep:
+            if it["sha"] in cache["entries"]:
+                lines.append(cache["entries"][it["sha"]]["md"])
         body = "\n".join(lines).rstrip() + "\n"
         f = adir / f"Changements_{y}{m}{dd}.md"
         tmp = Path(str(f) + ".tmp")
@@ -297,75 +297,160 @@ def write_daily(repo, items, cache):
     return written
 
 
-def nightly(st, repo, logf=log):
-    """appelé par lexfr_pipeline.update() après les commits de codes."""
-    cfg = st.setdefault("analysis", {})
-    head = sh(repo, "rev-parse", "HEAD").strip()
-    frm = cfg.get("last_sha")
-    if not frm:
-        cfg["last_sha"] = head
-        logf("premier lancement: analyses à partir du prochain flux")
-        return []
-    items = list_commits(repo, frm)
-    if not items:
-        cfg["last_sha"] = head
-        return []
-    cache = process(repo, items, logf)
-    written = write_daily(repo, items, cache)
-    sh(repo, "add", "Analyses")
-    try:
-        staged = subprocess.run(("git", "-C", str(repo), "diff", "--cached",
-                                 "--quiet", "--", "Analyses"), timeout=60).returncode
-    except Exception:
-        staged = 0
-    if staged != 0:
-        sh(repo, "commit", "-q", "-m",
-           f"analyses: {len(items)} commit(s) de code analysé(s)",
-           "--author=LexFr Pipeline <lexfr@localhost>")
-        logf(f"commit analyses: {len(written)} fichier(s) journalier(s)")
+def _data_dir():
+    env = os.environ.get("LEXFR_DATA")
+    if env:
+        return Path(env)
+    hh = os.environ.get("HERMES_HOME")
+    if hh:
+        return Path(hh) / "cache" / "lexfr"
+    return HERE.parent.parent          # <DATA>/repo/pipeline/f.py
+
+
+def branch_job(profile, mirror, work_root=None, push=True,
+               window_days=45, logf=log):
+    """analyse les nouveaux commits de main pour un profil et pousse le
+    résultat (Analyses/ + .analysis_cache.json) sur la branche du profil."""
+    cfg = profiles()[profile]
+    branch = cfg["branch"]
+    if cfg.get("model"):
+        os.environ["LEXFR_LLM_MODEL"] = cfg["model"]
+    prof = {"name": profile, "description": cfg.get("description", ""),
+            "skip_formel": bool(cfg.get("skip_formel")),
+            "temperature": cfg.get("temperature", 0.2)}
+    prof.update(load_prompts(profile))
+
+    data = _data_dir()
+    work_root = Path(work_root or data / "branches")
+    work_root.mkdir(parents=True, exist_ok=True)
+    wt = work_root / profile
+    sh(mirror, "worktree", "prune")
+    if wt.exists():
+        shutil.rmtree(wt)
+
+    sh_ok(mirror, "fetch", "-q", "origin", "main")
+    head = sh(mirror, "rev-parse", "origin/main").strip()
+
+    has_branch = sh_ok(mirror, "fetch", "-q", "origin",
+                       f"+{branch}:refs/heads/{branch}")
+    if has_branch:
+        sh(mirror, "worktree", "add", "-q", str(wt), branch)
     else:
-        sh(repo, "reset", "-q")
-        cfg["last_sha"] = head
-        return []
-    cfg["last_sha"] = sh(repo, "rev-parse", "HEAD").strip()
-    return [f"Analyses LLM : {len(items)} commit(s) → Analyses/{written[-1]}"
-            if len(written) == 1 else
-            f"Analyses LLM : {len(items)} commit(s) → {len(written)} fichier(s) "
-            f"dans Analyses/"]
+        # locale orpheline (test avorté, branche jamais poussée) → repartir propre
+        sh_ok(mirror, "worktree", "prune")
+        sh_ok(mirror, "branch", "-D", branch)
+        sh(mirror, "worktree", "add", "-q", "--orphan", "-b", branch, str(wt))
+        has_branch = False
+
+    cpath = wt / ".analysis_cache.json"
+    if cpath.exists():
+        cache = json.loads(cpath.read_text(encoding="utf8"))
+    else:
+        cache = {"meta": {}, "entries": {}}
+    cache.setdefault("meta", {})
+    cache.setdefault("entries", {})
+    # premier run basique : récupérer le cache historique de l'ancien modèle
+    legacy = data / "analysis_cache.json"
+    if (not has_branch and not cache["entries"] and profile == "basique"
+            and legacy.exists()):
+        old = json.loads(legacy.read_text(encoding="utf8"))
+        cache["entries"] = old
+        logf(f"cache historique repris : {len(old)} entrée(s)")
+
+    frm = cache["meta"].get("last_sha")
+    if frm and not sh_ok(mirror, "merge-base", "--is-ancestor", frm, head):
+        frm = None
+    if frm:
+        items = list_commits(mirror, frm, head)
+    else:
+        items = list_commits_since(mirror, head, window_days)
+
+    analyzed = skipped = 0
+    for it in items:
+        e = cache["entries"].get(it["sha"])
+        if e and not e.get("error"):
+            if e.get("skip"):
+                skipped += 1
+            continue
+        try:
+            cache["entries"][it["sha"]] = analyze_commit(it, mirror, prof, logf)
+            if cache["entries"][it["sha"]].get("skip"):
+                skipped += 1
+            else:
+                analyzed += 1
+        except Exception as ex:
+            logf(f"{it['sha'][:8]}: échec ({ex}) — réessaiera la nuit suivante")
+            cache["entries"][it["sha"]] = {"error": str(ex)[:300], "model": "?"}
+        cpath.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf8")
+
+    written = write_daily(wt / "Analyses", items, cache, prof)
+    cache["meta"]["last_sha"] = head
+    cpath.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf8")
+
+    sh(wt, "add", "-A")
+    changed = subprocess.run(("git", "-C", str(wt), "diff", "--cached",
+                              "--quiet"), timeout=60).returncode != 0
+    result = {"profile": profile, "branch": branch, "analyzed": analyzed,
+              "skipped": skipped, "days": written, "pushed": False}
+    if changed:
+        msg = (f"analyses({profile}): {analyzed} commit(s) analysé(s), "
+               f"{skipped} formel(s) ignoré(s)" if analyzed or skipped
+               else f"analyses({profile}): à jour")
+        sh(wt, "commit", "-q", "-m", msg,
+           "--author=LexFr Pipeline <lexfr@localhost>")
+        if push:
+            sh(wt, "push", "-q", "--no-verify", "origin",
+               f"HEAD:refs/heads/{branch}")
+            result["pushed"] = True
+            logf(f"branche {branch}: {analyzed} analysé(s), {skipped} ignoré(s), "
+                 f"{len(written)} fichier(s) journalier(s)")
+        else:
+            logf(f"--no-push : commit prêt dans {wt}")
+    else:
+        logf(f"profil {profile}: rien de nouveau")
+    return result
+
+
+def status(mirror):
+    out = {}
+    for p, cfg in profiles().items():
+        branch = cfg["branch"]
+        entry = {"branch": branch, "description": cfg.get("description", "")}
+        if sh_ok(mirror, "fetch", "-q", "origin", f"+{branch}:refs/heads/{branch}"):
+            raw = sh(mirror, "show", f"{branch}:.analysis_cache.json")
+            c = json.loads(raw)
+            entry["last_sha"] = c.get("meta", {}).get("last_sha", "")[:8]
+            entry["cache"] = len(c.get("entries", {}))
+            days = sh(mirror, "ls-tree", "--name-only", branch, "Analyses/")
+            entry["jours"] = len([l for l in days.splitlines() if l.strip()])
+        else:
+            entry["etat"] = "branche non créée"
+        out[p] = entry
+    return out
 
 
 def main(argv):
     load_dotenv()
-    data = Path(os.environ.get("LEXFR_DATA")
-                or Path(os.environ.get("HERMES_HOME", os.path.expanduser("~/.hermes")))
-                / "cache" / "lexfr")
-    repo = data / "repo"
     cmd = argv[1] if len(argv) > 1 else "help"
-    if cmd == "backfill":
-        frm = "a3be737"
-        push = "--push" in argv
-        if "--from" in argv:
-            frm = argv[argv.index("--from") + 1]
-        items = list_commits(repo, frm)
-        log(f"backfill: {len(items)} commit(s) de code depuis {frm[:7]}")
-        cache = process(repo, items)
-        written = write_daily(repo, items, cache)
-        log(f"fichiers écrits: {len(written)}")
-        if push:
-            sh(repo, "add", "Analyses")
-            if subprocess.run(("git", "-C", str(repo), "diff", "--cached",
-                               "--quiet", "--", "Analyses"), timeout=60).returncode != 0:
-                sh(repo, "commit", "-q", "-m",
-                   f"analyses: retour sur {len(items)} commit(s) de code",
-                   "--author=LexFr Pipeline <lexfr@localhost>")
-                sh(repo, "push", "-q", "origin", "HEAD:main")
-                log("poussé")
+    mirror = Path(os.environ.get("LEXFR_MIRROR") or _data_dir() / "repo")
+    if cmd == "branch":
+        names = profiles().keys()
+        if "--all" in argv:
+            sel = list(names)
+        elif "--profile" in argv:
+            sel = [argv[argv.index("--profile") + 1]]
+        else:
+            sel = ["basique"]
+        push = "--no-push" not in argv
+        wr = None
+        if "--work-root" in argv:
+            wr = argv[argv.index("--work-root") + 1]
+        results = [branch_job(p, mirror, wr, push) for p in sel]
+        print(json.dumps(results, ensure_ascii=False))
     elif cmd == "status":
-        cache = load_cache(repo)
-        print(json.dumps({"cache_commits": len(cache),
-                          "fichiers": sorted(p.name for p in
-                                             (repo / "Analyses").glob("*.md"))},
-                         ensure_ascii=False, indent=1))
+        print(json.dumps(status(mirror), ensure_ascii=False, indent=1))
+    elif cmd == "profiles":
+        print(json.dumps(profiles(), ensure_ascii=False, indent=1))
     else:
         print(__doc__)
     return 0

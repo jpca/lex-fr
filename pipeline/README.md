@@ -56,3 +56,35 @@ analysés — pas de récursion.
 Modifier **les fichiers de ce dossier dans le dépôt** (puis commit `pipeline:`
 et push) : c'est cette copie qui tourne chaque nuit. Le script cron
 `$HERMES_HOME/scripts/lexfr/run-nightly.sh` n'est qu'un délégué.
+
+## Profils d'analyse et branches (modèle 2026-12)
+
+`main` ne contient QUE le miroir (codes + index). Chaque profil d'analyse
+(`profiles.json` + `prompts/<profil>/*.md`) écrit `Analyses/` +
+`.analysis_cache.json` sur SA branche orphan `analyses/<profil>` :
+
+- `basique` — veille juridique factuelle (comportement historique) ;
+- `vulgarise` — niveau 3e, liens `Robert`/`Wikipédia` LIBELLÉS (simple lien,
+  jamais de citation du dictionnaire), et **skip** des commits purement
+  formels (marqueur FORMEL, pas d'analyse écrite).
+
+```sh
+python3 pipeline/lexfr_analysis.py branch --profile basique [--no-push]
+python3 pipeline/lexfr_analysis.py branch --all
+python3 pipeline/lexfr_analysis.py status
+```
+
+Le prompt se modifie dans `prompts/<profil>/system*.md` (versionné, relu en
+SDK à chaque run) ; modèle/tempérage par profil dans `profiles.json`.
+
+## GitHub Actions (`/.github/workflows/`)
+
+- `nightly.yml` (23h30 UTC ≈ 00h30 Paris été / 23h30 hiver) : `update` du
+  miroir via `actions/cache` (tar de `live/`+`tars/`+`state.json`, ~1 Go ;
+  cache froid → `bootstrap --push` ~30-45 min), matrice d'analyses par
+  profil, digest Telegram optionnel. Secrets : `OPENROUTER_API_KEY`,
+  `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` ; vars : `LEXFR_LLM_MODEL`,
+  `LEXFR_LLM_BASE`. Push avec le `GITHUB_TOKEN` intégré (`contents: write`).
+- `pages-preview.yml` : construit `build_site.py` (site statique des
+  analyses, agrège toutes les branches de profils) et le livre en artifact.
+  Publication GitHub Pages = step deploy-pages à activer plus tard.
