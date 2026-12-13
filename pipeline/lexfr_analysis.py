@@ -139,8 +139,11 @@ def sh_ok(repo, *args):
 
 
 def list_commits(repo, frm, to="HEAD"):
-    out = sh(repo, "rev-list", "--reverse", "--format=%H\x01%ad\x01%s",
-             "--date=short", f"{frm}..{to}")
+    # pathspec « codes » : seuls les commits TOUCHANT les codes sont retenus
+    # (merges et commits de service exclus par construction ; git log saute
+    # nativement les commits-merge sous pathspec).
+    out = sh(repo, "log", "--reverse", "--format=%H\x01%ad\x01%s",
+             "--date=short", f"{frm}..{to}", "--", "codes")
     items = []
     for line in out.splitlines():
         if "\x01" not in line:
@@ -153,8 +156,8 @@ def list_commits(repo, frm, to="HEAD"):
 
 
 def list_commits_since(repo, to, days):
-    out = sh(repo, "rev-list", "--reverse", "--format=%H\x01%ad\x01%s",
-             "--date=short", f"--since={days} days ago", to)
+    out = sh(repo, "log", "--reverse", "--format=%H\x01%ad\x01%s",
+             "--date=short", f"--since={days} days ago", to, "--", "codes")
     items = []
     for line in out.splitlines():
         if "\x01" not in line:
@@ -396,7 +399,8 @@ def branch_job(profile, mirror, work_root=None, push=True,
         msg = (f"analyses({profile}): {analyzed} commit(s) analysé(s), "
                f"{skipped} formel(s) ignoré(s)" if analyzed or skipped
                else f"analyses({profile}): à jour")
-        sh(wt, "commit", "-q", "-m", msg,
+        sh(wt, "-c", "user.name=LexFr Pipeline", "-c", "user.email=lexfr@localhost",
+           "commit", "-q", "-m", msg,
            "--author=LexFr Pipeline <lexfr@localhost>")
         if push:
             sh(wt, "push", "-q", "--no-verify", "origin",
