@@ -39,8 +39,10 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: ${{ env.LEXFR_DATA }}/state.tar.gz
-          key: state-${{ github.run_id }}
-          restore-keys: state-
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            state-${{ github.run_id }}
+            state-
       - name: dépaqueter / bootstrap si cache froid
         run: |
           cd "$LEXFR_DATA/repo"
@@ -54,6 +56,7 @@ jobs:
       - name: update (flux + rendu + commits + push)
         id: upd
         run: |
+          cd "$LEXFR_DATA/repo"
           python3 pipeline/lexfr_pipeline.py update >/tmp/digest.txt 2>>"$LEXFR_DATA/run.log" || \
             { echo "ALERTE lex-fr: update a échoué"; tail -5 "$LEXFR_DATA/run.log"; exit 1; }
           DIGEST=$(tr '\n' ' ' < /tmp/digest.txt)
@@ -72,13 +75,14 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: ${{ env.LEXFR_DATA }}/state.tar.gz
-          key: state-${{ github.run_id }}
+          key: state-${{ github.run_id }}-${{ github.run_attempt }}
       - name: journal de bord en artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: run-log-${{ github.run_id }}
           path: ${{ env.LEXFR_DATA }}/run.log
+          if-no-files-found: ignore
           retention-days: 14
     outputs:
       digest: ${{ steps.upd.outputs.digest }}
