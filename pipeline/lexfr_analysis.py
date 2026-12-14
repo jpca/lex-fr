@@ -11,7 +11,7 @@ Un profil peut déclarer "skip_formel": le LLM refuse alors de produire une
 analyse pour les commits purement typographiques/formels (marqueur FORMEL).
 
 Usage :
-    python3 lexfr_analysis.py branch --profile basique [--all] [--no-push]
+    python3 lexfr_analysis.py branch --profile formelle [--all] [--no-push]
     python3 lexfr_analysis.py status
     python3 lexfr_analysis.py profiles
 
@@ -282,11 +282,10 @@ def write_daily(adir, items, cache, prof):
         y, m, dd = date.split("-")
         models = sorted({cache["entries"][i["sha"]]["model"] for i in keep
                          if i["sha"] in cache["entries"]} - {"?"})
-        lines = [f"# Changements du {int(dd)} {MONTHS[int(m) - 1]} {y} — "
-                 f"miroir lex-fr · profil « {prof['name']} »\n",
-                 (f"> {prof.get('description', '')} Résumé automatique des "
-                  "modifications de codes publiées ce jour (flux DILA), "
-                  "analysées par LLM"
+        lines = [f"# Changements du {int(dd)} {MONTHS[int(m) - 1]} {y} "
+                 f"· profil « {prof['name']} »\n",
+                 ("> Résumé automatique des modifications de codes publiées "
+                  "ce jour (flux DILA), analysées par LLM"
                   + (f" ({', '.join(models)})" if models else "") + ".\n")]
         for it in keep:
             if it["sha"] in cache["entries"]:
@@ -352,9 +351,9 @@ def branch_job(profile, mirror, work_root=None, push=True,
         cache = {"meta": {}, "entries": {}}
     cache.setdefault("meta", {})
     cache.setdefault("entries", {})
-    # premier run basique : récupérer le cache historique de l'ancien modèle
+    # premier run formelle : récupérer le cache historique de l'ancien modèle
     legacy = data / "analysis_cache.json"
-    if (not has_branch and not cache["entries"] and profile == "basique"
+    if (not has_branch and not cache["entries"] and profile == "formelle"
             and legacy.exists()):
         old = json.loads(legacy.read_text(encoding="utf8"))
         cache["entries"] = old
@@ -444,7 +443,7 @@ def main(argv):
         elif "--profile" in argv:
             sel = [argv[argv.index("--profile") + 1]]
         else:
-            sel = ["basique"]
+            sel = ["formelle"]
         push = "--no-push" not in argv
         wr = None
         if "--work-root" in argv:

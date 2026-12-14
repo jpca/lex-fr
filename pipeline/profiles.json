@@ -1,11 +1,11 @@
 {
- "basique": {
-  "branch": "analyses/basique",
-  "description": "Veille juridique factuelle."
+ "formelle": {
+  "branch": "analyses/formelle",
+  "description": "veille juridique factuelle"
  },
- "vulgarise": {
-  "branch": "analyses/vulgarise",
-  "description": "Niveau 3e : mots simples, liens Le Robert et Wikipédia ; changements purement formels ignorés.",
+ "simple": {
+  "branch": "analyses/simple",
+  "description": "langage courant, liens Robert/Wikipédia ; changements purement formels ignorés",
   "skip_formel": true,
   "temperature": 0.4
  }
