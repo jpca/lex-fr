@@ -1,6 +1,6 @@
-# Changements du 30 novembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 30 novembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
 
 ### Code de commerce
 `codes/code-de-commerce` · commit `c9d87d75` du 2026-11-30 · 9 fichier(s) (0 aj., 9 mod., 0 sup.)

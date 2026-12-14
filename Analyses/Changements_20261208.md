@@ -1,6 +1,6 @@
-# Changements du 8 décembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 8 décembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
 
 ### Code de commerce
 `codes/code-de-commerce` · commit `22edf91d` du 2026-12-08 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)

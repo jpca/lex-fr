@@ -1,6 +1,6 @@
-# Changements du 28 novembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 28 novembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
 
 ### Code des transports
 `codes/code-des-transports` · commit `ed41ced8` du 2026-11-28 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)

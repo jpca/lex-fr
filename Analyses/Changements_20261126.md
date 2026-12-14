@@ -1,6 +1,6 @@
-# Changements du 26 novembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 26 novembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
 
 ### Code de la santé publique
 `codes/code-civil` · commit `395beda1` du 2026-11-26 · 5168 fichier(s) (5168 aj., 0 mod., 0 sup.)

@@ -1,6 +1,6 @@
-# Changements du 9 décembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 9 décembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
 
 ### Code général des impôts
 `codes/code-general-des-impots` · commit `64a91b0d` du 2026-12-09 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)

@@ -1,6 +1,6 @@
-# Changements du 6 décembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 6 décembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
 
 ### Code de l'environnement
 `codes/code-de-l-environnement` · commit `3a1d0641` du 2026-12-06 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)

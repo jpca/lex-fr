@@ -1,6 +1,6 @@
-# Changements du 11 décembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 11 décembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
 
 ### Code général des impôts, annexe I
 `codes/code-general-des-impots-annexe-I` · commit `6aa07ce1` du 2026-12-11 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)

@@ -1,6 +1,6 @@
-# Changements du 2 décembre 2026 — miroir lex-fr · profil « basique »
+# Changements du 2 décembre 2026 · profil « formelle »
 
-> Veille juridique factuelle. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (qwen/qwen3.8-flash).
 
 ### Code du travail
 `codes/code-du-travail` · commit `adc97d96` du 2026-12-02 · 2 fichier(s) (0 aj., 2 mod., 0 sup.)
