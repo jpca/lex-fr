@@ -1,6 +1,6 @@
-# Changements du 30 novembre 2026 — miroir lex-fr · profil « vulgarise »
+# Changements du 30 novembre 2026 · profil « simple »
 
-> Niveau 3e : mots simples, liens Le Robert et Wikipédia ; changements purement formels ignorés. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
 
 ### Code de commerce
 `codes/code-de-commerce` · commit `c9d87d75` du 2026-11-30 · 9 fichier(s) (0 aj., 9 mod., 0 sup.)
@@ -8,7 +8,7 @@
 **Que se passe-t-il ?**
 La loi renforce la concurrence dans les magasins d'outre-mer pour lutter contre la vie chère. Les prix des produits alimentaires importés ne peuvent plus être abusivement bas par rapport aux produits locaux, protégeant ainsi les agriculteurs de chez vous. De plus, les grandes surfaces doivent désormais demander un avis officiel si elles deviennent trop dominantes dans une zone commerciale. Ces changements visent à garantir des prix plus équitables et une meilleure transparence lors des achats quotidiens.
 
-**Les mots importants**
+**Rappels**
 *   **Concurrence** : situation où plusieurs entreprises rivalisent pour vendre leurs produits, ce qui peut faire baisser les prix. [Robert : concurrence](https://dictionnaire.lerobert.com/definition/concurrence)
 *   **Autorité de la concurrence** : institution indépendante qui surveille le marché pour empêcher les pratiques commerciales trompeuses ou abusives. [Wikipédia : Autorité_de_la_concurrence](https://fr.wikipedia.org/wiki/Autorit%C3%A9_de_la_concurrence)
 *   **Outre-mer** : territoires français situés hors du continent européen, comme la Guadeloupe ou La Réunion, souvent confrontés à des coûts de transport élevés. [Robert : outre-mer](https://dictionnaire.lerobert.com/definition/outre-mer)
@@ -22,7 +22,7 @@ article L420-4, article L420-5, article L430-2, article L441-2-1, article L410-7
 **Que se passe-t-il ?**
 Le Code général des impôts précise désormais les conditions techniques pour bénéficier d'un taux réduit de TVA sur les panneaux solaires domestiques. Pour obtenir cet avantage fiscal, les installations photovoltaïques doivent respecter des critères écologiques stricts, notamment un bilan carbone limité et une résistance aux gros grêlons. Cette règle vise à garantir que l'aide financière soutient uniquement des équipements durables et performants. Concrètement, si vous faites installer des panneaux solaires chez vous, le professionnel devra prouver que le matériel choisi est conforme à ces nouvelles normes environnementales et de sécurité.
 
-**Les mots importants**
+**Rappels**
 *   **TVA** : taxe sur la valeur ajoutée, un impôt indirect prélevé sur la consommation de biens et services. [Robert : tva](https://dictionnaire.lerobert.com/definition/tva)
 *   **Photovoltaïque** : technologie qui convertit directement la lumière du soleil en électricité grâce à des cellules semi-conductrices. [Wikipédia : Photovoltaïque](https://fr.wikipedia.org/wiki/Photovolta%C3%AFque)
 *   **Bilan carbone** : mesure des émissions de gaz à effet de serre générées par un produit ou une activité tout au long de son cycle de vie. [Robert : bilan](https://dictionnaire.lerobert.com/definition/bilan)
@@ -36,7 +36,7 @@ Article 30-0 E
 **Que se passe-t-il ?**
 Le code met à jour les règles financières pour les communes, les régions et certains territoires d'outre-mer. Il corrige des références aux articles sur les avances de trésorerie, qui sont des prêts accordés aux collectivités en difficulté. Ces changements assurent que les demandes d'aide financière suivent les bonnes procédures légales actuelles.
 
-**Les mots importants**
+**Rappels**
 *   **Avance de trésorerie** : somme prêtée temporairement par l'État à une collectivité locale pour combler un manque d'argent immédiat [Robert : avance](https://dictionnaire.lerobert.com/definition/avance).
 *   **Collectivité territoriale** : groupe humain géré par des élus locaux, comme une commune ou une région [Wikipédia : Collectivité_territoriale_en_France](https://fr.wikipedia.org/wiki/Collectivit%C3%A9_territoriale_en_France).
 *   **Trésor public** : service de l'État chargé de gérer la comptabilité et les fonds publics [Wikipédia : Trésor_public_(France)](https://fr.wikipedia.org/wiki/Tr%C3%A9sor_public_(France)).

@@ -1,6 +1,6 @@
-# Changements du 9 décembre 2026 — miroir lex-fr · profil « vulgarise »
+# Changements du 9 décembre 2026 · profil « simple »
 
-> Niveau 3e : mots simples, liens Le Robert et Wikipédia ; changements purement formels ignorés. Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
+> Résumé automatique des modifications de codes publiées ce jour (flux DILA), analysées par LLM (cartographie, qwen/qwen3.8-flash).
 
 ### Code du sport
 `codes/code-du-sport` · commit `7c3ce14c` du 2026-12-09 · 1 fichier(s) (0 aj., 1 mod., 0 sup.)
@@ -27,7 +27,7 @@ Articles 1 à 30, spécifiquement les articles 2, 3 à 7, 15, 16, 22, 25 et 28.
 **Que se passe-t-il ?**
 Le Code de l'environnement a été mis à jour avec la suppression de plusieurs articles concernant les substances nanoparticulaires. Ces règles obligeaient les fabricants et importateurs à déclarer annuellement leurs quantités de nanomatériaux auprès des autorités sanitaires. Cette modification simplifie le cadre réglementaire pour ces produits chimiques, qui entrent dans la composition de nombreux objets du quotidien comme les cosmétiques ou les textiles techniques.
 
-**Les mots importants**
+**Rappels**
 *   **Nanoparticulaire** : [Robert : nanoparticulaire](https://dictionnaire.lerobert.com/definition/nanoparticulaire) désigne une matière dont les particules sont extrêmement petites, mesurées en milliardièmes de mètre.
 *   **Anses** : [Wikipédia : Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail](https://fr.wikipedia.org/wiki/Agence_nationale_de_sécurité_sanitaire_de_l%27alimentation,_de_l%27environnement_et_du_travail) est l'organisme public chargé d'évaluer les risques sanitaires liés aux produits chimiques.
 *   **Code de l'environnement** : [Wikipédia : Code de l'environnement (France)](https://fr.wikipedia.org/wiki/Code_de_l%27environnement_(France)) regroupe les lois françaises protégeant la nature et la santé publique contre les pollutions.
