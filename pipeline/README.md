@@ -63,13 +63,13 @@ et push) : c'est cette copie qui tourne chaque nuit. Le script cron
 (`profiles.json` + `prompts/<profil>/*.md`) écrit `Analyses/` +
 `.analysis_cache.json` sur SA branche orphan `analyses/<profil>` :
 
-- `basique` — veille juridique factuelle (comportement historique) ;
-- `vulgarise` — niveau 3e, liens `Robert`/`Wikipédia` LIBELLÉS (simple lien,
-  jamais de citation du dictionnaire), et **skip** des commits purement
+- `formelle` — veille juridique factuelle (comportement historique) ;
+- `simple` — langage courant, liens `Robert`/`Wikipédia` LIBELLÉS (simple
+  lien, jamais de citation du dictionnaire), et **skip** des commits purement
   formels (marqueur FORMEL, pas d'analyse écrite).
 
 ```sh
-python3 pipeline/lexfr_analysis.py branch --profile basique [--no-push]
+python3 pipeline/lexfr_analysis.py branch --profile formelle [--no-push]
 python3 pipeline/lexfr_analysis.py branch --all
 python3 pipeline/lexfr_analysis.py status
 ```

@@ -96,7 +96,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        profile: [basique, vulgarise]
+        profile: [formelle, simple]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -128,7 +128,7 @@ jobs:
           if [ "$RESULT" != "success" ]; then
             TEXT="ALERTE lex-fr: passe nocturne GitHub Actions en echec — https://github.com/jpca/lex-fr/actions"
           elif [ -n "$DIGEST" ]; then
-            TEXT="$DIGEST — Analyses: branches analyses/basique et analyses/vulgarise"
+            TEXT="$DIGEST — Analyses: branches analyses/formelle et analyses/simple"
           else
             echo "nuit calme: rien a envoyer"; exit 0
           fi

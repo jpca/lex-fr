@@ -7,7 +7,7 @@ Analyses/Changements_<date>.md. Sortie : site HTML statique autonome
 
 Usage :
     python3 build_site.py --out site/ \
-        basique=chemin/vers/Analyses vulgarise=autre/chemin/Analyses
+        formelle=chemin/vers/Analyses simple=autre/chemin/Analyses
 """
 import argparse
 import collections
@@ -190,7 +190,7 @@ def build(sources, out):
             date = f.stem.split("_", 1)[1]
             days[date] = f.read_text(encoding="utf8")
         all_data[prof] = days
-        labels[prof] = {"basique": "Basique", "vulgarise": "Vulgarisé"}.get(
+        labels[prof] = {"formelle": "Formelle", "simple": "Simple"}.get(
             prof, prof.capitalize())
 
     pdir = out / "profil"
