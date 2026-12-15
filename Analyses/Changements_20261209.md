@@ -9,10 +9,7 @@ Que se passe-t-il ?
 
 Le règlement disciplinaire du sport change en profondeur. Les articles sont rénumérotés et de nouvelles règles apparaissent. La liste des fautes punissables s’élargit : elle inclut désormais le non-respect du contrat d'engagement républicain et les atteintes à l'image de la fédération. Pour garantir l'impartialité, les membres des organes de sanction ont des mandats limités (4 à 6 ans) et ne peuvent pas cumuler plusieurs fonctions dirigeantes.
 
-En cas de violences physiques ou morales, une instruction est obligatoire. Les dossiers impliquant des entraîneurs doivent être transmis au ministère via la plateforme "Signal Sport". De plus, des mesures conservatoires comme la suspension ou le huis clos peuvent être prises immédiatement si un risque grave est détecté. Ces mesures peuvent durer jusqu'à un an. Les délais pour juger les affaires augmentent : 16 semaines en première instance et 6 mois en appel. Enfin, les décisions concernant les violences seront publiées, sauf si l'auteur est mineur, tout en respectant les données personnelles. Une référence légale a aussi été mise à jour vers un nouveau décret de décembre 2026.
-
-Les mots importants
-*   [Disciplinaire](https://dictionnaire.lerobert.com/definition/disciplinaire)
+En cas de violences physiques ou morales, une instruction est obligatoire. Les dossiers impliquant des entraîneurs doivent être transmis au ministère via la plateforme "Signal Sport". De plus, des mesures conservatoires comme la suspension ou le huis clos peuvent être prises immédiatement si un risque grave est détecté. Ces mesures peuvent durer jusqu'à un an. Les délais pour juger les affaires augmentent : 16 semaines en première instance et 6 mois en appel. Enfin, les décisions concernant les violences seront publiées, sauf si l'auteur est mineur, tout en respectant les données personnelles. Une référence légale a aussi été mise à jour vers un nouveau décret de décembre 2026.**Rappels***   [Disciplinaire](https://dictionnaire.lerobert.com/definition/disciplinaire)
 *   [Conservatoire](https://dictionnaire.lerobert.com/definition/conservatoire)
 *   [Instruction](https://fr.wikipedia.org/wiki/Instruction_(proc%C3%A9dure))
 *   [RGPD](https://fr.wikipedia.org/wiki/R%C3%A8glement_g%C3%A9n%C3%A9ral_sur_la_protection_des_donn%C3%A9es)

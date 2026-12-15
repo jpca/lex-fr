@@ -49,11 +49,7 @@ article D6264-9, article R2337-1, article R2337-2, article R2337-4, article R233
 
 Que se passe-t-il ?
 
-Le code de la santé publique évolue pour mieux indemniser les victimes du médicament Benfluorex. Deux nouveaux articles sont créés. D'abord, un collège d'experts est mis en place pour examiner les demandes d'indemnisation. Ce groupe est dirigé par un juge. Il a le pouvoir spécial de lever le secret professionnel ou industriel afin d'accéder aux documents nécessaires à l'enquête. Ensuite, un autre article précise qui compose ce collège : il s'agit de trois médecins cardiologues. Les règles expliquent aussi comment remplacer un membre s'il est absent ou s'il démissionne. Ces changements entrent en vigueur immédiatement grâce au décret n° 2026-642. Enfin, la date officielle de mise à jour des textes juridiques est fixée au 30 novembre 2026. L'objectif est de simplifier et d'accélérer la justice pour les personnes malades à cause de ce produit.
-
-Les mots importants
-
-*   [Indemnisation](https://dictionnaire.lerobert.com/definition/indemnisation)
+Le code de la santé publique évolue pour mieux indemniser les victimes du médicament Benfluorex. Deux nouveaux articles sont créés. D'abord, un collège d'experts est mis en place pour examiner les demandes d'indemnisation. Ce groupe est dirigé par un juge. Il a le pouvoir spécial de lever le secret professionnel ou industriel afin d'accéder aux documents nécessaires à l'enquête. Ensuite, un autre article précise qui compose ce collège : il s'agit de trois médecins cardiologues. Les règles expliquent aussi comment remplacer un membre s'il est absent ou s'il démissionne. Ces changements entrent en vigueur immédiatement grâce au décret n° 2026-642. Enfin, la date officielle de mise à jour des textes juridiques est fixée au 30 novembre 2026. L'objectif est de simplifier et d'accélérer la justice pour les personnes malades à cause de ce produit.**Rappels***   [Indemnisation](https://dictionnaire.lerobert.com/definition/indemnisation)
 *   [Secret professionnel](https://fr.wikipedia.org/wiki/Secret_professionnel)
 *   [Cardiologue](https://fr.wikipedia.org/wiki/Cardiologie)
 *   [Décret](https://fr.wikipedia.org/wiki/D%C3%A9cret_en_France)
@@ -69,11 +65,7 @@ Les articles qui changent
 
 Que se passe-t-il ?
 
-Ce changement introduit une nouvelle règle importante pour les prisons. Désormais, chaque fois qu'un juge modifie la situation d'une personne détenue, il doit créer un document officiel appelé « feuille d'audience ». Ce papier ou fichier numérique doit être envoyé immédiatement au greffe de la prison. Pour garantir que le message est sûr et non modifié, la transmission utilise des méthodes sécurisées. Si le document est numérique, il doit être signé électroniquement par le président du tribunal et le greffier. Ces nouvelles règles entrent en vigueur le 1er décembre 2026. De plus, le code est mis à jour pour s'appliquer aussi dans les territoires d'outre-mer comme Wallis-et-Futuna, la Polynésie française et la Nouvelle-Calédonie. Cela assure que les mêmes droits et procédures sont respectés partout en France.
-
-Les mots importants
-
-*   [Greffe](https://fr.wikipedia.org/wiki/Greffe)
+Ce changement introduit une nouvelle règle importante pour les prisons. Désormais, chaque fois qu'un juge modifie la situation d'une personne détenue, il doit créer un document officiel appelé « feuille d'audience ». Ce papier ou fichier numérique doit être envoyé immédiatement au greffe de la prison. Pour garantir que le message est sûr et non modifié, la transmission utilise des méthodes sécurisées. Si le document est numérique, il doit être signé électroniquement par le président du tribunal et le greffier. Ces nouvelles règles entrent en vigueur le 1er décembre 2026. De plus, le code est mis à jour pour s'appliquer aussi dans les territoires d'outre-mer comme Wallis-et-Futuna, la Polynésie française et la Nouvelle-Calédonie. Cela assure que les mêmes droits et procédures sont respectés partout en France.**Rappels***   [Greffe](https://fr.wikipedia.org/wiki/Greffe)
 *   [Détenu](https://dictionnaire.lerobert.com/definition/detenu)
 *   [Signature électronique](https://fr.wikipedia.org/wiki/Signature_%C3%A9lectronique)
 *   [Outre-mer](https://fr.wikipedia.org/wiki/France_d%27outre-mer)
