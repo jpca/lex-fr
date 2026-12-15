@@ -1,0 +1,65 @@
+name: pages
+# Construit le site des analyses (agrège les branches de profils via
+# pipeline/build_site.py) et le DÉPLOIE sur GitHub Pages :
+#   https://jpca.github.io/lex-fr/
+# Déclencheurs : après chaque nightly (workflow_run), après un render-only,
+# et à la main (workflow_dispatch). Réglage requis une fois :
+# Settings → Pages → Build source = GitHub Actions.
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [nightly, render-only]
+    types: [completed]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success' ||
+      github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: agréger les branches de profils
+        run: |
+          mkdir -p .wt
+          SRC=""
+          for p in $(python3 -c "import json;print(' '.join(json.load(open('pipeline/profiles.json'))))"); do
+            b=$(python3 -c "import json;print(json.load(open('pipeline/profiles.json'))['$p']['branch'])")
+            if git fetch -q origin "+$b:refs/remotes/origin/$b"; then
+              git worktree add -q --detach ".wt/$p" "refs/remotes/origin/$b" || continue
+              [ -d ".wt/$p/Analyses" ] && SRC="$SRC $p=.wt/$p/Analyses"
+            else
+              echo "profil $p : branche $b absente — ignorée"
+            fi
+          done
+          if [ -z "$SRC" ]; then
+            echo "::error::aucune branche d'analyses trouvée — lancer d'abord nightly"
+            exit 1
+          fi
+          python3 pipeline/build_site.py --out site ${SRC# }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site/
+
+  deploy:
+    needs: build
+    if: needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

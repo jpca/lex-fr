@@ -1,0 +1,38 @@
+name: render-only
+# Re-render complet des fichiers journaliers depuis les caches de branches,
+# sans AUCUN appel LLM (utile après un changement de format/en-tête).
+# Pousse sur les branches analyses/* ; le workflow « pages » se déclenche
+# ensuite tout seul.
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: "profil à re-render"
+        type: choice
+        options: [all, formelle, simple]
+        default: all
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: ${{ fromJSON(inputs.profile == 'all' && '["formelle","simple"]' || format('["{0}"]', inputs.profile)) }}
+    env:
+      LEXFR_MIRROR: ${{ github.workspace }}
+      LEXFR_DATA: ${{ github.workspace }}/.lexfr-analyses
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 100
+      - run: mkdir -p "$LEXFR_DATA"
+      - run: python3 pipeline/lexfr_analysis.py branch --profile ${{ matrix.profile }} --render-only
