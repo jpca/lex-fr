@@ -71,8 +71,15 @@ et push) : c'est cette copie qui tourne chaque nuit. Le script cron
 ```sh
 python3 pipeline/lexfr_analysis.py branch --profile formelle [--no-push]
 python3 pipeline/lexfr_analysis.py branch --all
+python3 pipeline/lexfr_analysis.py branch --all --since 2026-11-12  # ré-analyse forcée (date ou sha)
 python3 pipeline/lexfr_analysis.py status
 ```
+
+Le backfill normal est automatique : chaque branche porte son curseur
+(`last_sha` de `.analysis_cache.json`) et rattrape seule les nuits ratées.
+`--since` force la ré-analyse depuis une date/sha (écrase les entrées de
+cette période ; les anciens fichiers journaliers restent dans l'historique
+de la branche, et les jours antérieurs à la date sont laissés intacts).
 
 Le prompt se modifie dans `prompts/<profil>/system*.md` (versionné, relu en
 SDK à chaque run) ; modèle/tempérage par profil dans `profiles.json`.

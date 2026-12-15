@@ -12,6 +12,7 @@ analyse pour les commits purement typographiques/formels (marqueur FORMEL).
 
 Usage :
     python3 lexfr_analysis.py branch --profile formelle [--all] [--no-push]
+    python3 lexfr_analysis.py branch --all --since 2026-11-12   # ré-analyse forcée
     python3 lexfr_analysis.py status
     python3 lexfr_analysis.py profiles
 
@@ -138,35 +139,37 @@ def sh_ok(repo, *args):
     return r.returncode == 0
 
 
+def _parse_log(out):
+    items = []
+    for line in out.splitlines():
+        if "\x01" not in line:
+            continue
+        sha, date, subj = line.split("\x01", 2)
+        if EXCLUDE.match(subj):
+            continue
+        items.append({"sha": sha, "date": date, "subject": subj})
+    return items
+
+
 def list_commits(repo, frm, to="HEAD"):
     # pathspec « codes » : seuls les commits TOUCHANT les codes sont retenus
     # (merges et commits de service exclus par construction ; git log saute
     # nativement les commits-merge sous pathspec).
     out = sh(repo, "log", "--reverse", "--format=%H\x01%ad\x01%s",
              "--date=short", f"{frm}..{to}", "--", "codes")
-    items = []
-    for line in out.splitlines():
-        if "\x01" not in line:
-            continue
-        sha, date, subj = line.split("\x01", 2)
-        if EXCLUDE.match(subj):
-            continue
-        items.append({"sha": sha, "date": date, "subject": subj})
-    return items
+    return _parse_log(out)
 
 
 def list_commits_since(repo, to, days):
     out = sh(repo, "log", "--reverse", "--format=%H\x01%ad\x01%s",
              "--date=short", f"--since={days} days ago", to, "--", "codes")
-    items = []
-    for line in out.splitlines():
-        if "\x01" not in line:
-            continue
-        sha, date, subj = line.split("\x01", 2)
-        if EXCLUDE.match(subj):
-            continue
-        items.append({"sha": sha, "date": date, "subject": subj})
-    return items
+    return _parse_log(out)
+
+
+def list_commits_from_date(repo, to, date):
+    out = sh(repo, "log", "--reverse", "--format=%H\x01%ad\x01%s",
+             "--date=short", f"--since={date} 00:00:00", to, "--", "codes")
+    return _parse_log(out)
 
 
 def _file_stats(repo, sha):
@@ -310,9 +313,14 @@ def _data_dir():
 
 
 def branch_job(profile, mirror, work_root=None, push=True,
-               window_days=45, logf=log):
+               window_days=45, logf=log, since=None):
     """analyse les nouveaux commits de main pour un profil et pousse le
-    résultat (Analyses/ + .analysis_cache.json) sur la branche du profil."""
+    résultat (Analyses/ + .analysis_cache.json) sur la branche du profil.
+
+    since (AAAA-MM-JJ ou sha) : backfill FORCÉ — ré-analyse depuis ce point
+    même si le cache a déjà des entrées (les entrées sont écrasées, les
+    anciens fichiers journaliers restent dans l'historique de la branche).
+    """
     cfg = profiles()[profile]
     branch = cfg["branch"]
     if cfg.get("model"):
@@ -359,18 +367,26 @@ def branch_job(profile, mirror, work_root=None, push=True,
         cache["entries"] = old
         logf(f"cache historique repris : {len(old)} entrée(s)")
 
-    frm = cache["meta"].get("last_sha")
-    if frm and not sh_ok(mirror, "merge-base", "--is-ancestor", frm, head):
-        frm = None
-    if frm:
-        items = list_commits(mirror, frm, head)
+    force = bool(since)
+    if since:
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", since):
+            items = list_commits_from_date(mirror, head, since)
+        else:
+            items = list_commits(mirror, since, head)
+        logf(f"backfill forcé depuis {since} : {len(items)} commit(s) de code")
     else:
-        items = list_commits_since(mirror, head, window_days)
+        frm = cache["meta"].get("last_sha")
+        if frm and not sh_ok(mirror, "merge-base", "--is-ancestor", frm, head):
+            frm = None
+        if frm:
+            items = list_commits(mirror, frm, head)
+        else:
+            items = list_commits_since(mirror, head, window_days)
 
     analyzed = skipped = 0
     for it in items:
         e = cache["entries"].get(it["sha"])
-        if e and not e.get("error"):
+        if e and not e.get("error") and not force:
             if e.get("skip"):
                 skipped += 1
             continue
@@ -395,9 +411,12 @@ def branch_job(profile, mirror, work_root=None, push=True,
     result = {"profile": profile, "branch": branch, "analyzed": analyzed,
               "skipped": skipped, "days": written, "pushed": False}
     if changed:
-        msg = (f"analyses({profile}): {analyzed} commit(s) analysé(s), "
-               f"{skipped} formel(s) ignoré(s)" if analyzed or skipped
-               else f"analyses({profile}): à jour")
+        if force:
+            msg = f"analyses({profile}): ré-analyse forcée depuis {since} ({analyzed} commit(s), {skipped} formel(s))"
+        else:
+            msg = (f"analyses({profile}): {analyzed} commit(s) analysé(s), "
+                   f"{skipped} formel(s) ignoré(s)" if analyzed or skipped
+                   else f"analyses({profile}): à jour")
         sh(wt, "-c", "user.name=LexFr Pipeline", "-c", "user.email=lexfr@localhost",
            "commit", "-q", "-m", msg,
            "--author=LexFr Pipeline <lexfr@localhost>")
@@ -448,7 +467,10 @@ def main(argv):
         wr = None
         if "--work-root" in argv:
             wr = argv[argv.index("--work-root") + 1]
-        results = [branch_job(p, mirror, wr, push) for p in sel]
+        since = None
+        if "--since" in argv:
+            since = argv[argv.index("--since") + 1]
+        results = [branch_job(p, mirror, wr, push, since=since) for p in sel]
         print(json.dumps(results, ensure_ascii=False))
     elif cmd == "status":
         print(json.dumps(status(mirror), ensure_ascii=False, indent=1))
