@@ -1,5 +1,10 @@
-Contenus juridiques : Licence Ouverte / Open Licence version 2.0 (Etalab).
+Contenus juridiques sous le dossier "codes" : Licence Ouverte / Open Licence version 2.0 (Etalab).
 Producteur / source : DILA — diffusion open data du contenu de Légifrance
 https://echanges.dila.gouv.fr/OPENDATA/LEGI/
 
-Pipeline de synchronisation (scripts) : MIT.
+Contenus juridiques sous le dossier "Analyses" : Licence Creative Common Attribution-NoDerivatives 4.0 International
+Contenu généré par des traitements utilisant de l'intelligence artificielle (IA). Il est possible que le contenu généré par l’IA soit incorrect
+https://creativecommons.org/licenses/by-nd/4.0/
+
+Contenus restants : Licence Creative Common Attribution-ShareAlike 4.0 International
+cc-by-sa https://creativecommons.org/licenses/by-sa/4.0/
