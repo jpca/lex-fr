@@ -92,6 +92,12 @@ SDK à chaque run) ; modèle/tempérage par profil dans `profiles.json`.
   profil, digest Telegram optionnel. Secrets : `OPENROUTER_API_KEY`,
   `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` ; vars : `LEXFR_LLM_MODEL`,
   `LEXFR_LLM_BASE`. Push avec le `GITHUB_TOKEN` intégré (`contents: write`).
-- `pages-preview.yml` : construit `build_site.py` (site statique des
-  analyses, agrège toutes les branches de profils) et le livre en artifact.
-  Publication GitHub Pages = step deploy-pages à activer plus tard.
+- `pages.yml` (remplace pages-preview) : construit le site via
+  `build_site.py` (agrège les branches de profils) et le DÉPLOIE sur
+  `jpca.github.io/lex-fr/` — automatique après chaque `nightly` ou
+  `render-only`, plus déclenchement manuel. Réglage unique requis :
+  Settings → Pages → Build source = GitHub Actions.
+- `render-only.yml` : re-render complet des fichiers journaliers depuis les
+  caches de branches, ZÉRO appel LLM (après un changement de format
+  d'en-tête par ex.) — CLI équivalent :
+  `python3 pipeline/lexfr_analysis.py branch --all --render-only`.

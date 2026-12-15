@@ -13,6 +13,7 @@ analyse pour les commits purement typographiques/formels (marqueur FORMEL).
 Usage :
     python3 lexfr_analysis.py branch --profile formelle [--all] [--no-push]
     python3 lexfr_analysis.py branch --all --since 2026-11-12   # ré-analyse forcée
+    python3 lexfr_analysis.py branch --all --render-only         # re-render sans LLM
     python3 lexfr_analysis.py status
     python3 lexfr_analysis.py profiles
 
@@ -292,7 +293,11 @@ def write_daily(adir, items, cache, prof):
                   + (f" ({', '.join(models)})" if models else "") + ".\n")]
         for it in keep:
             if it["sha"] in cache["entries"]:
-                lines.append(cache["entries"][it["sha"]]["md"])
+                md = cache["entries"][it["sha"]]["md"]
+                # garde-feu : le LLM produit parfois d'anciennes variantes
+                # de titre de section malgré le prompt
+                md = re.sub(r"(\*\*)?\s*Les mots importants\s*(\*\*)?", "**Rappels**", md)
+                lines.append(md)
         body = "\n".join(lines).rstrip() + "\n"
         f = adir / f"Changements_{y}{m}{dd}.md"
         tmp = Path(str(f) + ".tmp")
@@ -312,14 +317,32 @@ def _data_dir():
     return HERE.parent.parent          # <DATA>/repo/pipeline/f.py
 
 
+def items_from_cache(cache, logf=log):
+    """reconstruit la liste des commits depuis les entrées du cache
+    (backfill sans LLM) ; la date est relue dans le md généré."""
+    items = []
+    for sha, e in cache["entries"].items():
+        if e.get("skip") or e.get("error") or "md" not in e:
+            continue
+        m = re.search(r"` du (\d{4}-\d{2}-\d{2})", e["md"])
+        if not m:
+            logf(f"{sha[:8]}: date illisible dans l'entrée de cache — ignorée")
+            continue
+        items.append({"sha": sha, "date": m.group(1), "subject": ""})
+    return items
+
+
 def branch_job(profile, mirror, work_root=None, push=True,
-               window_days=45, logf=log, since=None):
+               window_days=45, logf=log, since=None, render_only=False):
     """analyse les nouveaux commits de main pour un profil et pousse le
     résultat (Analyses/ + .analysis_cache.json) sur la branche du profil.
 
     since (AAAA-MM-JJ ou sha) : backfill FORCÉ — ré-analyse depuis ce point
     même si le cache a déjà des entrées (les entrées sont écrasées, les
     anciens fichiers journaliers restent dans l'historique de la branche).
+
+    render_only : zéro appel LLM — reconstruit TOUS les fichiers journaliers
+    à partir du cache existant (utile après modification du format d'en-tête).
     """
     cfg = profiles()[profile]
     branch = cfg["branch"]
@@ -368,7 +391,11 @@ def branch_job(profile, mirror, work_root=None, push=True,
         logf(f"cache historique repris : {len(old)} entrée(s)")
 
     force = bool(since)
-    if since:
+    if render_only:
+        items = items_from_cache(cache, logf)
+        force = False
+        logf(f"re-render depuis le cache : {len(items)} entrée(s), sans appel LLM")
+    elif since:
         if re.fullmatch(r"\d{4}-\d{2}-\d{2}", since):
             items = list_commits_from_date(mirror, head, since)
         else:
@@ -402,7 +429,8 @@ def branch_job(profile, mirror, work_root=None, push=True,
         cpath.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf8")
 
     written = write_daily(wt / "Analyses", items, cache, prof)
-    cache["meta"]["last_sha"] = head
+    if not render_only:
+        cache["meta"]["last_sha"] = head
     cpath.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf8")
 
     sh(wt, "add", "-A")
@@ -411,7 +439,9 @@ def branch_job(profile, mirror, work_root=None, push=True,
     result = {"profile": profile, "branch": branch, "analyzed": analyzed,
               "skipped": skipped, "days": written, "pushed": False}
     if changed:
-        if force:
+        if render_only:
+            msg = f"analyses({profile}): re-render complet depuis le cache ({len(items)} entrée(s))"
+        elif force:
             msg = f"analyses({profile}): ré-analyse forcée depuis {since} ({analyzed} commit(s), {skipped} formel(s))"
         else:
             msg = (f"analyses({profile}): {analyzed} commit(s) analysé(s), "
@@ -470,7 +500,9 @@ def main(argv):
         since = None
         if "--since" in argv:
             since = argv[argv.index("--since") + 1]
-        results = [branch_job(p, mirror, wr, push, since=since) for p in sel]
+        render = "--render-only" in argv
+        results = [branch_job(p, mirror, wr, push, since=since,
+                              render_only=render) for p in sel]
         print(json.dumps(results, ensure_ascii=False))
     elif cmd == "status":
         print(json.dumps(status(mirror), ensure_ascii=False, indent=1))
