@@ -148,7 +148,7 @@ def page(title, sub, tabs, body, depth=0):
     nav = ""
     if tabs:
         nav = ('<nav class="tabs">'
-               + f'<a class="{"on" if tabs["_on"] == "__accueil" else ""}" href="{up}">Accueil miroir</a>'
+               + f'<a class="{"on" if tabs["_on"] == "__accueil" else ""}" href="{up}">Analyses</a>'
                + "".join(f'<a class="{"on" if p == tabs["_on"] else ""}" '
                          f'href="{up}profil/{p}/">{tabs["labels"][p]}</a>'
                          for p in tabs["profiles"])
@@ -161,17 +161,24 @@ def page(title, sub, tabs, body, depth=0):
 <body>
 <header class="top"><div class="wrap topbar">
   <a class="brand" href="{up}">lex-fr</a>
-  <span>miroir des codes en vigueur (DILA)</span>
-  <span style="margin-left:auto"><a href="https://github.com/jpca/lex-fr">dépôt</a></span>
+  <span>Miroir des codes législatifs et réglementaires français en vigueur avec analyses des changements</span>
+  <span style="margin-left:auto"><a href="https://github.com/jpca/lex-fr">dépôt git</a></span>
 </div></header>
 <div class="wrap">
 {nav}
 <h1>{html.escape(title)}</h1>
 <p class="sub">{sub}</p>
 {body}
-<footer>Analyses générées automatiquement par LLM à partir des diffs git du flux
-open data DILA — source faisant foi : <a href="https://www.legifrance.gouv.fr">legifrance.gouv.fr</a>.
-Ce site n'est pas un avis juridique. Données : Licence Licence Ouverte / Open Licence 2.0 (Etalab).</footer>
+<footer>
+Analyses générées automatiquement par LLM à partir des diffs git du flux
+open data DILA — source faisant foi : <a href="https://www.legifrance.gouv.fr">legifrance.gouv.fr</a>
+sous Licence Ouverte / Open Licence 2.0 (Etalab).
+<br/>
+
+Analyses sous <a href="https://creativecommons.org/licenses/by-nd/4.0/">Licence Creative Common Attribution-NoDerivatives 4.0 International</a>
+
+Ce ne sont pas des avis juridique; il est possible que le contenu généré soit incorrect.
+</footer>
 </div></body></html>
 """
 
@@ -252,7 +259,7 @@ def build(sources, out):
                             + body_html + "</section>")
             (codes / f"{slug}.html").write_text(
                 page(slug.replace("-", " "),
-                     f'{n} jour(s) de changement · profil « {labels[prof]} »',
+                     f'<br/>{n} jour(s) de changement <br/> profil « {labels[prof]} »',
                      tabs, "".join(secs2), depth=3), encoding="utf8")
 
     # accueil global : dernières dates par profil + choix profil
@@ -261,10 +268,10 @@ def build(sources, out):
         last = max(days) if days else "—"
         cards.append(
             f'<a class="card" href="profil/{prof}/"><span class="t">{labels[prof]}</span>'
-            f'<span class="d">{len(days)} jour(s) analysés · dernier : '
+            f'<span class="d"><br/>{len(days)} jour(s) analysés<br/>dernier : '
             f'{fr_date(last) if last != "—" else "—"}</span></a>')
-    body = ('<p>Les analyses des changements de codes sont publiées sur des '
-            'branches distinctes du dépôt ; chaque profil a son style.</p>'
+    body = ('<p>Les analyses de changements des codes sont publiées sur des '
+            'branches distinctes du dépôt git, avec des styles différents.</p>'
             f'<div class="grid">{"".join(cards)}</div>')
     (out / "index.html").write_text(
         page("Analyses des changements", "Veille automatique du miroir lex-fr",

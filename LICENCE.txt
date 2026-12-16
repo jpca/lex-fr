@@ -2,7 +2,7 @@ Contenus juridiques sous le dossier "codes" : Licence Ouverte / Open Licence ver
 Producteur / source : DILA — diffusion open data du contenu de Légifrance
 https://echanges.dila.gouv.fr/OPENDATA/LEGI/
 
-Contenus juridiques sous le dossier "Analyses" : Licence Creative Common Attribution-NoDerivatives 4.0 International
+Contenus juridiques sous le dossier "Analyses" (de toutes les branches) : Licence Creative Common Attribution-NoDerivatives 4.0 International
 Contenu généré par des traitements utilisant de l'intelligence artificielle (IA). Il est possible que le contenu généré par l’IA soit incorrect
 https://creativecommons.org/licenses/by-nd/4.0/
 
