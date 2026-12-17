@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-3-le-ministere-de-la-defense-et-l — livre-III-organismes-consultatifs — titre-II-les-conseils-superieurs-de-forces-armees-et-de-form-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -174,26 +174,26 @@ Les conseils supérieurs de formations rattachées sont :
 
 1° Le conseil supérieur de l'armement ;
 
-2° Le conseil supérieur du service d'infrastructure de la défense.
+2° Le conseil supérieur de l'infrastructure de défense.
 
 Ils sont consultés par le ministre de la défense :
 
-a) Pour l'avancement aux grades d'officier général de l'armement et du service d'infrastructure de la défense ;
+a) Pour l'avancement aux grades d'officier général de l'armement et du corps des ingénieurs militaires d'infrastructure de la défense ;
 
 b) Dans les cas prévus aux articles L. 4141-2 et L. 4141-3 pour l'application aux officiers généraux de certaines mesures d'ordre individuel.
 
 Les conseils supérieurs de formations rattachées peuvent être consultés par le président et les vice-présidents désignés à la section 2 sur les sujets d'ordre général relatifs à leur formation rattachée. Dans ce cas, le ministre de la défense peut inviter à siéger à titre consultatif toute personnalité militaire ou civile en raison de sa compétence sur les questions soumises à l'examen des conseils supérieurs.
 
-> Décret n°2017-744 du 4 mai 2017 - art. 3
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 ### Section 2 : Composition
 
 
 #### Article R3322-2
 
-Le conseil supérieur de l'armement et le conseil supérieur du service d'infrastructure de la défense sont présidés par le ministre de la défense.
+Le conseil supérieur de l'armement et le conseil supérieur de l'infrastructure de défense sont présidés par le ministre de la défense.
 
-> Décret n°2017-744 du 4 mai 2017 - art. 3
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R3322-4
 
@@ -215,15 +215,15 @@ Le Conseil supérieur de l'armement comprend :
 
 #### Article R3322-7
 
-Le Conseil supérieur du service d'infrastructure de la défense comprend :
+Le Conseil supérieur de l'infrastructure de défense comprend :
 
- 1° Le secrétaire général pour l'administration, vice-président ;
+1° Le secrétaire général pour l'administration, vice-président ;
 
- 2° Le directeur central du service d'infrastructure de la défense, membre de droit ;
+2° Le directeur de l'immobilier et de l'infrastructure de défense, membre de droit ;
 
- 3° Un officier général du corps des ingénieurs militaires d'infrastructure de la 1re section, désigné pour un an, à compter du 1er juillet de chaque année, par arrêté du ministre de la défense sur proposition du directeur central du service d'infrastructure de la défense.
+3° Un officier général du corps des ingénieurs militaires d'infrastructure de la défense de la 1re section, désigné pour un an, à compter du 1er juillet de chaque année, par arrêté du ministre de la défense sur proposition du directeur de l'immobilier et de l'infrastructure de défense.
 
-> Décret n°2012-481 du 13 avril 2012 - art. 7
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 ## Chapitre III : Règles de fonctionnement
 

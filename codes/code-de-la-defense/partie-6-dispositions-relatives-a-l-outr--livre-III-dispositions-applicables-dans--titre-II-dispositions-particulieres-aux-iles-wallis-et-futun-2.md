@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-6-dispositions-relatives-a-l-outr — livre-III-dispositions-applicables-dans — titre-II-dispositions-particulieres-aux-iles-wallis-et-futun-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -38,7 +38,7 @@ Pour l'application du présent code dans les îles Wallis et Futuna :
 
 10° La référence au directeur départemental des finances publiques et la référence au directeur régional des finances publiques sont remplacées par la référence au directeur chargé de la direction locale des finances publiques ;
 
-11° La référence au directeur de l'établissement du service d'infrastructure de la défense et la référence à l'établissement du service d'infrastructure de la défense sont remplacées par la référence à la direction d'infrastructure de la défense ;
+11° (Abrogé) ;
 
 12° La référence à la commune est remplacée par la référence à la circonscription ;
 
@@ -50,7 +50,7 @@ Pour l'application du présent code dans les îles Wallis et Futuna :
 
 16° La référence à la préfecture est remplacée par la référence au siège de l'administrateur supérieur des îles Wallis et Futuna.
 
-> Décret n°2021-427 du 8 avril 2021 - art · Décret n°2024-895 du 1er octobre 2024 - art. 5 · Code de la défense. - art. D1641-6 (Ab) · Code de la défense. - art. D5341-3 (Ab) · Code de la défense. - art. R2441-5 (Ab) (1° à 6°)
+> Décret n°2021-427 du 8 avril 2021 - art · Décret n°2026-1178 du 11 décembre 2026 - art. 12 · Code de la défense. - art. D1641-6 (Ab) · Code de la défense. - art. D5341-3 (Ab) · Code de la défense. - art. R2441-5 (Ab) (1° à 6°)
 
 ## Chapitre II : Adaptation de la partie 1
 

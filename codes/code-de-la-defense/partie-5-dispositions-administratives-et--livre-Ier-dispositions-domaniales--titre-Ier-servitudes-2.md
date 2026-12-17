@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-5-dispositions-administratives-et — livre-Ier-dispositions-domaniales — titre-Ier-servitudes-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -67,10 +67,12 @@ Cette autorisation est délivrée par les autorités désignées à l'article R.
 #### Article R5111-7
 
 La délivrance de l'autorisation préalable donne lieu à la présentation d'une demande indiquant la nature des travaux, la position et les principales dimensions de la construction, ainsi que la nature des matériaux.
-Le directeur de l'établissement du service d'infrastructure de la défense instruit la demande et fait connaître son avis à l'autorité administrative dans les deux mois à compter du dépôt de la demande, délai éventuellement prolongé si la demande doit être complétée.
-L'autorisation de l'autorité administrative est consentie dans les deux mois de la réception de l'avis du directeur de l'établissement du service d'infrastructure de la défense ou de l'expiration du délai qui lui était imparti pour le donner.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2014-453 du 5 mai 2014 - art. 2
+Le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent instruit la demande et fait connaître son avis à l'autorité administrative dans les deux mois à compter du dépôt de la demande, délai éventuellement prolongé si la demande doit être complétée.
+
+L'autorisation de l'autorité administrative est consentie dans les deux mois de la réception de l'avis du directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent ou de l'expiration du délai qui lui était imparti pour le donner.
+
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R5111-7-1
 
@@ -102,16 +104,17 @@ L'autorisation préalable prévue à l'article R. 5111-6 est délivrée sans pr�
 
 #### Article R5111-9
 
-Le directeur de l'établissement du service d'infrastructure de la défense délivre au bénéficiaire de l'autorisation préalable une copie certifiée de l'autorisation accordée, contenant l'énoncé des clauses et des conditions imposées.
+Le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent délivre au bénéficiaire de l'autorisation préalable une copie certifiée de l'autorisation accordée, contenant l'énoncé des clauses et des conditions imposées.
+
 L'autorisation préalable dont il n'a pas été fait usage dans le délai d'un an, à partir de la date du certificat délivré, est frappée de péremption.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R5111-10
 
-Les travaux ayant fait l'objet d'une autorisation en application de l'article R. 5111-6 ne peuvent être entrepris qu'après déclaration adressée au directeur de l'établissement du service d'infrastructure de la défense. La déclaration de travaux doit être transmise par lettre recommandée avec avis de réception.
+Les travaux ayant fait l'objet d'une autorisation en application de l'article R. 5111-6 ne peuvent être entrepris qu'après déclaration adressée au directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent. La déclaration de travaux doit être transmise par lettre recommandée avec avis de réception.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 ## Chapitre II : Ouvrages de défense des côtes ou de sécurité maritime
 
@@ -207,10 +210,11 @@ Le décret opérant cette modification est précédé de l'enquête prévue à l
 
 #### Article R5114-4
 
-Le directeur de l'établissement du service d'infrastructure de la défense fait établir, par agent assermenté, un plan et des photographies des constructions existant à la date de publication du décret instaurant la servitude. Le plan et les photographies constituent un dossier qui atteste de l'état initial des zones de servitudes. Ce dossier, contresigné par le directeur de l'établissement du service d'infrastructure de la défense et les maires des communes concernées, est établi en trois exemplaires, dont un déposé en mairie, un deuxième à la préfecture et le troisième au siège de l'établissement du service d'infrastructure de la défense.
+Le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent fait établir, par agent assermenté, un plan et des photographies des constructions existant à la date de publication du décret instaurant la servitude. Le plan et les photographies constituent un dossier qui atteste de l'état initial des zones de servitudes. Ce dossier, contresigné par le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent et les maires des communes concernées, est établi en trois exemplaires, dont un déposé en mairie, un deuxième à la préfecture et le troisième au siège du service de l'immobilier et de l'infrastructure de défense territorialement compétent.
+
 Ce dossier est modifié lorsqu'intervient un décret modificatif en application de l'article R. 5114-3.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1 · Décret du 10 août 1853 - art. 30 (Ab), alinéa 1 et 2
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1 · Décret du 10 août 1853 - art. 30 (Ab), alinéa 1 et 2 · Décret n°2011-280 du 16 mars 2011 (V)
 
 ### Section 2 : Conditions d'autorisation de certaines constructions dans les zones de servitudes
 
@@ -226,9 +230,9 @@ Un décret peut déterminer, à l'intérieur de la zone soumise à la servitude 
 
 ##### Article R5114-6
 
-L'autorisation des constructions dont la réalisation est conforme aux prescriptions du décret prévu par l'article R. 5114-5 est donnée par le directeur de l'établissement du service d'infrastructure de la défense, dans le délai de trois mois du dépôt de la demande complète indiquant la nature des travaux, la position et les principales dimensions de la construction et justifiant du respect des prescriptions énoncées par le décret.
+L'autorisation des constructions dont la réalisation est conforme aux prescriptions du décret prévu par l'article R. 5114-5 est donnée par le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent, dans le délai de trois mois du dépôt de la demande complète indiquant la nature des travaux, la position et les principales dimensions de la construction et justifiant du respect des prescriptions énoncées par le décret.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Sous-section 2 : Constructions soumises au régime de l'autorisation ministérielle préalable
 
@@ -242,10 +246,12 @@ Hors le cas d'application des articles R. 5114-5 et R. 5114-6, l'autorisation pr
 ##### Article R5114-8
 
 La délivrance de l'autorisation préalable donne lieu à la présentation d'une demande indiquant la nature des travaux, la position et les principales dimensions de la construction, ainsi que la nature des matériaux.
-Le directeur de l'établissement du service d'infrastructure de la défense instruit la demande et fait connaître son avis au ministre dans les deux mois à compter du dépôt de la demande, délai éventuellement prolongé si la demande doit être complétée.
-L'autorisation du ministre est consentie dans les deux mois de la réception de l'avis du directeur de l'établissement du service d'infrastructure de la défense ou de l'expiration du délai qui lui était imparti pour le donner.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1
+Le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent instruit la demande et fait connaître son avis au ministre dans les deux mois à compter du dépôt de la demande, délai éventuellement prolongé si la demande doit être complétée.
+
+L'autorisation du ministre est consentie dans les deux mois de la réception de l'avis du directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent ou de l'expiration du délai qui lui était imparti pour le donner.
+
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Sous-section 3 : Dispositions communes
 
@@ -258,13 +264,14 @@ Les autorisations préalables prévues aux articles R. 5114-6 et R. 5114-7 sont 
 
 ##### Article R5114-10
 
-Le directeur de l'établissement du service d'infrastructure de la défense délivre au bénéficiaire de l'autorisation préalable une copie certifiée de l'autorisation accordée, contenant l'énoncé des clauses et des conditions imposées.
+Le directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent délivre au bénéficiaire de l'autorisation préalable une copie certifiée de l'autorisation accordée, contenant l'énoncé des clauses et des conditions imposées.
+
 L'autorisation dont il n'a pas été fait usage dans le délai d'un an, à partir de la date du certificat délivré, est frappée de péremption.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 ##### Article R5114-11
 
-Les travaux ayant fait l'objet d'une autorisation en application des articles R. 5114-6 et R. 5114-7 ne peuvent être entrepris qu'après déclaration adressée au directeur de l'établissement du service d'infrastructure de la défense. La déclaration de travaux doit être transmise par lettre recommandée avec avis de réception.
+Les travaux ayant fait l'objet d'une autorisation en application des articles R. 5114-6 et R. 5114-7 ne peuvent être entrepris qu'après déclaration adressée au directeur du service de l'immobilier et de l'infrastructure de défense territorialement compétent. La déclaration de travaux doit être transmise par lettre recommandée avec avis de réception.
 
-> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2012-1499 du 27 décembre 2012 - art. 1 · Décret du 10 août 1853 - art. 26 (Ab), alinéa 1
+> Décret n°2011-280 du 16 mars 2011 (V) · Décret n°2026-1177 du 11 décembre 2026 - art. 1 · Décret du 10 août 1853 - art. 26 (Ab), alinéa 1

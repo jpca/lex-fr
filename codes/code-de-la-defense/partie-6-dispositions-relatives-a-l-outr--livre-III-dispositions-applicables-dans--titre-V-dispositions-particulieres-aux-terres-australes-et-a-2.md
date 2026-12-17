@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-6-dispositions-relatives-a-l-outr — livre-III-dispositions-applicables-dans — titre-V-dispositions-particulieres-aux-terres-australes-et-a-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -17,18 +17,28 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ### Article D6351-1
 
 Pour l'application du présent code dans les Terres australes et antarctiques françaises :
+
 1° La référence au département et la référence à la région sont remplacées par la référence aux Terres australes et antarctiques françaises ;
+
 2° La référence au préfet de département et la référence au préfet de région sont remplacées par la référence à l'administrateur supérieur des Terres australes et antarctiques françaises ;
+
 3° La référence à la commune est remplacée par la référence au district ;
+
 4° La référence au maire est remplacée par la référence au chef de district ;
+
 5° La référence à la mairie est remplacée par la référence au district ;
+
 6° La référence au préfet maritime est remplacée par la référence au délégué du Gouvernement pour l'action de l'Etat en mer ;
+
 7° La référence à l'officier général de zone de défense et de sécurité est remplacée par la référence à l'officier général commandant supérieur ;
+
 8° La référence à l'officier commandant la région de gendarmerie située au siège de la zone de défense et de sécurité est remplacée par la référence à l'officier commandant la gendarmerie située au siège de la zone de défense et de sécurité ;
-9° La référence au directeur de l'établissement du service d'infrastructure de la défense et la référence à l'établissement du service d'infrastructure de la défense sont remplacées par la référence à la direction d'infrastructure de la défense ;
+
+9° (Abrogé) ;
+
 10° La référence à la préfecture est remplacée par la référence au siège de l'administrateur supérieur des Terres australes et antarctiques françaises.
 
-> Décret n°2021-427 du 8 avril 2021 - art · Code de la défense. - art. D1671-7 (Ab) · Code de la défense. - art. D5371-3 (Ab) · Code de la défense. - art. R2471-3 (1° à 5°) (Ab)
+> Décret n°2021-427 du 8 avril 2021 - art · Décret n°2026-1178 du 11 décembre 2026 - art. 12 · Code de la défense. - art. D1671-7 (Ab) · Code de la défense. - art. D5371-3 (Ab) · Code de la défense. - art. R2471-3 (1° à 5°) (Ab)
 
 ## Chapitre II : Adaptation de la partie 1
 

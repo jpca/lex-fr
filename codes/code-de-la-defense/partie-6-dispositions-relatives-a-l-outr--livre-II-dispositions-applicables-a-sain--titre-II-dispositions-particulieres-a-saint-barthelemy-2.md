@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-6-dispositions-relatives-a-l-outr — livre-II-dispositions-applicables-a-sain — titre-II-dispositions-particulieres-a-saint-barthelemy-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 9
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -32,11 +32,9 @@ Pour l'application du présent code à Saint-Barthélemy :
 
 6° La référence au préfet maritime est remplacée par la référence au délégué du Gouvernement pour l'action de l'Etat en mer ;
 
-7° La référence à l'officier commandant la région de gendarmerie située au siège de la zone de défense et de sécurité est remplacée par la référence à l'officier commandant la gendarmerie au siège de la zone de défense et de sécurité ;
+7° La référence à l'officier commandant la région de gendarmerie située au siège de la zone de défense et de sécurité est remplacée par la référence à l'officier commandant la gendarmerie au siège de la zone de défense et de sécurité.
 
-8° La référence au directeur de l'établissement du service d'infrastructure de la défense et la référence à l'établissement du service d'infrastructure de la défense sont remplacées par la référence à la direction d'infrastructure de la défense.
-
-> Décret n°2021-427 du 8 avril 2021 - art · Décret n°2024-895 du 1er octobre 2024 - art. 4 · Code de la défense. - art. D1611-7 (Ab) · Code de la défense. - art. D5381-1 (Ab) · Code de la défense. - art. R2481-1 alinéa 1-5 (Ab)
+> Décret n°2021-427 du 8 avril 2021 - art · Décret n°2026-1178 du 11 décembre 2026 - art. 12 · Code de la défense. - art. D1611-7 (Ab) · Code de la défense. - art. D5381-1 (Ab) · Code de la défense. - art. R2481-1 alinéa 1-5 (Ab)
 
 ## Chapitre II : Adaptation de la partie 1
 

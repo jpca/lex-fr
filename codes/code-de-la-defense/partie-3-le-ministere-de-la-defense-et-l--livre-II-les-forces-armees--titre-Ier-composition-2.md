@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-3-le-ministere-de-la-defense-et-l — livre-II-les-forces-armees — titre-Ier-composition-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -44,10 +44,10 @@ Les formations rattachées mentionnées à l'article L. 3211-1-1 sont :
 
 2° La direction générale de l'armement ;
 
-3° Le service d'infrastructure de la défense ;
+3° La direction de l'immobilier et de l'infrastructure de défense ;
 
 4° Le service de la justice militaire ;
 
 5° Les affaires maritimes.
 
-> Décret n°2017-744 du 4 mai 2017 - art. 3
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1

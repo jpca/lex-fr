@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-Ier-statut-general-des-militaires — titre-II-droits-et-obligations-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 229
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -2219,9 +2219,9 @@ Les neuf conseils de la fonction militaire sont :
 
 8° Le conseil de la fonction militaire du service du commissariat des armées ;
 
-9° Le conseil de la fonction militaire du service d'infrastructure de la défense.
+9° Le conseil de la fonction militaire de la direction de l'immobilier et de l'infrastructure de défense.
 
-> Décret n°2021-862 du 30 juin 2021 - art
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R4124-7
 
@@ -2241,9 +2241,9 @@ Les conseils de la fonction militaire peuvent, le cas échéant, étudier les qu
 
 Le ministre de la défense préside les conseils de la fonction militaire. Toutefois, le conseil de la fonction militaire de la gendarmerie nationale peut, en fonction de l'ordre du jour, être présidé soit par le ministre de la défense, soit par le ministre de l'intérieur, soit par ces deux ministres.
 
-Le chef d'état-major de chaque armée, le directeur général de la gendarmerie nationale, le délégué général pour l'armement, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur central du service du commissariat des armées et le directeur central du service d'infrastructure de la défense en sont respectivement les vice-présidents. Ils en assurent la présidence effective à la demande du ou des ministres intéressés.
+Le chef d'état-major de chaque armée, le directeur général de la gendarmerie nationale, le délégué général pour l'armement, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur central du service du commissariat des armées et le directeur de l'immobilier et de l'infrastructure de défense en sont respectivement les vice-présidents. Ils en assurent la présidence effective à la demande du ou des ministres intéressés.
 
-> Décret n°2020-1771 du 30 décembre 2020 - art. 4
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R4124-9
 
@@ -2355,9 +2355,9 @@ L'adjoint du secrétaire général peut recevoir délégation de signature du mi
 
 #### Article R4124-13
 
-Le chef d'état-major de chaque armée, le directeur général de la gendarmerie nationale, le délégué général pour l'armement, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur central du service du commissariat des armées et le directeur central du service d'infrastructure de la défense peuvent, après accord du ministre ou des ministres intéressés, réunir le conseil dont ils sont le vice-président pour traiter d'un sujet particulier à leur force armée ou formation rattachée et entrant dans la compétence du conseil.
+Le chef d'état-major de chaque armée, le directeur général de la gendarmerie nationale, le délégué général pour l'armement, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur central du service du commissariat des armées et le directeur de l'immobilier et de l'infrastructure de défense peuvent, après accord du ministre ou des ministres intéressés, réunir le conseil dont ils sont le vice-président pour traiter d'un sujet particulier à leur force armée ou formation rattachée et entrant dans la compétence du conseil.
 
-> Décret n°2020-1771 du 30 décembre 2020 - art. 4
+> Décret n°2026-1177 du 11 décembre 2026 - art. 1
 
 #### Article R4124-14
 

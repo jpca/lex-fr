@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-5-dispositions-administratives-et — livre-Ier-dispositions-domaniales — titre-Ier-servitudes"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -56,7 +56,7 @@ Si les circonstances l'exigent, en raison des risques mutuels de voisinage, le m
 
 -soit conformément au chapitre IV du titre III du livre Ier du code des relations entre le public et l'administration.
 
-> Loi 1929-08-08 art. 4 · Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · Ordonnance n° 2020-7 du 6 janvier 2020 - art. 2
+> Ordonnance n° 2004-1374 du 20 décembre 2004 · Loi n°2005-1550 du 12 décembre 2005 - art. 1 · Ordonnance n° 2020-7 du 6 janvier 2020 - art. 2 · Loi 1929-08-08 art. 4
 
 ### Article L5111-6
 

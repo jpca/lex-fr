@@ -2,7 +2,7 @@
 code: "Code de la défense"
 cid_texte: LEGITEXT000006071307
 section: "partie-4-le-personnel-militaire — livre-Ier-statut-general-des-militaires — titre-V-formation-des-militaires-2"
-version_du: 2026-09-01
+version_du: 2026-10-29
 articles: 16
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071307/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -113,17 +113,17 @@ La composition, l'organisation, le fonctionnement et les attributions de ces con
 
 Dans l'armée de terre, la marine et l'armée de l'air et de l'espace, l'enseignement militaire supérieur des premier et deuxième degrés relève du chef d'état-major concerné. A la direction générale de l'armement, cet enseignement relève du délégué général pour l'armement.
 
-Le directeur général de la gendarmerie nationale, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur central du service d'infrastructure de la défense, le directeur central du service du commissariat des armées et, pour le service de la justice militaire, le directeur des affaires juridiques peuvent être chargés de diriger l'enseignement conduisant à l'acquisition de certains diplômes ou brevets propres à leur force armée ou formation rattachée.
+Le directeur général de la gendarmerie nationale, le directeur central du service de santé des armées, le directeur du service de l'énergie opérationnelle, le directeur de l'immobilier et de l'infrastructure de défense, le directeur central du service du commissariat des armées et, pour le service de la justice militaire, le directeur des affaires juridiques peuvent être chargés de diriger l'enseignement conduisant à l'acquisition de certains diplômes ou brevets propres à leur force armée ou formation rattachée.
 
 Sous le contrôle du chef d'état-major de la marine, l'inspecteur général des affaires maritimes et l'inspecteur général de l'enseignement maritime sont respectivement chargés de diriger l'enseignement conduisant à l'acquisition de certains diplômes ou brevets propres aux administrateurs des affaires maritimes et aux professeurs de l'enseignement maritime.
 
 L'enseignement militaire supérieur au-dessus du deuxième degré ainsi que l'enseignement militaire supérieur interarmées du deuxième degré sont placés sous l'autorité directe du chef d'état-major des armées.
 
-> Décret n°2021-862 du 30 juin 2021 - art
+> Décret n°2026-1178 du 11 décembre 2026 - art. 1
 
 #### Article D4152-5
 
-Dans l'armée de terre, la marine et l'armée de l'air et de l'espace, les officiers admis à suivre l'enseignement militaire supérieur sont désignés par le chef d'état-major de l'armée concernée. A la direction générale de l'armement, dans la gendarmerie nationale, le service de santé des armées, le service de l'énergie opérationnelle, le service d'infrastructure de la défense, le service du commissariat des armées et la justice militaire, ils sont désignés par le délégué ou le directeur concerné. Les administrateurs des affaires maritimes et les professeurs de l'enseignement maritime admis à suivre l'enseignement militaire supérieur sont respectivement désignés par l'inspecteur général des affaires maritimes et par l'inspecteur général de l'enseignement maritime.
+Dans l'armée de terre, la marine et l'armée de l'air et de l'espace, les officiers admis à suivre l'enseignement militaire supérieur sont désignés par le chef d'état-major de l'armée concernée. A la direction générale de l'armement, dans la gendarmerie nationale, le service de santé des armées, le service de l'énergie opérationnelle, la direction de l'immobilier et de l'infrastructure de défense, le service du commissariat des armées et la justice militaire, ils sont désignés par le délégué ou le directeur concerné. Les administrateurs des affaires maritimes et les professeurs de l'enseignement maritime admis à suivre l'enseignement militaire supérieur sont respectivement désignés par l'inspecteur général des affaires maritimes et par l'inspecteur général de l'enseignement maritime.
 
 Ces désignations sont effectuées :
 
@@ -141,7 +141,7 @@ Le chef d'état-major des armées veille à l'harmonisation des conditions d'adm
 
 Des officiers étrangers peuvent être admis à suivre l'enseignement militaire supérieur.
 
-> Décret n°2021-862 du 30 juin 2021 - art
+> Décret n°2026-1178 du 11 décembre 2026 - art. 2
 
 #### Article D4152-6
 
