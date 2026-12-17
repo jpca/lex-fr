@@ -549,7 +549,7 @@ S'ils ont des raisons de penser qu'un aliment pour animaux qu'ils ont importé, 
 
 Les ministres chargés de l'agriculture, de la santé et de la consommation fixent par arrêté conjoint la liste des produits, substances et matières premières concernés, les conditions que doivent remplir les établissements et les modalités selon lesquelles leur respect est contrôlé et attesté, ainsi que les modalités d'attribution et de retrait de l'agrément ou de l'enregistrement. Ils peuvent prévoir que certaines des substances ou certains des produits visés au premier alinéa ne sont cédés qu'à des établissements faisant l'objet de l'enregistrement ou de l'agrément correspondant.
 
-> LOI n° 2003-591 du 2 juillet 2003 · Code de l'environnement - art. L435-1 (M) · Code rural 419 · Code rural L935-1 · Ordonnance n°2022-414 du 23 mars 2022 - art. 12 · Ordonnance 2000-550 2000-06-22
+> LOI n° 2003-591 du 2 juillet 2003 · Ordonnance n°2022-414 du 23 mars 2022 - art. 12 · Code rural 419 · Code rural L935-1 · Code de l'environnement - art. L435-1 (M) · Ordonnance 2000-550 2000-06-22
 
 ### Article L235-2
 

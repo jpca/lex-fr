@@ -300,7 +300,7 @@ L'établissement de cette servitude ouvre droit à indemnité. Il fait l'objet d
 
 Un décret en Conseil d'Etat fixe les modalités d'application du présent article afin notamment que les conditions d'exercice de la servitude soient rationnelles et les moins dommageables à l'utilisation présente et future des terrains.
 
-> Loi n°62-904 du 4 août 1962 - art. 1 (Ab) · Loi n°62-904 du 4 août 1962 - art. 3 (Ab) · Loi n°92-1283 du 11 décembre 1992 · ORDONNANCE n°2014-1345 du 6 novembre 2014 - art. 5
+> Loi n°62-904 du 4 août 1962 - art. 1 (Ab) · Loi n°62-904 du 4 août 1962 - art. 3 (Ab) · Loi n° 92-1283 du 11 décembre 1992 · ORDONNANCE n°2014-1345 du 6 novembre 2014 - art. 5
 
 #### Article L152-2
 

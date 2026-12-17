@@ -246,7 +246,7 @@ Les opérations ainsi effectuées avec des tiers non associés font l'objet d'un
 
 Les excédents d'exploitation en provenant ne subissent pas de prélèvement pour l'alimentation de la réserve légale. Ils ne peuvent être ni distribués à titre de ristournes aux associés, ni incorporés au capital social, ni répartis entre les associés à la liquidation de la société ou union. Ils sont portés à une réserve indisponible spéciale, laquelle ne peut être utilisée pour amortir des pertes sociales qu'après épuisement des réserves libres d'affectation autres que la réserve légale ; elle doit être, en ce cas, reconstituée par prélèvement prioritaire sur les excédents ultérieurs subsistant après l'alimentation de la réserve légale.
 
-> Loi n°91-363 du 15 avril 1991 · LOI n° 2014-1170 du 13 octobre 2014 - art. 13
+> Loi n° 91-363 du 15 avril 1991 · LOI n° 2014-1170 du 13 octobre 2014 - art. 13
 
 #### Article L522-6
 
@@ -257,7 +257,7 @@ Par dérogation à l'article L. 522-5, une coopérative d'utilisation de matéri
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> Loi n° 2006-11 du 5 janvier 2006 · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> Loi n° 2006-11 du 5 janvier 2006 · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ## Chapitre III : Capital social et dispositions financières
 

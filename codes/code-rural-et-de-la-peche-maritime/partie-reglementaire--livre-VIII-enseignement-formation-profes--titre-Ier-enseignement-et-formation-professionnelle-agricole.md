@@ -8009,26 +8009,6 @@ III. - Le Conseil est également consulté sur :
 #### Sous-section 2 : Composition
 
 
-##### Article R814-23
-
-La commission de contrôle des opérations électorales connaît de toutes les contestations présentées par les électeurs ou par le ministre de l'agriculture sur la préparation et le déroulement des opérations de vote, ainsi que sur la proclamation des résultats du scrutin.
-
- Elle est saisie au plus tard le cinquième jour suivant la proclamation des résultats.
-
- Elle statue dans un délai de dix jours, faute de quoi la protestation est réputée rejetée.
-
- La commission de contrôle des opérations électorales peut :
-
- - constater l'inéligibilité d'un candidat et nommer le candidat suivant de la même liste ;
-
- - rectifier le nombre de voix obtenues par les listes de candidats ;
-
- - en cas d'irrégularité de nature à vicier le vote, annuler les opérations électorales du collège dans lequel l'irrégularité a été constatée.
-
- Ses décisions peuvent être déférées au tribunal administratif de Paris dans un délai de cinq jours.
-
-> Code rural R812-27 · Code rural R814-39 · Décret 80-561 1980-07-11 · Décret 90-124 1990-02-05 art. 7 · Décret n°2000-323 du 6 avril 2000 - art. 2 () JORF 13 avril 2000
-
 ##### Article D814-11
 
 Le Conseil national de l'enseignement supérieur et de la recherche agricole, agroalimentaire et vétérinaire comprend cinquante-huit membres ainsi répartis :
@@ -8252,6 +8232,26 @@ Il est créé une commission de contrôle des opérations électorales. Cette co
 >
 
 > Décret n°2025-1200 du 10 décembre 2025 - art. 11 · Code rural et de la pêche maritime - art. R814-22 (T)
+
+##### Article R814-23
+
+La commission de contrôle des opérations électorales connaît de toutes les contestations présentées par les électeurs ou par le ministre de l'agriculture sur la préparation et le déroulement des opérations de vote, ainsi que sur la proclamation des résultats du scrutin.
+
+ Elle est saisie au plus tard le cinquième jour suivant la proclamation des résultats.
+
+ Elle statue dans un délai de dix jours, faute de quoi la protestation est réputée rejetée.
+
+ La commission de contrôle des opérations électorales peut :
+
+ - constater l'inéligibilité d'un candidat et nommer le candidat suivant de la même liste ;
+
+ - rectifier le nombre de voix obtenues par les listes de candidats ;
+
+ - en cas d'irrégularité de nature à vicier le vote, annuler les opérations électorales du collège dans lequel l'irrégularité a été constatée.
+
+ Ses décisions peuvent être déférées au tribunal administratif de Paris dans un délai de cinq jours.
+
+> Code rural R812-27 · Code rural R814-39 · Décret 80-561 1980-07-11 · Décret 90-124 1990-02-05 art. 7 · Décret n°2000-323 du 6 avril 2000 - art. 2 () JORF 13 avril 2000
 
 ##### Article D814-24
 
@@ -8609,7 +8609,7 @@ b) Un représentant des élèves et étudiants des établissements d'enseignemen
 
 Lorsqu'il n'existe pas d'établissement privé dans le ressort d'un comité régional, le siège mentionné au b est attribué à un représentant des élèves et étudiants des établissements d'enseignement agricole publics, élu parmi les membres du conseil régional des délégués des élèves et étudiants de l'enseignement agricole public.
 
-> Code rural R812-37 · Code rural R814-17 · Décret n°2015-1616 du 10 décembre 2015 - art. 12
+> Décret n°2015-1616 du 10 décembre 2015 - art. 12 · Code rural R812-37 · Code rural R814-17
 
 #### Article R814-33-1
 

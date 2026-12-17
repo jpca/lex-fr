@@ -251,7 +251,7 @@ Les mesures de refoulement ou de destruction de produits contaminés ordonnées 
 
 I. (Supprimé)
 
-II.-Sont habilités à procéder au contrôle documentaire et vérifier par simple inspection visuelle la concordance entre les documents et les végétaux, produits végétaux ou autres objets au sens du règlement (UE) 2016/2031 du 26 octobre 2016 et à rechercher et constater les infractions relatives à ces documents, les agents des douanes dans les conditions prévues aux articles 60 à 60-10, 61,63 ter, 65 et 322 bis du code des douanes et les agents de la concurrence, de la consommation et de la répression des fraudes dans les conditions prévues au I de l'article L. 511-22 du code de la consommation.
+II.-Sont habilités à procéder au contrôle documentaire et vérifier par simple inspection visuelle la concordance entre les documents et les végétaux, produits végétaux ou autres objets au sens du règlement (UE) 2016/2031 du 26 octobre 2016 et à rechercher et constater les infractions relatives à ces documents, les agents des douanes dans les conditions prévues aux articles 60 à 60-10, 61, 63 ter, 65 et 322 bis du code des douanes et les agents de la concurrence, de la consommation et de la répression des fraudes dans les conditions prévues au I de l'article L. 511-22 du code de la consommation.
 
 > Code rural L951-18 · LOI n°2023-610 du 18 juillet 2023 - art. 2
 
@@ -1039,7 +1039,7 @@ Les " adjuvants pour matières fertilisantes " sont des préparations qui modifi
 
 Les " supports de culture " sont des produits destinés à servir de milieu de culture à certains végétaux et à leur permettre, par ancrage de leurs organes absorbants, d'être en contact avec les solutions nécessaires à leur croissance.
 
-> LOI n° 2003-591 du 2 juillet 2003 · Code rural L955-1 · LOI n°2020-1508 du 3 décembre 2020 - art. 31 · Ordonnance 2000-550 2000-06-22
+> LOI n° 2003-591 du 2 juillet 2003 · LOI n°2020-1508 du 3 décembre 2020 - art. 31 · Code rural L955-1 · Ordonnance 2000-550 2000-06-22
 
 ### Section 1 bis : Plan d'action national en vue de la réduction des émissions d'ammoniac et de protoxyde d'azote liées aux usages d'engrais azotés minéraux
 

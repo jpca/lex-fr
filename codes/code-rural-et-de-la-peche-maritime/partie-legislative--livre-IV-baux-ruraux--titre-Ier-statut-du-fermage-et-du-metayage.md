@@ -672,7 +672,7 @@ A peine de nullité, le congé donné en vertu du présent article doit reprodui
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> Loi n° 2006-11 du 5 janvier 2006 · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> Loi n° 2006-11 du 5 janvier 2006 · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 #### Article L411-66
 

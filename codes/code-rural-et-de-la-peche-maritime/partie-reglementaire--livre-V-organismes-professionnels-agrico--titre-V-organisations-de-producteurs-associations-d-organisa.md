@@ -475,11 +475,11 @@ La reconnaissance en qualité d'organisation de producteurs ou d'association d'o
 
 Les statuts d'une organisation de producteurs ou d'une association d'organisation de producteurs comportent :
 
- 1° Des dispositions concernant les règles permettant aux producteurs membres d'une organisation de producteurs de contrôler, de façon démocratique, leur organisation et les décisions prises par cette dernière ;
+1° Des dispositions concernant les règles permettant aux producteurs membres d'une organisation de producteurs de contrôler, de façon démocratique, leur organisation et les décisions prises par cette dernière ;
 
- 2° Les règles relatives à l'admission de nouveaux membres et notamment, la période minimale d'adhésion qui ne peut être inférieure à un an.
+2° Les règles relatives à l'admission de nouveaux membres.
 
-> Décret n°81-277 du 18 mars 1981 · Décret n°2018-313 du 27 avril 2018 - art. 1
+> Décret n°81-277 du 18 mars 1981 · Décret n°2026-1181 du 14 décembre 2026 - art. 1
 
 ##### Article D551-33
 
@@ -489,7 +489,7 @@ Un arrêté du ministre chargé de l'agriculture définit la nature et les modal
 
 ##### Article D551-34
 
-I.-La durée minimale d'adhésion des membres producteurs de l'organisation de producteurs ou de l'association d'organisations de producteurs est de cinq ans renouvelables.
+I. -
 
 Les membres de l'organisation ou de l'association de producteurs lui apportent la totalité du volume produit, à l'exception du lait cru destiné à la transformation à la ferme et lui communiquent les volumes de lait cru transformés à la ferme.
 
@@ -497,11 +497,9 @@ L'organisation ou l'association de producteurs dispose d'informations provenant 
 
 Elle informe ses membres, suivant une fréquence appropriée, du suivi de la qualité des produits livrés aux établissements de collecte, de la saisonnalité de la production, des débouchés du lait collecté et des prix obtenus, des frais de gestion issus de ses activités ainsi que, le cas échéant, du suivi de l'application des contrats passés avec les acheteurs.
 
-II.-Le premier alinéa du I ne s'applique pas aux organisations de producteurs ou associations d'organisations de producteurs reconnues dans la catégorie des produits laitiers.
+II. - Les dispositions du présent article ne s'appliquent pas aux organisations de producteurs ou associations d'organisations de producteurs qui n'exercent pas une mission de planification de la production, d'optimisation des coûts de production, de mise en marché ou qui ne sont pas habilitées à négocier des contrats concernant l'offre de produits agricoles, au nom de ses membres, pour tout ou partie de leur production totale.
 
-III.-Les dispositions du présent article ne s'appliquent pas aux organisations de producteurs ou associations d'organisations de producteurs qui n'exercent pas une mission de planification de la production, d'optimisation des coûts de production, de mise en marché ou qui ne sont pas habilitées à négocier des contrats concernant l'offre de produits agricoles, au nom de ses membres, pour tout ou partie de leur production totale.
-
-> Décret n°2020-717 du 11 juin 2020 - art. 1
+> Décret n°2026-1181 du 14 décembre 2026 - art. 2
 
 #### Sous-section 2 : Dispositions spécifiques aux organisations de producteurs reconnues dans le secteur du lait
 
