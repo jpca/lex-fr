@@ -9,6 +9,15 @@
 - **Site officiel** : <https://www.legifrance.gouv.fr/liste/code?etatTexte=VIGUEUR&etatTexte=VIGUEUR_DIFF>
 - **Licence des contenus** : [Licence Ouverte 2.0 / Etalab](LICENCE.txt).
 
+## Contexte
+Reprise d'une initiative du Code civil français sous git https://github.com/steeve/france.code-civil
+élargie aux autres codes
+
+L'historique des modifications des codes législatifs est consultable via l'historique des commits git ici : https://github.com/jpca/lex-fr/commits/main/
+
+## Traitements
+Les codes sont mis à jour automatiquement chaque soir, à partir des données de la DILA, les diffs git servent à pour produire des rapports d'analyses avec l'intelligence artificielle disponibles ici : https://github.com/jpca/lex-fr/branches/all?query=analyses
+
 ## VIGUEUR / VIGUEUR_DIFF
 
 La liste du site fusionne les codes *en vigueur* (VIGUEUR) et leurs *versions à venir* (VIGUEUR_DIFF, dispositions entrant plus tard en application). Ce miroir rend la version actuellement en vigueur ; les dates des versions à venir de chaque code figurent dans la colonne ci-dessous et dans chaque `_meta.json`. Quand DILA consolide une version à venir, la bascule apparaît ici la nuit suivante.

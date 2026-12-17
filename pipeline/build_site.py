@@ -170,14 +170,10 @@ def page(title, sub, tabs, body, depth=0):
 <p class="sub">{sub}</p>
 {body}
 <footer>
-Analyses générées automatiquement par LLM à partir des diffs git du flux
-open data DILA — source faisant foi : <a href="https://www.legifrance.gouv.fr">legifrance.gouv.fr</a>
-sous Licence Ouverte / Open Licence 2.0 (Etalab).
+Analyses sous <a href="https://creativecommons.org/licenses/by-nd/4.0/">Licence Creative Common Attribution-NoDerivatives 4.0 International</a>
 <br/>
 
-Analyses sous <a href="https://creativecommons.org/licenses/by-nd/4.0/">Licence Creative Common Attribution-NoDerivatives 4.0 International</a>
-
-Ce ne sont pas des avis juridique; il est possible que le contenu généré soit incorrect.
+Contenu généré automatiquement par intelligence artificielle, il est possible que des éléments soit incorrects.
 </footer>
 </div></body></html>
 """
@@ -228,8 +224,8 @@ def build(sources, out):
                 f'<a href="jour/{date}.html">page seule</a></span></summary>'
                 f'<div class="body">{"".join(inner)}</div></details>')
         (d / "index.html").write_text(
-            page(f"Analyses · profil « {labels[prof]} »",
-                 "Un jour par bloc dépliable ; cliquer sur la date.",
+            page(f"Analyses « {labels[prof]} »",
+                 "Un jour par bloc dépliable ; cliquez sur la date.",
                  tabs, "".join(blocks), depth=2), encoding="utf8")
         for date in days:
             head, secs = parse_day(days[date])
@@ -270,11 +266,10 @@ def build(sources, out):
             f'<a class="card" href="profil/{prof}/"><span class="t">{labels[prof]}</span>'
             f'<span class="d"><br/>{len(days)} jour(s) analysés<br/>dernier : '
             f'{fr_date(last) if last != "—" else "—"}</span></a>')
-    body = ('<p>Les analyses de changements des codes sont publiées sur des '
-            'branches distinctes du dépôt git, avec des styles différents.</p>'
+    body = ('<p>Vous pouvez consulter différentes analyses du même contenu, en fonction de vos besoins.'
             f'<div class="grid">{"".join(cards)}</div>')
     (out / "index.html").write_text(
-        page("Analyses des changements", "Veille automatique du miroir lex-fr",
+        page("Analyses des changements", "Veille automatique du flux open data DILA pour legifrance.gouv.fr",
              {"profiles": list(all_data), "labels": labels, "_on": "__accueil"},
              body, depth=0), encoding="utf8")
     return sum(len(v) for v in all_data.values())
