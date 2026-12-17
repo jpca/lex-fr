@@ -2,7 +2,7 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-VIII-aides-personnelles-au-logemen — titre-Ier-fonds-national-d-aide-au-logement"
-version_du: 2026-10-01
+version_du: 2026-10-09
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

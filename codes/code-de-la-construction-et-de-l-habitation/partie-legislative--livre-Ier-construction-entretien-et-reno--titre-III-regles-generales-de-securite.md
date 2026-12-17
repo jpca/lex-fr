@@ -2,7 +2,7 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-Ier-construction-entretien-et-reno — titre-III-regles-generales-de-securite"
-version_du: 2026-10-01
+version_du: 2026-10-09
 articles: 27
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -118,65 +118,45 @@ La présente section s'applique dans les zones exposées au phénomène de mouve
 
 #### Article L132-5
 
-En cas de vente d'un terrain non bâti constructible, une étude géotechnique préalable est fournie par le vendeur.
+En cas de vente d'un terrain non bâti constructible, une étude géotechnique prenant en compte l'implantation et les caractéristiques des sols et du bâtiment est fournie par le vendeur.
 
 Cette étude est annexée à la promesse de vente ou, à défaut de promesse, à l'acte authentique de vente. En cas de vente publique, l'étude est annexée au cahier des charges. Elle reste annexée au titre de propriété du terrain et suit les mutations successives de celui-ci.
 
 Les ventes de terrains non bâtis destinés à la construction dans des secteurs où les dispositions d'urbanisme applicables ne permettent pas la réalisation de maisons individuelles n'entrent pas dans le champ d'application du présent article.
 
-**Notes :**
-
-> Conformément à l'article 8 de l'ordonnance 2020-71 du 29 janvier 2020, ces dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er juillet 2021.
->
-
-> Décret n° 78-621 du 31 mai 1978 · Ordonnance n° 2020-71 du 29 janvier 2020 - art · Code de l'urbanisme 311 · Code de la construction et de l'habitation. - art. L112-21 (Ab)
+> Décret n° 78-621 du 31 mai 1978 · LOI n°2026-1158 du 11 décembre 2026 - art. 2 · Code de l'urbanisme 311 · Code de la construction et de l'habitation. - art. L112-21 (Ab)
 
 #### Article L132-6
 
 Avant la conclusion de tout contrat ayant pour objet des travaux de construction ou la maîtrise d'œuvre d'un ou de plusieurs immeubles à usage d'habitation ou à usage professionnel et d'habitation ne comportant pas plus de deux logements, le maître d'ouvrage transmet l'étude mentionnée à l'article L. 132-5 aux personnes réputées constructeurs de l'ouvrage, au sens de l'article 1792-1 du code civil.
 
-Lorsque cette étude n'est pas annexée au titre de propriété du terrain, il appartient au maître d'ouvrage de fournir lui-même une étude géotechnique préalable équivalente ou une étude géotechnique prenant en compte l'implantation et les caractéristiques du bâtiment.
+Lorsque cette étude n'est pas annexée au titre de propriété du terrain, il appartient au maître d'ouvrage de fournir lui-même une étude géotechnique équivalente.
 
 Les contrats prévus au premier alinéa précisent que les constructeurs ont reçu un exemplaire de l'étude géotechnique fournie par le maître d'ouvrage et, le cas échéant, que les travaux qu'ils s'engagent à réaliser ou pour lesquels ils s'engagent à assurer la maîtrise d'œuvre intègrent les mesures rendues nécessaires par le risque de mouvement de terrain différentiel consécutif à la sécheresse et à la réhydratation des sols.
 
-**Notes :**
-
-> Conformément à l'article 8 de l'ordonnance 2020-71 du 29 janvier 2020, ces dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er juillet 2021.
->
-
-> Ordonnance n° 2020-71 du 29 janvier 2020 - art · Code de la construction et de l'habitation. - art. L112-22 (Ab)
+> LOI n°2026-1158 du 11 décembre 2026 - art. 2 · Code de la construction et de l'habitation. - art. L112-22 (Ab)
 
 #### Article L132-7
 
 Lorsqu'un contrat a pour objet des travaux de construction ou la maîtrise d'œuvre d'un ou de plusieurs bâtiments d'habitation collectifs ou à usage professionnel et d'habitation ne comportant pas plus de deux logements, le constructeur de l'ouvrage est tenu :
 
-1° Soit de suivre les recommandations de l'étude géotechnique fournie par le maître d'ouvrage, ou réalisée avec l'accord de celui-ci par le constructeur, qui prend en compte l'implantation et les caractéristiques du bâtiment ;
+1° De suivre les recommandations de l'étude géotechnique fournie par le maître d'ouvrage, ou réalisée avec l'accord de celui-ci par le constructeur, qui prend en compte l'implantation et les caractéristiques du bâtiment ;
 
-2° Soit de respecter des techniques particulières de construction fixées par voie réglementaire.
+2° (Abrogé).
 
 Si l'étude géotechnique indique l'absence de risque de mouvement de terrain différentiel consécutif à la sécheresse et à la réhydratation des sols, le constructeur n'est pas tenu par cette obligation.
 
-**Notes :**
-
-> Conformément à l'article 8 de l'ordonnance 2020-71 du 29 janvier 2020, ces dispositions entrent en vigueur à une date fixée par décret en Conseil d'Etat, et au plus tard le 1er juillet 2021.
->
-
-> Ordonnance n° 2020-71 du 29 janvier 2020 - art · Code de la construction et de l'habitation. - art. L112-23 (Ab)
+> LOI n°2026-1158 du 11 décembre 2026 - art. 2 · Code de la construction et de l'habitation. - art. L112-23 (Ab)
 
 #### Article L132-8
 
-En cas de vente d'un terrain non bâti constructible, lorsque l'étude géotechnique mentionnée à l'article L. 132-6 a été réalisée, les dispositions prévues pour l'étude géotechnique préalable par le deuxième alinéa de l'article L. 132-5 sont applicables.
+En cas de vente d'un terrain non bâti constructible, lorsque l'étude géotechnique mentionnée à l'article L. 132-6 a été réalisée, les dispositions prévues pour l'étude géotechnique par le deuxième alinéa de l'article L. 132-5 sont applicables.
 
-En cas de vente de l'ouvrage, les études préalables prévues par les articles L. 132-6 et L. 132-7 sont annexées à la promesse de vente ou, à défaut de promesse, à l'acte authentique de vente ; en cas de vente publique, elles sont annexées au cahier des charges. Il en va de même, le cas échéant, de l'étude géotechnique préalable mentionnée à l'article L. 132-5.
+En cas de vente de l'ouvrage, les études prévues par les articles L. 132-6 et L. 132-7 sont annexées à la promesse de vente ou, à défaut de promesse, à l'acte authentique de vente ; en cas de vente publique, elles sont annexées au cahier des charges. Il en va de même, le cas échéant, de l'étude géotechnique préalable mentionnée à l'article L. 132-5.
 
 L'attestation mentionnée au 3° de l'article L. 122-11 est annexée à la promesse de vente ou, à défaut de promesse, à l'acte authentique de vente. En cas de vente publique, cette attestation est annexée au cahier des charges. Elle reste annexée au titre de propriété du bien et suit les mutations successives de celui-ci.
 
-**Notes :**
-
-> Conformément à l'article 3 de l'ordonnance n° 2023-78 du 8 février 2023, ces dispositions entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2024.
->
-
-> Ordonnance n°2023-78 du 8 février 2023 - art. 2 · Code de la construction et de l'habitation. - art. L112-24 (Ab)
+> LOI n°2026-1158 du 11 décembre 2026 - art. 2 · Code de la construction et de l'habitation. - art. L112-24 (Ab)
 
 #### Article L132-9
 

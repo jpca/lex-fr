@@ -2,7 +2,7 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-III-aides-diverses-a-la-constructi — titre-Ier-mesures-tendant-a-favoriser-la-construction-et-l-a"
-version_du: 2026-10-01
+version_du: 2026-10-09
 articles: 90
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -904,7 +904,7 @@ Le présent article s'applique aux comptes et plans d'épargne-logement mentionn
 > Conformément aux dispositions du F du VI de l'article 28 de la loi n° 2017-1837 du 30 décembre 2017, les dispositions de l'article L. 315-4 résultant des dispositions du II du même article 28, s'appliquent aux plans et comptes ouverts à compter du 1er janvier 2018.
 >
 
-> LOI 65-554 1965-07-10 ART. 6 · Décret n° 78-621 du 31 mai 1978 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI 65-554 1965-07-10 ART. 6 · Décret n° 78-621 du 31 mai 1978 · LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 #### Article L315-5
 

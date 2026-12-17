@@ -2,7 +2,7 @@
 code: "Code de la construction et de l'habitation"
 cid_texte: LEGITEXT000006074096
 section: "partie-legislative — livre-VI-mesures-tendant-a-remedier-a-de — titre-IV-mise-en-oeuvre-du-droit-au-logement-par-la-requisit"
-version_du: 2026-10-01
+version_du: 2026-10-09
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074096/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
