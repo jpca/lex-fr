@@ -2,7 +2,7 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-legislative — livre-II-finances-communales — titre-Ier-budget"
-version_du: 2026-06-21
+version_du: 2026-08-19
 articles: 11
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

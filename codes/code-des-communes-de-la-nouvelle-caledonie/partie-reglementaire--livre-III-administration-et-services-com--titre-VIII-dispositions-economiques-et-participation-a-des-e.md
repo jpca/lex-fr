@@ -2,7 +2,7 @@
 code: "Code des communes de la Nouvelle-Calédonie"
 cid_texte: LEGITEXT000006070300
 section: "partie-reglementaire — livre-III-administration-et-services-com — titre-VIII-dispositions-economiques-et-participation-a-des-e"
-version_du: 2026-06-21
+version_du: 2026-08-19
 articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070300/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
