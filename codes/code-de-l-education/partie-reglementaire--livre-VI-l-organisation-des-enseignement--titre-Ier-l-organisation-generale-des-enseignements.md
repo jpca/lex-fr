@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-VI-l-organisation-des-enseignement — titre-Ier-l-organisation-generale-des-enseignements"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 183
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -358,7 +358,7 @@ Les formations initiales du premier cycle de l'enseignement supérieur entièrem
 
 #### Article D612-1-8
 
-A partir de l'inscription sur la plateforme Parcoursup et pendant tout le déroulement de la procédure nationale de préinscription, l'adresse de référence du candidat lycéen scolarisé dans un établissement français est, par défaut, l'adresse du domicile de ses représentants légaux. Toutefois, lorsqu'il est hébergé en internat dans un lycée situé dans une académie autre que celle du domicile de ses représentants légaux, l'adresse du lieu d'hébergement à l'internat est également prise en compte comme adresse de référence du candidat pour l'application du V de l'article L. 612-3 du code de l'éducation .
+A partir de l'inscription sur la plateforme Parcoursup et pendant tout le déroulement de la procédure nationale de préinscription, l'adresse de référence du candidat lycéen scolarisé dans un établissement français est, par défaut, l'adresse du domicile de ses représentants légaux. Toutefois, lorsqu'il est hébergé en internat dans un lycée situé dans une académie autre que celle du domicile de ses représentants légaux, l'adresse du lieu d'hébergement à l'internat est également prise en compte comme adresse de référence du candidat pour l'application du V de l'article L. 612-3 du code de l'éducation.
 
 Le changement de domicile du candidat peut être pris en compte :
 

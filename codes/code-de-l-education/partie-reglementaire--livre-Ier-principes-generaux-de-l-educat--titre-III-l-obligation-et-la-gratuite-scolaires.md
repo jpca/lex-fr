@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-Ier-principes-generaux-de-l-educat — titre-III-l-obligation-et-la-gratuite-scolaires"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 44
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

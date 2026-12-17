@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-VIII-la-vie-universitaire — titre-Ier-les-droits-et-obligations-des-usagers-du-service-p"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

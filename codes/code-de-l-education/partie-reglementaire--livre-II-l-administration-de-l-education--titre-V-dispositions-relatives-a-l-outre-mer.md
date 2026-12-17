@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-II-l-administration-de-l-education — titre-V-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -491,7 +491,7 @@ Les articles D. 211-10 à D. 211-11-1, D. 211-14 à D. 211-16, D. 216-1 et D. 21
 
 ### Article R255-1
 
-I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
+I. - Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptations prévues au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau :
 
  |
 
@@ -540,7 +540,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
  R. 231-2
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -554,7 +554,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
  R. 231-4
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -589,7 +589,7 @@ I.-Sont applicables dans les îles Wallis et Futuna, sous réserve des adaptatio
  R. 231-16
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -786,7 +786,7 @@ R. 241-7 à R. 241-10
 
  Résultant du décret n° 2021-1907 du 30 décembre 2021
 
-II.-Pour l'application du I :
+II. - Pour l'application du I :
 
 1° Les compétences de l'Etat en matière d'enseignement des premier et second degrés ainsi que d'enseignement postérieur au baccalauréat dispensé dans les lycées sont exercées, sous l'autorité de l'administrateur supérieur du territoire, par un vice-recteur nommé par arrêté conjoint des ministres chargés de l'éducation et des outre-mer ;
 
@@ -806,7 +806,12 @@ b) Les pouvoirs que le ministre chargé de l'éducation lui délègue par arrêt
 
 5° Au dernier alinéa de l'article R. 232-41, la phrase : “ Copie de la décision est adressée au recteur de région académique, chancelier des universités. ” est supprimée.
 
-> Décret n°2026-36 du 29 janvier 2026 - art. 47
+**Notes :**
+
+> Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.
+>
+
+> Décret n°2026-1166 du 11 décembre 2026 - art. 4
 
 ### Article D255-2
 
@@ -995,7 +1000,7 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations pré
  R. 231-2
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1009,7 +1014,7 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations pré
  R. 231-4
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1044,7 +1049,7 @@ I.-Sont applicables en Polynésie française, sous réserve des adaptations pré
  R. 231-16
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1279,7 +1284,12 @@ d) Au e, les mots : “ l'orientation des élèves, les examens, la gestion des 
 
 11° A l'article R. 241-21, les mots : “ les directeurs de centre d'information et d'orientation, ” sont supprimés.
 
-> Décret n°2026-36 du 29 janvier 2026 - art. 47
+**Notes :**
+
+> Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.
+>
+
+> Décret n°2026-1166 du 11 décembre 2026 - art. 4
 
 ### Article D256-2
 
@@ -1463,7 +1473,7 @@ R. 213-1
  R. 231-2
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1477,7 +1487,7 @@ R. 213-1
  R. 231-4
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1512,7 +1522,7 @@ R. 213-1
  R. 231-16
  |
 
- Résultant du décret n° 2023-595 du 13 juillet 2023
+ Résultant du décret n° 2026-1166 du 11 décembre 2026
 
  |
 
@@ -1788,7 +1798,12 @@ d) Au e, les mots : “ l'orientation des élèves, les examens, la gestion des 
 
 15° A l'article R. 241-21, les mots : “ les directeurs de centre d'information et d'orientation, ” sont supprimés.
 
-> Décret n°2026-36 du 29 janvier 2026 - art. 47
+**Notes :**
+
+> Conformément au premier alinéa de l'article 5 du décret n° 2026-1166 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur en vue de la prochaine élection des représentants des élèves des lycées et des établissements régionaux d'enseignement adapté au Conseil supérieur de l'éducation.
+>
+
+> Décret n°2026-1166 du 11 décembre 2026 - art. 4
 
 ### Article D257-2
 

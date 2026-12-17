@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-reglementaire — livre-V-la-vie-scolaire — titre-Ier-les-droits-et-obligations-des-eleves"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 79
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

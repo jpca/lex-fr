@@ -2,7 +2,7 @@
 code: "Code de l'éducation"
 cid_texte: LEGITEXT000006071191
 section: "partie-legislative — livre-III-l-organisation-des-enseignemen — titre-Ier-l-organisation-generale-des-enseignements"
-version_du: 2026-10-01
+version_du: 2026-10-31
 articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071191/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -237,7 +237,7 @@ Les principes et l'organisation de la défense nationale et de la défense europ
 
  Cet enseignement a pour objet de renforcer le lien armée-Nation tout en sensibilisant la jeunesse à son devoir de défense.
 
-> Loi n°99-894 du 22 octobre 1999 - art. 3 (Ab) · Ordonnance 2000-549 2000-06-15 · Loi 2003-339 2003-04-14 art. 1 (loi de ratification) · Code du service national - art. L114-1 (V) · Code du service national - art. L114-1 (M)
+> Loi n°99-894 du 22 octobre 1999 - art. 3 (Ab) · Ordonnance 2000-549 2000-06-15 · Loi 2003-339 2003-04-14 art. 1 (loi de ratification) · Code du service national - art. L114-1 (M)
 
 ### Section 6 : Les enseignements de la sécurité
 
