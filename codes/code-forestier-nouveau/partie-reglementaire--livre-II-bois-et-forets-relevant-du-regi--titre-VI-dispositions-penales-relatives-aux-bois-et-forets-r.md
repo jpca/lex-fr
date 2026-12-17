@@ -2,7 +2,7 @@
 code: "Code forestier (nouveau)"
 cid_texte: LEGITEXT000025244092
 section: "partie-reglementaire — livre-II-bois-et-forets-relevant-du-regi — titre-VI-dispositions-penales-relatives-aux-bois-et-forets-r"
-version_du: 2026-07-01
+version_du: 2026-10-11
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

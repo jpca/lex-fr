@@ -2,7 +2,7 @@
 code: "Code forestier (nouveau)"
 cid_texte: LEGITEXT000025244092
 section: "partie-legislative — livre-II-bois-et-forets-relevant-du-regi — titre-II-office-national-des-forets"
-version_du: 2026-07-01
+version_du: 2026-10-11
 articles: 22
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -59,7 +59,7 @@ L'Office national des forêts peut, dans le cadre des missions confiées aux ser
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · Code forestier - art. L121-4 (VT), al 15
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · Code forestier - art. L121-4 (VT), al 15
 
 ### Article L221-6
 

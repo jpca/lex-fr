@@ -2,7 +2,7 @@
 code: "Code forestier (nouveau)"
 cid_texte: LEGITEXT000025244092
 section: "partie-reglementaire — livre-Ier-dispositions-communes-a-tous-l — titre-V-mise-en-valeur-des-forets"
-version_du: 2026-07-01
+version_du: 2026-10-11
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
