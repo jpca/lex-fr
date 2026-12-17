@@ -2,7 +2,7 @@
 code: "Code de la route"
 cid_texte: LEGITEXT000006074228
 section: "partie-legislative — livre-4-l-usage-des-voies — titre-1er-dispositions-generales"
-version_du: 2026-05-01
+version_du: 2026-10-25
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -57,7 +57,7 @@ La voirie classée en route nationale est transférée dans le patrimoine de la 
 
 Sur le territoire de la Corse, par dérogation à l'article L. 110-3 du code de la route, la liste des routes à grande circulation est fixée par délibération de l'Assemblée de Corse. "
 
-" Art. L. 4422-25.-Le président du conseil exécutif prépare et exécute les délibérations de l'Assemblée.
+" Art. L. 4422425.-Le président du conseil exécutif prépare et exécute les délibérations de l'Assemblée.
 
 Il est l'ordonnateur des dépenses et prescrit l'exécution des recettes de la collectivité territoriale de Corse, sous réserve des dispositions particulières du code général des impôts relatives au recouvrement des recettes fiscales des collectivités locales.
 

@@ -2,7 +2,7 @@
 code: "Code de la route"
 cid_texte: LEGITEXT000006074228
 section: "partie-legislative — livre-4-l-usage-des-voies — titre-3-dispositions-complementaires-applicables-a-la-circul"
-version_du: 2026-05-01
+version_du: 2026-10-25
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

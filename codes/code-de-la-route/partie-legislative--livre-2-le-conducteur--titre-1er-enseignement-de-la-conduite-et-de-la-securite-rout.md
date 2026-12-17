@@ -2,7 +2,7 @@
 code: "Code de la route"
 cid_texte: LEGITEXT000006074228
 section: "partie-legislative — livre-2-le-conducteur — titre-1er-enseignement-de-la-conduite-et-de-la-securite-rout"
-version_du: 2026-05-01
+version_du: 2026-10-25
 articles: 24
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

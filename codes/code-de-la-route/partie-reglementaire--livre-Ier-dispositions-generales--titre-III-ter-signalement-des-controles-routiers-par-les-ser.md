@@ -2,7 +2,7 @@
 code: "Code de la route"
 cid_texte: LEGITEXT000006074228
 section: "partie-reglementaire — livre-Ier-dispositions-generales — titre-III-ter-signalement-des-controles-routiers-par-les-ser"
-version_du: 2026-05-01
+version_du: 2026-10-25
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

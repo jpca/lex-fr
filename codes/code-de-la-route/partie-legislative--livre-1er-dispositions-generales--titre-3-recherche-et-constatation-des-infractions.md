@@ -2,7 +2,7 @@
 code: "Code de la route"
 cid_texte: LEGITEXT000006074228
 section: "partie-legislative — livre-1er-dispositions-generales — titre-3-recherche-et-constatation-des-infractions"
-version_du: 2026-05-01
+version_du: 2026-10-25
 articles: 8
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074228/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
