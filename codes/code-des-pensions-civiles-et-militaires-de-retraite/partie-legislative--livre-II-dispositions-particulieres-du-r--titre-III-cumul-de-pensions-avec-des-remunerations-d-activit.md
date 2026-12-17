@@ -2,7 +2,7 @@
 code: "Code des pensions civiles et militaires de retraite"
 cid_texte: LEGITEXT000006070302
 section: "partie-legislative — livre-II-dispositions-particulieres-du-r — titre-III-cumul-de-pensions-avec-des-remunerations-d-activit"
-version_du: 2026-09-01
+version_du: 2026-11-04
 articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070302/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -27,7 +27,7 @@ Sous réserve du présent titre, les articles L. 161-22 à L. 161-22-1-4 du code
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 ## Chapitre II : Cumul de pensions et de rémunérations d'activité
 
@@ -222,7 +222,7 @@ Les coupables pourront, en outre, être privés des droits mentionnés en l'arti
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V) · Loi 64-1339 1964-12-29
+> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M) · Loi 64-1339 1964-12-29
 
 ##### Article L93
 
