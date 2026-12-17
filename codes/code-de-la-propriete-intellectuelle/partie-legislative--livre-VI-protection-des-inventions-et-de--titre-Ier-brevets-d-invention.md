@@ -2,7 +2,7 @@
 code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-legislative — livre-VI-protection-des-inventions-et-de — titre-Ier-brevets-d-invention"
-version_du: 2025-03-13
+version_du: 2026-08-05
 articles: 157
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

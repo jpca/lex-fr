@@ -2,8 +2,8 @@
 code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-legislative — livre-VII-marques-de-produits-ou-de-serv — titre-II-indications-geographiques"
-version_du: 2025-03-13
-articles: 29
+version_du: 2026-08-05
+articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,16 +16,6 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Section 1 : Appellations d'origine
 
-
-#### Article L721-1
-
-Les règles relatives à la détermination des appellations d'origine sont fixées par l'article L. 115-1 du code de la consommation reproduit ci-après :
-
-" Article L. 115-1 :
-
-Constitue une appellation d'origine la dénomination d'un pays, d'une région ou d'une localité servant à désigner un produit qui en est originaire et dont la qualité ou les caractères sont dus au milieu géographique, comprenant des facteurs naturels et des facteurs humains. "
-
-> Loi 1919-05-06 art. A · Loi n° 92-597 du 1 juillet 1992 · LOI n°2014-344 du 17 mars 2014 - art. 73 (V) · Code de la consommation - art. L115-1
 
 #### Article L721-1
 

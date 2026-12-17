@@ -2,7 +2,7 @@
 code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-legislative — livre-Ier-le-droit-d-auteur — titre-II-droits-des-auteurs"
-version_du: 2025-03-13
+version_du: 2026-08-05
 articles: 46
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

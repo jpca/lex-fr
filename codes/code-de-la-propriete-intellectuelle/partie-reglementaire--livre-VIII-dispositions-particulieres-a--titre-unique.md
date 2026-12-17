@@ -2,7 +2,7 @@
 code: "Code de la propriété intellectuelle"
 cid_texte: LEGITEXT000006069414
 section: "partie-reglementaire — livre-VIII-dispositions-particulieres-a — titre-unique"
-version_du: 2025-03-13
+version_du: 2026-08-05
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
