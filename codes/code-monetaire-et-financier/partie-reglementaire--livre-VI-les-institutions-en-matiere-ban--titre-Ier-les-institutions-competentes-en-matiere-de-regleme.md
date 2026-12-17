@@ -260,7 +260,7 @@ Ces informations sont régulièrement mises à jour par l'Autorité. Elles sont 
 > Conformément à l'article 7 du décret n° 2021-898 du 6 juillet 2021, ces dispositions entrent en vigueur le 8 juillet 2022.
 >
 
-> Décret n°2021-898 du 6 juillet 2021 - art. 4 · Décret n°2021-941 du 15 juillet 2021 - art. 5 · Code monétaire et financier - art. R613-2-1 (T) · Code monétaire et financier - art. R782-4 (V)
+> Décret n°2021-898 du 6 juillet 2021 - art. 4 · Décret n°2021-941 du 15 juillet 2021 - art. 5 · Code monétaire et financier - art. R613-2-1 (T) · Code monétaire et financier - art. R782-4 (M)
 
 #### Article R612-11
 
@@ -449,7 +449,7 @@ Le secrétaire général peut en outre diligenter des missions de contrôle sur 
 > Décret n° 2010-217 du 3 mars 2010 article 12 : Le présent décret entre en vigueur à la date de la première réunion du collège de l'Autorité de contrôle prudentiel (9 mars 2010), à l'exception de son article 11.
 >
 
-> Décret n°2010-217 du 3 mars 2010 - art. 1 · Code monétaire et financier - art. R782-6 (V)
+> Décret n°2010-217 du 3 mars 2010 - art. 1 · Code monétaire et financier - art. R782-6 (M)
 
 #### Article D612-23
 

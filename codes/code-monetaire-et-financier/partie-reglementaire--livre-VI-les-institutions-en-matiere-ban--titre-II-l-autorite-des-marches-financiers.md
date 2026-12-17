@@ -460,7 +460,7 @@ L'Autorité des marchés financiers communique à l'Autorité européenne des ma
 
 -au moins une fois par an, la liste des dirigeants d'entreprise d'investissement autorisés à exercer un mandat supplémentaire, conformément au II de l'article L. 533-26.
 
-> Décret n°2017-1253 du 9 août 2017 - art. 9 · Code monétaire et financier - art. R782-23 (V)
+> Décret n°2017-1253 du 9 août 2017 - art. 9 · Code monétaire et financier - art. R782-23 (M)
 
 #### Sous-section 2 : Autorisation des opérations d'appel public à l'épargne
 

@@ -269,7 +269,7 @@ V. – Le présent article s'applique aux personnes inscrites aux fichiers gér�
 #### Sous-section 1 bis : Inclusion bancaire et prévention du surendettement
 
 
-##### Article L312-1-1-A
+##### Article L312-1-1 A
 
 L'Association française des établissements de crédit et des entreprises d'investissement, mentionnée à l'article L. 511-29, adopte une charte d'inclusion bancaire et de prévention du surendettement homologuée par arrêté du ministre chargé de l'économie, après avis du Comité consultatif du secteur financier et du Comité consultatif de la législation et de la réglementation financières. Cette charte est applicable à tout établissement de crédit. Le contrôle du respect de la charte est assuré par l'Autorité de contrôle prudentiel et de résolution et relève de la procédure prévue à l'article L. 612-31.
 
@@ -281,7 +281,7 @@ Cette charte définit également les conditions dans lesquelles chaque établiss
 
 > LOI n°2013-672 du 26 juillet 2013 - art. 55
 
-##### Article L312-1-1-B
+##### Article L312-1-1 B
 
 Il est créé, auprès de la Banque de France, un observatoire de l'inclusion bancaire chargé de collecter des informations sur l'accès aux services bancaires des personnes physiques n'agissant pas pour des besoins professionnels, sur l'usage que ces personnes font de ces services bancaires et sur les initiatives des établissements de crédit en la matière. Cet observatoire est également chargé de définir, de produire et d'analyser des indicateurs relatifs à l'inclusion bancaire visant notamment à évaluer l'évolution des pratiques des établissements de crédit dans ce domaine.
 

@@ -108,7 +108,7 @@ Le compte-titres est tenu par l'émetteur lorsque la loi l'exige ou lorsque l'é
 
 Un décret en Conseil d'Etat précise les conditions d'application du présent article.
 
-> Code monétaire et financier art. L431-6 · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2009-15 du 8 janvier 2009 - art. 1
+> Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2009-15 du 8 janvier 2009 - art. 1 · Code monétaire et financier art. L431-6
 
 ###### Article L211-7
 
@@ -3790,6 +3790,12 @@ Aucun apport en industrie ne peut être représenté par des parts sociales.
 
 > Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2019-1067 du 21 octobre 2019 - art. 7
 
+###### Article L214-92
+
+Les dispositions du second alinéa de l'article 1865 du code civil relatives à la publication des cessions de parts sociales ne sont pas applicables aux sociétés civiles de placement immobilier et aux sociétés d'épargne forestière.
+
+> Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2013-676 du 25 juillet 2013 - art. 3 · Ordonnance n°2013-676 du 25 juillet 2013 - art. 6 · Code monétaire et financier - art. L214-36 (V)
+
 ###### Article L214-92-1
 
 Par dérogation aux dispositions du code civil, les conditions de liquidation ainsi que les modalités de la répartition des actifs sont déterminées par les statuts des sociétés civiles de placement immobilier et des sociétés d'épargne forestière. La société de gestion assume les fonctions de liquidateur, sous le contrôle du dépositaire. A défaut, le liquidateur est désigné en justice à la demande de tout associé, parmi les sociétés de gestion de portefeuille agréées.
@@ -3797,12 +3803,6 @@ Par dérogation aux dispositions du code civil, les conditions de liquidation ai
 Lorsque la société de gestion n'est pas en mesure d'exercer les fonctions de liquidateur, celles-ci peuvent être assumées par un liquidateur désigné par l'Autorité des marchés financiers dans les circonstances et les conditions définies à l'article L. 621-13-10. A défaut d'une telle désignation, le liquidateur peut être désigné en justice à la demande de toute personne intéressée qui doit alors informer dans les meilleurs délais l'Autorité des marchés financiers de sa démarche. Le liquidateur prend en charge l'ensemble des opérations de liquidation.
 
 > Ordonnance n°2025-230 du 12 mars 2025 - art. 16
-
-###### Article L214-92
-
-Les dispositions du second alinéa de l'article 1865 du code civil relatives à la publication des cessions de parts sociales ne sont pas applicables aux sociétés civiles de placement immobilier et aux sociétés d'épargne forestière.
-
-> Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Ordonnance n°2013-676 du 25 juillet 2013 - art. 3 · Ordonnance n°2013-676 du 25 juillet 2013 - art. 6 · Code monétaire et financier - art. L214-36 (V)
 
 ###### Sous-paragraphe 2 : Souscription des parts
 
@@ -5471,7 +5471,7 @@ Le remboursement des parts, actions ou titres de créance émis par un organisme
 
 ###### Article L214-189
 
-La création d'un organisme de titrisation ou d'un compartiment d'organisme de titrisation relevant du présent paragraphe ou la transformation d'un organisme ou compartiment existant en organisme de titrisation relevant du présent paragraphe est soumise à l'agrément de l'Autorité de contrôle prudentiel et de résolution.
+I. - La création d'un organisme de titrisation relevant du présent paragraphe ou la transformation d'un organisme existant en organisme de titrisation relevant du présent paragraphe est soumise à l'agrément de l'Autorité de contrôle prudentiel et de résolution.
 
 Pour délivrer l'agrément, l'Autorité de contrôle prudentiel et de résolution vérifie que :
 
@@ -5483,9 +5483,11 @@ Pour délivrer l'agrément, l'Autorité de contrôle prudentiel et de résolutio
 
 L'Autorité de contrôle prudentiel et de résolution peut, par décision motivée, retirer son agrément à la demande de l'organisme ou si celui-ci ne remplit plus les conditions auxquelles était subordonné son agrément.
 
-Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat.
+II. - La création d'un compartiment, au sein d'un organisme de titrisation préalablement agréé, pour toute nouvelle transaction ou tout nouveau programme de couverture est soumise à une notification préalable à l'Autorité de contrôle prudentiel et de résolution, qui peut s'y opposer.
 
-> LOI n°2013-672 du 26 juillet 2013 - art. 24 (V) · Ordonnance n°2013-676 du 25 juillet 2013 - art. 6
+III. - Les modalités d'application du présent article, notamment les modalités de délivrance de l'agrément mentionné au I et de la notification préalable mentionnée au II, sont précisées par décret en Conseil d'Etat.
+
+> LOI n°2026-1158 du 11 décembre 2026 - art. 9
 
 ###### Article L214-190
 

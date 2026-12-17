@@ -21,7 +21,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 Dans le présent chapitre, le terme : " banquier " désigne les établissements de crédit et les institutions, services ou personnes habilités à tenir des comptes sur lesquels des chèques peuvent être tirés.
 
-> Décret-loi 1935-10-30 art. 58 · Décret-loi du 30 octobre 1935 - art. 58 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°2006-387 du 31 mars 2006 - art. 26 (V) JORF 1 avril 2006
+> Décret-loi du 30 octobre 1935 - art. 58 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°2006-387 du 31 mars 2006 - art. 26 (V) JORF 1 avril 2006 · Décret-loi 1935-10-30 art. 58
 
 #### Article L131-1-1
 
@@ -60,7 +60,7 @@ A défaut de ces indications ou de toute autre indication, le chèque est payabl
 
 Le chèque sans indication du lieu de sa création est considéré comme souscrit dans le lieu désigné à côté du nom du tireur.
 
-> Décret-loi du 30 octobre 1935 - art. 2 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°2005-516 du 20 mai 2005 - art. 16 () JORF 21 mai 2005 en vigueur le 31 décembre 2005 · Décret-loi 1935-10-30 art. 2
+> Décret-loi 1935-10-30 art. 2 · Décret-loi du 30 octobre 1935 - art. 2 (Ab) · Ordonnance n° 2000-1223 du 14 décembre 2000 (V) · Loi n°2005-516 du 20 mai 2005 - art. 16 () JORF 21 mai 2005 en vigueur le 31 décembre 2005
 
 #### Article L131-4
 
