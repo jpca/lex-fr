@@ -60,7 +60,7 @@ Sauf dispositions contraires, les dispositions communes du livre Ier et du livre
 
 **Notes :**
 
-> Conformément à l'article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l'article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°92-755 du 31 juillet 1992 - art. 1 (Ab) · Décret n°2012-783 du 30 mai 2012 (V) · Décret n°2025-660 du 18 juillet 2025 - art. 20
