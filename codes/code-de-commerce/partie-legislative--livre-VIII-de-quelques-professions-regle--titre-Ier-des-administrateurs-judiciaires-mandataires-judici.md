@@ -241,7 +241,7 @@ Le commissaire aux comptes du débiteur soumis à une procédure de sauvegarde, 
 
 Toute contravention aux lois et règlements, toute infraction aux règles professionnelles, tout manquement à la probité ou à l'honneur, même se rapportant à des faits commis en dehors de l'exercice professionnel, expose l'administrateur judiciaire qui en est l'auteur à des poursuites disciplinaires.
 
-> Ordonnance 2000-912 2000-09-18 · Loi 2003-7 2003-01-03 art. 50 I (ratification) · Loi n°2005-845 du 26 juillet 2005 - art. 165 (V) JORF 27 juillet 2005 en vigueur le 1er janvier 2006 sous réserve art. 190
+> Loi n° 2005-845 du 26 juillet 2005 - art. 165 (V) JORF 27 juillet 2005 en vigueur le 1er janvier 2006 sous réserve art. 190
 
 ##### Article L811-12
 

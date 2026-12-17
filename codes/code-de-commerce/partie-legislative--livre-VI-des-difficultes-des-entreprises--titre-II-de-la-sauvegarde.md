@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-legislative — livre-VI-des-difficultes-des-entreprises — titre-II-de-la-sauvegarde"
 version_du: 2026-10-01
-articles: 132
+articles: 131
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -919,12 +919,6 @@ Le débiteur et l'administrateur lorsqu'il a une mission d'assistance sont mis e
 Les relevés des créances résultant des contrats de travail sont soumis pour vérification par le mandataire judiciaire au représentant des salariés mentionné à l'article L. 621-4. Le mandataire judiciaire doit lui communiquer tous documents et informations utiles. En cas de difficultés, le représentant des salariés peut s'adresser à l'administrateur et, le cas échéant, saisir le juge-commissaire. Il est tenu à l'obligation de discrétion mentionnée aux articles L. 2325-5 et L. 2143-21 du code du travail. Le temps passé à l'exercice de sa mission tel qu'il est fixé par le juge-commissaire est considéré de plein droit comme temps de travail et payé à l'échéance normale.
 
 > Loi n°85-98 du 25 janvier 1985 - art. 186 (M) · Loi n°85-98 du 25 janvier 1985 - art. 186 (Ab) · Ordonnance n°2008-1345 du 18 décembre 2008 - art. 46 · Code de commerce. - art. L621-36 (M) · Code de commerce. - art. L653-2 (V)
-
-#### Article L625-2
-
-Les relevés des créances résultant des contrats de travail sont soumis pour vérification par le mandataire judiciaire au représentant des salariés mentionné à l'article L. 621-4. Le mandataire judiciaire doit lui communiquer tous documents et informations utiles. En cas de difficultés, le représentant des salariés peut s'adresser à l'administrateur et, le cas échéant, saisir le juge-commissaire. Il est tenu à l'obligation de discrétion mentionnée aux articles L. 2325-5 et L. 2143-21 du code du travail. Le temps passé à l'exercice de sa mission tel qu'il est fixé par le juge-commissaire est considéré de plein droit comme temps de travail et payé par l'employeur, l'administrateur ou le liquidateur, selon le cas, à l'échéance normale.
-
-> Loi n°85-98 du 25 janvier 1985 - art. 186 (M) · Loi n°85-98 du 25 janvier 1985 - art. 186 (Ab) · Ordonnance n° 2007-329 du 12 mars 2007 - art. 3 (V) · Code de commerce. - art. L621-36 (M) · Code de commerce. - art. L653-2 (V)
 
 #### Article L625-3
 

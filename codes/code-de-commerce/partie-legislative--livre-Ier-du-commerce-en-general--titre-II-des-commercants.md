@@ -173,7 +173,7 @@ Dans les mêmes conditions, le juge peut enjoindre, le cas échéant sous astrei
 
 Le greffier d'une juridiction qui rend une décision impliquant l'obligation pour une personne de s'immatriculer doit notifier cette décision au greffier du tribunal de commerce dans le ressort duquel l'intéressé a son siège ou son établissement principal. Le greffier du tribunal de commerce destinataire de la décision saisit le juge commis à la surveillance du registre.
 
-> Décret 84-806 1984-05-30 art. 58 · Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · LOI n°2012-387 du 22 mars 2012 - art. 1
+> Ordonnance n° 2000-912 du 18 septembre 2000 · LOI n° 2003-7 du 3 janvier 2003 · LOI n°2012-387 du 22 mars 2012 - art. 1 · Décret 84-806 1984-05-30 art. 58
 
 ##### Article L123-5
 

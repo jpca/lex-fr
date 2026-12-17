@@ -1619,6 +1619,12 @@ Lorsqu'il est réalisé par voie électronique, le dépôt mentionné au premier
 
 > Décret n°2007-431 du 25 mars 2007 · Décret n°2021-300 du 18 mars 2021 - art. 23
 
+###### Article R123-102-1
+
+Les obligations prévues ci-après aux articles R. 123-103 à R. 123-110 pour le dépôt des actes constitutifs et modificatifs peuvent également être satisfaites par le dépôt d'une copie des documents concernés où les informations relatives à l'identité et au domicile des personnes physiques sont limitées à celles mentionnées au deuxième alinéa de l'article L. 123-52.
+
+> Décret n°2026-340 du 30 avril 2026 - art. 1
+
 ###### Sous-sous-paragraphe 1 : Du dépôt des actes constitutifs
 
 
@@ -1748,12 +1754,6 @@ Lorsque les sociétés commerciales constituant les moyennes entreprises mention
 Le greffier constate le dépôt des documents comptables accompagnés de la déclaration de confidentialité ou du bilan et de l'annexe établis selon une présentation simplifiée et de la déclaration de publication simplifiée des comptes annuels.
 
 > Décret n°2019-1207 du 20 novembre 2019 - art. 3
-
-###### Article R123-102-1
-
-Les obligations prévues ci-après aux articles R. 123-103 à R. 123-110 pour le dépôt des actes constitutifs et modificatifs peuvent également être satisfaites par le dépôt d'une copie des documents concernés où les informations relatives à l'identité et au domicile des personnes physiques sont limitées à celles mentionnées au deuxième alinéa de l'article L. 123-52.
-
-> Décret n°2026-340 du 30 avril 2026 - art. 1
 
 ###### Sous-paragraphe 2 : Des dépôts incombant aux sociétés dont le siège est à l'étranger
 
