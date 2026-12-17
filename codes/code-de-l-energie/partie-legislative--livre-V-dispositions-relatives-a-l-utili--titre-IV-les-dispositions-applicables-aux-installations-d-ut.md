@@ -2,7 +2,7 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-legislative — livre-V-dispositions-relatives-a-l-utili — titre-IV-les-dispositions-applicables-aux-installations-d-ut"
-version_du: 2026-10-23
+version_du: 2026-11-04
 articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

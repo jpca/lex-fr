@@ -2,7 +2,7 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-II-la-maitrise-de-la-demande-d-ene — titre-Ier-dispositions-generales"
-version_du: 2026-10-23
+version_du: 2026-11-04
 articles: 30
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -365,7 +365,7 @@ Un arrêté des ministres chargés de l'énergie et de l'environnement précise 
 ### Section 1 : Projets d'installations sur le territoire métropolitain continental
 
 
-#### Article R211-1
+#### Article R212-1
 
 Un projet d'installation produisant de l'électricité d'origine photovoltaïque sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -373,9 +373,9 @@ Un projet d'installation produisant de l'électricité d'origine photovoltaïque
 
  2° La puissance totale du parc de production photovoltaïque raccordé à ce territoire, à la date de la demande de dérogation aux interdictions mentionnées aux 1°, 2° et 3° de l'article L. 411-1 du code de l'environnement, est inférieure à l'objectif maximal de puissance du parc de production photovoltaïque sur ce territoire, défini par le décret relatif à la programmation pluriannuelle de l'énergie mentionnée à l'article L. 141-1 du code de l'énergie.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-2
+#### Article R212-2
 
 Un projet d'installation située à terre produisant de l'électricité à partir de l'énergie mécanique du vent sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -383,9 +383,9 @@ Un projet d'installation située à terre produisant de l'électricité à parti
 
  2° La puissance totale du parc éolien terrestre raccordé à ce territoire, à la date de la demande de dérogation aux interdictions mentionnées aux 1°, 2° et 3° de l'article L. 411-1 du code de l'environnement est inférieure à l'objectif maximal de puissance du parc éolien terrestre sur ce territoire, défini par le décret relatif à la programmation pluriannuelle de l'énergie mentionnée à l'article L. 141-1 du code de l'énergie.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-3
+#### Article R212-3
 
 Un projet d'installation produisant du biogaz sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -393,9 +393,9 @@ Un projet d'installation produisant du biogaz sur le territoire métropolitain c
 
  2° La production annuelle totale du parc d'installations de production de biogaz présent sur ce territoire, à la date de la demande de dérogation aux interdictions mentionnées aux 1°, 2° et 3° de l'article L. 411-1 du code de l'environnement, est inférieure à l'objectif maximal de production annuelle prévisionnelle totale du parc d'installation de production de biogaz sur ce territoire, défini par le décret relatif à la programmation pluriannuelle de l'énergie mentionnée à l'article L. 141-1 du code de l'énergie.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-4
+#### Article R212-4
 
 Un projet d'installation produisant de l'énergie solaire thermique sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -403,9 +403,9 @@ Un projet d'installation produisant de l'énergie solaire thermique sur le terri
 
  2° La puissance totale du parc de production solaire thermique raccordé à ce territoire, à la date de la demande de dérogation aux interdictions mentionnées aux 1°, 2° et 3° de l'article L. 411-1 du code de l'environnement, est inférieure à l'objectif maximal de puissance du parc de production solaire thermique sur ce territoire défini par le décret relatif à la programmation pluriannuelle de l'énergie définie à l'article L. 141-1 du code de l'énergie.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-5
+#### Article R212-5
 
 Un projet d'installation de production hydroélectrique gravitaire située sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -415,9 +415,9 @@ Un projet d'installation de production hydroélectrique gravitaire située sur l
 
  Ces dispositions ne s'appliquent pas aux installations sises sur des cours d'eau, parties de cours d'eau ou canaux mentionnés au 1° du I de l'article L. 214-17 du code de l'environnement.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-6
+#### Article R212-6
 
 Un projet de station de transfert d'énergie par pompage située sur le territoire métropolitain continental satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -427,12 +427,12 @@ Un projet de station de transfert d'énergie par pompage située sur le territoi
 
  Ce seuil n'est pas applicable aux installations sises sur des cours d'eau, parties de cours d'eau ou canaux mentionnés au 1° du I de l'article L. 214-17 du code de l'environnement.
 
-> Décret n°2024-899 du 4 octobre 2024 - art. 2
+> Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
 ### Section 2 : Projets d'installations sur le territoire des zones non interconnectées
 
 
-#### Article R211-7
+#### Article R212-7
 
 Un projet d'installation produisant de l'électricité d'origine photovoltaïque sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -442,7 +442,7 @@ Un projet d'installation produisant de l'électricité d'origine photovoltaïque
 
 > Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-8
+#### Article R212-8
 
 Un projet d'installation située à terre produisant de l'électricité à partir de l'énergie mécanique du vent sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -452,7 +452,7 @@ Un projet d'installation située à terre produisant de l'électricité à parti
 
 > Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-9
+#### Article R212-9
 
 Un projet d'installation produisant du biogaz sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -462,7 +462,7 @@ Un projet d'installation produisant du biogaz sur le territoire de chacune des c
 
 > Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-10
+#### Article R212-10
 
 Un projet d'installation produisant de l'énergie solaire thermique sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -472,7 +472,7 @@ Un projet d'installation produisant de l'énergie solaire thermique sur le terri
 
 > Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-11
+#### Article R212-11
 
 Un projet d'installation de production hydroélectrique gravitaire située sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 
@@ -484,7 +484,7 @@ Ces dispositions ne s'appliquent pas aux installations sises sur des cours d'eau
 
 > Décret n°2024-899 du 4 octobre 2024 - art. 2 · Décret n°2024-899 du 4 octobre 2024, v. init
 
-#### Article R211-12
+#### Article R212-12
 
 Un projet de station de transfert d'énergie par pompage située sur le territoire de chacune des collectivités mentionnées au I de l'article L. 141-5, à l'exception de Wallis-et-Futuna, satisfait aux conditions prévues à l'article L. 211-2-1 si :
 

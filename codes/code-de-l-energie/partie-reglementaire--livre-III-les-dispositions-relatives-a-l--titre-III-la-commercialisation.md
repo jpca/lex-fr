@@ -2,8 +2,8 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-III-les-dispositions-relatives-a-l — titre-III-la-commercialisation"
-version_du: 2026-10-23
-articles: 83
+version_du: 2026-11-04
+articles: 81
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -559,29 +559,6 @@ Avant la première publication des estimations prévues aux 2°, 3°, 4° et 5°
 >
 
 > Décret n°2015-1823 du 30 décembre 2015 - art · Décret n°2025-909 du 5 septembre 2025 - art. 1
-
-#### Article R336-6
-
-A partir de la période de livraison commençant le 1er janvier 2016, les profils de produits auxquels les catégories de consommateurs précédemment en vigueur donnaient droit et qui étaient déterminés par l'arrêté prévu à l'article R. 336-4 convergent pour aboutir à un seul profil.
-
-> Décret n°2015-1823 du 30 décembre 2015 - art
-
-#### Article R336-7
-
-La Commission de régulation de l'énergie calcule, selon les modalités fixées à l'article R. 336-13, la quantité de produit cédée à chaque fournisseur lors de chaque période de livraison. Les calculs intermédiaires font intervenir pour chaque fournisseur les quantités suivantes :
-
-1° La quantité de produit théorique que peut demander un fournisseur, calculée en fonction de sa consommation prévisionnelle, sous réserve de la rectification éventuelle de cette quantité par la Commission de régulation de l'énergie dans les conditions prévues à l'article R. 336-14, sous réserve de la rectification éventuelle de cette quantité par la Commission de régulation de l'énergie dans les conditions prévues à l'article R. 336-14 ;
-
-2° La quantité de produit maximale avant prise en compte du plafond, inférieure ou égale à la quantité de produit théorique ;
-
-La quantité de produit cédée est la quantité de produit maximale, sauf si le plafond mentionné à l'article R. 336-6-1 est dépassé. Dans ce cas elle lui est inférieure.
-
-**Notes :**
-
-> Conformément à l'article 2 du décret n° 2022-1380 du 29 octobre 2022, ces dispositions entrent en vigueur le 1er janvier 2023.
->
-
-> Décret n°2022-1380 du 29 octobre 2022 - art. 1
 
 ### Section 2 : Evaluation des coûts complets de production de l'électricité au moyen des centrales électronucléaires historiques
 

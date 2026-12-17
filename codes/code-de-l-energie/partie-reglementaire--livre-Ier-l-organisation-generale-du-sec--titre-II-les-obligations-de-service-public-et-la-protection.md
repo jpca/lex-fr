@@ -2,8 +2,8 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-reglementaire — livre-Ier-l-organisation-generale-du-sec — titre-II-les-obligations-de-service-public-et-la-protection"
-version_du: 2026-10-23
-articles: 123
+version_du: 2026-11-04
+articles: 124
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1094,57 +1094,89 @@ I.-Pour les offres de fourniture d'électricité, les critères mentionnés au p
 ### Section 2 : Aide en faveur des entreprises exposées à un risque significatif de fuite de carbone en raison des coûts du système d'échange de quotas d'émission de gaz à effet de serre répercutés sur les prix de l'électricité
 
 
-#### Sous-section 1 : Règles applicables au calcul de l'aide (Articles D. 122-14 à D. 122-18)
+#### Sous-section 1 : Règles applicables à l'éligibilité et au calcul de l'aide
 
+
+##### Article D122-13-1
+
+Peuvent bénéficier de l'aide mentionnée à l'article L. 122-8, les entreprises qui exercent leurs activités dans un des secteurs ou sous-secteurs énumérés au tableau 1 de l'annexe I de la communication de la Commission européenne du 21 septembre 2020 (C[2020] 6400 final), modifiée par la communication du 24 novembre 2021 (C[2021] 8413 final) et la communication du 23 décembre 2025 (C[2025] 9298 final).
+
+> Décret n°2026-1021 du 2 novembre 2026 - art. 2
+
+##### Article D122-13-2
+
+L'aide mentionnée à l'article L. 122-8 s'applique aux coûts mentionnés à l'article D. 122-14 subis à partir du 1er janvier 2021 jusqu'au 31 décembre 2030.
+
+> Décret n°2026-1021 du 2 novembre 2026 - art. 2
 
 ##### Article D122-14
 
-Pour le calcul du montant de l'aide prévue à l'article L. 122-8, le facteur d'émission de l'électricité consommée en France, mentionné au 2 du III de cet article, est fixé à 0,51 tonne de dioxyde de carbone par mégawattheure.
+I. - Le montant de l'aide mentionnée à l'article L. 122-8 est assis sur les coûts des quotas du système européen d'échange de quotas d'émission de gaz à effet de serre répercutés sur les prix de l'électricité. Ces coûts sont calculés en effectuant le produit des facteurs suivants :
 
-> Décret n°2022-1591 du 20 décembre 2022 - art. 1
+ 1° Le facteur d'émission de l'électricité consommée en France, en tonnes de dioxyde de carbone par mégawattheure, fixé au II ;
 
-##### Article D122-15
+ 2° Le prix à terme des quotas du système d'échange de quotas d'émission, en euros par tonne de dioxyde de carbone, défini au III ;
 
-I.-Pour un produit figurant à l'annexe II de la communication du 25 septembre 2020 de la Commission européenne (2020/ C 317/04) complétée par la communication du 30 décembre 2021 (2021/ C 528/01), la production du produit mentionnée au b du 4 du III de l'article L. 122-8 est égale à la production totale de celui-ci dans un site, exprimée en tonnes, au cours de l'année au titre de laquelle la demande mentionnée au IV de cet article est présentée.
+ 3° Le volume de l'électricité éligible, pour la production des produits relevant des secteurs ou sous-secteurs déterminés à l'article D. 122-13-1, défini aux IV et V en fonction des types de produits.
 
- II.-Pour un produit ne figurant pas à l'annexe II de la communication de la Commission européenne mentionnée à l'alinéa précédent, mais relevant des secteurs et des sous-secteurs énumérés à l'annexe I de cette même communication, la consommation d'électricité utilisée pour la production du produit, mentionnée au b du 5 du III de l'article L. 122-8, est égale à la consommation d'électricité du site, à l'exception des consommations externalisées, utilisée pour cette production, exprimée en mégawattheures, au cours de l'année au titre de laquelle la demande mentionnée au IV de cet article est présentée.
+ II. - Pour les coûts supportés jusqu'à l'année 2025 incluse, le facteur d'émission de l'électricité consommée en France est fixé à 0,51 tonne de dioxyde de carbone par mégawattheure.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-15 (T)
+ III. - Le prix à terme des quotas du système d'échange de quotas d'émission est fixé par arrêté des ministres chargés de l'énergie, de l'industrie et du budget par référence à la moyenne arithmétique, en euros par tonne de dioxyde de carbone, des prix à terme à un an quotidiens des quotas d'émission (cours vendeurs de clôture) pratiqués pour les livraisons effectuées en décembre de l'année pour laquelle l'aide est accordée, observés sur la plateforme Intercontinental Exchange basée à Amsterdam entre le 1er janvier et le 31 décembre de l'année précédant celle au titre de laquelle l'aide est accordée.
+
+ IV. - Pour la production des produits pour lesquels un référentiel d'efficacité spécifique s'applique conformément à l'annexe II de la communication de la Commission européenne du 21 septembre 2020 (C[2020] 6400 final), modifiée par la communication de la Commission européenne du 24 novembre 2021 (C[2021] 8413 final et la communication du 23 décembre 2025 (C[2025] 9298 final), le volume de l'électricité éligible est le produit des deux facteurs suivants :
+
+ 1° Le référentiel d'efficacité pour la consommation d'électricité spécifique au produit fixé à la même annexe II ;
+
+ 2° La production totale du produit dans le site, exprimée en tonnes, au cours de l'année au titre de laquelle l'aide est demandée.
+
+ V. - Pour la production des autres produits, le volume de l'électricité éligible est le produit des deux facteurs suivants :
+
+ 1° Le référentiel d'efficacité de repli pour la consommation d'électricité, défini par la communication de la Commission européenne du 21 septembre 2020 modifiée précitée ;
+
+ 2° La consommation d'électricité en mégawattheures du site utilisée pour la production du produit, à l'exception des consommations externalisées, au cours de l'année au titre de laquelle l'aide est demandée.
+
+> Décret n°2026-1021 du 2 novembre 2026 - art. 2
 
 ##### Article D122-16
 
-Lorsqu'un site produit des produits pour lesquels un référentiel d'efficacité pour la consommation d'électricité a été déterminé à l'annexe II de la communication de la Commission européenne mentionnée à l'article D. 122-15 et des produits pour lesquels le référentiel d'efficacité de repli pour la consommation d'électricité est applicable, la consommation d'électricité correspondant à chaque produit est calculée proportionnellement au tonnage de sa production.
+Lorsqu'un site produit des produits pour lesquels un référentiel d'efficacité pour la consommation d'électricité a été déterminé à l'annexe II de la communication de la Commission européenne mentionnée à l'article D. 122-14 et des produits pour lesquels le référentiel d'efficacité de repli pour la consommation d'électricité est applicable, la consommation d'électricité correspondant à chaque produit est calculée proportionnellement au tonnage de sa production.
 
-Lorsqu'un site produit à la fois des produits pouvant bénéficier de l'aide et des produits qui n'y sont pas éligibles, l'aide est versée uniquement pour les produits qui sont admis à son bénéfice. Dans ce cas, lorsque les produits admis au bénéfice de l'aide ne figurent pas à l'annexe II de la communication de la Commission européenne mentionnée à l'article D. 122-15, la consommation d'électricité qui leur est attribuée est calculée proportionnellement au tonnage de leur production, sauf justification particulière jointe par l'entreprise à la demande d'attribution de l'aide, appuyée par des données de consommations spécifiques d'électricité pour ces produits.
+Lorsqu'un site produit à la fois des produits pouvant bénéficier de l'aide et des produits qui n'y sont pas éligibles, l'aide est versée uniquement pour les produits qui sont admis à son bénéfice. Dans ce cas, lorsque les produits admis au bénéfice de l'aide ne disposent pas d'un référentiel spécifique en application de l'annexe II de la communication de la Commission européenne précitée, la consommation d'électricité qui leur est attribuée est calculée proportionnellement au tonnage de leur production, sauf justification particulière jointe par l'entreprise à la demande d'attribution de l'aide, appuyée par des données de consommations spécifiques d'électricité pour ces produits.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-16 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 2 · Code de l'énergie - art. R122-16 (T)
 
 ##### Article D122-17
 
-Pour un produit figurant à l'annexe I de la communication de la Commission européenne mentionnée à l'article D. 122-15 et pour lequel l'interchangeabilité combustibles/ électricité est établie aux termes de la section 2 de l'annexe I du règlement délégué (UE) 2019/331 de la Commission du 19 décembre 2018 définissant des règles transitoires pour l'ensemble de l'Union concernant l'allocation harmonisée de quotas d'émission à titre gratuit conformément à l'article 10 bis de la directive 2003/87/ CE du Parlement européen et du Conseil, le référentiel d'efficacité pour la consommation d'électricité spécifique au produit, mentionné au a du 4 du III de l'article L. 122-8, et exprimé en mégawattheures par tonne de produit, est calculé comme le rapport entre, au numérateur, la multiplication de la valeur du référentiel du produit mentionnée à la section 2 de l'annexe I du règlement d'exécution (UE) 2021/447 de la Commission du 12 mars 2021 déterminant les valeurs révisées des référentiels pour l'allocation de quotas d'émission à titre gratuit pour la période 2021-2025, conformément à l'article 10 bis, paragraphe 2, de la directive 2003/87/ CE du Parlement européen et du Conseil, exprimée en tonne de dioxyde de carbone par tonne de produit par le pourcentage des émissions indirectes pertinentes durant la période de référence au sens des articles R. 229-7 et R. 229-9 du code de l'environnement et, au dénominateur, 0,376 tonne de dioxyde de carbone par mégawattheure.
+Pour un produit pour lequel l'interchangeabilité combustibles/ électricité est établie aux termes de la section 2 de l'annexe I du règlement délégué (UE) 2019/331 de la Commission du 19 décembre 2018 définissant des règles transitoires pour l'ensemble de l'Union concernant l'allocation harmonisée de quotas d'émission à titre gratuit conformément à l'article 10 bis de la directive 2003/87/ CE du Parlement européen et du Conseil, le référentiel d'efficacité pour la consommation d'électricité spécifique au produit, mentionné au 1° du IV de l'article D. 122-14, et exprimé en mégawattheures par tonne de produit, est calculé comme le rapport entre, au numérateur, la multiplication de la valeur du référentiel du produit mentionnée à la section 2 de l'annexe I du règlement d'exécution (UE) 2021/447 de la Commission du 12 mars 2021 déterminant les valeurs révisées des référentiels pour l'allocation de quotas d'émission à titre gratuit pour la période 2021-2025, conformément à l'article 10 bis, paragraphe 2, de la directive 2003/87/ CE du Parlement européen et du Conseil, exprimée en tonne de dioxyde de carbone par tonne de produit par le pourcentage des émissions indirectes pertinentes durant la période de référence au sens des articles R. 229-7 et R. 229-9 du code de l'environnement et, au dénominateur, 0,376 tonne de dioxyde de carbone par mégawattheure.
 
 Le pourcentage des émissions indirectes pertinentes durant la période de référence mentionnée à l'alinéa précédent est déterminé par le rapport entre les émissions indirectes pertinentes, au sens de l'article 22 du règlement délégué (UE) 2019/331 de la Commission européenne mentionné à l'alinéa précédent, d'une part, et la somme des émissions directes totales et des émissions indirectes pertinentes, d'autre part.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-17 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 2 · Code de l'énergie - art. R122-17 (T)
 
 ##### Article D122-18
 
-La liste des secteurs mentionnée au 3 du VI de l'article L. 122-8 est constituée de l'ensemble des secteurs et sous-secteurs énumérés à l'annexe I de la communication de la Commission européenne du 25 septembre 2020 (2020/ C 317/04) complétée par la communication 2021/ C 528/01 du 30 décembre 2021 précitées.
+Le montant de l'aide est fixé à 75 % des coûts mentionnés au I de l'article D. 122-14 supportés pour les années 2021 à 2030, sous réserve des dispositions de l'alinéa suivant.
 
- Lorsque le montant correspondant à 25 % des coûts mentionnés au 1 du III de l'article L. 122-8, pour l'ensemble des sites éligibles d'une entreprise, dépasse le seuil de 1,5 % de la valeur ajoutée brute de cette entreprise au titre de l'année pour laquelle ces coûts sont supportés, un complément d'aide lui est versé, qui est égal au montant de ce dépassement, sans pouvoir excéder 25 % de ces mêmes coûts.
+ Lorsque le montant correspondant à 25 % des coûts mentionnés au I de l'article D. 122-14, pour l'ensemble des sites éligibles d'une entreprise, dépasse le seuil de 1,5 % de la valeur ajoutée brute de cette entreprise au titre de l'année pour laquelle ces coûts sont supportés, un complément d'aide lui est versé, qui est égal au montant de ce dépassement, sans pouvoir excéder 25 % de ces mêmes coûts.
 
- La valeur ajoutée brute mentionnée à l'alinéa précédent est calculée ou vérifiée, pour la période éligible, par un expert-comptable ou par un commissaire aux comptes. Sa formule de calcul est définie par arrêté du ministre chargé de l'industrie.
+ La valeur ajoutée brute est calculée ou vérifiée, pour la période éligible, par un expert-comptable ou par un commissaire aux comptes. Sa formule de calcul est définie par arrêté du ministre chargé de l'industrie.
 
-> Décret n°2022-1591 du 20 décembre 2022 - art. 1
+> Décret n°2026-1021 du 2 novembre 2026 - art. 2
 
-#### Sous-section 2 : Conditions applicables aux entreprises demandant le bénéfice de l'aide (Articles D. 122-19 à D. 122-21)
+#### Sous-section 2 : Conditions spécifiques applicables aux entreprises soumises aux obligations d'audit énergétique ou de système de management de l'énergie
 
+
+##### Article D122-18-1
+
+Les bénéficiaires des aides respectent l'obligation qui leur incombe de réaliser un audit énergétique en application de l'article 11 de la directive (UE) 2023/1791 du Parlement européen et du Conseil du 13 septembre 2023 relative à l'efficacité énergétique et modifiant le règlement (UE) 2023/955, qu'il s'agisse d'un audit effectué de manière indépendante ou d'un audit effectué dans le cadre d'un système certifié de management de l'énergie ou de management environnemental, notamment le système de management environnemental et d'audit de l'UE-EMAS. Les audits réalisés en application de l'article L. 233-1 du présent code ou la mise en œuvre d'un système de management de l'énergie conforme à l'avant-dernier alinéa du I du même article L. 233-1 sont réputés satisfaire à la présente obligation.
+
+> Décret n°2026-1021 du 2 novembre 2026 - art. 3
 
 ##### Article D122-19
 
-Les entreprises mentionnées au 1° ou au 2° du I de l'article L. 233-1 ou celles ayant mis en œuvre un système de management de l'énergie les exemptant des obligations prévues au 2° du I de l'article L. 233-1, qui demandent le bénéfice de l'aide mentionnée à l'article L. 122-8, sont soumises aux conditions prévues aux articles D. 122-20 à D. 122-26 et D. 122-27 du présent code.
+Les entreprises mentionnées au 1° ou au 2° du I de l'article L. 233-1 ou celles ayant mis en œuvre un système de management de l'énergie les exemptant des obligations prévues au 2° du I de l'article L. 233-1, qui demandent le bénéfice de l'aide mentionnée à l'article L. 122-8, sont soumises aux conditions prévues aux articles D. 122-20 à D. 122-27 du présent code.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 3
 
 ##### Article D122-20
 
@@ -1172,52 +1204,54 @@ Les entreprises visées du quatrième au huitième alinéa sont tenues de mettre
 
 Les entreprises mentionnées à l'article D. 122-19 transmettent, avant le 30 novembre de l'année au cours de laquelle elles ont présenté leur audit ou leur revue, au préfet de région où leur site est implanté, ou au préfet de région de leur siège social si elles possèdent plusieurs sites éligibles, ou au préfet de la région Ile-de-France si elles possèdent plusieurs sites éligibles et si leur siège social est situé hors de France, un plan de performance énergétique qu'elles s'engagent à mettre en œuvre. Cette transmission est accompagnée de l'audit ou de la revue énergétique mentionnée à l'article D. 122-19. Un auditeur énergétique ou de certification du système de management au sens d'une norme mentionnée à l'article D. 122-20 atteste du respect des obligations mentionnées aux troisième et quatrième alinéas du présent article. Le préfet informe l'Agence de services et de paiement de la transmission de ce plan.
 
-Par dérogation à l'alinéa précédent, les entreprises qui demandent le bénéfice de l'aide pour les coûts supportés au titre de l'année 2021 transmettent leur plan de performance énergétique avant le 30 novembre 2023. Ce plan s'appuie sur l'audit ou la revue énergétique mentionnés au premier alinéa de l'article D. 122-20, réalisé postérieurement au 1er janvier 2021.
+Par dérogation au premier alinéa, les entreprises qui ont transmis l'audit ou la revue énergétique dans le cadre de leur demande d'aide pour les coûts supportés au cours de l'année 2025 transmettent leur plan de performance énergétique, avant le 30 juin 2027. Ce plan s'appuie sur l'audit ou la revue énergétique mentionnée au troisième alinéa de l'article D. 122-20, réalisé postérieurement au 1er janvier 2025 et faisant apparaître les mentions des temps de retour sur investissement permettant d'identifier ceux ne dépassant pas trois ans.
 
 Les entreprises mentionnées aux deux alinéas précédents incluent au moins dans leur plan de performance énergétique les investissements d'efficacité énergétique identifiés dans leur audit ou leur revue dont le temps de retour sur investissement ne dépasse pas trois ans et dont les montants cumulés sont proportionnés à l'aide versée.
 
-Les montants cumulés mentionnés à l'alinéa précédent sont présumés proportionnés à l'aide versée lorsqu'ils ne dépassent pas le montant de l'aide versée au titre des coûts supportés au cours de la première année de la période de référence, multiplié par le nombre d'années pendant lesquelles des coûts mentionnés au 1 du III de l'article L. 122-8 sont supportés sur la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan.
+Les montants cumulés mentionnés à l'alinéa précédent sont présumés proportionnés à l'aide versée lorsqu'ils ne dépassent pas le montant de l'aide versée au titre des coûts supportés au cours de la première année de la période de référence, multiplié par le nombre d'années pendant lesquelles des coûts mentionnés au I de l'article D. 122-14 sont supportés sur la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan.
 
-> Décret n°2026-113 du 20 février 2026 - art. 2
+> Décret n°2026-1021 du 2 novembre 2026 - art. 3
 
-#### Sous-section 3 : Modalités d'instruction de la demande, de versement de l'aide et de mise en œuvre des conditionnalités (Articles R. 122-22 à R. 122-26-1)
+#### Sous-section 3 : Modalités de vérification et de mise en œuvre de ces conditions spécifiques d'attribution de l'aide
 
 
 ##### Article D122-22
 
-Le préfet approuve le plan de performance énergétique dès lors que celui-ci inclut les investissements d'efficacité énergétique mentionnés au troisième alinéa de l'article D. 122-21. A défaut d'une décision expresse du préfet dans un délai de trois mois suivant la présentation du plan, celui-ci est réputé approuvé. Le préfet peut demander à l'entreprise des éléments de justification complémentaires et fixe le délai dans lequel ces éléments doivent être fournis. Dans ce cas, le plan est réputé approuvé à l'issue d'un délai de trois mois suivant la réponse de l'entreprise à la demande de justification et, au plus tard, le 31 mars de l'année civile suivant celle de sa présentation, à défaut de décision expresse du préfet. Il peut toutefois être dérogé à ce dernier délai dans les conditions prévues au troisième alinéa de l'article D. 122-27.
+Le préfet approuve le plan de performance énergétique dès lors que celui-ci inclut les investissements d'efficacité énergétique mentionnés au troisième alinéa de l'article D. 122-21. A défaut d'une décision expresse du préfet dans un délai de trois mois suivant la présentation du plan, celui-ci est réputé approuvé. Le préfet peut demander à l'entreprise des éléments de justification complémentaires et fixe le délai dans lequel ces éléments doivent être fournis. Dans ce cas, le plan est réputé approuvé à l'issue d'un délai de trois mois suivant la réponse de l'entreprise à la demande de justification et, au plus tard, le 31 mars de l'année civile suivant celle de sa présentation, ou, pour les plans de performance énergétique auxquels le délai du deuxième alinéa de l'article D. 122-21 est applicable, au plus tard le 31 octobre 2027, à défaut de décision expresse du préfet. Il peut toutefois être dérogé à ce dernier délai dans les conditions prévues au troisième alinéa de l'article D. 122-27.
 
 Le préfet adresse à l'Agence de services et de paiement une copie de sa décision, lorsqu'elle existe, ou de toute demande de compléments ou de modifications dont il fait part à l'entreprise. En l'absence de telles communications, l'Agence de services et de paiement considère que le plan est réputé approuvé une fois passés les délais mentionnés au précédent alinéa.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-22 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 4 · Code de l'énergie - art. R122-22 (T)
 
 ##### Article D122-23
 
 I. - 1° Les périodes de références mentionnées au quatrième alinéa de l'article D. 122-21 correspondent aux aides versées :
 
- a. Au titre des coûts supportés au cours des années 2021 à 2024 ;
+a. Au titre des coûts supportés au cours des années 2021 à 2024 ;
 
- b. Au titre des coûts supportés au cours des années 2025 à 2028 ;
+b. Au titre des coûts supportés au cours des années 2025 à 2028 ;
 
- c. Au titre des coûts supportés au cours des années 2029 et 2030 ;
+c. Au titre des coûts supportés au cours des années 2029 et 2030 ;
 
- d. Par dérogation, pour les aides versées aux entreprises mentionnées au quatrième, cinquième, septième et huitième alinéas de l'article D. 122-20, la période de référence commence à l'année au titre de laquelle l'aide est demandée lorsque l'audit ou la revue énergétique est transmise en application de cet alinéa et s'achève par la dernière année de la période de référence correspondante visée aux a, b et c du présent 1° ;
+d. Par dérogation, pour les aides versées aux entreprises mentionnées au quatrième, cinquième, septième et huitième alinéas de l'article D. 122-20, la période de référence commence à l'année au titre de laquelle l'aide est demandée lorsque l'audit ou la revue énergétique est transmise en application de cet alinéa et s'achève par la dernière année de la période de référence correspondante visée aux a, b et c du présent 1° ;
 
- e. Par dérogation, pour les aides versées aux entreprises mentionnées au sixième alinéa de l'article D. 122-20, la période de référence commence à la première année au titre de laquelle l'aide est demandée et où l'audit ou la revue énergétique serait exigible en l'absence de cet alinéa et s'achève en 2028 ;
+e. Par dérogation, pour les aides versées aux entreprises mentionnées au sixième alinéa de l'article D. 122-20, la période de référence commence à la première année au titre de laquelle l'aide est demandée et où l'audit ou la revue énergétique serait exigible en l'absence de cet alinéa et s'achève en 2028 ;
 
- 2° Les investissements prévus par le plan de performance énergétique doivent atteindre les seuils d'engagement et de mise en service suivants aux dates suivantes :
+2° Les investissements prévus par le plan de performance énergétique doivent atteindre les seuils d'engagement et de mise en service suivants aux dates suivantes :
 
- a. La moitié des investissements programmés par le plan doivent avoir été engagés avant le 30 novembre de la troisième année civile suivant sa présentation ;
+a. La moitié des investissements programmés par le plan doivent avoir été engagés avant le 30 novembre de la troisième année civile suivant sa présentation ;
 
- b. L'ensemble des investissements programmés par le plan doivent avoir été engagés avant le 30 novembre de la quatrième année civile suivant sa présentation ;
+b. L'ensemble des investissements programmés par le plan doivent avoir été engagés avant le 30 novembre de la quatrième année civile suivant sa présentation ;
 
- c. La moitié des investissements programmés par le plan doit avoir été effectivement mise en service avant le 30 novembre de la quatrième année civile suivant sa présentation.
+c. La moitié des investissements programmés par le plan doit avoir été effectivement mise en service avant le 30 novembre de la quatrième année civile suivant sa présentation ;
+
+Par dérogation, pour les plans de performance énergétique auxquels le deuxième alinéa de l'article D. 122-21 s'applique, la présentation du plan est réputée avoir eu lieu en 2026 pour l'application du présent 2°.
 
 II. - Le respect des échéances et des seuils mentionnés au I fait l'objet d'une attestation délivrée par un auditeur énergétique ou de certification du système de management au sens d'une norme mentionnée à l'article D. 122-20. A défaut d'une telle attestation, il incombe à l'entreprise d'indiquer les motifs pour lesquels ces échéances et ces seuils n'ont pas été respectés.
 
 III. - L'attestation de l'auditeur est transmise, avant chaque échéance mentionnée au I, au préfet de région compétent en vertu du premier alinéa de l'article D. 122-21, qui la valide. En l'absence d'attestation, la justification de l'entreprise est soumise dans les mêmes conditions à l'approbation du préfet. Ce dernier informe l'Agence de services et de paiement de la transmission de l'attestation ou de la justification de l'entreprise. A défaut de réponse du préfet dans un délai de deux mois suivant la transmission de l'attestation ou la présentation de la justification, le seuil correspondant mentionné au I est réputé atteint. En cas de réponse explicite du préfet, une copie en est adressée à l'Agence de services et de paiement.
 
-> Décret n°2026-113 du 20 février 2026 - art. 3
+> Décret n°2026-1021 du 2 novembre 2026 - art. 4
 
 ##### Article D122-24
 
@@ -1237,34 +1271,26 @@ Dans l'hypothèse où la part de l'électricité produite à partir de sources d
 
 > Décret n°2022-1591 du 20 décembre 2022 - art. 1
 
-##### Article D122-26-1
-
-La quotité intervenant dans le calcul du montant de l'avance prévue au 1 du IX bis de l'article L. 122-8 est déterminée chaque année par arrêté des ministres chargés de l'industrie et du budget et ne peut excéder 24,45 % du montant estimé de l'aide à verser au titre de l'année en cours. Ce montant est fixé à 75 % des coûts mentionnés au 2 du IX bis de l'article L. 122-8.
-
- Une régularisation est effectuée l'année suivante, en déduisant le montant de l'avance de celui de l'aide due au titre de l'année précédente. Si le montant de l'avance excède celui de l'aide, la différence fait l'objet d'un remboursement par l'entreprise, qui est le cas échéant imputé sur l'avance devant lui être versée au titre de l'année en cours. Dans le cas où le montant de cette avance n'est pas suffisant, le dépassement fait l'objet d'un remboursement par l'entreprise avant le 1er juillet de l'année en cours.
-
- Une entreprise qui ne fait pas de demande d'aide ou qui ne remplit plus les conditions pour en bénéficier au cours de l'année suivante rembourse avant le 1er juillet de cette année le montant de l'avance éventuellement perçue.
-
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-26-1 (T)
-
 #### Sous-section 4 : Détermination des conséquences en cas de non-respect des conditions d'attribution de l'aide (Article R. 122-27)
 
 
 ##### Article D122-27
 
-Une entreprise n'ayant pas communiqué un audit ou une revue, ou une mise à jour de cet audit ou de cette revue dans les conditions prévues à l'article D. 122-20 ne peut bénéficier de l'aide prévue à l'article L. 122-8 et restitue, le cas échéant, le montant de l'avance prévue au IX bis de l'article L. 122-8 qui lui a été versée. Dans le cas où une entreprise qui devait présenter une mise à jour de l'audit ou de la revue avant le 31 mars 2023 ne l'a pas fait, elle restitue également le montant de l'aide versée au titre des coûts supportés en 2021.
+Une entreprise n'ayant pas communiqué un audit ou une revue, ou une mise à jour de cet audit ou de cette revue dans les conditions prévues à l'article D. 122-20 ne peut bénéficier de l'aide prévue à l'article L. 122-8 et restitue, le cas échéant, le montant de l'avance qui lui a été versée. Dans le cas où une entreprise qui devait présenter une mise à jour de l'audit ou de la revue avant le 31 mars 2023 ne l'a pas fait, elle restitue également le montant de l'aide versée au titre des coûts supportés en 2021. Dans le cas où une entreprise qui devait présenter une mise à jour de l'audit ou de la revue avant le 30 juin 2027 ne l'a pas fait, elle restitue également le montant de l'aide versée au titre des coûts supportés en 2025.
 
- Une entreprise dont le plan de performance énergétique n'a pas été approuvé par le préfet ne peut bénéficier de l'aide prévue à l'article L. 122-8 et restitue, le cas échéant, les montants d'aide et d'avance qui lui ont été versés au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan.
+Une entreprise dont le plan de performance énergétique n'a pas été approuvé par le préfet ne peut bénéficier de l'aide prévue à l'article L. 122-8 et restitue, le cas échéant, les montants d'aide et d'avance qui lui ont été versés au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan. Par dérogation, une entreprise peut bénéficier de l'aide au titre des coûts supportés en 2026 avant la transmission et l'approbation du plan par le préfet de région. Si le plan n'est pas transmis par l'entreprise à l'échéance prévue par l'article D. 122-21 ou si celui-ci est rejeté par le préfet de région, elle restitue les montants d'aide et d'avance qui lui ont été versés au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan.
 
- Par dérogation à l'alinéa précédent, les remboursements qui y sont mentionnés peuvent ne pas être demandés et l'aide peut être versée sur décision du préfet si celui-ci, bien que ne disposant pas de l'ensemble des éléments permettant d'approuver le plan de performance énergétique avant le 31 mars de l'année qui suit sa présentation, estime que la transmission de ces éléments peut intervenir dans un délai raisonnable et a formulé des demandes de compléments ou de modifications en ce sens. Si, à l'issue du délai qu'il a fixé, les éléments complémentaires apportés ne permettent pas au préfet d'approuver le plan de performance énergétique, les montants d'aide et d'avance versés au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan font l'objet d'un remboursement total. Le préfet en informe l'Agence de services et de paiement.
+Par dérogation à l'alinéa précédent, les remboursements qui y sont mentionnés peuvent ne pas être demandés et l'aide peut être versée sur décision du préfet si celui-ci, bien que ne disposant pas de l'ensemble des éléments permettant d'approuver le plan de performance énergétique avant le 31 mars de l'année qui suit sa présentation, estime que la transmission de ces éléments peut intervenir dans un délai raisonnable et a formulé des demandes de compléments ou de modifications en ce sens. Si, à l'issue du délai qu'il a fixé, les éléments complémentaires apportés ne permettent pas au préfet d'approuver le plan de performance énergétique, les montants d'aide et d'avance versés au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan font l'objet d'un remboursement total. Le préfet en informe l'Agence de services et de paiement.
 
- Lorsque l'entreprise n'a pas respecté les seuils et les échéances prévus au I de l'article D. 122-23 et à défaut d'explications fournies au préfet justifiant cette défaillance, celui-ci la met en demeure de régulariser sa situation dans un délai n'excédant pas un an. A l'issue de ce délai, le préfet recueille les observations de l'entreprise, conformément aux dispositions de l'article L. 121-1 du code des relations entre le public et l'administration, et peut décider le remboursement des aides versées, dans la limite du montant total de celles versées au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan. Il informe de sa décision l'Agence de services et de paiement.
+Lorsque l'entreprise n'a pas respecté les seuils et les échéances prévus au I de l'article D. 122-23 et à défaut d'explications fournies au préfet justifiant cette défaillance, celui-ci la met en demeure de régulariser sa situation dans un délai n'excédant pas un an. A l'issue de ce délai, le préfet recueille les observations de l'entreprise, conformément aux dispositions de l'article L. 121-1 du code des relations entre le public et l'administration, et peut décider le remboursement des aides versées, dans la limite du montant total de celles versées au titre des coûts supportés pendant la période de référence définie au I de l'article D. 122-23 à laquelle se rapporte le plan. Il informe de sa décision l'Agence de services et de paiement.
 
- Lorsque l'entreprise n'a pas établi qu'elle a respecté la condition prévue à l'article D. 122-26, l'Agence de services et de paiement, après avoir recueilli ses observations, peut suspendre le versement de l'aide.
+Lorsque l'entreprise n'a pas établi qu'elle a respecté la condition prévue à l'article D. 122-26, l'Agence de services et de paiement, après avoir recueilli ses observations, peut suspendre le versement de l'aide.
 
- L'envoi d'une mise en demeure ou l'engagement d'une procédure de remboursement ne fait pas obstacle au versement de l'aide au titre de l'année en cours et des années suivantes. Le montant à rembourser peut néanmoins faire l'objet d'une retenue sur l'aide et, le cas échéant, sur l'avance versées. Si ce montant n'est pas suffisant, le reliquat restant dû fait l'objet d'un remboursement par l'entreprise avant le 1er juillet de l'année où cette insuffisance est constatée.
+L'envoi d'une mise en demeure ou l'engagement d'une procédure de remboursement ne fait pas obstacle au versement de l'aide au titre de l'année en cours et des années suivantes. Le montant à rembourser peut néanmoins faire l'objet d'une retenue sur l'aide et, le cas échéant, sur l'avance versées. Si ce montant n'est pas suffisant, le reliquat restant dû fait l'objet d'un remboursement par l'entreprise avant le 1er juillet de l'année où cette insuffisance est constatée.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-27 (T)
+Par dérogation aux alinéas précédents, pour les plans de performance énergétique pour lesquels le délai du deuxième alinéa de l'article D. 122-21 est applicable, la date du 31 mars de l'année qui suit la présentation du plan mentionnée au même alinéa est remplacée par le 31 octobre 2027.
+
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 5 · Code de l'énergie - art. R122-27 (T)
 
 #### Sous-section 5 : Gestion de l'aide par l'Agence de services et de paiement (Articles R. 122-28 à R. 122-32)
 
@@ -1281,27 +1307,21 @@ Les entreprises qui demandent le bénéfice de l'aide prévue à l'article L. 12
 
 Cette demande est adressée à l'agence avant le 31 mars de l'année civile suivant l'année au titre de laquelle elle est présentée.
 
-Par dérogation, les demandes présentées au titre des coûts supportés en 2021 doivent êtes adressées à l'Agence de services et de paiement avant le 27 janvier 2023.
-
-L'avance accordée au titre de l'année en cours, mentionnée à l'article D. 122-26-1, fait l'objet d'une demande présentée chaque année selon le calendrier prévu aux deux alinéas précédents.
-
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-29 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 6 · Code de l'énergie - art. R122-29 (T)
 
 ##### Article D122-30
 
-L'Agence de services et de paiement assure l'instruction de la demande d'aide et, le cas échéant, de la demande d'avance, effectue le calcul de l'aide et de l'avance à partir des données transmises, notifie leur montant et procède à leur versement à l'entreprise. L'Agence de services et de paiement s'assure que les entreprises qui demandent le bénéfice de l'aide ne sont pas en difficulté au sens des lignes directrices de la Commission européenne concernant les aides d'Etat au sauvetage et à la restructuration d'entreprises en difficulté. Elle s'assure également que ne peuvent bénéficier de l'aide les entreprises ayant toujours à leur disposition une aide illégale antérieure déclarée incompatible avec le marché intérieur par une décision de la Commission et faisant l'objet d'une injonction de récupération, et ce jusqu'à ce que le montant total de l'aide illégale et incompatible et les intérêts correspondants aient été récupérés.
+L'Agence de services et de paiement assure l'instruction de la demande d'aide, effectue le calcul de l'aide à partir des données transmises, notifie son montant et procède à son versement à l'entreprise. L'Agence de services et de paiement s'assure que les entreprises qui demandent le bénéfice de l'aide ne sont pas en difficulté au sens des lignes directrices de la Commission européenne concernant les aides d'Etat au sauvetage et à la restructuration d'entreprises en difficulté. Elle s'assure également que ne peuvent bénéficier de l'aide les entreprises ayant toujours à leur disposition une aide illégale antérieure déclarée incompatible avec le marché intérieur par une décision de la Commission et faisant l'objet d'une injonction de récupération, et ce jusqu'à ce que le montant total de l'aide illégale et incompatible et les intérêts correspondants aient été récupérés.
 
- Elle dispose d'un délai dont le terme est fixé au 31 mai de l'année de présentation de la demande pour instruire l'ensemble des dossiers reçus, évaluer le montant total demandé et procéder au versement de l'aide et de l'avance aux entreprises.
+L'aide est versée l'année qui suit celle au titre de laquelle elle est accordée. L'Agence de services et de paiement dispose d'un délai dont le terme est fixé au 31 mai de l'année de présentation de la demande pour instruire l'ensemble des dossiers reçus, évaluer le montant total demandé et procéder au versement de l'aide aux entreprises.
 
- Par dérogation à l'alinéa précédent, les demandes adressées au titre des coûts supportés en 2021 sont traitées par l'Agence de services et de paiement avant le 28 avril 2023.
-
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-30 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 6 · Code de l'énergie - art. R122-30 (T)
 
 ##### Article D122-31
 
-Les modalités de présentation et d'instruction des demandes, notamment la liste et le contenu des pièces à fournir par les demandeurs, ainsi que les modalités de versement de l'aide régie par la présente section, sont précisées par arrêté du ministre chargé de l'industrie.
+Les modalités de présentation et d'instruction des demandes, notamment la liste et le contenu des pièces à fournir par les demandeurs, ainsi que les modalités de versement de l'aide régie par la présente section, sont précisées par arrêté du ministre chargé de l'industrie. Les pièces justificatives servent de base au calcul du montant de l'aide.
 
-> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Code de l'énergie - art. R122-31 (T)
+> Décret n°2026-1020 du 2 novembre 2026 - art. 2 (V) · Décret n°2026-1021 du 2 novembre 2026 - art. 6 · Code de l'énergie - art. R122-31 (T)
 
 ##### Article D122-32
 

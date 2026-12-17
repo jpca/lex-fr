@@ -2,7 +2,7 @@
 code: "Code de l'énergie"
 cid_texte: LEGITEXT000023983208
 section: "partie-legislative — livre-VII-les-dispositions-relatives-aux — titre-II-le-passage-des-canalisations-de-transport-et-de-dis"
-version_du: 2026-10-23
+version_du: 2026-11-04
 articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023983208/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
