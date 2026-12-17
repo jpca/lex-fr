@@ -459,6 +459,9 @@ Décret n° 2025-620 du 8 juillet 2025
  |
 Décret n° 2026-622 du 10 juillet 2026
 
+ | R. 223-20 à R. 223-27
+ | Décret n° 2026-1165 du 11 décembre 2026
+
  | R. 224 et R. 224 bis
  |
 Décret n° 2025-620 du 8 juillet 2025
@@ -549,7 +552,7 @@ Décret n° 2025-620 du 8 juillet 2025
  |
 Décret n° 2026-444 du 2 juin 2026
 
-> Décret n°2026-1140 du 8 décembre 2026 - art. 4
+> Décret n°2026-1165 du 11 décembre 2026 - art. 2
 
 ### Article R763-2
 
@@ -1407,6 +1410,32 @@ Pour son application en Polynésie française, la première phrase du troisième
 
 > Décret n°2022-479 du 30 mars 2022 - art · Code pénal - art. R712-4 (Ab)
 
+### Article R767-3-1
+
+Pour son application Polynésie française, l'article R. 623-6 est ainsi rédigé :
+
+Par dérogation aux articles R. 623-2 à R. 623-5, l'habilitation peut être délivrée par le garde des sceaux, ministre de la justice, lorsqu'il s'agit d'une association ou d'une personne morale de droit privé chargée d'une mission de service public exerçant ou ayant vocation à exercer son activité sur l'ensemble du territoire national.
+
+Pour les associations, la demande d'habilitation comporte la copie du Journal officiel portant publication de la déclaration de l'association, un exemplaire des statuts, ainsi que l'identité de ses dirigeants.
+
+Pour les personnes morales de droit privé chargées d'une mission de service public, la demande comporte la copie des statuts de la personne morale ainsi que le numéro unique d'identification.
+
+La personne morale habilitée porte à la connaissance du garde des sceaux, ministre de la justice, toute modification de l'un des éléments mentionnés aux deux alinéas précédents.
+
+Les habilitations sont accordées pour une durée de cinq ans et pour l'ensemble du territoire national.
+
+La liste des personnes morales habilitées est fixée par arrêté du garde des sceaux, ministre de la justice.
+
+> Décret n°2024-1226 du 30 décembre 2024 - art. 3
+
+### Article R767-3-2
+
+Pour son application en Polynésie française, le premier alinéa de l'article R. 623-7 est ainsi rédigé :
+
+Les collectivités publiques, les établissements publics, les personnes morales de droit privé chargées d'une mission de service public et les associations qui désirent faire inscrire des travaux d'intérêt général sur la liste prévue par l'article 131-36 du code pénal en font la demande au directeur du service pénitentiaire d'insertion et de probation de Polynésie française lorsqu'ils envisagent de les faire exécuter dans ce territoire.
+
+> Décret n°2024-1226 du 30 décembre 2024 - art. 3
+
 ### Article R767-4
 
 Pour son application en Polynésie française, la deuxième phrase de l'article R. 623-8 est ainsi rédigée :
@@ -1467,29 +1496,3 @@ D. 632-3 à D. 633-2
  |
 
 > Décret n°2025-154 du 19 février 2025 - art. 4
-
-### Article R767-3-1
-
-Pour son application Polynésie française, l'article R. 623-6 est ainsi rédigé :
-
-Par dérogation aux articles R. 623-2 à R. 623-5, l'habilitation peut être délivrée par le garde des sceaux, ministre de la justice, lorsqu'il s'agit d'une association ou d'une personne morale de droit privé chargée d'une mission de service public exerçant ou ayant vocation à exercer son activité sur l'ensemble du territoire national.
-
-Pour les associations, la demande d'habilitation comporte la copie du Journal officiel portant publication de la déclaration de l'association, un exemplaire des statuts, ainsi que l'identité de ses dirigeants.
-
-Pour les personnes morales de droit privé chargées d'une mission de service public, la demande comporte la copie des statuts de la personne morale ainsi que le numéro unique d'identification.
-
-La personne morale habilitée porte à la connaissance du garde des sceaux, ministre de la justice, toute modification de l'un des éléments mentionnés aux deux alinéas précédents.
-
-Les habilitations sont accordées pour une durée de cinq ans et pour l'ensemble du territoire national.
-
-La liste des personnes morales habilitées est fixée par arrêté du garde des sceaux, ministre de la justice.
-
-> Décret n°2024-1226 du 30 décembre 2024 - art. 3
-
-### Article R767-3-2
-
-Pour son application en Polynésie française, le premier alinéa de l'article R. 623-7 est ainsi rédigé :
-
-Les collectivités publiques, les établissements publics, les personnes morales de droit privé chargées d'une mission de service public et les associations qui désirent faire inscrire des travaux d'intérêt général sur la liste prévue par l'article 131-36 du code pénal en font la demande au directeur du service pénitentiaire d'insertion et de probation de Polynésie française lorsqu'ils envisagent de les faire exécuter dans ce territoire.
-
-> Décret n°2024-1226 du 30 décembre 2024 - art. 3

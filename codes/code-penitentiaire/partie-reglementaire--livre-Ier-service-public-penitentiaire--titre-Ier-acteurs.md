@@ -98,81 +98,6 @@ La direction générale de l'administration pénitentiaire comprend un centre na
 
 > Décret n°2026-30 du 28 janvier 2026 - art. 1
 
-### Section 3 : Agence nationale du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice
-
-
-#### Article D112-39
-
-L'agence du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice est un service à compétence nationale rattaché au directeur général de l'administration pénitentiaire.
-
-**Notes :**
-
-> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
->
-
-> Décret n°2018-1098 du 7 décembre 2018 - art. 1 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
-
-#### Article D112-40
-
-L'agence a pour mission de développer le travail d'intérêt général ainsi que la formation professionnelle, le travail et l'insertion professionnelle par l'activité économique pour les personnes placées sous main de justice, en particulier dans les établissements pénitentiaires.
-
-A cet effet, elle est chargée :
-
-1° De proposer au directeur général de l'administration pénitentiaire, en lien avec les autres ministères concernés, et notamment le ministère du travail, une stratégie nationale du travail d'intérêt général, de l'emploi pénitentiaire et de l'insertion professionnelle et par l'activité économique ;
-
-2° De rechercher des structures susceptibles d'accueillir des postes de travail d'intérêt général ainsi que des types d'activités ou de fonctions pour ces postes ; de rechercher des partenaires pour développer la formation professionnelle, le travail et l'insertion professionnelle et par l'activité économique des personnes placées sous main de justice ;
-
-3° De coordonner avec les ministères concernés, la mise en œuvre opérationnelle des offres d'activité par les structures partenaires et d'y associer les collectivités territoriales ;
-
-4° D'administrer une plate-forme numérique au soutien de ses missions, permettant notamment de recenser et de localiser les offres d'activité ;
-
-5° En complément du travail en concession et au service général, d'assurer la gestion en régie de l'emploi dans les établissements pénitentiaires et d'organiser la commercialisation des biens et services produits par les personnes détenues ; à ce titre, elle est chargée de gérer le compte de commerce intitulé " Régie industrielle des établissements pénitentiaires " ;
-
-6° D'animer un réseau de partenaires publics et privés sur le territoire ;
-
-7° D'assurer la promotion du travail d'intérêt général et de l'emploi pénitentiaire, d'établir des statistiques et d'évaluer la mise œuvre de ces dispositifs ;
-
-8° De proposer au directeur général de l'administration pénitentiaire, les évolutions législatives et réglementaires pour faciliter la mise en œuvre opérationnelle des offres d'activité par les structures partenaires.
-
-L'agence participe à l'objectif de réinsertion des personnes placées sous main de justice notamment celles rencontrant des difficultés sociales ou professionnelles.
-
-**Notes :**
-
-> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
->
-
-> Décret n°2018-1098 du 7 décembre 2018 - art. 2 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
-
-#### Article D112-41
-
-L'agence est placée sous l'autorité d'un directeur, qui peut être assisté d'un adjoint. Ils sont nommés par arrêté du garde des sceaux, ministre de la justice.
-Le directeur établit un rapport annuel sur l'activité de l'agence.
-
-> Décret n°2018-1098 du 7 décembre 2018 - art. 3 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
-
-#### Article D112-42
-
-Un comité d'orientation stratégique propose des orientations et délibère de toutes les missions et activités de l'agence. Le plan d'action stratégique de l'agence, élaboré par le directeur, lui est soumis pour avis.
-
-Le comité, que préside le directeur général de l'administration pénitentiaire, comprend 20 membres. Il est composé de :
-
-1° Représentants de l'Etat, dont le délégué général à l'emploi et à la formation professionnelle ;
-
-2° Représentants de collectivités publiques ;
-
-3° Représentants d'entreprises, d'associations, de structures de l'économie sociale et solidaire et des secteurs d'activité concernés.
-
-Les représentants mentionnés aux 2° et 3° sont désignés pour une durée de trois ans.
-
-Un arrêté du garde des sceaux, ministre de la justice, désigne les membres et les modalités d'organisation de ce comité.
-
-**Notes :**
-
-> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
->
-
-> Décret n°2018-1098 du 7 décembre 2018 - art. 4 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
-
 ### Section 2 : Services déconcentrés
 
 
@@ -971,6 +896,81 @@ Le service pénitentiaire d'insertion et de probation assure une permanence pour
 
 > Décret n°2022-479 du 30 mars 2022 - art · Code de procédure pénale - art. D582 (Ab)
 
+### Section 3 : Agence nationale du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice
+
+
+#### Article D112-39
+
+L'agence du travail d'intérêt général et de l'insertion professionnelle des personnes placées sous main de justice est un service à compétence nationale rattaché au directeur général de l'administration pénitentiaire.
+
+**Notes :**
+
+> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
+>
+
+> Décret n°2018-1098 du 7 décembre 2018 - art. 1 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
+
+#### Article D112-40
+
+L'agence a pour mission de développer le travail d'intérêt général ainsi que la formation professionnelle, le travail et l'insertion professionnelle par l'activité économique pour les personnes placées sous main de justice, en particulier dans les établissements pénitentiaires.
+
+A cet effet, elle est chargée :
+
+1° De proposer au directeur général de l'administration pénitentiaire, en lien avec les autres ministères concernés, et notamment le ministère du travail, une stratégie nationale du travail d'intérêt général, de l'emploi pénitentiaire et de l'insertion professionnelle et par l'activité économique ;
+
+2° De rechercher des structures susceptibles d'accueillir des postes de travail d'intérêt général ainsi que des types d'activités ou de fonctions pour ces postes ; de rechercher des partenaires pour développer la formation professionnelle, le travail et l'insertion professionnelle et par l'activité économique des personnes placées sous main de justice ;
+
+3° De coordonner avec les ministères concernés, la mise en œuvre opérationnelle des offres d'activité par les structures partenaires et d'y associer les collectivités territoriales ;
+
+4° D'administrer une plate-forme numérique au soutien de ses missions, permettant notamment de recenser et de localiser les offres d'activité ;
+
+5° En complément du travail en concession et au service général, d'assurer la gestion en régie de l'emploi dans les établissements pénitentiaires et d'organiser la commercialisation des biens et services produits par les personnes détenues ; à ce titre, elle est chargée de gérer le compte de commerce intitulé " Régie industrielle des établissements pénitentiaires " ;
+
+6° D'animer un réseau de partenaires publics et privés sur le territoire ;
+
+7° D'assurer la promotion du travail d'intérêt général et de l'emploi pénitentiaire, d'établir des statistiques et d'évaluer la mise œuvre de ces dispositifs ;
+
+8° De proposer au directeur général de l'administration pénitentiaire, les évolutions législatives et réglementaires pour faciliter la mise en œuvre opérationnelle des offres d'activité par les structures partenaires.
+
+L'agence participe à l'objectif de réinsertion des personnes placées sous main de justice notamment celles rencontrant des difficultés sociales ou professionnelles.
+
+**Notes :**
+
+> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
+>
+
+> Décret n°2018-1098 du 7 décembre 2018 - art. 2 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
+
+#### Article D112-41
+
+L'agence est placée sous l'autorité d'un directeur, qui peut être assisté d'un adjoint. Ils sont nommés par arrêté du garde des sceaux, ministre de la justice.
+Le directeur établit un rapport annuel sur l'activité de l'agence.
+
+> Décret n°2018-1098 du 7 décembre 2018 - art. 3 (Ab) · Décret n°2022-479 du 30 mars 2022 - art
+
+#### Article D112-42
+
+Un comité d'orientation stratégique propose des orientations et délibère de toutes les missions et activités de l'agence. Le plan d'action stratégique de l'agence, élaboré par le directeur, lui est soumis pour avis.
+
+Le comité, que préside le directeur général de l'administration pénitentiaire, comprend 20 membres. Il est composé de :
+
+1° Représentants de l'Etat, dont le délégué général à l'emploi et à la formation professionnelle ;
+
+2° Représentants de collectivités publiques ;
+
+3° Représentants d'entreprises, d'associations, de structures de l'économie sociale et solidaire et des secteurs d'activité concernés.
+
+Les représentants mentionnés aux 2° et 3° sont désignés pour une durée de trois ans.
+
+Un arrêté du garde des sceaux, ministre de la justice, désigne les membres et les modalités d'organisation de ce comité.
+
+**Notes :**
+
+> Conformément à l’article 8 du décret n°2026-30 du 28 janvier 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er février 2026.
+>
+
+> Décret n°2018-1098 du 7 décembre 2018 - art. 4 (Ab) · Décret n°2026-30 du 28 janvier 2026 - art. 1
+
 ### Section 4 : Ecole nationale d'administration pénitentiaire
 
 
@@ -1427,24 +1427,6 @@ Les agents mentionnés par les dispositions des 2°, 3° et 4° de l'article D. 
 #### Sous-section 1 : Dispositions générales
 
 
-##### Article D113-18
-
-Conformément aux dispositions de l'article D. 132-6 du code de la sécurité intérieure, des représentants de l'administration pénitentiaire sont membres du conseil départemental de prévention de la délinquance et de la radicalisation et de lutte contre la drogue, les dérives sectaires et les violences faites aux femmes.
-
-> Décret n°2022-479 du 30 mars 2022 - art
-
-##### Article D113-19
-
-Conformément aux dispositions de l'article D. 48-5-1 du code de procédure pénale, les directeurs interrégionaux des services pénitentiaires ou leurs représentants, ainsi que les agents qu'ils désignent, participent à la conférence régionale portant sur les aménagements de peines et les alternatives à l'incarcération.
-
-> Décret n°2022-479 du 30 mars 2022 - art
-
-##### Article D113-20
-
-Conformément aux dispositions de l'article D. 48-5-4 du code de procédure pénale, les chefs d'établissement pénitentiaire, les responsables de greffe d'établissement pénitentiaire et le directeur des services pénitentiaires d'insertion et de probation sont membres de droit, dans sa formation élargie, de la commission de l'exécution et de l'application des peines instituée auprès de chaque tribunal judiciaire.
-
-> Décret n°2022-479 du 30 mars 2022 - art
-
 ##### Article R113-12
 
 Conformément aux dispositions de l'article R. 312-13 du code de l'organisation judiciaire, les directeurs interrégionaux des services pénitentiaires peuvent être invités à participer à la conférence annuelle portant sur la justice des mineurs.
@@ -1496,6 +1478,24 @@ Dans les limites et conditions fixées par les dispositions de l'article R. 53-8
 >
 
 > Décret n°2022-479 du 30 mars 2022 - art · Décret n°2026-30 du 28 janvier 2026 - art. 1
+
+##### Article D113-18
+
+Conformément aux dispositions de l'article D. 132-6 du code de la sécurité intérieure, des représentants de l'administration pénitentiaire sont membres du conseil départemental de prévention de la délinquance et de la radicalisation et de lutte contre la drogue, les dérives sectaires et les violences faites aux femmes.
+
+> Décret n°2022-479 du 30 mars 2022 - art
+
+##### Article D113-19
+
+Conformément aux dispositions de l'article D. 48-5-1 du code de procédure pénale, les directeurs interrégionaux des services pénitentiaires ou leurs représentants, ainsi que les agents qu'ils désignent, participent à la conférence régionale portant sur les aménagements de peines et les alternatives à l'incarcération.
+
+> Décret n°2022-479 du 30 mars 2022 - art
+
+##### Article D113-20
+
+Conformément aux dispositions de l'article D. 48-5-4 du code de procédure pénale, les chefs d'établissement pénitentiaire, les responsables de greffe d'établissement pénitentiaire et le directeur des services pénitentiaires d'insertion et de probation sont membres de droit, dans sa formation élargie, de la commission de l'exécution et de l'application des peines instituée auprès de chaque tribunal judiciaire.
+
+> Décret n°2022-479 du 30 mars 2022 - art
 
 #### Sous-section 2 : Missions et attributions des personnels de surveillance
 

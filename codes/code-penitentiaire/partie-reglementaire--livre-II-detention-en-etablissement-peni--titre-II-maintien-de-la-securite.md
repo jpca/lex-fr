@@ -3,7 +3,7 @@ code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-II-detention-en-etablissement-peni — titre-II-maintien-de-la-securite"
 version_du: 2026-12-01
-articles: 103
+articles: 111
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -304,6 +304,119 @@ La personne concernée par ces restrictions exerce ses droits auprès de la Comm
 III. − Le droit d'opposition prévu à l'article 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ne s'applique pas au traitement mentionné à la présente section.
 
 > Décret n°2026-622 du 10 juillet 2026 - art. 1
+
+### Section 5 : Caméras embarquées
+
+
+#### Article R223-20
+
+Les personnels de surveillance de l'administration pénitentiaire autorisés à utiliser une caméra embarquée sont désignés selon les cas par le chef d'établissement, le directeur interrégional des services pénitentiaires ou le directeur général de l'administration pénitentiaire.
+
+En application de l'article L. 223-26 dans le cadre des missions et dans les conditions prévues à l'article L. 223-27 à L. 223-30, lorsque se produit ou est susceptible de se produire un incident, les personnels désignés peuvent procéder à un enregistrement de leurs interventions.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-21
+
+Le ministre de la justice est autorisé à mettre en œuvre, dans les conditions prévues par la présente section, un traitement de données à caractère personnel provenant des caméras embarquées dans les véhicules fournis par le service.
+
+Ce traitement a pour finalités :
+
+1° La prévention des incidents et des évasions ;
+
+2° Le constat des infractions et la poursuite de leurs auteurs par la collecte de preuves.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-22
+
+Les catégories de données à caractère personnel et informations enregistrées dans le traitement sont :
+
+1° Les images captées par les caméras embarquées utilisées par les personnels pénitentiaires dans les circonstances et pour les finalités prévues par les dispositions de l'article R. 223-21 ;
+
+2° Les dates et les plages horaires d'enregistrement ;
+
+3° Le numéro d'identification du moyen de transport utilisé, le numéro d'identification de la caméra et l'identification de la personne responsable du déclenchement et de l'interruption de l'enregistrement présente à bord lors de l'intervention ;
+
+4° Le lieu où ont été collectées les données.
+
+Les données enregistrées dans le traitement sont susceptibles de faire apparaître, directement ou indirectement, des données mentionnées au I de l'article 6 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-23
+
+Les enregistrements sont transférés sur un support informatique sécurisé dès la fin de la mission au cours de laquelle la caméra a été déclenchée.
+
+Hors les cas de transmission prévus au premier alinéa de l'article L. 223-29, les enregistrements ne peuvent être consultés qu'à l'issue de l'intervention et après leur transfert sur un support informatique sécurisé.
+
+Les caméras ainsi que les supports informatiques sur lesquels sont transférés les enregistrements sont équipés de dispositifs techniques sécurisés permettant de garantir l'intégrité des enregistrements jusqu'à leur effacement ainsi que la traçabilité de l'opération de transfert mentionnée au présent article.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-24
+
+I. − Dans la limite de leurs attributions respectives et de leur besoin d'en connaître, peuvent accéder aux données et informations mentionnées à l'article R. 223-22 :
+
+1° Le chef d'établissement, le directeur interrégional des services pénitentiaires et le directeur général de l'administration pénitentiaire et leurs adjoints ;
+
+2° Les personnels de l'administration pénitentiaire individuellement désignés et habilités par les autorités mentionnées au 1° de cet article.
+
+Ces personnes sont habilitées à procéder à l'extraction des données et informations mentionnées à l'article R. 223-22, pour les besoins exclusifs d'une procédure judiciaire, administrative ou disciplinaire.
+
+II. − Dans la limite de leurs attributions respectives et de leur besoin d'en connaître dans le cadre d'une procédure judiciaire, administrative ou disciplinaire, peuvent être destinataires de tout ou partie des données et informations enregistrées dans le traitement :
+
+1° Les personnels du ministère de la justice en charge de traiter, pour le compte du ministère, les recours administratifs et les contentieux lorsque ces recours et contentieux concernent des faits ayant donné lieu ou ayant pu donner lieu à un enregistrement ;
+
+2° L'autorité hiérarchique exerçant le pouvoir disciplinaire envers les agents, les membres des instances disciplinaires et les personnels en charge de l'instruction des dossiers présentés à ces instances ;
+
+3° Les personnes participant à l'exercice du pouvoir disciplinaire envers les personnes détenues ;
+
+4° Les personnels chargés de l'instruction, du traitement ou du suivi des procédures administratives, d'inspection et de contrôle ;
+
+5° Les personnels de la direction générale de l'administration pénitentiaire chargés de la prévention des risques et de la sécurité pénitentiaire.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-25
+
+Les données et informations mentionnées à l'article R. 223-22 sont conservées pendant une durée maximale de sept jours à compter de la fin du déploiement du dispositif.
+
+Lorsque les données ont, dans le délai de sept jours, été extraites et transmises pour les besoins d'une procédure judiciaire, administrative ou disciplinaire, elles sont conservées selon les règles propres à chacune de ces procédures.
+
+Lorsque a été porté à la connaissance du chef de service dont relève le dispositif embarqué, l'enregistrement d'images de l'intérieur ou l'entrée de domiciles, de façon spécifique et sans qu'il ait été possible de l'interrompre immédiatement, celui-ci fait procéder à la suppression des images concernées dans un délai de quarante-huit heures à compter de la fin du déploiement du dispositif, sauf transmission des enregistrements dans ce même délai à l'autorité judiciaire.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-26
+
+Chaque opération de collecte, de consultation, d'extraction, de communication et d'effacement de données fait l'objet d'un enregistrement ou d'une consignation dans un registre spécialement ouvert à cet effet. Cette consignation comprend :
+
+1° L'identification des personnes habilitées procédant à ces opérations ;
+
+2° La date et l'heure de l'opération ainsi que son motif en cas d'extraction à des fins de communication judiciaire, administrative ou disciplinaire ;
+
+3° Le service destinataire des données ;
+
+4° L'identification des enregistrements extraits de la caméra dont ils sont issus.
+
+Ces données sont conservées pour une durée d'un an.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+#### Article R223-27
+
+I. − L'information générale du public est réalisée sur le site internet du ministère de la justice et par affichage au sein des établissements pénitentiaires.
+
+II. − Les droits d'information, d'accès, de rectification, d'effacement et à la limitation des données prévus aux articles 104 à 106 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés s'exercent directement auprès de l'autorité hiérarchique de l'agent qui a procédé à l'enregistrement.
+
+Les droits d'accès, de rectification et d'effacement des données peuvent faire l'objet des restrictions prévues aux 2° et 3° du II et au III de l'article 107 de la même loi, pour les motifs mentionnés aux 1°, 2°, 3° et 5° du I du même article.
+
+La personne concernée par ces restrictions exerce ses droits auprès de la Commission nationale de l'informatique et des libertés dans les conditions prévues à l'article 108 de la même loi.
+
+III. − Le droit d'opposition prévu à l'article 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ne s'applique pas au traitement mentionné à la présente section.
+
+> Décret n°2026-1165 du 11 décembre 2026 - art. 1
 
 ## Chapitre IV : PLACEMENT ET PRISE EN CHARGE DANS DES QUARTIERS SÉCURISÉS
 

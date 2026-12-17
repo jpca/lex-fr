@@ -437,6 +437,9 @@ Décret n° 2025-620 du 8 juillet 2025
  |
 Décret n° 2026-622 du 10 juillet 2026
 
+ | R. 223-20 à R. 223-27
+ | Décret n° 2026-1165 du 11 décembre 2026
+
  | R. 224 et R. 224 bis
  |
 Décret n° 2025-620 du 8 juillet 2025
@@ -527,7 +530,7 @@ Décret n° 2025-620 du 8 juillet 2025
  |
 Décret n° 2026-444 du 2 juin 2026
 
-> Décret n°2026-1140 du 8 décembre 2026 - art. 4
+> Décret n°2026-1165 du 11 décembre 2026 - art. 2
 
 ### Article R773-2
 

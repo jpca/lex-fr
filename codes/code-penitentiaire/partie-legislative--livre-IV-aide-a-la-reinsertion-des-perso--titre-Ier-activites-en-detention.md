@@ -974,7 +974,7 @@ Les modalités d'application de la présente section sont déterminées par déc
 Les activités de formation générale ou professionnelle sont prises en compte pour l'appréciation des efforts sérieux de réinsertion et de la bonne conduite des personnes détenues condamnées.
 Au sein des établissements pénitentiaires, toutes dispositions sont prises pour assurer une formation générale ou professionnelle ou une validation d'acquis de l'expérience aux personnes détenues qui en font la demande. À cet effet, celles-ci bénéficient de l'accès aux ressources pédagogiques nécessaires, y compris par voie numérique.
 
-> Ordonnance n°2022-478 du 30 mars 2022 - art · Code de procédure pénale - art. 717-3 (V), alinéas 1 et 2 ecqc la formation professionnelle
+> Ordonnance n°2022-478 du 30 mars 2022 - art · Code de procédure pénale - art. 717-3 (VT), alinéas 1 et 2 ecqc la formation professionnelle
 
 ### Article L413-2
 
