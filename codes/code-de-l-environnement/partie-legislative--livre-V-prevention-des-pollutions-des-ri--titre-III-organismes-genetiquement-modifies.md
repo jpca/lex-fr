@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-V-prevention-des-pollutions-des-ri — titre-III-organismes-genetiquement-modifies"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

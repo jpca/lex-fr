@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-II-milieux-physiques — titre-Ier-eau-et-milieux-aquatiques-et-marins"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 615
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -5699,7 +5699,7 @@ Le préfet coordonnateur de bassin y associe, en tant que de besoin, les chefs o
 
 II.-La commission administrative de bassin assiste le préfet coordonnateur de bassin dans l'exercice de ses compétences. Elle est notamment consultée sur les projets de schéma directeur d'aménagement et de gestion des eaux, de programme de mesures et de schéma directeur de prévision des crues.
 
-> Code rural R213-15 · Décret n°2005-636 du 30 mai 2005 - art. 4, v. init · Décret n°2005-636 du 30 mai 2005 - art. 4 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2014-551 du 27 mai 2014 - art. 13 · Code rural - art. R*213-15 (Ab)
+> Décret n°2005-636 du 30 mai 2005 - art. 4, v. init · Décret n°2005-636 du 30 mai 2005 - art. 4 (Ab) · Décret n°2007-397 du 22 mars 2007 · Décret n°2014-551 du 27 mai 2014 - art. 13 · Code rural - art. R*213-15 (Ab) · Code rural R213-15
 
 #### Article R213-16
 

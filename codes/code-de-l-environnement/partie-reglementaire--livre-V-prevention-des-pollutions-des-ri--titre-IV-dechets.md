@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-IV-dechets"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 700
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -533,15 +533,6 @@ II. - Le ministre chargé de l'environnement peut fixer par arrêté des critèr
 
 > Décret n°2021-380 du 1er avril 2021 - art. 1
 
-#### Sous-section 5 ter : Sous-produit
-
-
-##### Article D541-12-15-3
-
-Dans le cas d'une substance ou un objet produit et utilisé au sein d'une plateforme industrielle définie à l'article L. 515-48 et répondant aux conditions de sous-produits, les éléments justifiant le fait qu'un sous-produit n'a pas d'incidences globales nocives pour l'environnement ou la santé humaine, notamment les essais réalisés lorsque l'exploitant utilise comme matière première des déchets susceptibles d'être dangereux, sont tenus à disposition des fonctionnaires et agents chargés des contrôles prévus à l'article L. 170-1.
-
-> Décret n°2026-435 du 2 juin 2026 - art. 5
-
 #### Sous-section 5 bis : Sortie du statut de déchet au titre du I ter de l'article L. 541-4-3
 
 
@@ -556,6 +547,15 @@ Les éléments de justification de l'exploitant de l'installation de production 
 L'autorité compétente peut demander la production, aux frais du demandeur, d'une analyse critique des éléments de justifications effectuée par un organisme extérieur expert. Le choix de l'organisme extérieur expert fait l'objet d'une validation préalable par l'autorité compétente.
 
  La décision de l'autorité compétente de demander la production d'une analyse critique peut intervenir à tout moment, y compris si l'exploitant a cessé d'utiliser la sortie du statut de déchets telle que décrite dans les éléments de justification à disposition de l'autorité compétente.
+
+> Décret n°2026-435 du 2 juin 2026 - art. 5
+
+#### Sous-section 5 ter : Sous-produit
+
+
+##### Article D541-12-15-3
+
+Dans le cas d'une substance ou un objet produit et utilisé au sein d'une plateforme industrielle définie à l'article L. 515-48 et répondant aux conditions de sous-produits, les éléments justifiant le fait qu'un sous-produit n'a pas d'incidences globales nocives pour l'environnement ou la santé humaine, notamment les essais réalisés lorsque l'exploitant utilise comme matière première des déchets susceptibles d'être dangereux, sont tenus à disposition des fonctionnaires et agents chargés des contrôles prévus à l'article L. 170-1.
 
 > Décret n°2026-435 du 2 juin 2026 - art. 5
 
@@ -2515,7 +2515,7 @@ c) La conformité du dispositif financier prévu en application de l'article L. 
 
 L'éco-organisme élabore un projet de plan d'actions correctives prenant en compte les conclusions du rapport d'autocontrôle dans un délai de deux mois à compter de l'échéance de réalisation de l'autocontrôle. Il transmet le rapport d'autocontrôle et le projet de plan d'actions correctives au censeur d'Etat qui peut lui faire connaître ses observations relatives au respect des obligations financières dans un délai d'un mois. Le censeur d'Etat informe l'autorité administrative de ces observations.
 
-Lorsque le censeur d'Etat communique des observations sur le projet de plan d'actions correctives, l'éco-organisme élabore, dans un délai d'un mois à compter de leur réception, le plan en tenant compte de ces observations et le met en œuvre en conséquence. Il met à disposition du public sur son site internet une synthèse des conclusions de ces documents, en retirant les informations relevant d'un secret protégé par la loi.
+Lorsque le censeur d'Etat communique des observations sur le projet de plan d'actions correctives, l'éco-organisme élabore, dans un délai d'un mois à compter de leur réception, le plan en tenant compte de ces observations et le met en œuvre en conséquence. Il communique le rapport d'autocontrôle et le plan d'actions correctives à l'autorité administrative. Il met à disposition du public sur son site internet une synthèse des conclusions de ces documents, en retirant les informations relevant d'un secret protégé par la loi.
 
 > Décret n°2024-1221 du 27 décembre 2024 - art. 3
 
@@ -9152,6 +9152,40 @@ Les dispositions des articles R. 543-225 à D. 543-226-2 ne sont pas applicables
 
 > Décret n°2021-855 du 30 juin 2021 - art. 1
 
+#### Article D543-227-1
+
+I.-Les dérogations individuelles aux interdictions mentionnées au II de l'article L. 541-21-1 concernent les espèces végétales envahissantes dont la liste est définie par les arrêtés mentionnés aux articles L. 411-5 et L. 411-6, les espèces végétales nuisibles à la santé humaine dont la liste est fixée en application de l'article L. 1338-1 du code de la santé publique, et les biodéchets dont la destruction est ordonnée en application des articles L. 201-4, L. 250-7 et L. 251-14 du code rural et de la pêche maritime.
+
+En ce qui concerne les espèces mentionnées au premier alinéa du présent article, les dérogations ne peuvent être accordées qu'à la condition qu'aucune solution alternative efficace d'élimination, garantissant un niveau de sécurité environnementale équivalent sur le plan du risque de dispersion de vecteurs contaminants, n'existe.
+
+Ces dérogations sont d'une durée maximale d'un an, renouvelable sur demande.
+
+II.-La demande de dérogation est adressée par le producteur ou détenteur des biodéchets au préfet du département dans lequel il souhaite effectuer le brûlage à l'air libre ou au moyen d'équipements ou matériels extérieurs. Elle mentionne :
+
+1° L'identité et l'adresse du demandeur, notamment son numéro SIREN pour les personnes morales ;
+
+2° La zone concernée par l'arrachage ou l'abattage et le lieu du brûlage ;
+
+3° Le motif de la dérogation demandée ;
+
+4° Une justification de la nécessité du brûlage par rapport à d'autres moyens de traitement ;
+
+5° Le biodéchet concerné ;
+
+6° La période de réalisation de l'opération ;
+
+7° Les conditions de sécurité environnementale et sanitaire encadrant l'ensemble de l'opération depuis l'arrachage ou l'abattage jusqu'au traitement des végétaux.
+
+III.-Dans le cas de mesures ordonnées en application du II de l'article L. 201-4 du code rural et de la pêche maritime, la demande de dérogation peut prendre la forme d'une déclaration de début et de fin de chantier de la part du producteur ou détenteur des biodéchets assorti d'un des justificatifs suivants :
+
+1° Notification de mesures administratives signée de l'autorité compétente au titre de cet article ;
+
+2° Résultats d'analyse officielle.
+
+IV.-La dérogation peut être suspendue ou révoquée si les conditions fixées ne sont pas respectées.
+
+> Décret n°2020-1573 du 11 décembre 2020 - art. 10
+
 #### Article R543-227-2
 
 I.-Les dispositions du seizième alinéa du I de l'article L. 541-1 sont applicables aux installations de tri mécano-biologiques qui effectuent un tri de déchets en mélange comportant notamment une part de déchets biodégradables, en vue d'une valorisation de tout ou partie de ces déchets biodégradables, y compris lorsque le traitement de ces derniers débute durant la phase de tri. Elles ne sont pas applicables aux installations qui effectuent comme unique traitement des déchets biodégradables une stabilisation avant élimination.
@@ -9196,40 +9230,6 @@ V.-Dans les collectivités relevant de l'article 73 de la Constitution ainsi qu'
 >
 
 > Décret n°2021-855 du 30 juin 2021 - art. 1
-
-#### Article D543-227-1
-
-I.-Les dérogations individuelles aux interdictions mentionnées au II de l'article L. 541-21-1 concernent les espèces végétales envahissantes dont la liste est définie par les arrêtés mentionnés aux articles L. 411-5 et L. 411-6, les espèces végétales nuisibles à la santé humaine dont la liste est fixée en application de l'article L. 1338-1 du code de la santé publique, et les biodéchets dont la destruction est ordonnée en application des articles L. 201-4, L. 250-7 et L. 251-14 du code rural et de la pêche maritime.
-
-En ce qui concerne les espèces mentionnées au premier alinéa du présent article, les dérogations ne peuvent être accordées qu'à la condition qu'aucune solution alternative efficace d'élimination, garantissant un niveau de sécurité environnementale équivalent sur le plan du risque de dispersion de vecteurs contaminants, n'existe.
-
-Ces dérogations sont d'une durée maximale d'un an, renouvelable sur demande.
-
-II.-La demande de dérogation est adressée par le producteur ou détenteur des biodéchets au préfet du département dans lequel il souhaite effectuer le brûlage à l'air libre ou au moyen d'équipements ou matériels extérieurs. Elle mentionne :
-
-1° L'identité et l'adresse du demandeur, notamment son numéro SIREN pour les personnes morales ;
-
-2° La zone concernée par l'arrachage ou l'abattage et le lieu du brûlage ;
-
-3° Le motif de la dérogation demandée ;
-
-4° Une justification de la nécessité du brûlage par rapport à d'autres moyens de traitement ;
-
-5° Le biodéchet concerné ;
-
-6° La période de réalisation de l'opération ;
-
-7° Les conditions de sécurité environnementale et sanitaire encadrant l'ensemble de l'opération depuis l'arrachage ou l'abattage jusqu'au traitement des végétaux.
-
-III.-Dans le cas de mesures ordonnées en application du II de l'article L. 201-4 du code rural et de la pêche maritime, la demande de dérogation peut prendre la forme d'une déclaration de début et de fin de chantier de la part du producteur ou détenteur des biodéchets assorti d'un des justificatifs suivants :
-
-1° Notification de mesures administratives signée de l'autorité compétente au titre de cet article ;
-
-2° Résultats d'analyse officielle.
-
-IV.-La dérogation peut être suspendue ou révoquée si les conditions fixées ne sont pas respectées.
-
-> Décret n°2020-1573 du 11 décembre 2020 - art. 10
 
 ### Section 14 : Produits chimiques pouvant présenter un risque significatif pour la santé et l'environnement
 

@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-V-prevention-des-pollutions-des-ri — titre-IV-dechets"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 177
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1183,7 +1183,7 @@ Il est réparti entre ces deniers au prorata des mises sur le marché de leurs a
 
 Le pourcentage mentionné au premier alinéa est abaissé à 2 % lorsque les objectifs de traitement des déchets fixés pour l'année précédente par le cahier des charges mentionné au II de l'article L. 541-10 ne sont pas atteints.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ##### Article L541-10-26
 
@@ -2806,7 +2806,7 @@ L'agence dispose d'une subvention de l'Etat qui contribue au financement des mis
 > Conformément au X de l’article 18 de la LOI n° 2025-127 du 14 février 2025 de finances pour 2025, ces dispositions entrent en vigueur le 1er janvier 2026.
 >
 
-> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ### Article L542-12-2
 

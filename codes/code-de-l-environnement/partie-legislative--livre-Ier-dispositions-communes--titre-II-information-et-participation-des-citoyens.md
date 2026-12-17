@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-Ier-dispositions-communes — titre-II-information-et-participation-des-citoyens"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 162
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1802,7 +1802,7 @@ Le droit à l'information sur la qualité de l'air et ses effets sur la santé e
 
 #### Article L125-5
 
-I. - Les acquéreurs ou locataires de biens immobiliers situés dans des zones couvertes par un plan de prévention des risques technologiques, par un plan de prévention des risques miniers ou par un plan de prévention des risques naturels prévisibles, prescrit ou approuvé, dans des zones de sismicité ou dans des zones à potentiel radon définies par voie réglementaire ou dans une zone susceptible d'être atteinte par le recul du trait de côte définie en application des articles L. 121-22-2, L. 121-22-3, L. 121-22-6 et L. 121-22-7 du code de l'urbanisme ou assujettis à des obligations de débroussaillement et de maintien en l'état débroussaillé résultant du titre III du livre Ier du code forestier, sont informés par le vendeur ou le bailleur de l'existence de ces risques ou de ces obligations. A cet effet, un état des risques, indiquant, le cas échéant, l'existence de ces obligations, est établi.
+I. - Les acquéreurs ou locataires de biens immobiliers situés dans des zones couvertes par un plan de prévention des risques technologiques, par un plan de prévention des risques miniers ou par un plan de prévention des risques naturels prévisibles, prescrit ou approuvé, dans des zones de sismicité ou dans des zones à potentiel radon définies par voie réglementaire ou dans une zone susceptible d'être atteinte par le recul du trait de côte définie en application des articles L. 121-22-2, L. 121-22-3, L. 121-22-6 et L. 121-22-7 du code de l'urbanisme ou dans des zones exposées au phénomène de mouvement de terrain différentiel consécutif à la sécheresse et à la réhydratation des sols mentionnées à l'article L. 132-4 du code de la construction et de l'habitation ou assujettis à des obligations de débroussaillement et de maintien en l'état débroussaillé résultant du titre III du livre Ier du code forestier, sont informés par le vendeur ou le bailleur de l'existence de ces risques ou de ces obligations. A cet effet, un état des risques, indiquant, le cas échéant, l'existence de ces obligations, est établi.
 
 I bis.-Toute annonce, quel que soit son support de diffusion, relative à la vente d'un bien immobilier devant faire l'objet d'un état des risques conformément au I comprend une mention précisant le moyen d'accéder aux informations mentionnées au même I concernant le bien.
 
@@ -1838,12 +1838,7 @@ VI. ― Un décret en Conseil d'Etat fixe les conditions d'application du prése
 
 VII. ― Le présent article n'est pas applicable aux conventions mentionnées aux articles L. 323-14 et L. 411-37 du code rural et de la pêche maritime.
 
-**Notes :**
-
-> Conformément au III de l'article 23 de la loi n° 2023-580 du 10 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2025.
->
-
-> LOI n°2023-580 du 10 juillet 2023 - art. 23 (V)
+> LOI n°2026-1158 du 11 décembre 2026 - art. 3
 
 #### Article L125-6
 

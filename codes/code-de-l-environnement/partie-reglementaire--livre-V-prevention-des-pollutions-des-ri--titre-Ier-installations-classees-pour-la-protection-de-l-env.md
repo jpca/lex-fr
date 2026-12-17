@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-Ier-installations-classees-pour-la-protection-de-l-env"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 234
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -3882,14 +3882,13 @@ Les dispositions du présent titre s'appliquent, sous réserve des dispositions 
 
 #### Article R517-2
 
-Le ministre de la défense exerce pour les installations mentionnées à l'article R. 517-1 les pouvoirs et attributions dévolus au préfet par les dispositions du chapitre unique du titre VIII du livre Ier et par celles du présent titre
+I. - Le ministre de la défense exerce pour les installations mentionnées à l'article R. 517-1 les pouvoirs et attributions dévolus au préfet par les dispositions du chapitre unique du titre VIII du livre Ier et par celles du présent titre.
 
-**Notes :**
+II. - Le ministre de la défense délègue les pouvoirs qu'il tient des dispositions du présent article à une autorité désignée par arrêté, satisfaisant aux conditions de l'article 9 bis de la directive 2014/52/UE du Parlement européen et du Conseil du 16 avril 2014 modifiant la directive 2011/92/UE concernant l'évaluation des incidences de certains projets publics et privés sur l'environnement.
 
-> Se reporter aux dispositions de l'article 17 du décret n° 2017-81 du 26 janvier 2017 qui précisent les réserves d'entrée en vigueur.
->
+Cette autorité peut déléguer sa signature aux personnes placées sous son autorité.
 
-> Décret n°80-813 du 15 octobre 1980 - art. 1 sauf alinéa 1 phrase 1 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2017-81 du 26 janvier 2017 - art. 6
+> Décret n°80-813 du 15 octobre 1980 - art. 1 sauf alinéa 1 phrase 1 (Ab) · Décret n° 2007-1467 du 12 octobre 2007 · Décret n°2026-1177 du 11 décembre 2026 - art. 2
 
 #### Article R517-3-1
 

@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-Ier-dispositions-communes — titre-VIII-procedures-administratives"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 81
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1750,12 +1750,11 @@ L'absence de décision à l'issue d'un délai de neuf mois à compter de la dél
 
 IV. - Les dispositions du 2° de l'article R. 181-12 prévoyant la faculté d'adresser à l'administration les dossiers de demande d'autorisation environnementale par télé-procédure ne s'appliquent pas aux projets régis par le présent article.
 
-**Notes :**
+V. - Le ministre de la défense délègue les pouvoirs qu'il tient des dispositions du présent article, à l'exception de la désignation du service coordonnateur, à une autorité désignée par arrêté, satisfaisant aux conditions de l'article 9 bis de la directive 2014/52/UE du Parlement européen et du Conseil du 16 avril 2014 modifiant la directive 2011/92/UE concernant l'évaluation des incidences de certains projets publics et privés sur l'environnement.
 
-> Conformément au I de l’article 70 du décret n° 2024-742 du 6 juillet 2024, ces dispositions entrent en vigueur le 22 octobre 2024 et sont applicables aux demandes déposées à compter de cette date.
->
+Cette autorité peut déléguer sa signature aux personnes placées sous son autorité.
 
-> Décret n°2024-742 du 6 juillet 2024 - art. 31
+> Décret n°2026-1177 du 11 décembre 2026 - art. 2
 
 ### Section 7 : Dispositions diverses
 

@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-V-prevention-des-pollutions-des-ri — titre-VII-prevention-de-la-pollution-sonore"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -258,7 +258,7 @@ Les exploitants des aérodromes des groupes 1 à 3 au sens de l'article L. 6360-
 
 Pour définir les riverains pouvant prétendre à l'aide, est institué, pour chaque aérodrome relevant de l'un des groupes mentionnés à l'article L. 6360-1 du code des transports, un plan de gêne sonore, constatant la gêne réelle subie autour de ces aérodromes, dont les modalités d'établissement et de révision sont définies par décret.
 
-> Loi 92-1444 1992-12-31 art. 19 I · Loi n°92-1444 du 31 décembre 1992 - art. 19 (Ab) · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Loi 92-1444 1992-12-31 art. 19 I · Loi n°92-1444 du 31 décembre 1992 - art. 19 (Ab) · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ##### Article L571-16
 

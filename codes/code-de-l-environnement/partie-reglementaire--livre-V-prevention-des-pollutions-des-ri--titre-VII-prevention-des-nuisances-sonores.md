@@ -2,8 +2,8 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-V-prevention-des-pollutions-des-ri — titre-VII-prevention-des-nuisances-sonores"
-version_du: 2026-09-01
-articles: 121
+version_du: 2026-10-25
+articles: 118
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -943,59 +943,11 @@ Les produits financiers perçus en rémunération du placement du produit de la 
 
 > Décret n°99-457 du 1 juin 1999 - art. 1 (Ab) · Décret n°2024-610 du 26 juin 2024 - art. 18
 
-###### Article R571-85-1
-
-Sont éligibles à l'aide financière mentionnée à l'article R. 571-85 :
-
-1° L'ensemble des études et opérations préalables à la réalisation des travaux de renforcement de l'isolation acoustique ;
-
-2° Les travaux de renforcement de l'isolation acoustique et de ventilation induits, conformes à la réglementation en vigueur ;
-
-3° Les honoraires de syndics, dans la limite de 2 % du montant hors taxes des travaux.
-
-> Décret n°2009-647 du 9 juin 2009 - art. 2
-
 ###### Article R571-86
 
 Les opérations d'insonorisation mentionnées au deuxième alinéa de l'article R. 571-85 n'ouvrent droit à cette aide financière que si elles concernent des locaux ou établissements existants ou autorisés, situés en tout ou partie dans les zones I, II ou III des plans de gêne sonore à la date de leur publication. Sont toutefois exclus de ce dispositif d'aide les locaux qui, à la date de la délivrance de l'autorisation de construire, étaient compris dans les zones définies par le plan d'exposition au bruit en vigueur à cette date.
 
 > Décret n°99-457 du 1 juin 1999 - art. 2 (Ab) · Décret 2007-1467 2007-10-12 JORF 16 octobre 2007
-
-###### Article R571-87
-
-I.-Pour les locaux affectés en tout ou partie au logement, l'aide financière mentionnée à l'article R. 571-85-1 s'élève, par rapport au montant des prestations réellement exécutées pour les demandes individuelles, à :
-
-1° 80 %, sauf dans les cas visés aux deux alinéas suivants ;
-
-2° 90 % quand les bénéficiaires sont des personnes dont le revenu fiscal de référence de l'année précédant celle de la date du dépôt de leur demande, défini au IV de l'article 1417 du code général des impôts, n'excède pas les limites prévues au I de cet article ;
-
-3° 100 % quand les bénéficiaires sont des personnes recevant l'allocation de solidarité mentionnée à l'article L. 815-1 du code de la sécurité sociale ou une des aides sociales définies aux titres Ier, III, IV du livre II du code de l'action sociale et des familles.
-
-II.-Pour les locaux affectés en tout ou partie au logement, le montant des prestations à prendre en considération ne peut dépasser un plafond fixé par arrêté conjoint des ministres chargés de l'écologie, des transports, du logement et du budget, en fonction des caractéristiques du logement et de la zone du plan de gêne sonore où il est situé.
-
-III.-Pour les établissements d'enseignement et les locaux à caractère sanitaire ou social, l'aide financière à l'insonorisation est de 100 % du montant des prestations éligibles à l'aide réellement exécutées.
-
-IV.-Les travaux doivent être exécutés dans un délai maximal de deux ans à compter de la notification de la décision d'attribution de l'aide.
-
-V. - A l'achèvement de l'ensemble des travaux dûment attesté par leurs soins, les riverains peuvent recevoir l'aide financière avant de régler les sommes dues aux entreprises, sous réserve de fournir à l'exploitant les factures correspondantes non acquittées et, le cas échéant, toute précision utile demandée par l'exploitant. Le paiement des entreprises est alors effectué par les riverains dans le délai maximum d'un mois suivant la perception de l'aide. Les riverains communiquent la justification du paiement à l'exploitant.
-
-VI. - Dès la notification de la décision d'attribution de l'aide, les riverains ayant droit à un taux d'aide supérieur à 80 % peuvent recevoir, sur leur demande, en vue de verser des acomptes aux entreprises, la part de l'aide qui excède ces 80 %.
-
-VII. - Dans tous les cas, l'exploitant de l'aérodrome peut vérifier, avant de verser l'aide, la conformité des travaux aux devis qui lui ont été soumis.
-
-> Décret n°99-457 du 1 juin 1999 - art. 3 (Ab) · Décret n°2010-543 du 25 mai 2010 - art. 1
-
-###### Article R571-87-1
-
-I. – En cas de demandes groupées telles que définies par arrêté conjoint des ministres chargés de l'écologie, des transports, du logement et du budget, l'aide financière mentionnée à l'article R. 571-85 est portée dans les conditions suivantes à :
-
-1° 100 % pour les études et opérations visées au 1° et au 3° de l'article R. 571-85-1 ;
-
-2° 95 % pour les travaux visés au 2° de ce même article.
-
-II. – Les dispositions du présent article s'appliquent sans préjudice du 3° du I de l'article R. 571-87.
-
-> Décret n°2009-647 du 9 juin 2009 - art. 4
 
 ###### Article R571-88
 

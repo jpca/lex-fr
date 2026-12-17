@@ -2,8 +2,8 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-II-milieux-physiques — titre-II-air-et-atmosphere"
-version_du: 2026-09-01
-articles: 207
+version_du: 2026-10-25
+articles: 206
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1243,28 +1243,28 @@ Les objectifs de réduction des émissions de gaz à effet de serre et les mesur
 
 > Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · Ordonnance n°2021-235 du 3 mars 2021 - art. 7
 
-### Section 1 : Observatoire national sur les effets du réchauffement climatique
+### Section 1 : Adaptation au changement climatique
 
 
 #### Article L229-2
 
-Il est institué un Observatoire national sur les effets du réchauffement climatique en France métropolitaine et dans les départements et territoires d'outre-mer.
+I. - Le plan national d'adaptation au changement climatique définit, par voie réglementaire, la stratégie opérationnelle et financière de la Nation pour réduire ses vulnérabilités physiques, sanitaires, économiques et sociales à l'évolution du climat. Le plan est adossé à une évaluation des investissements à engager pour parvenir aux objectifs fixés par la stratégie.
 
- L'Observatoire national sur les effets du réchauffement climatique est chargé de collecter et de diffuser les informations, études et recherches sur les risques liés au réchauffement climatique et aux phénomènes climatiques extrêmes en France métropolitaine et dans les départements et territoires d'outre mer, en liaison avec des établissements et instituts de recherche concernés et le Groupe d'experts intergouvernemental sur l'évolution du climat. Il peut mener dans son domaine de compétence toute action d'information auprès du public et des collectivités territoriales.
+ Il tient compte de la trajectoire définie à l'article L. 229-3.
 
-> Ordonnance 2000-914 2000-09-18 JORF 21 septembre 2000 · Loi 2003-591 2003-07-02 art. 31 I JORF 3 juillet 2003 · Ordonnance n°2004-330 du 15 avril 2004 - art. 1 () JORF 17 avril 2004
+ II. - Le plan est révisé tous les cinq ans.
+
+ Le projet de plan est soumis pour avis au Conseil national de la transition écologique, au Conseil national d'évaluation des normes ainsi qu'au Haut Conseil pour le climat. Ces avis sont rendus publics.
+
+> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · LOI n°2026-1158 du 11 décembre 2026 - art. 1 (V)
 
 #### Article L229-3
 
-L'Observatoire national sur les effets du réchauffement climatique élabore chaque année, à l'intention du Premier ministre et du Parlement, un rapport d'information. Ce rapport peut comporter des recommandations sur les mesures de prévention et d'adaptation susceptibles de limiter les risques liés au réchauffement climatique. Il est rendu public.
+La trajectoire de réchauffement de référence pour l'adaptation au changement climatique détermine, en l'état des connaissances scientifiques, une projection de l'évolution du climat en France à différents horizons temporels et au moins jusqu'en 2100.
 
-> Ordonnance 2000-914 2000-09-18 JORF 21 septembre 2000 · Loi 2003-591 2003-07-02 art. 31 I JORF 3 juillet 2003 · Ordonnance n°2004-330 du 15 avril 2004 - art. 1 () JORF 17 avril 2004
+ La trajectoire est définie par arrêté du ministre chargé de l'environnement, après avis public du Conseil national de la transition écologique, du Conseil national d'évaluation des normes et du Haut Conseil pour le climat. Elle est réexaminée et, si nécessaire, mise à jour avant chaque révision du plan national d'adaptation au changement climatique mentionné à l'article L. 229-2.
 
-#### Article L229-4
-
-Le siège, la composition, les modes de désignation des membres et les règles de fonctionnement de l'observatoire sont fixés par décret.
-
-> Ordonnance 2000-914 2000-09-18 JORF 21 septembre 2000 · Loi 2003-591 2003-07-02 art. 31 I JORF 3 juillet 2003 · Ordonnance n°2004-330 du 15 avril 2004 - art. 1 () JORF 17 avril 2004
+> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · LOI n°2026-1158 du 11 décembre 2026 - art. 1 (V)
 
 ### Section 2 : Quotas d'émission de gaz à effet de serre
 
@@ -1892,7 +1892,7 @@ Lorsque la métropole et les établissements publics mentionnés aux deux premie
 
 II. – Le plan climat-air-énergie territorial définit, sur le territoire de l'établissement public ou de la métropole :
 
-1° Les objectifs stratégiques et opérationnels de cette collectivité publique afin d'atténuer le changement climatique, de le combattre efficacement et de s'y adapter, en cohérence avec les engagements internationaux de la France ;
+1° Les objectifs stratégiques et opérationnels de cette collectivité publique afin d'atténuer le changement climatique, de le combattre efficacement et de s'y adapter, en cohérence avec les engagements internationaux de la France et avec la trajectoire définie à l'article L. 229-3. Un décret en Conseil d'Etat en précise les modalités d'application ;
 
 2° Le programme d'actions à réaliser afin notamment d'améliorer l'efficacité énergétique, de développer de manière coordonnée des réseaux de distribution d'électricité, de gaz ainsi que de chaleur et de froid, d'augmenter la production d'énergie renouvelable, de valoriser le potentiel en énergie de récupération, y compris le potentiel de récupération de chaleur à partir des centres de données, de développer le stockage et d'optimiser la distribution d'énergie, de développer les territoires à énergie positive, de réduire l'empreinte environnementale du numérique, de favoriser la biodiversité pour adapter le territoire au changement climatique, de limiter les émissions de gaz à effet de serre et d'anticiper les impacts du changement climatique. Sont inclus des objectifs relatifs aux installations de production de biogaz.
 
@@ -1944,10 +1944,14 @@ Un décret en Conseil d'Etat définit les modalités d'application de la présen
 
 **Notes :**
 
-> Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.
+> Conformément au II de l'article 1er de la loi n° 2026-1158 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du 4° du I de l'article 1er de la loi précitée, ne sont pas applicables :
+>
+> 1° Aux plans climat-air-énergie territoriaux transmis pour avis au représentant de l'Etat dans la région et au président du conseil régional avant la promulgation de ladite loi ;
+>
+> 2° Aux procédures d'élaboration ou d'évolution de schémas de cohérence territoriale valant plan climat-air-énergie territorial en cours à la date de promulgation de ladite loi.
 >
 
-> Ordonnance n°2025-526 du 12 juin 2025 - art. 5
+> LOI n°2026-1158 du 11 décembre 2026 - art. 1 (V)
 
 ### Section 5 : Recherche de formations souterraines aptes au stockage géologique de dioxyde de carbone
 

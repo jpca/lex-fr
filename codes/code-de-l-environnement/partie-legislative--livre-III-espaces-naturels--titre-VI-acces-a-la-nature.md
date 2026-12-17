@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-legislative — livre-III-espaces-naturels — titre-VI-acces-a-la-nature"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

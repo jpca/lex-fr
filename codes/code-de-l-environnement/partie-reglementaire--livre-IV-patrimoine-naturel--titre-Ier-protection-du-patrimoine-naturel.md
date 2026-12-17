@@ -2,7 +2,7 @@
 code: "Code de l'environnement"
 cid_texte: LEGITEXT000006074220
 section: "partie-reglementaire — livre-IV-patrimoine-naturel — titre-Ier-protection-du-patrimoine-naturel"
-version_du: 2026-09-01
+version_du: 2026-10-25
 articles: 274
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074220/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1846,14 +1846,13 @@ Les plantations compensatoires doivent être effectuées dans les dix-huit mois 
 
 ###### Article R412-68
 
-Pour les travaux de destruction de haie relevant du ministre de la défense, ou situés dans une enceinte placée sous l'autorité de celui-ci, les pouvoirs et attributions dévolus au préfet pour ce qui concerne les procédures prévues au 3° et 7° de l'article L. 412-24 sont exercés par le ministre de la défense.
+I. - Pour les travaux de destruction de haie relevant du ministre de la défense, ou situés dans une enceinte placée sous l'autorité de celui-ci, les pouvoirs et attributions dévolus au préfet pour ce qui concerne les procédures prévues au 3° et 7° de l'article L. 412-24 sont exercés par le ministre de la défense.
 
-**Notes :**
+II. - Le ministre de la défense délègue les pouvoirs qu'il tient des dispositions du présent article à une autorité désignée par arrêté, satisfaisant aux conditions de l'article 9 bis de la directive 2014/52/UE du Parlement européen et du Conseil du 16 avril 2014 modifiant la directive 2011/92/UE concernant l'évaluation des incidences de certains projets publics et privés sur l'environnement.
 
-> Conformément au premier alinéa de l'article 4 du décret n° 2026-829 du 28 août 2026, ces dispositions, dans leur rédaction résultant du décret précité, s'appliquent aux projets de destruction de haies faisant l'objet d'une déclaration déposée à compter du 1er octobre 2026.
->
+Cette autorité peut déléguer sa signature aux personnes placées sous son autorité.
 
-> Décret n°2026-829 du 28 août 2026 - art. 1
+> Décret n°2026-1177 du 11 décembre 2026 - art. 2
 
 #### Sous-section 3 : Dispositions spécifiques à chacune des législations mentionnées à l'article L. 412-24
 
@@ -3409,9 +3408,13 @@ Si l'évaluation des incidences Natura 2000 conclut à un effet significatif sur
 
 ##### Article R414-26
 
-Lorsque les documents de planification, programmes ou projets d'activités, de travaux, d'aménagements, d'ouvrages ou d'installations ainsi que les interventions ou manifestations sont réalisés pour le compte du ministre de la défense, celui-ci organise la mise en œuvre de la procédure d'évaluation d'incidences Natura 2000 selon des modalités compatibles avec la protection du secret de la défense nationale ainsi qu'avec les contraintes particulières aux opérations non prévisibles, urgentes et impératives de la défense nationale.
+I. - Lorsque les documents de planification, programmes ou projets d'activités, de travaux, d'aménagements, d'ouvrages ou d'installations ainsi que les interventions ou manifestations sont réalisés pour le compte du ministre de la défense, celui-ci organise la mise en œuvre de la procédure d'évaluation d'incidences Natura 2000 selon des modalités compatibles avec la protection du secret de la défense nationale ainsi qu'avec les contraintes particulières aux opérations non prévisibles, urgentes et impératives de la défense nationale.
 
-> Décret n°2010-365 du 9 avril 2010 - art. 1
+II. - Le ministre de la défense délègue les pouvoirs qu'il tient des dispositions du présent article à une autorité désignée par arrêté, satisfaisant aux conditions de l'article 9 bis de la directive 2014/52/UE du Parlement européen et du Conseil du 16 avril 2014 modifiant la directive 2011/92/UE concernant l'évaluation des incidences de certains projets publics et privés sur l'environnement.
+
+Cette autorité peut déléguer sa signature aux personnes placées sous son autorité.
+
+> Décret n°2026-1177 du 11 décembre 2026 - art. 2
 
 #### Sous-section 6 : Régime d'autorisation propre à Natura 2000
 
