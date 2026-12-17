@@ -2,7 +2,7 @@
 code: "Code des communes"
 cid_texte: LEGITEXT000006070162
 section: "partie-legislative — livre-4-personnel-communal — titre-4-dispositions-particulieres"
-version_du: 2025-10-01
+version_du: 2026-08-13
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070162/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
