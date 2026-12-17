@@ -380,7 +380,7 @@ Dans ce cas, le maire peut, même s'il n'est plus en fonction, assister à la di
 > Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.
 >
 
-> Loi 1884-04-05 art. 52 · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-526 du 12 juin 2025 - art. 1
+> Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-526 du 12 juin 2025 - art. 1 · Loi 1884-04-05 art. 52
 
 #### Article L2121-15
 

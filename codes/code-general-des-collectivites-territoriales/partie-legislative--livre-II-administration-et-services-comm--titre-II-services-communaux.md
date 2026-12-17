@@ -125,7 +125,7 @@ Toutefois, l'établissement d'un budget annexe, pour les services de distributio
 > Conformément à l'article 12 de l'ordonnance n° 2025-526 du 12 juin 2025, les dispositions de ladite ordonnance s'appliquent à compter de l'exercice budgétaire 2026.
 >
 
-> Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-526 du 12 juin 2025 - art. 1 · Décret 1926-12-28 art. 4 al. 3
+> Décret 1926-12-28 art. 4 al. 3 · Loi n°96-142 du 21 février 1996 · Ordonnance n°2025-526 du 12 juin 2025 - art. 1
 
 #### Article L2221-12
 

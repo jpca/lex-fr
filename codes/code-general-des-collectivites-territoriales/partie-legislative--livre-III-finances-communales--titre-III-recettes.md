@@ -1738,7 +1738,7 @@ Le présent article est également applicable aux divisions de communes résulta
 
 Les modalités d'application du présent article sont précisées par décret en Conseil d'Etat.
 
-> Loi n°96-142 du 21 février 1996 · LOI n°2020-1721 du 29 décembre 2020 - art. 252 (V) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-6 b (partie) · CODE DES COMMUNES. - art. L234-6 (Ab)
+> Loi n°96-142 du 21 février 1996 · LOI n°2020-1721 du 29 décembre 2020 - art. 252 (M) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-6 b (partie) · CODE DES COMMUNES. - art. L234-6 (Ab)
 
 #### Sous-section 2 : Dotation forfaitaire
 
@@ -2077,7 +2077,7 @@ Ce plafond s'applique uniquement à la population de la commune concernée et n'
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-13 par. I · CODE DES COMMUNES. - art. L234-13 (Ab)
+> LOI n°2014-1654 du 29 décembre 2014 - art. 107 (V) · LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-13 par. I · CODE DES COMMUNES. - art. L234-13 (Ab)
 
 ###### Article L2334-22
 
@@ -2106,7 +2106,7 @@ A compter de 2012, l'attribution au titre de cette fraction d'une commune éligi
 > Conformément au B du VII de l'article 110 de la loi n° 2025-127 du 14 février 2025, le I, à l'exception du b du 8°, et les II à VI de l'article précité s'appliquent à compter des impositions établies au titre de l'année 2025.
 >
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2025-127 du 14 février 2025 - art. 110 (V) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-13 par. II · CODE DES COMMUNES. - art. L234-13 (Ab)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 159 (V) · LOI n°2025-127 du 14 février 2025 - art. 110 (M) · LOI n°2025-127 du 14 février 2025 - art. 178 (V) · Code des communes L234-13 par. II · CODE DES COMMUNES. - art. L234-13 (Ab)
 
 ###### Article L2334-22-1
 
@@ -2173,7 +2173,7 @@ II. - La dotation d'aménagement des communes d'outre-mer comprend :
 
 III. - La dotation de péréquation des communes des départements d'outre-mer correspond à la différence entre la quote-part mentionnée au I et la dotation d'aménagement versée aux communes d'outre-mer en application du II.
 
-> LOI n°2020-1721 du 29 décembre 2020 - art. 252 (V) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V)
+> LOI n°2020-1721 du 29 décembre 2020 - art. 252 (M) · LOI n°2023-1322 du 29 décembre 2023 - art. 240 (V)
 
 ###### Article L2334-23-2
 

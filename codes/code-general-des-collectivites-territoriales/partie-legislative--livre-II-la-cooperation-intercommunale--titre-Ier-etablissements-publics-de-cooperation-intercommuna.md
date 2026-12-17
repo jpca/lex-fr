@@ -711,7 +711,7 @@ En cas d'annulation de l'élection d'un conseil municipal et sous réserve que l
 > Loi n° 2010-1563 du 16 décembre 2010 article 82 : L'article 8 s'applique à compter du premier renouvellement général des conseils municipaux suivant la promulgation de la présente loi.
 >
 
-> LOI n°2010-1563 du 16 décembre 2010 - art. 8 · CODE DES COMMUNES. - art. L167-5 (Ab) · Code général des collectivités territoriales - art. L5211-15 (T) · Code général des collectivités territoriales - art. L5211-15 (V) · Loi 1884-04-05 art. 171 Ordonnance 59-29 1959-01-05 art. 2 Code des communes L167-5 ecqc 163-9 ecqc la responsabilité
+> LOI n°2010-1563 du 16 décembre 2010 - art. 8 · CODE DES COMMUNES. - art. L167-5 (Ab) · Code général des collectivités territoriales - art. L5211-15 (M) · Code général des collectivités territoriales - art. L5211-15 (T) · Loi 1884-04-05 art. 171 Ordonnance 59-29 1959-01-05 art. 2 Code des communes L167-5 ecqc 163-9 ecqc la responsabilité
 
 ##### Paragraphe 2 : Le président
 

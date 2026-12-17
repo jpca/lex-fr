@@ -445,7 +445,7 @@ Le prélèvement au titre de la dotation d'intercommunalité de la Polynésie fr
 
 La population à prendre en compte pour l'application du présent article est celle résultant des conditions prévues à l'article L. 2334-2.
 
-> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2020-1721 du 29 décembre 2020 - art. 252 (V)
+> LOI n°2018-1317 du 28 décembre 2018 - art. 250 (V) · LOI n°2020-1721 du 29 décembre 2020 - art. 252 (M)
 
 ###### Article L5842-9
 

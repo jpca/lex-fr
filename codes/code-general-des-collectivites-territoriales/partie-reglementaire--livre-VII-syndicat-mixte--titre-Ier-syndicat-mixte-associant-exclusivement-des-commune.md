@@ -21,7 +21,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 Les dispositions prévues à l'article R. 5212-1 sont applicables aux membres des comités des syndicats mixtes constitués exclusivement de communes et d'établissements publics de coopération intercommunale.
 
-> Décret 2000-318 2000-04-07 · Décret n°2005-235 du 14 mars 2005 - art. 17 () JORF 18 mars 2005 · Code des communes R254-1 al. 1 ecqc les syndicats mixtes fermés · Code général des collectivités territoriales - art. R5711-1-1 (V)
+> Décret 2000-318 2000-04-07 · Décret n°2005-235 du 14 mars 2005 - art. 17 () JORF 18 mars 2005 · Code des communes R254-1 al. 1 ecqc les syndicats mixtes fermés · Code général des collectivités territoriales - art. R5711-1-1 (M) · Code général des collectivités territoriales - art. R5711-1-1 (V)
 
 ### Section 2 : Dispositions financières (R)
 

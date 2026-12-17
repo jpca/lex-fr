@@ -28,7 +28,7 @@ Pour l'application à la collectivité de Corse du premier alinéa du présent a
 
 4° Les références à la collectivité territoriale de Corse sont remplacées par la référence à la collectivité de Corse.
 
-> LOI n° 2015-991 du 7 août 2015 - art. 30 (V) · Ordonnance n°2016-1562 du 21 novembre 2016 - art. 1 · Loi 91-428 1991-05-03 art. 2 al. 1 et Loi 82-213 1982-03-02 art. 60 al. 2
+> LOI n° 2015-991 du 7 août 2015 - art. 30 (V) · Loi 91-428 1991-05-03 art. 2 al. 1 et Loi 82-213 1982-03-02 art. 60 al. 2 · Ordonnance n°2016-1562 du 21 novembre 2016 - art. 1
 
 ### Article L4421-2
 
@@ -1634,7 +1634,7 @@ II.-La collectivité de Corse bénéficie des dotations suivantes :
 
 III.-Les articles L. 3335-1 à L. 3335-3 et l'article L. 4332-9 s'appliquent à la collectivité de Corse.
 
-> LOI n° 2019-1479 du 28 décembre 2019 - art. 60 (VD) · LOI n°2020-1721 du 29 décembre 2020 - art. 8 (V) · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n° 2019-1479 du 28 décembre 2019 - art. 60 (VD) · LOI n°2020-1721 du 29 décembre 2020 - art. 8 (M) · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 #### Article L4425-23
 
