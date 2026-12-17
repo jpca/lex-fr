@@ -2,7 +2,7 @@
 code: "Code pénal"
 cid_texte: LEGITEXT000006070719
 section: "partie-legislative — livre-II-des-crimes-et-delits-contre-les — titre-Ier-des-crimes-contre-l-humanite-et-contre-l-espece-hu"
-version_du: 2026-07-01
+version_du: 2026-08-26
 articles: 15
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

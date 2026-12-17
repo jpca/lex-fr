@@ -2,7 +2,7 @@
 code: "Code pénal"
 cid_texte: LEGITEXT000006070719
 section: "partie-reglementaire-decrets-en-conseil — livre-VI-des-contraventions — titre-IV-des-contraventions-contre-la-nation-l-etat-ou-la-pa"
-version_du: 2026-07-01
+version_du: 2026-08-26
 articles: 32
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070719/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
