@@ -2,7 +2,7 @@
 code: "Code de la mutualité"
 cid_texte: LEGITEXT000006074067
 section: "partie-reglementaire-decrets-simples — livre-IV-relations-avec-l-etat-et-les-au — titre-Ier-organes-administratifs-de-la-mutualite"
-version_du: 2026-06-19
+version_du: 2026-08-20
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074067/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

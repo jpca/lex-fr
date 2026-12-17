@@ -2,7 +2,7 @@
 code: "Code de la mutualité"
 cid_texte: LEGITEXT000006074067
 section: "partie-reglementaire-decrets-en-conseil — livre-IV-relations-avec-l-etat-et-les-au — titre-III-fonds-de-garantie-contre-la-defaillance-des-mutuel"
-version_du: 2026-06-19
+version_du: 2026-08-20
 articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074067/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code de la mutualité"
 cid_texte: LEGITEXT000006074067
 section: "partie-legislative — livre-IV-relations-avec-l-etat-et-les-au — titre-II-incitation-a-l-action-mutualiste"
-version_du: 2026-06-19
+version_du: 2026-08-20
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074067/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

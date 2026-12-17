@@ -2,7 +2,7 @@
 code: "Code de la mutualité"
 cid_texte: LEGITEXT000006074067
 section: "partie-reglementaire-decrets-en-conseil — livre-III-ouverture-des-services-des-mut — titre-II-champ-d-intervention"
-version_du: 2026-06-19
+version_du: 2026-08-20
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074067/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
