@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-III-la-formation-professionnelle — titre-II-dispositifs-de-formation-professionnelle-continue"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -477,25 +477,6 @@ Un décret détermine les conditions d'application du présent article.
 
 > LOI n°2025-989 du 24 octobre 2025 - art. 13 (V)
 
-##### Article L6323-17-8
-
-Un décret en Conseil d'Etat détermine les modalités d'application des articles L. 6323-17-5-1, L. 6323-17-5-2 et L. 6323-17-7, notamment :
-
-1° Les règles relatives à la constitution, aux attributions et au fonctionnement de l'instance paritaire nationale ;
-
-2° Les conditions dans lesquelles l'agrément de l'association paritaire nationale peut être accordé, refusé ou retiré ;
-
-3° Les conditions dans lesquelles un administrateur provisoire peut être nommé en cas de dysfonctionnement répété ou de défaillance de l'instance paritaire nationale ;
-
-4° Les règles applicables aux excédents financiers dont est susceptible de disposer l'instance paritaire nationale et les conditions de reversement de ces fonds à France compétences.
-
-**Notes :**
-
-> Conformément au II de l'article 13 de la loi n° 2025-989 du 24 octobre 2025, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur le 1er janvier 2026.
->
-
-> LOI n°2025-989 du 24 octobre 2025 - art. 13 (V)
-
 ##### Article L6323-17-7
 
 I.-L'agrément prévu à l'article L. 6323-17-5-1 est accordé à l'instance paritaire nationale mentionnée au même article L. 6323-17-5-1 en fonction :
@@ -511,6 +492,25 @@ I.-L'agrément prévu à l'article L. 6323-17-5-1 est accordé à l'instance par
 II.-En cas de refus d'agrément par l'autorité administrative, celle-ci émet des recommandations permettant de satisfaire les critères mentionnés au I du présent article. A compter de la notification de ces recommandations, les organisations syndicales de salariés et les organisations professionnelles d'employeurs concernées disposent d'un délai de deux mois pour apporter les mesures correctrices et les transmettre à l'autorité administrative.
 
 III.-A défaut d'agrément ou en cas de dysfonctionnement répété ou de défaillances de l'instance paritaire nationale, l'autorité administrative désigne un administrateur provisoire.
+
+**Notes :**
+
+> Conformément au II de l'article 13 de la loi n° 2025-989 du 24 octobre 2025, ces dispositions, dans leur rédaction issue de ladite loi, entrent en vigueur le 1er janvier 2026.
+>
+
+> LOI n°2025-989 du 24 octobre 2025 - art. 13 (V)
+
+##### Article L6323-17-8
+
+Un décret en Conseil d'Etat détermine les modalités d'application des articles L. 6323-17-5-1, L. 6323-17-5-2 et L. 6323-17-7, notamment :
+
+1° Les règles relatives à la constitution, aux attributions et au fonctionnement de l'instance paritaire nationale ;
+
+2° Les conditions dans lesquelles l'agrément de l'association paritaire nationale peut être accordé, refusé ou retiré ;
+
+3° Les conditions dans lesquelles un administrateur provisoire peut être nommé en cas de dysfonctionnement répété ou de défaillance de l'instance paritaire nationale ;
+
+4° Les règles applicables aux excédents financiers dont est susceptible de disposer l'instance paritaire nationale et les conditions de reversement de ces fonds à France compétences.
 
 **Notes :**
 

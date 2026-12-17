@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-II-dispositions-applicables-aux-li — titre-II-obligations-de-l-employeur-pour-l-utilisation-des-l"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

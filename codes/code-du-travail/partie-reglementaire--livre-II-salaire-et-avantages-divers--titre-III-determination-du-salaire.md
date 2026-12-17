@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-salaire-et-avantages-divers — titre-III-determination-du-salaire"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 30
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -57,9 +57,12 @@ Cette évaluation peut être prise en compte pour l'application des articles L. 
 #### Article D3231-3
 
 Le salaire minimum de croissance applicable aux jeunes travailleurs de moins de dix-huit ans comporte un abattement fixé à :
- 1° 20 % Avant dix-sept ans ;
- 2° 10 % Entre dix-sept et dix-huit ans.
- Cet abattement est supprimé pour les jeunes travailleurs justifiant de six mois de pratique professionnelle dans la branche d'activité dont ils relèvent.
+
+1° 20 % Avant dix-sept ans ;
+
+2° 10 % Entre dix-sept et dix-huit ans.
+
+Cet abattement est supprimé pour les jeunes travailleurs justifiant de six mois de pratique professionnelle dans la branche d'activité dont ils relèvent.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R141-1 (Ab)
 

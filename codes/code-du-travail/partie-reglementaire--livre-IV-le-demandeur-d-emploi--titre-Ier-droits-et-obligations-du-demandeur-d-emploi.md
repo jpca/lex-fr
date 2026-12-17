@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-IV-le-demandeur-d-emploi — titre-Ier-droits-et-obligations-du-demandeur-d-emploi"
-version_du: 2026-11-01
-articles: 34
+version_du: 2026-11-06
+articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -359,6 +359,14 @@ Il est mis fin à la suspension du revenu de remplacement si la personne procèd
 La durée de suspension et la part du revenu de remplacement concernée sont fixées en tenant compte des éventuelles démarches accomplies par le demandeur d'emploi en vue d'élaborer ou d'actualiser le contrat d'engagement et de ses réponses aux sollicitations de son conseiller-référent.
 
 > Décret n°2025-478 du 30 mai 2025 - art. 3 · Code du travail - art. R311-3-5 al 9 (Ab)
+
+#### Article R5412-3
+
+Le manquement mentionné au III de l'article L. 5412-1 est, sauf motif légitime, sanctionné par la suppression en totalité du revenu de remplacement mentionné à l'article L. 5421-1 ou des allocations mentionnées aux articles L. 5131-5 et L. 5131-6 pour une durée de deux mois, et par la radiation de la personne de la liste des demandeurs d'emploi pour la même durée.
+
+En cas de réitération de ce manquement, les durées de cette suppression et de cette radiation sont portées à quatre mois.
+
+> Décret n°2025-478 du 30 mai 2025 - art. 3 · Code du travail - art. R311-3-6 (Ab)
 
 #### Article R5412-3-1
 

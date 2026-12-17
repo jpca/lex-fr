@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-V-prevention-des-risques-lies-a-ce — titre-III-batiment-et-genie-civil"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 251
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

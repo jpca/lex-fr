@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-dispositions-applicables-aux-li — titre-Ier-obligations-du-maitre-d-ouvrage-pour-la-conception"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 62
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -336,7 +336,8 @@ Les dimensions des charges susceptibles d'être transportées sont prises en com
 #### Article R4214-20
 
 Les quais de chargement comportent au moins une issue.
- Lorsque leur longueur est supérieure à 20 mètres, ils ont une issue à chaque extrémité.
+
+Lorsque leur longueur est supérieure à 20 mètres, ils ont une issue à chaque extrémité.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R235-3-15 al 1 (Ab)
 

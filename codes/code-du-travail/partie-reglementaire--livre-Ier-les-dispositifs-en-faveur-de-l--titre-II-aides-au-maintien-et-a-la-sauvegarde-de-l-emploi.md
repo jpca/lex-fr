@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-les-dispositifs-en-faveur-de-l — titre-II-aides-au-maintien-et-a-la-sauvegarde-de-l-emploi"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 82
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -805,6 +805,7 @@ Le montant total de l'allocation spéciale est égal à 65 % du salaire journali
 #### Article R5123-16
 
 Le montant de l'allocation spéciale ne peut être inférieur au montant minimum de l'allocation d'assurance chômage prévue à l'article L. 5422-3.
+
 Le montant de l'allocation journalière garantie ne peut excéder 85 % du salaire de référence.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R322-7 I al 5 (Ab)

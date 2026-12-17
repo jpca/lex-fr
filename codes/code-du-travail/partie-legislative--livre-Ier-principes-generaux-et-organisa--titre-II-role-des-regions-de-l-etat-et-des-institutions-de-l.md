@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-Ier-principes-generaux-et-organisa — titre-II-role-des-regions-de-l-etat-et-des-institutions-de-l"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 23
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -162,7 +162,7 @@ Après accord de la région, l'Etat peut organiser et financer, avec l'opérateu
 > Conformément au II de l'article 8 de la loi n° 2023-1196 du 18 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
 >
 
-> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2015-1785 du 29 décembre 2015 - art. 15 (V) · LOI n°2023-1196 du 18 décembre 2023 - art. 8 (V) · Code du travail - art. L931-11 (AbD) · Code du travail L931-11 alinéa 1 V2
+> Ordonnance n°2007-329 du 12 mars 2007 · LOI n°2015-1785 du 29 décembre 2015 - art. 15 (M) · LOI n°2023-1196 du 18 décembre 2023 - art. 8 (V) · Code du travail - art. L931-11 (AbD) · Code du travail L931-11 alinéa 1 V2
 
 ### Article L6122-3
 

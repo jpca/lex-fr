@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-Ier-les-dispositifs-en-faveur-de-l — titre-III-aides-a-l-insertion-a-l-acces-et-au-retour-a-l-emp"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 130
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1279,7 +1279,7 @@ II. ― L'emploi d'avenir est destiné en priorité aux jeunes mentionnés au I 
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article L5134-111
 
@@ -1384,7 +1384,7 @@ A titre exceptionnel, en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article L5134-119
 

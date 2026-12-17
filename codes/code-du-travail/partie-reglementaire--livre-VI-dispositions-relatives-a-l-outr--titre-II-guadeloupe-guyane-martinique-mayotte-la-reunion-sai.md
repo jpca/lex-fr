@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-VI-dispositions-relatives-a-l-outr — titre-II-guadeloupe-guyane-martinique-mayotte-la-reunion-sai"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 30
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -196,7 +196,8 @@ Les représentants des employeurs et des salariés sont nommés, après avis du 
 ##### Article R2623-10
 
 En vue de la nomination des représentants des salariés et des employeurs, les organisations représentatives soumettent au préfet des listes comportant des noms en nombre double de celui des postes à pourvoir pour chacune des sections de la commission.
- Ces noms sont choisis parmi les employeurs ou les salariés qui exercent effectivement leur activité professionnelle dans le ressort de la commission.
+
+Ces noms sont choisis parmi les employeurs ou les salariés qui exercent effectivement leur activité professionnelle dans le ressort de la commission.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R852-2 al 3 (Ab)
 
@@ -234,6 +235,7 @@ Lorsque les parties se font représenter, le représentant appartient à la mêm
 ##### Article R2623-15
 
 Lorsque l'une des parties ne comparaît pas ou ne se fait pas représenter devant la commission de conciliation, le président, après avoir constaté son absence, fixe, dans les conditions fixées à l'article L. 2522-3, une nouvelle date de réunion au cours de la séance. Il notifie cette date de réunion à la partie présente ou représentée.
+
 Il convoque la partie défaillante par lettre recommandée avec avis de réception ou remise en main propre contre décharge.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R852-5 al 3 (Ab)
@@ -241,7 +243,8 @@ Il convoque la partie défaillante par lettre recommandée avec avis de récepti
 ##### Article R2623-16
 
 Lorsqu'une partie régulièrement convoquée ne comparaît pas, sans motif légitime, à la nouvelle réunion, le président établit un procès-verbal de carence. Ce procès-verbal indique les points de désaccord précisés par la partie présente ou représentée.
- La non-comparution de la partie qui a introduit la requête de conciliation vaut renonciation à la demande.
+
+La non-comparution de la partie qui a introduit la requête de conciliation vaut renonciation à la demande.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R852-5 al 4 (Ab)
 

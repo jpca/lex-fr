@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-Ier-les-syndicats-professionnels — titre-II-representativite-syndicale"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 27
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -166,7 +166,7 @@ Par dérogation à leurs obligations relatives au secret professionnel, les cais
 
 #### Article L2122-10-4
 
-La liste électorale est établie par l'autorité compétente de l'Etat. Les électeurs sont inscrits dans deux collèges, d'une part un collège " cadres ”, d'autre part un collège " non cadres ”, en fonction des informations relatives à l'affiliation à une institution de retraite complémentaire portées sur les déclarations sociales des entreprises, dans des conditions fixées par décret en Conseil d'Etat
+La liste électorale est établie par l'autorité compétente de l'Etat. Les électeurs sont inscrits dans deux collèges, d'une part un collège "cadres", d'autre part un collège "non cadres", en fonction des informations relatives à l'affiliation à une institution de retraite complémentaire portées sur les déclarations sociales des entreprises, dans des conditions fixées par décret en Conseil d'Etat.
 
 > LOI n°2010-1215 du 15 octobre 2010 - art. 4
 

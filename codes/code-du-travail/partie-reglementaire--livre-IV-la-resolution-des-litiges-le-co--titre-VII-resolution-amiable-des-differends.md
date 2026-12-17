@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-IV-la-resolution-des-litiges-le-co — titre-VII-resolution-amiable-des-differends"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -23,7 +23,7 @@ Ces dispositions sont applicables à la transaction conclue sans qu'il ait été
 
 **Notes :**
 
-> Conformément à l'article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l'article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 21

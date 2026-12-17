@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-dividende-du-travail-interesse — titre-II-participation-aux-resultats-de-l-entreprise"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 71
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -63,7 +63,7 @@ L'accord ou la décision unilatérale de participation ou le document unilatéra
 
 Si le régime de participation est mis en place à l'initiative de l'entreprise, la décision précisant les modalités de cet assujettissement unilatéral est déposée avec le procès-verbal de la consultation du comité social et économique prévue au deuxième alinéa de l'article L. 3323-6.
 
-> Code du travail - art. R444-1-1 al 10 (Ab) · Décret n°2017-1819 du 29 décembre 2017 - art. 3
+> Décret n°2017-1819 du 29 décembre 2017 - art. 3 · Code du travail - art. R444-1-1 al 10 (Ab)
 
 ##### Article D3323-4
 
@@ -199,7 +199,7 @@ Sauf opposition du salarié concerné, la remise de cette fiche distincte peut �
 
 Chaque salarié est informé des sommes et valeurs qu'il détient au titre de la participation dans les six mois qui suivent la clôture de chaque exercice.
 
-> Code du travail - art. R442-20 al 8 (Ab) · Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R442-20 (Ab)
+> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R442-20 (Ab) · Code du travail - art. R442-20 al 8 (Ab)
 
 #### Article D3323-18
 

@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-Ier-duree-du-travail-repos-et-cong — titre-IV-conges-payes-et-autres-conges"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 176
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1179,7 +1179,7 @@ En cas de différend, le refus de l'employeur peut être directement contesté p
 > Conformément à l'article 30 de l'ordonnance n° 2019-738 du 17 juillet 2019, ces dispositions s'appliquent aux demandes introduites à compter du 1er janvier 2020.
 >
 
-> Ordonnance n°2019-738 du 17 juillet 2019 - art. 15 · Code du travail - art. L122-24-8 (AbD) · Code du travail - art. L3142-67 (V) · Code du travail - art. L3142-80 (V)
+> Ordonnance n°2019-738 du 17 juillet 2019 - art. 15 · Code du travail - art. L122-24-8 (AbD) · Code du travail - art. L3142-67 (V) · Code du travail - art. L3142-80 (M)
 
 ##### Paragraphe 2 : Champ de la négociation collective
 
@@ -1194,7 +1194,7 @@ Pour mettre en œuvre le droit à congé du salarié mentionné aux articles L. 
 
 3° Les règles selon lesquelles est déterminé, par établissement, le nombre maximal de salariés susceptibles de bénéficier de ce congé au cours d'une année.
 
-> LOI n°2021-1104 du 22 août 2021 - art. 41 · Code du travail - art. L122-24-5 (AbD) · Code du travail - art. L122-24-6 (AbD) · Code du travail - art. L3142-68 (V) · Code du travail - art. L3142-81 (V)
+> LOI n°2021-1104 du 22 août 2021 - art. 41 · Code du travail - art. L122-24-5 (AbD) · Code du travail - art. L122-24-6 (AbD) · Code du travail - art. L3142-68 (V) · Code du travail - art. L3142-81 (M)
 
 ###### Article L3142-58-1
 
@@ -1217,7 +1217,7 @@ A défaut de convention ou d'accord mentionné à l'article L. 3142-58, les disp
 
 4° Les règles selon lesquelles est déterminé, par établissement, le nombre maximal de salariés susceptibles de bénéficier de ce congé sont fixées par décret en Conseil d'Etat.
 
-> LOI n°2021-1104 du 22 août 2021 - art. 41 · Code du travail - art. L122-24-7 (AbD) · Code du travail - art. L3142-69 (V) · Code du travail - art. L3142-82 (V)
+> LOI n°2021-1104 du 22 août 2021 - art. 41 · Code du travail - art. L122-24-7 (AbD) · Code du travail - art. L3142-69 (V) · Code du travail - art. L3142-82 (M)
 
 #### Sous-section 5 : Congé de représentation
 
@@ -1229,7 +1229,7 @@ A défaut de convention ou d'accord mentionné à l'article L. 3142-58, les disp
 
 Lorsqu'un salarié est désigné représentant d'une association régie par la loi du 1er juillet 1901 relative au contrat d'association ou inscrite au registre des associations en application du code civil local applicable aux départements du Bas-Rhin, du Haut-Rhin et de la Moselle ou d'une mutuelle au sens du code de la mutualité pour siéger dans une instance, que celle-ci soit consultative ou non, instituée par une disposition législative ou réglementaire auprès d'une autorité de l'Etat ou d'une collectivité territoriale, l'employeur lui accorde le temps nécessaire pour participer aux réunions de cette instance
 
-> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-24-10 (AbD) · Code du travail - art. L3142-70 (V) · Code du travail - art. L3142-83 (V)
+> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-24-10 (AbD) · Code du travail - art. L3142-70 (V) · Code du travail - art. L3142-83 (M)
 
 ###### Article L3142-61
 
@@ -1245,7 +1245,7 @@ Le congé de représentation peut être fractionné en demi-journées.
 
  Sa durée ne peut être imputée sur la durée du congé payé annuel et est assimilée à une période de travail effectif pour la détermination des droits à congés payés ainsi que pour l'ensemble des autres droits résultant pour l'intéressé de son contrat de travail.
 
-> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-20 (AbD) · Code du travail - art. L3142-72 (V) · Code du travail - art. L3142-85 (V)
+> LOI n°2016-1088 du 8 août 2016 - art. 9 · Code du travail - art. L122-20 (AbD) · Code du travail - art. L3142-72 (V) · Code du travail - art. L3142-85 (M)
 
 ###### Article L3142-63
 
@@ -1260,7 +1260,7 @@ En cas de différend, le refus de l'employeur peut être directement contesté p
 > Conformément à l'article 30 de l'ordonnance n° 2019-738 du 17 juillet 2019, ces dispositions s'appliquent aux demandes introduites à compter du 1er janvier 2020.
 >
 
-> Ordonnance n°2019-738 du 17 juillet 2019 - art. 15 · Code du travail - art. L122-20-1 (AbD) · Code du travail - art. L3142-73 (V) · Code du travail - art. L3142-86 (V)
+> Ordonnance n°2019-738 du 17 juillet 2019 - art. 15 · Code du travail - art. L122-20-1 (AbD) · Code du travail - art. L3142-73 (V) · Code du travail - art. L3142-86 (M)
 
 ###### Article L3142-64
 

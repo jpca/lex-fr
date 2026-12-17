@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-Ier-les-dispositifs-en-faveur-de-l — titre-III-aides-a-l-insertion-a-l-acces-et-au-retour-a-l-emp"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 282
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -41,6 +41,7 @@ Les personnes mentionnées à l'article L. 5131-1 sont, notamment :
 #### Article R5131-2
 
 Les conventions mentionnées au second alinéa de l'article L. 5131-1 peuvent prévoir des aides de l'Etat.
+
 Les modalités de ces conventions et, notamment, le montant des aides sont fixées par décret.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V)

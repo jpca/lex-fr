@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-dispositions-relatives-a-l-out — titre-II-guadeloupe-guyane-martinique-mayotte-la-reunion-sai"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

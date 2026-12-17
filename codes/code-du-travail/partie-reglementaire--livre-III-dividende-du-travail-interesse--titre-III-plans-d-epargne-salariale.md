@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-III-dividende-du-travail-interesse — titre-III-plans-d-epargne-salariale"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 67
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -50,6 +50,7 @@ Le règlement du plan d'épargne d'entreprise comporte, en annexe, les critères
 ##### Article R3332-2
 
 Lorsque le plan offre plusieurs instruments de placement, son règlement précise les modalités selon lesquelles l'adhérent peut modifier l'affectation de son épargne entre ces instruments.
+
 Toutefois, le règlement du plan peut prévoir des restrictions à la faculté de modifier le choix de placement initial dans des cas qu'il définit. L'investissement des sommes qui ont bénéficié du supplément d'abondement dans les conditions prévues au deuxième alinéa de l'article L. 3332-11 ne peut être modifié.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R443-2 (Ab) · Code du travail - art. R443-2 al 2 (Ab)

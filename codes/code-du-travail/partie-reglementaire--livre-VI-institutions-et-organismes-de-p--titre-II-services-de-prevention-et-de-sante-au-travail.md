@@ -2,8 +2,8 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-VI-institutions-et-organismes-de-p — titre-II-services-de-prevention-et-de-sante-au-travail"
-version_du: 2026-11-01
-articles: 272
+version_du: 2026-11-06
+articles: 273
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -2281,6 +2281,12 @@ Par dérogation à l'alinéa précédent, lorsque la durée de conservation d'un
 >
 
 > Décret n°2022-1434 du 15 novembre 2022 - art. 1
+
+##### Article R4624-45-10
+
+L'alimentation du volet relatif à la santé au travail du dossier médical partagé prévue au quatrième alinéa de l'article L. 4624-8 du présent code et au troisième alinéa de l'article L. 1111-15 du code de la santé publique est effectuée, sous réserve du consentement de l'intéressé préalablement informé, par les seuls professionnels mentionnés au premier alinéa de l'article L. 4624-8 du présent code. Elle est réalisée dans le respect des règles de confidentialité précisées au I de l'article L. 1110-4 du code de la santé publique et dans le respect des règles d'identification électronique et d'interopérabilité définies par les référentiels mentionnés aux articles L. 1470-1 à L. 1470-5 du même code.
+
+> Décret n°2026-1145 du 8 décembre 2026 - art. 2 · Décret n°2026-1145 du 8 décembre 2026 (rectificatif)
 
 ### Section 3 : Documents et rapports
 

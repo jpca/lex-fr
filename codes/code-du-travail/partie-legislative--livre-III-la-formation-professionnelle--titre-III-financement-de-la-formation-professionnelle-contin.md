@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-III-la-formation-professionnelle — titre-III-financement-de-la-formation-professionnelle-contin"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 72
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

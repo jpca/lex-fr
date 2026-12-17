@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-V-les-conflits-collectifs — titre-II-procedure-de-reglement-des-conflits-collectifs"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -482,7 +482,8 @@ En cas d'absence ou d'empêchement du président de la Cour supérieure d'arbitr
 ##### Article R2524-6
 
 Lorsque l'un des membres de la Cour supérieure d'arbitrage vient à perdre la qualité en raison de laquelle il a été nommé, il est procédé par décret à la désignation de son successeur. Le successeur reste en fonctions jusqu'à expiration de la durée normale des fonctions du membre remplacé.
- En cas de vacance par suite de décès ou de démission, la procédure de désignation est identique.
+
+En cas de vacance par suite de décès ou de démission, la procédure de désignation est identique.
 
 > Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R525-4 (Ab)
 

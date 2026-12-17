@@ -2,7 +2,7 @@
 code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-legislative — livre-IV-le-demandeur-d-emploi — titre-II-indemnisation-des-travailleurs-prives-d-emploi"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 100
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -271,7 +271,7 @@ L'adhésion au régime d'assurance ne peut être refusée.
 
 #### Article L5422-14
 
-Les employeurs soumis à l'obligation d'assurance déclarent les rémunérations servant au calcul des contributions mentionnées aux 1° et 2° de l'article L. 5422-9
+Les employeurs soumis à l'obligation d'assurance déclarent les rémunérations servant au calcul des contributions mentionnées aux 1° et 2° de l'article L. 5422-9.
 
 Ces contributions sont dues à compter de la date d'embauche de chaque salarié.
 
