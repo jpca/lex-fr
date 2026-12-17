@@ -2,7 +2,7 @@
 code: "Code des juridictions financières"
 cid_texte: LEGITEXT000006070249
 section: "partie-reglementaire — livre-Ier-la-cour-des-comptes — titre-III-competences-et-attributions"
-version_du: 2026-01-01
+version_du: 2026-08-05
 articles: 10
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070249/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

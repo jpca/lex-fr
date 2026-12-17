@@ -2,7 +2,7 @@
 code: "Code des juridictions financières"
 cid_texte: LEGITEXT000006070249
 section: "partie-reglementaire — livre-III-cour-d-appel-financiere — titre-Ier-composition-et-organisation"
-version_du: 2026-01-01
+version_du: 2026-08-05
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070249/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
