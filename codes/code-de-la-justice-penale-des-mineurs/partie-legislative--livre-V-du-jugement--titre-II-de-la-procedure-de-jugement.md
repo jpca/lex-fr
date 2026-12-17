@@ -2,7 +2,7 @@
 code: "Code de la justice pénale des mineurs"
 cid_texte: LEGITEXT000039086952
 section: "partie-legislative — livre-V-du-jugement — titre-II-de-la-procedure-de-jugement"
-version_du: 2026-07-25
+version_du: 2026-10-03
 articles: 25
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000039086952/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

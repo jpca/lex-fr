@@ -2,7 +2,7 @@
 code: "Code de la justice pénale des mineurs"
 cid_texte: LEGITEXT000039086952
 section: "partie-reglementaire — livre-VI-l-application-et-l-execution-de — titre-II-de-l-amenagement-des-peines"
-version_du: 2026-07-25
+version_du: 2026-10-03
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000039086952/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
