@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-legislative — livre-IV-sejour-en-france — titre-III-procedure-administrative"
-version_du: 2026-08-01
+version_du: 2026-10-30
 articles: 60
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -781,7 +781,7 @@ Les modalités d'application du présent article sont précisées, en tant que d
 > Conformément au A du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions sont applicables aux impositions dont le fait générateur intervient à compter du 1er janvier 2023.
 >
 
-> Ordonnance n°2020-1733 du 16 décembre 2020 - art · LOI n°2022-1726 du 30 décembre 2022 - art. 80 (V) · Code de l'entrée et du séjour des étrangers et ... - art. L311-15 (VT)
+> Ordonnance n°2020-1733 du 16 décembre 2020 - art · LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M) · Code de l'entrée et du séjour des étrangers et ... - art. L311-15 (VT)
 
 #### Article L436-11
 
@@ -794,7 +794,7 @@ En cas de cessation d'activité du redevable, le montant dû est établi immédi
 > Conformément au A du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions sont applicables aux impositions dont le fait générateur intervient à compter du 1er janvier 2023.
 >
 
-> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (V)
+> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M)
 
 #### Article L436-12
 
@@ -805,4 +805,4 @@ Le redevable de la taxe prévue à l'article L. 436-10 tient un état récapitul
 > Conformément au A du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions sont applicables aux impositions dont le fait générateur intervient à compter du 1er janvier 2023.
 >
 
-> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (V)
+> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M)

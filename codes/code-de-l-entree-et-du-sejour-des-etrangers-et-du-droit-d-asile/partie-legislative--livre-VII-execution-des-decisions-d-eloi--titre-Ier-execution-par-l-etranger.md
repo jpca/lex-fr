@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-legislative — livre-VII-execution-des-decisions-d-eloi — titre-Ier-execution-par-l-etranger"
-version_du: 2026-08-01
+version_du: 2026-10-30
 articles: 3
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

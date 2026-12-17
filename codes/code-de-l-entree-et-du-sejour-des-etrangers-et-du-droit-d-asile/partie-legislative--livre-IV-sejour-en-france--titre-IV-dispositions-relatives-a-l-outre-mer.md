@@ -2,7 +2,7 @@
 code: "Code de l'entrée et du séjour des étrangers et du droit d'asile"
 cid_texte: LEGITEXT000006070158
 section: "partie-legislative — livre-IV-sejour-en-france — titre-IV-dispositions-relatives-a-l-outre-mer"
-version_du: 2026-08-01
+version_du: 2026-10-30
 articles: 30
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070158/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -107,7 +107,7 @@ Les articles L. 436-10 à L. 436-13 sont applicables à Saint-Pierre-et-Miquelon
 > Conformément au A du IX de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022, ces dispositions sont applicables aux impositions dont le fait générateur intervient à compter du 1er janvier 2023.
 >
 
-> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (V)
+> LOI n°2022-1726 du 30 décembre 2022 - art. 80 (M)
 
 ### Section 2 : Dispositions particulières à Mayotte
 
