@@ -55,7 +55,7 @@ Les projets d'aliénation ou de transfert de gestion sont soumis à l'avis d'une
 > Conformément à l'annexe I du décret n° 2015-572 du 27 mai 2015, les Commissions des cinquante pas géométriques sont renouvelées pour une durée de cinq ans à compter du 8 juin 2015.
 >
 
-> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R168, alinéa 1 (V)
+> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R168, alinéa 1 (M)
 
 ### Article D5111-6
 
@@ -76,7 +76,7 @@ Le président peut inviter aux séances de la commission, avec voix consultative
 > Conformément à l'annexe I du décret n° 2015-572 du 27 mai 2015, les Commissions des cinquante pas géométriques sont renouvelées pour une durée de cinq ans à compter du 8 juin 2015.
 >
 
-> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R168, alinéa 2 à 6 (V)
+> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R168, alinéa 2 à 6 (M)
 
 ### Article R5111-7
 

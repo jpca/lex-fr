@@ -3,7 +3,7 @@ code: "Code général de la propriété des personnes publiques"
 cid_texte: LEGITEXT000006070299
 section: "partie-legislative — livre-Ier-biens-relevant-du-domaine-publ — titre-III-protection-du-domaine-public"
 version_du: 2026-09-01
-articles: 37
+articles: 36
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070299/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -230,12 +230,6 @@ Les atteintes à l'intégrité ou à l'utilisation du domaine public ferroviaire
 
 ##### Paragraphe 4 : Domaine public aéronautique
 
-
-###### Article L2132-13
-
-Les atteintes à l'intégrité du domaine public aéronautique sont fixées à l'article L. 282-14 du code de l'aviation civile.
-
-> Ordonnance 2006-460 2006-04-21 JORF 22 avril 2006
 
 ###### Article L2132-13
 

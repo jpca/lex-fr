@@ -427,7 +427,7 @@ En cas de partage égal des voix, celle du président est prépondérante. Le pr
 > Conformément à l'annexe I du décret n° 2015-572 du 27 mai 2015, les Commissions chargées d'émettre un avis sur les projets de concession et de cession de terres du domaine privé de l'Etat en Guyane sont renouvelées pour une durée de cinq ans à compter du 8 juin 2015.
 >
 
-> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R170-55 (V)
+> DÉCRET n°2014-930 du 19 août 2014 - art · Code du domaine de l'Etat - art. R170-55 (M)
 
 ### Article R5142-11
 
