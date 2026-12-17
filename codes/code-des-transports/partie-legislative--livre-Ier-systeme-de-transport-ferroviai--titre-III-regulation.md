@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-Ier-systeme-de-transport-ferroviai — titre-III-regulation"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 33
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

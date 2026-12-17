@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-reglementaire-arretes — livre-III-les-ports-maritimes — titre-III-police-des-ports-maritimes"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 152
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -855,7 +855,7 @@ La sensibilisation du personnel d'une installation portuaire non chargé de tâc
 
 Elle est délivrée par l'exploitant de l'installation portuaire ou, pour son compte, par l'autorité portuaire, notamment par l'intermédiaire de l'agent de sûreté du port, ou par un organisme de formation en sûreté portuaire agréé, au titre de la première demande de délivrance d'un titre d'accès permanent.
 
-> Arrêté du 29 juin 2026 - art. 3 · Code des transports - art. A5332-200 (T) · Code des transports - art. A5332-202 (V)
+> Arrêté du 29 juin 2026 - art. 3 · Code des transports - art. A5332-200 (T) · Code des transports - art. A5332-202 (M)
 
 ##### Article A5332-202
 

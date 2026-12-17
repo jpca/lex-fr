@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "livre-Ier-le-transport-routier-de-person — titre-Ier-les-transports-publics-collectifs — annexes"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

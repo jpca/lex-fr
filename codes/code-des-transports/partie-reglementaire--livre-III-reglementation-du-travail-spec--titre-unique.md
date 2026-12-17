@@ -2,8 +2,8 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-reglementaire — livre-III-reglementation-du-travail-spec — titre-unique"
-version_du: 2026-09-22
-articles: 120
+version_du: 2026-11-04
+articles: 123
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -190,9 +190,13 @@ Dans les entreprises et établissements qui appliquent un dispositif d'aménagem
 
 ###### Article R3312-15
 
-La durée du travail des personnels de conduite exécutant des transports routiers de personnes soumis aux règlements (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route et (UE) n° 165/2014 du Parlement européen et du Conseil du 4 février 2014 relatif aux tachygraphes dans les transports routiers est enregistrée, attestée et contrôlée.
+La durée du travail des personnels de conduite exécutant des transports routiers de personnes soumis aux règlements (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route et (UE) n° 165/2014 du Parlement européen et du Conseil du 4 février 2014 relatif aux tachygraphes dans les transports routiers est enregistrée, attestée et contrôlée :
 
-> Décret n°2003-1242 du 22 décembre 2003 - art. 10, alinéas 2 à 4, paragraphe II (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art · Décret n°2021-753 du 10 juin 2021 - art. 1
+1° En cas de conduite d'un véhicule équipé d'un appareil de contrôle de type tachygraphe analogique, tel que défini par l'article 2, paragraphe g du règlement (UE) n° 165/2014 du 4 février 2014 précité, au moyen de la feuille d'enregistrement de l'appareil et conformément aux dispositions de l'annexe I de ce règlement ;
+
+2° En cas de conduite d'un véhicule équipé d'un appareil de contrôle de type tachygraphe numérique, tel que défini par l'article 2, paragraphe h du règlement (UE) n° 165/2014 du 4 février 2014 précité, au moyen des données électroniques enregistrées dans les mémoires de la carte personnelle du conducteur ainsi que de l'unité véhicule de l'appareil, et téléchargées de manière continue et régulière sur un support de sauvegarde, conformément aux dispositions de ce règlement.
+
+> Décret n°2003-1242 du 22 décembre 2003 - art. 10, alinéas 2 à 4, paragraphe II (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art · Décret n°2026-1170 du 11 décembre 2026 - art. 1
 
 ###### Article R3312-16
 
@@ -216,17 +220,27 @@ Les dispositions des articles R. 3312-15 à R. 3312-17 sont également applicabl
 
 > Décret n°2003-1242 du 22 décembre 2003 - art. 10, alinéa 11, paragraphe II (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
 
-###### Article R3312-19
+###### Article R3312-19-1
 
-La durée du travail des personnels roulants assurant des transports routiers non soumis aux règlements (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route et (CEE) n° 3821/85 du Conseil du 20 décembre 1985 concernant l'appareil de contrôle dans le domaine des transports par route est enregistrée, attestée et contrôlée au moyen :
+Les personnels de conduite utilisant le livret individuel de contrôle pour enregistrer leurs temps de travail y reportent manuellement les durées du travail réalisées antérieurement lorsque cette durée a été enregistrée au moyen d'un tachygraphe.
 
-1° De l'horaire de service, pour les services de transports interurbains de voyageurs à horaire fixe et ramenant chaque jour les salariés intéressés à leur établissement d'attache ;
+Les personnels de conduite utilisant le tachygraphe pour enregistrer leurs temps de travail y reportent manuellement les durées du travail réalisées antérieurement, lorsque cette durée a été enregistrée au moyen du livret individuel de contrôle, dans les conditions prévues au paragraphe 5 de l'article 6 du règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route.
 
-2° Dans les autres cas, d'un livret individuel de contrôle dont les feuillets doivent être remplis quotidiennement par les intéressés pour y faire mention de la durée des différents travaux. La durée du travail ainsi enregistrée au moyen des feuillets quotidiens du livret individuel de contrôle fait l'objet, pour chaque salarié concerné, d'un récapitulatif hebdomadaire et mensuel établi par l'employeur. Le format ainsi que les mentions du livret et des récapitulatifs sont définis par arrêté du ministre chargé des transports. Cet arrêté prévoit les conditions dans lesquelles ce livret peut être présenté sous format électronique et précise les modalités selon lesquelles les données du livret présenté sous ce format sont traitées par les agents mentionnés à l'article L. 3315-1.
+Les modalités de ces reports sont déterminées par arrêté du ministre chargé des transports.
 
-L'horaire de service ou le livret individuel de contrôle est détenu à bord du moyen de transport avec lequel est assuré le service et peut être présenté à tout moment aux agents de contrôle mentionnés à l'article L. 3315-1.
+> Décret n°2026-1170 du 11 décembre 2026 - art. 1
 
-> Décret n°2003-1242 du 22 décembre 2003 - art. 10, alinéas 12 à 15, paragraphe III (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art · Décret n°2021-753 du 10 juin 2021 - art. 1
+###### Article R3312-19-2
+
+L'ensemble des moyens d'enregistrement de la durée de travail utilisés au cours des cinquante-six derniers jours et de la journée en cours est détenu à bord du moyen de transport avec lequel est assuré le service.
+
+L'employeur s'assure que les conducteurs utilisant le livret individuel de contrôle, le tachygraphe numérique ou l'horaire de service sont en mesure de présenter sans délai, sur requête des agents de contrôle habilités, les enregistrements ou données relatifs à leurs temps de travail correspondant à la journée en cours ainsi qu'aux cinquante-six jours précédents.
+
+Pour l'exercice de leurs compétences respectives, les agents mentionnés à l'article L. 3315-1 du présent code et au 4° de l'article L. 8271-1-2 du code du travail ont accès à l'ensemble des moyens d'enregistrement des temps de travail et des données qu'ils enregistrent.
+
+Les modalités de présentation de l'horaire de service, du livret individuel de contrôle, des données collectées à partir de la carte de conducteur et du tachygraphe numérique à ces agents, ainsi que les conditions dans lesquelles ils traitent les données, sont définies par arrêté du ministre chargé des transports.
+
+> Décret n°2026-1170 du 11 décembre 2026 - art. 1
 
 ###### Article D3312-20
 
@@ -331,12 +345,6 @@ En dehors des services de permanence, ce taux est fixé à 90 %.
 La durée hebdomadaire moyenne de travail des personnels des entreprises de transport sanitaire, comptée heure pour heure, ne peut excéder quarante-six heures sur une période quelconque de trois mois consécutifs ou, dans les conditions prévues à l'article L. 1321-3, de quatre mois consécutifs.
 
 > Décret n°2009-32 du 9 janvier 2009 - art. 4 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
-
-##### Article R3312-33
-
-La durée hebdomadaire de service des personnels ambulanciers roulants des entreprises de transport sanitaire est décomptée au moyen de feuilles de route hebdomadaires individuelles.
-
-> Décret n°2003-1242 du 22 décembre 2003 - art. 13 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
 
 ### Section 3 : Entreprises de transport routier de marchandises
 
@@ -657,17 +665,27 @@ La durée du temps de service est contrôlée, dans l'établissement d'attache d
 
 > Décret n°83-40 du 26 janvier 1983 - art. 10, paragraphe 2-1, alinéas 10 et 11 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
 
-###### Article R3312-58
+###### Article R3312-58-1
 
-La durée du travail des personnels de conduite exécutant des transports routiers de marchandises ou de déménagement non soumis aux règlements (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route et (UE) n° 165/2014 du Parlement européen et du Conseil du 4 février 2014 relatif aux tachygraphes dans les transports routiers et des personnels roulants des transports routiers de marchandises ou de déménagement autres que les personnels de conduite est enregistrée, attestée et contrôlée au moyen :
+Les personnels de conduite utilisant le livret individuel de contrôle pour enregistrer leurs temps de travail y reportent manuellement les durées du travail réalisées antérieurement lorsque cette durée a été enregistrée au moyen d'un tachygraphe.
 
-1° De l'horaire de service, pour les services de transports de marchandises à horaire fixe et ramenant chaque jour les salariés intéressés à leur établissement d'attache ;
+Les personnels de conduite utilisant le tachygraphe pour enregistrer leurs temps de travail y reportent manuellement les durées du travail réalisées antérieurement, lorsque cette durée a été enregistrée au moyen du livret individuel de contrôle, dans les conditions prévues au paragraphe 5 de l'article 6 du règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route.
 
-2° Dans les autres cas, d'un livret individuel de contrôle dont les feuillets doivent être remplis quotidiennement par les intéressés pour y faire mention de la durée des différents travaux assurés ; la durée du temps passé au service de l'employeur ainsi enregistrée au moyen des feuillets quotidiens du livret individuel de contrôle fait l'objet, pour chaque salarié intéressé, d'un récapitulatif hebdomadaire, mensuel, trimestriel ou, le cas échéant, par quadrimestre si le quadrimestre a été retenu comme période de référence par convention ou accord collectif étendu ou convention ou accord d'entreprise ou d'établissement, établi par l'employeur. Le format ainsi que les mentions du livret et des récapitulatifs sont définis par arrêté du ministre chargé des transports. Cet arrêté prévoit les conditions dans lesquelles ce livret peut être présenté sous format électronique et précise les modalités selon lesquelles les données du livret présenté sous ce format sont traitées par les agents mentionnés à l'article L. 3315-1.
+Les modalités de ces reports sont déterminées par arrêté du ministre chargé des transports.
 
-L'horaire de service ou le livret individuel de contrôle est détenu à bord du moyen de transport avec lequel est assuré le service et peut être présenté à tout moment aux agents de contrôle mentionnés à l'article L. 3315-1.
+> Décret n°2026-1170 du 11 décembre 2026 - art. 1
 
-> Décret n°83-40 du 26 janvier 1983 - art. 10, paragraphe 2-2 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art · Décret n°2021-753 du 10 juin 2021 - art. 1
+###### Article R3312-58-2
+
+L'ensemble des moyens d'enregistrement de la durée de travail utilisés au cours des cinquante-six derniers jours et de la journée en cours est détenu à bord du moyen de transport avec lequel est assuré le service.
+
+L'employeur s'assure que les conducteurs utilisant le livret individuel de contrôle ou le tachygraphe numérique sont en mesure de présenter sans délai, sur requête des agents de contrôle habilités, les enregistrements ou données relatifs à leurs temps de travail correspondant à la journée en cours ainsi qu'aux cinquante-six jours précédents.
+
+Pour l'exercice de leurs compétences respectives, les agents mentionnés à l'article L. 3315-1 du présent code et au 4° de l'article L. 8271-1-2 du code du travail ont accès à l'ensemble des moyens d'enregistrement des temps de travail et des données qu'ils enregistrent.
+
+Les modalités de présentation du livret individuel de contrôle et des données collectées à partir de la carte de conducteur et du tachygraphe numérique à ces agents ainsi que les conditions dans lesquelles ils traitent les données sont définies par arrêté du ministre chargé des transports.
+
+> Décret n°2026-1170 du 11 décembre 2026 - art. 1
 
 ###### Article D3312-59
 
@@ -1216,12 +1234,53 @@ L'amende est prononcée autant de fois qu'il y a de salariés concernés par l'i
 
 > Décret n°2012-921 du 26 juillet 2012 - art. 1 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
 
+##### Article R3315-4-1
+
+Est puni de l'amende prévue pour les contraventions de la 4e classe le fait de contrevenir aux dispositions prévues par l'article L. 3312-2.
+
+> Décret n°2026-1170 du 11 décembre 2026 - art. 3
+
 ##### Article R3315-5
 
-Est puni de l'amende prévue pour les contraventions de la 4e classe le fait de contrevenir aux dispositions du chapitre II, relatives à la durée du travail du personnel des entreprises de transport routier à l'exception des articles R. 3312-48 à R. 3312-50.
-L'amende est prononcée autant de fois qu'il y a de salariés concernés par l'infraction.
+Est puni d'une amende prévue pour les contraventions de la 4e classe, dans les conditions prévues à l'article R. 3315-5-1, le fait de contrevenir aux obligations d'enregistrement et de contrôle de la durée du travail des personnels non soumis au règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route, prévues aux articles R. 3312-19 à R. 3312-19-2, R. 3312-33 et R. 3312-58 à R. 3312- 58-2.
 
-> Décret n°83-40 du 26 janvier 1983 - art. 11, alinéas 3 et 4 (Ab) · Décret n°2003-1242 du 22 décembre 2003 - art. 14 (Ab) · Décret n°2016-1550 du 17 novembre 2016 - art
+Est puni d'une amende prévue pour les contraventions de la 4e classe le fait de contrevenir aux autres dispositions du chapitre II relatives à la durée du travail du personnel des entreprises de transport routier, à l'exception des articles R. 3312-48 à R. 3312-50. L'amende est prononcée autant de fois qu'il y a de salariés concernés par l'infraction.
+
+> Décret n°83-40 du 26 janvier 1983 - art. 11, alinéas 3 et 4 (Ab) · Décret n°2003-1242 du 22 décembre 2003 - art. 14 (Ab) · Décret n°2026-1170 du 11 décembre 2026 - art. 3
+
+##### Article R3315-5-1
+
+Sont punis de l'amende prévue pour les contraventions de la 4e classe :
+
+1° Les manquements suivants aux obligations d'enregistrement et de contrôle de la durée du travail des personnels non soumis au règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006 relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route, prévues au 1° et au a du 2° de l'article R 3312-19, aux articles R. 3312-19-1 et R. 3312-19-2, à l'article R. 3312-33, au 1° de l'article R. 3312-58 et aux articles R. 3312-58-1 et R. 3312-58-2 :
+
+a) La non-saisie des tâches réalisées dans les conditions prévues au 1° et au a du 2° de l'article R. 3312-19, à l'article R. 3312-33 et au 1° de l'article R. 3312-58 ;
+
+b) L'absence de saisie des mentions obligatoires autres que celles prévues au a, au sein du livret individuel de contrôle, de la feuille de route ou de l'horaire de service ;
+
+c) L'incapacité de présenter les informations relatives à la journée en cours ;
+
+d) L'incapacité de présenter les enregistrements ou données figurant dans le dispositif d'enregistrement de la durée du travail correspondant à l'un des cinquante-six jours précédents ;
+
+e) L'absence d'établissement du récapitulatif hebdomadaire, mensuel, trimestriel ou, le cas échéant, quadrimestriel ;
+
+f) L'incapacité de présenter le livret individuel de contrôle, la feuille de route, ou l'horaire de service ;
+
+2° Les manquements suivants aux obligations d'enregistrement et de contrôle de la durée du travail des personnels non soumis au règlement (CE) n° 561/2006 du Parlement européen et du Conseil du 15 mars 2006, prévues au b du 2° de l'article R. 3312-19, aux articles R. 3312-19-1 et R. 3312-19-2, au 2° de l'article R. 3312-58 et aux articles R. 3312-58-1 et R. 3312-58-2 :
+
+a) L'incapacité de présenter la carte de conducteur ;
+
+b) L'absence de réparation par l'entreprise d'une panne de l'appareil de contrôle par un organisme agréé ou l'absence de réparation en cours de route dans les conditions prévues par le paragraphe 1 de l'article 37 du règlement (UE) n° 165/2014 du 4 février 2014 relatif aux tachygraphes dans les transports routiers, abrogeant le règlement (CEE) n° 3821/85 du Conseil concernant l'appareil de contrôle dans le domaine des transports par route et modifiant le règlement (CE) n° 561/2006 du Parlement européen et du Conseil relatif à l'harmonisation de certaines dispositions de la législation sociale dans le domaine des transports par route ;
+
+c) L'absence de numéro de carte de conducteur ou de permis de conduire sur la feuille provisoire ;
+
+d) L'incapacité de présenter un outil de décompte du temps de travail ;
+
+e) L'incapacité de présenter les enregistrements ou données figurant dans le dispositif d'enregistrement de la durée du travail correspondant à l'un des cinquante-six jours précédents ;
+
+f) L'absence d'établissement du récapitulatif hebdomadaire, mensuel, trimestriel ou, le cas échéant, quadrimestriel.
+
+> Décret n°2026-1170 du 11 décembre 2026 - art. 3
 
 ##### Article R3315-6
 

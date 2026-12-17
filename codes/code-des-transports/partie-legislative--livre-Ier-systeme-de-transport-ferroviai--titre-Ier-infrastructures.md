@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-Ier-systeme-de-transport-ferroviai — titre-Ier-infrastructures"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 50
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -142,7 +142,7 @@ La société mentionnée au I et SNCF Réseau concluent une convention en vue de
 
 IX.-Un décret en Conseil d'Etat précise les conditions d'application du présent article.
 
-> Loi n°2006-10 du 5 janvier 2006 - art. 22 (Ab), alinéa 12, paragraphe V · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V) · Ordonnance n°2019-552 du 3 juin 2019 - art. 12
+> Loi n°2006-10 du 5 janvier 2006 - art. 22 (Ab), alinéa 12, paragraphe V · Ordonnance n°2019-552 du 3 juin 2019 - art. 12 · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)
 
 ##### Article L2111-3-1
 

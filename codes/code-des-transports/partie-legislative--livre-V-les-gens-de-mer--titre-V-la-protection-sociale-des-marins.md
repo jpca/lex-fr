@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-V-les-gens-de-mer — titre-V-la-protection-sociale-des-marins"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 75
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -436,7 +436,7 @@ Le deuxième alinéa du présent article n'est pas applicable au marin titulaire
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V) · Code des pensions de retraite des marins frança... - art. L31 (Ab) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M) · Code des pensions de retraite des marins frança... - art. L31 (Ab) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)
 
 #### Article L5552-39
 

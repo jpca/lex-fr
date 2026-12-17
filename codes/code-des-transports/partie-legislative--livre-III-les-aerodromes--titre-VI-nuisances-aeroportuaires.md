@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-III-les-aerodromes — titre-VI-nuisances-aeroportuaires"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 29
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -63,7 +63,7 @@ Les modalités d'application du présent article sont déterminées par arrêté
 > Conformément au second alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent applicables aux contrats en vigueur le 30 décembre 2021 par lesquels l'Etat a confié l'exploitation d'un aérodrome à un tiers.
 >
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ## Article L6360-4
 
@@ -78,7 +78,7 @@ Ce solde est réparti dans les conditions fixées par arrêté conjoint des mini
 > Conformément au second alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent applicables aux contrats en vigueur le 30 décembre 2021 par lesquels l'Etat a confié l'exploitation d'un aérodrome à un tiers.
 >
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ## Chapitre Ier : Autorité de contrôle des nuisances aéroportuaires
 

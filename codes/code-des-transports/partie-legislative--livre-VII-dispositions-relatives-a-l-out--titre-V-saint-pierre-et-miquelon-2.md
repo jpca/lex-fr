@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-V-saint-pierre-et-miquelon-2"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -117,13 +117,13 @@ Pour l'application à Saint-Pierre-et-Miquelon de l'article L. 6223-4, les mots 
 
 Pour l'application à Saint-Pierre-et-Miquelon de l'article L. 6372-11, au premier alinéa, la deuxième occurrence du mot : “ à ” est remplacée par les mots : “ par les règles en vigueur en métropole en application de ”.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Article L6753-5
 
 Le chapitre VIII du titre II et le chapitre III du titre III du livre III de la présente partie ne sont pas applicables à Saint-Pierre-et-Miquelon.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ## Chapitre IV : Le transport aérien
 

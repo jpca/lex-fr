@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-II-les-principes-directeurs-de-l-o — titre-VI-autorite-de-regulation-des-transports"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 52
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-III-les-aerodromes — titre-III-controle-de-l-etat"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -111,13 +111,13 @@ Les exploitants des aérodromes ou groupements d'aérodromes présentent, sur de
 
 Lorsque les contrôles mentionnés aux articles L. 6333-1 et L. 6333-2 sont réalisés sur place, l'exploitant est informé par un avis préalable de l'identité des personnes chargées du contrôle, de la période contrôlée et de la faculté dont il dispose de se faire assister par un conseil de son choix.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Article L6333-4
 
 Les contrôles mentionnés à l'article L. 6333-3 donnent lieu à un rapport adressé à l'exploitant, qui dispose de deux mois pour faire part de ses observations.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Article L6333-5
 

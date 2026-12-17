@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-II-la-circulation-aerienne — titre-II-police-de-la-circulation-des-aeronefs"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 22
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -63,7 +63,7 @@ Les documents techniques nécessaires à la construction, à la maintenance, à 
 
 Les modalités d'application du présent chapitre sont fixées par décret en Conseil d'Etat.
 
-> Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. Annexe · Code de l'aviation civile - art. L133-5 (Ab)
+> Ordonnance n° 2010-1307 du 28 octobre 2010 - art. Annexe · Code de l'aviation civile - art. L133-5 (Ab) · Ordonnance n° 2010-1307 du 28 octobre 2010 - art. (V)
 
 ## Chapitre II : Enquêtes de sécurité relatives à un accident ou à un incident d'aviation civile
 

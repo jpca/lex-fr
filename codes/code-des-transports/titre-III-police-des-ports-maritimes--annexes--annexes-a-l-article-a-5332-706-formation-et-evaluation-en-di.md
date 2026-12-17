@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "titre-III-police-des-ports-maritimes — annexes — annexes-a-l-article-a-5332-706-formation-et-evaluation-en-di"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

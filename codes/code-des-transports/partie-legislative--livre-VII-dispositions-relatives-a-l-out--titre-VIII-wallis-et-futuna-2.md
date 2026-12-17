@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-VIII-wallis-et-futuna-2"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -418,7 +418,7 @@ Pour l'application dans les îles Wallis et Futuna de l'article L. 6372-11, au p
 
 Les articles L. 6360-1 à L. 6360-4, L. 6361-5 et L. 6361-6 sont applicables à Wallis-et-Futuna dans leur rédaction résultant de l'ordonnance n° 2021-1843 du 22 décembre 2021 et de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ## Chapitre IV : Le transport aérien
 

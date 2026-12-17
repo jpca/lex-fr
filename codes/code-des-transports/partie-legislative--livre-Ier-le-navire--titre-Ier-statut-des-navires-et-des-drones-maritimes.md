@@ -2,7 +2,7 @@
 code: "Code des transports"
 cid_texte: LEGITEXT000023086525
 section: "partie-legislative — livre-Ier-le-navire — titre-Ier-statut-des-navires-et-des-drones-maritimes"
-version_du: 2026-09-22
+version_du: 2026-11-04
 articles: 105
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000023086525/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -490,7 +490,7 @@ Ces majorations sont affectées dans les mêmes conditions que la taxe à laquel
 > Conformément au premier alinéa du A du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, ces dispositions s'appliquent à compter du 1er janvier 2022.
 >
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ## Chapitre II bis : Jaugeage des navires
 
