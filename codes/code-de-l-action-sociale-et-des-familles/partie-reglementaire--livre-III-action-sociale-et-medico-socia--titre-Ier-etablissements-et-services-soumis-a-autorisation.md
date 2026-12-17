@@ -10096,7 +10096,7 @@ Les organismes locaux de sécurité sociale consultés en application du IX de l
 ###### Sous-paragraphe 1 : Dispositions générales
 
 
-###### Article R312-193-5
+###### Article R314-193-5
 
 Le budget du groupement d'intérêt public ou du groupement de coopération sociale ou médico-sociale est voté en équilibre.
 
@@ -10112,7 +10112,7 @@ Lorsque le groupement est soumis aux règles de la comptabilité privée, le ré
 
 > Décret n°2025-1394 du 29 décembre 2025 - art. 1 · Décret n°2025-1394 du 29 décembre 2025 - art. 2 · Code de l'action sociale et des familles - art. R312-194-13 (T)
 
-###### Article R312-193-6
+###### Article R314-193-6
 
 Lorsque le groupement de coopération sociale ou médico-sociale est constitué sous la forme d'une personne morale de droit public, il est soumis au titre Ier du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
@@ -10142,7 +10142,7 @@ c) Le comptable public porte le titre d'agent comptable. Il est nommé par arrê
 
 > Décret n°2025-1394 du 29 décembre 2025 - art. 1 · Décret n°2025-1394 du 29 décembre 2025 - art. 2 · Code de l'action sociale et des familles - art. R312-194-16 (T)
 
-###### Article R312-193-7
+###### Article R314-193-7
 
 Lorsque le groupement de coopération sociale ou médico-sociale est constitué sous la forme d'une personne morale de droit privé et n'exerce pas les missions énoncées au b du 3° de l'article L. 312-7, la comptabilité du groupement est tenue et sa gestion assurée selon les règles du droit privé.
 
@@ -11251,7 +11251,7 @@ Pour les autres établissements intercommunaux et pour les établissements inter
 
 Le conseil d'administration élit un vice-président. En cas d'empêchement du président et du vice-président, la présidence est assurée par le plus ancien des membres présents ayant voix délibérative et, à ancienneté égale, par le plus âgé.
 
-> Décret n°78-612 du 23 mai 1978 - art. 12 (M) · Décret n°78-612 du 23 mai 1978 - art. 12 (Ab) · Décret n°2004-1136 du 21 octobre 2004 · Décret n°2013-938 du 18 octobre 2013 - art. 1 (VD) · Code de l'action sociale et des familles - art. R315-22 (T) · Code de l'action sociale et des familles - art. R315-22 (V)
+> Décret n°78-612 du 23 mai 1978 - art. 12 (M) · Décret n°78-612 du 23 mai 1978 - art. 12 (Ab) · Décret n°2004-1136 du 21 octobre 2004 · Décret n°2013-938 du 18 octobre 2013 - art. 1 (VD) · Code de l'action sociale et des familles - art. R315-22 (M) · Code de l'action sociale et des familles - art. R315-22 (T)
 
 ##### Article R315-17
 
