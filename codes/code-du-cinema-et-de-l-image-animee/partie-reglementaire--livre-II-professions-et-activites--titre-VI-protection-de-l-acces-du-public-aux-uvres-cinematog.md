@@ -2,7 +2,7 @@
 code: "Code du cinéma et de l'image animée"
 cid_texte: LEGITEXT000020908868
 section: "partie-reglementaire — livre-II-professions-et-activites — titre-VI-protection-de-l-acces-du-public-aux-uvres-cinematog"
-version_du: 2026-09-01
+version_du: 2026-11-01
 articles: 20
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000020908868/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

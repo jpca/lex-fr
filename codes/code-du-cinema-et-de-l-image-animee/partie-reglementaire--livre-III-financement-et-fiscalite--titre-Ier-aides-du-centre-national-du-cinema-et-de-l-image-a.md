@@ -2,7 +2,7 @@
 code: "Code du cinéma et de l'image animée"
 cid_texte: LEGITEXT000020908868
 section: "partie-reglementaire — livre-III-financement-et-fiscalite — titre-Ier-aides-du-centre-national-du-cinema-et-de-l-image-a"
-version_du: 2026-09-01
+version_du: 2026-11-01
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000020908868/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
