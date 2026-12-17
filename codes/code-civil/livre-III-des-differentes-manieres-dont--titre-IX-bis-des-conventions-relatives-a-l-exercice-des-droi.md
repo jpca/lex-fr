@@ -2,7 +2,7 @@
 code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-III-des-differentes-manieres-dont — titre-IX-bis-des-conventions-relatives-a-l-exercice-des-droi"
-version_du: 2026-06-27
+version_du: 2026-07-29
 articles: 18
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -103,7 +103,7 @@ Le gérant répond, comme un mandataire, des fautes qu'il commet dans sa gestion
 
 Chaque indivisaire peut exiger la communication de tous les documents relatifs à la gestion. Le gérant doit, une fois par an, rendre compte de sa gestion aux indivisaires. A cette occasion, il indique par écrit les bénéfices réalisés et les pertes encourues ou prévisibles.
 
-Chaque indivisaire est tenu de participer aux dépenses de conservation des biens indivis. A défaut d'accord particulier, les articles 815-9,815-10 et 815-11 du présent code sont applicables à l'exercice du droit d'usage et de jouissance, ainsi qu'à la répartition des bénéfices et des pertes.
+Chaque indivisaire est tenu de participer aux dépenses de conservation des biens indivis. A défaut d'accord particulier, les articles 815-9, 815-10 et 815-11 du présent code sont applicables à l'exercice du droit d'usage et de jouissance, ainsi qu'à la répartition des bénéfices et des pertes.
 
 > Loi 76-1286 1976-12-31 · Loi n°76-1286 du 31 décembre 1976 - art. 12 () JORF 1er janvier 1977 en vigueur le 1er juillet 1977 · Loi n°76-1286 du 31 décembre 1976 - art. 19 (V)
 

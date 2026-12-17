@@ -2,7 +2,7 @@
 code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-IV-des-suretes — titre-II-des-suretes-reelles"
-version_du: 2026-06-27
+version_du: 2026-07-29
 articles: 172
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -170,7 +170,7 @@ Outre celles prévues par des lois spéciales, les créances privilégiées sur 
 > Conformément à l’article 37 de l’ordonnance n° 2021-1192 du 15 septembre 2021, ces dispositions entrent en vigueur le 1er janvier 2022.
 >
 
-> Ordonnance n°2021-1192 du 15 septembre 2021 - art. 7 · Code civil - art. 2102 (T) · Loi 1804-03-19
+> Loi 1804-03-19 · Ordonnance n°2021-1192 du 15 septembre 2021 - art. 7 · Code civil - art. 2102 (T)
 
 #### Section 3 : Du classement des privilèges
 

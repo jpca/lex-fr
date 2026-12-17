@@ -2,7 +2,7 @@
 code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-III-des-differentes-manieres-dont — titre-IX-de-la-societe"
-version_du: 2026-06-27
+version_du: 2026-07-29
 articles: 76
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

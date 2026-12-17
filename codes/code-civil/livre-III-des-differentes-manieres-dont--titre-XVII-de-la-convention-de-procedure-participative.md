@@ -2,7 +2,7 @@
 code: "Code civil"
 cid_texte: LEGITEXT000006070721
 section: "livre-III-des-differentes-manieres-dont — titre-XVII-de-la-convention-de-procedure-participative"
-version_du: 2026-06-27
+version_du: 2026-07-29
 articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006070721/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
