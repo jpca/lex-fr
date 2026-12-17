@@ -2,7 +2,7 @@
 code: "Code des relations entre le public et l'administration"
 cid_texte: LEGITEXT000031366350
 section: "livre-III-l-acces-aux-documents-administ — titre-Ier-le-droit-d-acces-aux-documents-administratifs"
-version_du: 2026-01-01
+version_du: 2026-05-28
 articles: 38
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000031366350/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

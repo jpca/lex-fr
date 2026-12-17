@@ -2,7 +2,7 @@
 code: "Code des relations entre le public et l'administration"
 cid_texte: LEGITEXT000031366350
 section: "livre-II-les-actes-unilateraux-pris-par — titre-IV-la-sortie-de-vigueur-des-actes-administratifs"
-version_du: 2026-01-01
+version_du: 2026-05-28
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000031366350/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
