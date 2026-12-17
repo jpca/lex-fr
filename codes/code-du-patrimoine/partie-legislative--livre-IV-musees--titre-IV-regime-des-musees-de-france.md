@@ -2,7 +2,7 @@
 code: "Code du patrimoine"
 cid_texte: LEGITEXT000006074236
 section: "partie-legislative — livre-IV-musees — titre-IV-regime-des-musees-de-france"
-version_du: 2025-09-01
+version_du: 2026-12-06
 articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074236/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

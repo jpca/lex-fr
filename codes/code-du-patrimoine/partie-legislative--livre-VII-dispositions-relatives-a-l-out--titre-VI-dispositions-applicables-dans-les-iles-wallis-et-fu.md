@@ -2,7 +2,7 @@
 code: "Code du patrimoine"
 cid_texte: LEGITEXT000006074236
 section: "partie-legislative — livre-VII-dispositions-relatives-a-l-out — titre-VI-dispositions-applicables-dans-les-iles-wallis-et-fu"
-version_du: 2025-09-01
+version_du: 2026-12-06
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074236/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
