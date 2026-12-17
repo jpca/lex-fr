@@ -7,8 +7,8 @@ on:
     - cron: "30 22 * * *"   # flux DILA ~21h45 UTC ; 22h30Z = 23h30 Paris hiver
   workflow_dispatch:
     inputs:
-      force_full_render:
-        description: "re-rendre tous les codes avant commit"
+      full_render:
+        description: "rattrapage : re-rendre tous les codes (commits par code)"
         type: boolean
         default: false
 
@@ -26,6 +26,10 @@ jobs:
   mirror:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      # le pipeline authentifie ses pushes via une variable d'env ; sur les
+      # runners il n'y a pas de .env -> on lui donne le jeton du run
+      GITHUB_JPCA_LEXFR_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -55,9 +59,13 @@ jobs:
           fi
       - name: update (flux + rendu + commits + push)
         id: upd
+        env:
+          FULL: ${{ github.event.inputs.full_render }}
         run: |
           cd "$LEXFR_DATA/repo"
-          python3 pipeline/lexfr_pipeline.py update >/tmp/digest.txt 2>>"$LEXFR_DATA/run.log" || \
+          ARGS=""
+          [ "$FULL" = "true" ] && ARGS="--full"
+          python3 pipeline/lexfr_pipeline.py update $ARGS >/tmp/digest.txt 2>>"$LEXFR_DATA/run.log" || \
             { echo "ALERTE lex-fr: update a échoué"; tail -5 "$LEXFR_DATA/run.log"; exit 1; }
           DIGEST=$(tr '\n' ' ' < /tmp/digest.txt)
           echo "digest=${DIGEST}" >> "$GITHUB_OUTPUT"
