@@ -2,7 +2,7 @@
 code: "Code des pensions de retraite des marins français du commerce, de pêche ou de plaisance"
 cid_texte: LEGITEXT000006074066
 section: "partie-reglementaire-decrets-en-conseil — titre-III-versements-au-profit-de-la-caisse-de-retraites-des"
-version_du: 2022-01-31
+version_du: 2026-10-14
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074066/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
