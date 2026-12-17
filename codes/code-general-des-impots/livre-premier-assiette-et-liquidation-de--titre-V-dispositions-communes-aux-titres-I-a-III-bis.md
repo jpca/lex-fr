@@ -2,7 +2,7 @@
 code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-V-dispositions-communes-aux-titres-I-a-III-bis"
-version_du: 2026-09-01
+version_du: 2026-10-31
 articles: 35
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -932,7 +932,7 @@ b) Taxe additionnelle à la cotisation foncière des entreprises mentionnée au 
 
 c) Taxe pour frais de chambres de métiers et de l'artisanat ;
 
-d) Taxe d'enlèvement des ordures ménagères sauf dans le cas prévu au h du A ;
+d) Taxe d'enlèvement des ordures ménagères, sauf dans le cas prévu au h du A ;
 
 e) (Abrogé).
 

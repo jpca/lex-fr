@@ -2,7 +2,7 @@
 code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-premier-impots-directs-et-taxes-assimilees"
-version_du: 2026-09-01
+version_du: 2026-10-31
 articles: 967
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -3105,7 +3105,7 @@ Les entreprises sont tenues de fournir, à l'appui de la déclaration de leurs r
 > LOI n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009 art 22 VII 2 : les présentes dispositions sont applicables aux exercices ouverts à compter du 1er janvier 2011.
 >
 
-> LOI n° 2009-1674 du 30 décembre 2009 - art. 22 (V)
+> LOI n°2009-1674 du 30 décembre 2009 - art. 22 (M)
 
 ###### Article 54 sexies
 
@@ -5571,7 +5571,7 @@ VI. – L'administration peut conclure avec chaque personne établie hors de Fra
 
 VII. – Un décret fixe les modalités d'application, notamment déclaratives, du présent article.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M)
 
 ###### 5 : Exonérations et régimes spéciaux
 

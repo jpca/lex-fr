@@ -2,7 +2,7 @@
 code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-IV-enregistrement-publicite-fonciere-timbre-impot-sur"
-version_du: 2026-09-01
+version_du: 2026-10-31
 articles: 410
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -5868,7 +5868,7 @@ Sauf lorsqu'elles donnent ouverture à un droit proportionnel ou progressif, les
 > Loi 2004-1485 2004-12-30 art. 95 IV : Ces dispositions s'appliquent aux conventions conclues et actes passés à compter du 1er janvier 2006 lorsqu'ils sont obligatoirement déclarés ou soumis à la formalité de l'enregistrement, et dans les autres cas, lorsque leur présentation volontaire à la formalité intervient à compter de cette date.
 >
 
-> Loi 2004-1485 2004-12-30 art. 95 I D Finances rectificative pour 2004 JORF 31 décembre 2004 en vigueur le 1er janvier 2006 · Edition du 1er janvier 2006
+> Edition du 1er janvier 2006 · Loi 2004-1485 2004-12-30 art. 95 I D Finances rectificative pour 2004 JORF 31 décembre 2004 en vigueur le 1er janvier 2006
 
 ##### Article 1089 B
 

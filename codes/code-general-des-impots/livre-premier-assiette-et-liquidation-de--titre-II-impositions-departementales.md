@@ -2,7 +2,7 @@
 code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-II-impositions-departementales"
-version_du: 2026-09-01
+version_du: 2026-10-31
 articles: 24
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -285,7 +285,7 @@ Les dispositions de l'article 1594 E sont applicables.
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> Décret n°2002-923 du 6 juin 2002 · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V)
+> Décret n°2002-923 du 6 juin 2002 · LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M)
 
 ##### Article 1594-0 F sexies
 

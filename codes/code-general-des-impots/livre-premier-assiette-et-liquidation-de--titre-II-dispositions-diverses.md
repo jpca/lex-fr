@@ -2,7 +2,7 @@
 code: "Code général des impôts"
 cid_texte: LEGITEXT000006069577
 section: "livre-premier-assiette-et-liquidation-de — titre-II-dispositions-diverses"
-version_du: 2026-09-01
+version_du: 2026-10-31
 articles: 225
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069577/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -936,7 +936,7 @@ Lorsque le montant du prélèvement ou de la retenue réellement dû au titre du
 
 4. Le versement effectué en application du 1 du présent II est contrôlé et recouvré selon les mêmes règles et sous les mêmes garanties, sûretés, privilèges et sanctions que le prélèvement prévu à l'article 125 A. Les réclamations sont présentées, instruites et jugées selon les règles applicables à ce prélèvement.
 
-> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (V) · Livre des procédures fiscales L169 A (partie du CGI 1678 quater)
+> LOI n°2017-1837 du 30 décembre 2017 - art. 28 (M) · Livre des procédures fiscales L169 A (partie du CGI 1678 quater)
 
 ##### 5 : Taxe d'apprentissage
 
