@@ -2,7 +2,7 @@
 code: "Code du service national"
 cid_texte: LEGITEXT000006071335
 section: "partie-legislative — livre-II — titre-IV-dispositions-penales-et-disciplinaires"
-version_du: 2026-08-19
+version_du: 2026-10-11
 articles: 145
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071335/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1011,7 +1011,7 @@ La visite médicale préalable à la souscription du contrat mentionnée à l'ar
 
 Lorsque la personne volontaire est un mineur de plus de seize ans, le contrat indique également l'identité et l'adresse du domicile de la personne ou des personnes titulaires de l'autorité parentale.
 
-Il expose les conditions et les modalités particulières d'accueil et d'accompagnement de la personne volontaire et notamment du totorat renforcé que l'organisme d'accueil réserve à la personne mineure.
+Il expose les conditions et les modalités particulières d'accueil et d'accompagnement de la personne volontaire et notamment du tutorat renforcé que l'organisme d'accueil réserve à la personne mineure.
 
 > DÉCRET n°2015-581 du 27 mai 2015 - art. 1 · Code du service national - art. R121-12 (T)
 
@@ -1329,6 +1329,8 @@ Les effets de l'agrément de volontariat associatif se maintiennent, pour les co
 > Décret n°2021-1867 du 29 décembre 2021 - art. 1
 
 ##### Article R121-35
+
+Les agréments mentionnés aux articles R. 121-33 et R. 121-34 du code du service national sont délivrés selon les priorités et dans les limites définies par le conseil d'administration de l'Agence du service civique :
 
 - par le président de l'Agence, s'il s'agit d'un agrément national ;
 

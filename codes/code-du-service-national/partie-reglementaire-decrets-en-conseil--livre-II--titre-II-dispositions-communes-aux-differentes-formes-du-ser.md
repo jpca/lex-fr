@@ -2,7 +2,7 @@
 code: "Code du service national"
 cid_texte: LEGITEXT000006071335
 section: "partie-reglementaire-decrets-en-conseil — livre-II — titre-II-dispositions-communes-aux-differentes-formes-du-ser"
-version_du: 2026-08-19
+version_du: 2026-10-11
 articles: 67
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071335/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

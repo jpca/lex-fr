@@ -2,7 +2,7 @@
 code: "Code du service national"
 cid_texte: LEGITEXT000006071335
 section: "partie-legislative — livre-II — titre-Ier-definition-et-principes-du-service-national"
-version_du: 2026-08-19
+version_du: 2026-10-11
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071335/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
