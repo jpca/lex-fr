@@ -1,5 +1,5 @@
 {
- "articles": 2370,
+ "articles": 2372,
  "cid": "LEGITEXT000006073984",
  "etat": "VIGUEUR",
  "fichiers": 92,
@@ -8,9 +8,10 @@
  "nature": "CODE",
  "titre": "Code des assurances",
  "titrefull": "Code des assurances",
- "version_du": "2026-08-11",
+ "version_du": "2026-12-13",
  "versions_a_venir": [
   "2027-01-01",
+  "2027-12-11",
   "2029-01-01",
   "2222-02-22"
  ]

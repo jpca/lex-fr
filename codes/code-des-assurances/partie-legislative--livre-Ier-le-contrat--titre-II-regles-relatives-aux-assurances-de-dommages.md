@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-legislative — livre-Ier-le-contrat — titre-II-regles-relatives-aux-assurances-de-dommages"
-version_du: 2026-08-11
-articles: 70
+version_du: 2026-12-13
+articles: 71
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -13,14 +13,6 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ## Chapitre Ier : Dispositions générales
 
-
-### Article L121-1
-
-L'assurance relative aux biens est un contrat d'indemnité ; l'indemnité due par l'assureur à l'assuré ne peut pas dépasser le montant de la valeur de la chose assurée au moment du sinistre.
-
-Il peut être stipulé que l'assuré reste obligatoirement son propre assureur pour une somme, ou une quotité déterminée, ou qu'il supporte une déduction fixée d'avance sur l'indemnité du sinistre.
-
-> Décret 76-666 1976-07-16 · Loi 1930-07-13 art. 28
 
 ### Article L121-2
 
@@ -205,6 +197,19 @@ Après deux procédures infructueuses, une collectivité territoriale ou un éta
 
 > LOI n°2026-403 du 26 mai 2026 - art. 32
 
+### Article L121-20
+
+La part de l'indemnité perçue au titre de la garantie prévue à l'article L. 125-1 pour la réparation résiliente mentionnée à l'article L. 125-4-1 dépassant le montant des travaux de réparation à l'identique de celle-ci ainsi que le dépassement de la valeur de la chose assurée prévu au contrat d'assurance conformément à l'article L. 121-1 ne peuvent être utilisés que pour la réalisation de travaux de réparation résiliente conformément à l'article L. 125-4-1.
+
+ Les travaux de réparation résiliente peuvent, lorsque le bien assuré est exposé à une succession de sinistres rendant le terrain impropre à la réparation résiliente, inclure l'achat d'un nouveau bien. Un décret en Conseil d'État précise les modalités d'application du présent alinéa, notamment les obligations portant sur le bien sinistré afin que celui-ci ne bénéficie pas à nouveau d'une indemnité assurantielle en application de l'article L. 125-1.
+
+**Notes :**
+
+> Conformément au II de l'article 4 de la loi n° 2026-1158 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du I de l'article 4 de la loi précitée, entrent en vigueur un an après la promulgation de la présente loi.
+>
+
+> LOI n°2026-1158 du 11 décembre 2026 - art. 4 (V)
+
 ## Chapitre II : Les assurances contre l'incendie
 
 
@@ -375,6 +380,22 @@ En outre, si l'assuré est couvert contre les pertes d'exploitation, cette garan
 
 Sont considérés comme les effets des catastrophes naturelles, au sens du présent chapitre, les dommages matériels directs non assurables ayant eu pour cause déterminante l'intensité anormale d'un agent naturel ou également, pour les mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols, la succession anormale d'événements de sécheresse d'ampleur significative, lorsque les mesures habituelles à prendre pour prévenir ces dommages n'ont pu empêcher leur survenance ou n'ont pu être prises. Sont également considérés comme les effets des catastrophes naturelles, au sens du présent chapitre, et pris en charge par le régime de garantie associé les frais de relogement d'urgence des personnes sinistrées dont la résidence principale est rendue impropre à l'habitation pour des raisons de sécurité, de salubrité ou d'hygiène qui résultent de ces dommages matériels directs non assurables ayant eu pour cause déterminante l'intensité anormale d'un agent naturel ou également, pour les mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols, la succession anormale d'événements de sécheresse d'ampleur significative. Les modalités de prise en charge de ces frais sont fixées par décret.
 
+Sont également considérés comme des effets des catastrophes naturelles, au sens du présent chapitre, et pris en charge par le régime de garantie associé, pour une durée de cinq ans à partir de la date de fin de réalisation des travaux, les dommages matériels directs résultant de mesures de réparation n'ayant pas inclus de reprise en sous-œuvre lorsqu'il est établi qu'elles n'ont pas mis fin au dommage en raison de leur caractère insuffisant, lorsque ces mesures :
+
+ 1° Avaient pour objet de réparer des dommages matériels directs non assurables ayant eu pour cause déterminante des mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols, dans les deux cas mentionnés au troisième alinéa, et ayant fait l'objet d'une indemnisation à la suite d'un arrêté ministériel de reconnaissance de l'état de catastrophe naturelle ;
+
+ 2° Et ont inclus des travaux minimaux visant au maintien de la teneur hygrométrique des sols au droit des fondations, figurant dans une liste déterminée par arrêté des ministres chargés de la construction, de la prévention des risques naturels et de l'économie.
+
+ La responsabilité contractuelle, quasi contractuelle ou délictuelle de la personne réalisant l'expertise mentionnée à l'article L. 125-4-1 ne peut être recherchée si :
+
+ a) Cette expertise a recommandé la mise en place de mesures de réparation en application du quatrième alinéa du présent article ;
+
+ b) A compter du 1er janvier 2028, la personne morale réalisant l'expertise dispose d'une qualification définie par voie réglementaire.
+
+ L'entreprise d'assurance qui garantissait, au jour du sinistre initial, les dommages mentionnés au troisième alinéa couvre au titre de ce même sinistre les dommages matériels directs résultant de l'insuffisance des mesures de réparation définies au quatrième alinéa. A compter du 1er janvier 2028, la personne morale réalisant l'expertise visant à établir le lien de causalité entre l'apparition des nouveaux dommages et le sinistre initial dispose d'une qualification définie par voie réglementaire.
+
+ L'expertise mentionnée à l'article L. 125-4-1, lorsqu'elle porte sur un bien ayant subi des dommages causés par les mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols, recommande des travaux minimaux visant au maintien de la teneur hygrométrique des sols au droit des fondations et figurant dans la liste mentionnée au 2° du présent article, sauf si ces travaux ont déjà été réalisés.
+
 L'état de catastrophe naturelle est constaté par arrêté interministériel qui détermine les zones et les périodes où s'est située la catastrophe ainsi que la nature des dommages résultant de celle-ci couverts par la garantie visée au premier alinéa du présent article. Cet arrêté précise, pour chaque commune ayant demandé la reconnaissance de l'état de catastrophe naturelle, la décision des ministres, qui est motivée de façon claire, détaillée et compréhensible et mentionne les voies et délais de recours ainsi que les règles de communication des documents administratifs, notamment des rapports d'expertise ayant fondé cette décision, dans des conditions fixées par décret. Cette décision est ensuite notifiée à chaque commune concernée par le représentant de l'Etat dans le département, en précisant les conditions de communication des rapports d'expertise. L'arrêté doit être publié au Journal officiel dans un délai de deux mois à compter du dépôt des demandes à la préfecture. De manière exceptionnelle, si la durée des enquêtes diligentées par le représentant de l'Etat dans le département est supérieure à deux mois, l'arrêté est publié au plus tard deux mois après la réception du dossier par le ministre chargé de la sécurité civile.
 
 Aucune demande communale de reconnaissance de l'état de catastrophe naturelle ne peut donner lieu à une décision favorable de reconnaissance de l'état de catastrophe naturelle par arrêté interministériel lorsqu'elle intervient vingt-quatre mois après le début de l'événement naturel qui y donne naissance. Pour les mouvements de terrain différentiels mentionnés au troisième alinéa, ce délai de vingt-quatre mois intervient après le dernier évènement de sécheresse donnant lieu à la demande communale.
@@ -383,12 +404,7 @@ Les cavités souterraines considérées peuvent être naturelles ou d'origine hu
 
 Dans les limites de ses ressources, la caisse centrale de réassurance réalise, à la demande des ministres chargés de l'économie, de l'écologie et des comptes publics, des études portant sur la politique de prévention, les risques naturels, leur prise en charge et l'équilibre financier du régime des catastrophes naturelles.
 
-**Notes :**
-
-> Conformément à l'article 3 de l'ordonnance n° 2023-78 du 8 février 2023, ces dispositions entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2024.
->
-
-> Ordonnance n°2023-78 du 8 février 2023 - art. 1
+> LOI n°2026-1158 du 11 décembre 2026 - art. 5
 
 ### Article L125-1-1
 
@@ -428,26 +444,23 @@ Les entreprises d'assurance doivent insérer dans les contrats mentionnés à l'
 
 La garantie ainsi instituée ne peut excepter aucun des biens mentionnés au contrat ni opérer d'autre abattement que ceux qui seront fixés dans les clauses types prévues à l'article L. 125-3. Toutefois, pour les dommages ayant eu pour cause déterminante les mouvements de terrain différentiels mentionnés au troisième alinéa de l'article L. 125-1, la garantie est limitée aux dommages susceptibles d'affecter la solidité du bâti ou d'entraver l'usage normal du bâtiment. Un décret en Conseil d'Etat précise les conditions de mise en œuvre de cette garantie, notamment la nature des dommages couverts et les modalités d'indemnisation.
 
-Elle est couverte par une prime ou cotisation additionnelle, individualisée dans l'avis d'échéance du contrat visé à l'article L. 125-1 et calculée à partir d'un taux unique défini par arrêté pour chaque catégorie de contrat. Ce taux est appliqué au montant de la prime ou cotisation principale ou au montant des capitaux assurés, selon la catégorie de contrat.
+Elle est couverte par une prime ou cotisation additionnelle, individualisée dans l'avis d'échéance du contrat visé à l'article L. 125-1 et calculée à partir d'un taux unique défini par arrêté pour chaque catégorie de contrat. Ce taux est appliqué au montant de la prime ou cotisation principale ou au montant des capitaux assurés, selon la catégorie de contrat. Ce taux est revalorisé au moins tous les cinq ans, après avis de la caisse centrale de réassurance. La revalorisation intervient à compter du 1er janvier suivant l'expiration d'un délai de six mois après la publication de l'arrêté, selon des modalités définies par décret. Les personnes morales et les personnes mentionnées à l'article L. 526-22 du code de commerce peuvent bénéficier d'un taux différent de celui applicable aux contrats des autres personnes physiques.
 
-A compter de la réception de la déclaration du sinistre ou de la date de publication, lorsque celle-ci est postérieure, de la décision administrative constatant l'état de catastrophe naturelle, l'assureur dispose d'un délai d'un mois pour informer l'assuré des modalités de mise en jeu des garanties prévues au contrat et pour ordonner une expertise lorsque l'assureur le juge nécessaire. Il fait une proposition d'indemnisation ou de réparation en nature résultant de cette garantie, dans un délai d'un mois à compter soit de la réception de l'état estimatif transmis par l'assuré en l'absence d'expertise, soit de la réception du rapport d'expertise définitif. A compter de la réception de l'accord de l'assuré sur la proposition d'indemnisation, l'assureur dispose d'un délai d'un mois pour missionner l'entreprise de réparation ou d'un délai de vingt et un jours pour verser l'indemnisation due. A défaut, et sauf cas fortuit ou de force majeure, l'indemnité due par l'assureur porte, à compter de l'expiration de ce dernier délai, intérêt au taux de l'intérêt légal. L'ensemble des délais auxquels sont soumis les assureurs s'applique sans préjudice des stipulations contractuelles plus favorables. Les indemnisations résultant de cette garantie sont soumises à une franchise dont les caractéristiques sont définies par décret. Ces caractéristiques, notamment le montant de cette franchise, tiennent compte de l'aléa ; pour les professionnels et pour les personnes morales de droit privé ou de droit public, elles tiennent compte de l'importance des capitaux assurés, de l'usage et la taille des biens assurés. Pour les véhicules terrestres à moteur et les biens qui ne sont pas destinés à un usage professionnel, elles peuvent tenir compte des franchises applicables aux autres garanties portant sur des aléas naturels prévues dans les contrats mentionnés à l'article L. 125-1. Les franchises ne s'appliquent qu'une seule fois en cas de succession d'aléas naturels sur une période courte, selon des modalités définies par décret. Les franchises doivent également être mentionnées dans chaque document fourni par l'assureur et décrivant les conditions d'indemnisation. Ces conditions doivent être rappelées chaque année à l'assuré. Dans la limite du montant de la valeur de la chose assurée au moment du sinistre, les indemnisations dues à l'assuré au titre des sinistres liés aux mouvements de terrain différentiels consécutifs à la sécheresse-réhydratation des sols couvrent les travaux permettant un arrêt des désordres existants consécutifs à l'événement lorsque l'expertise constate une atteinte à la solidité du bâtiment ou un état du bien le rendant impropre à sa destination. Les contrats mentionnés à l'article L. 125-1, nonobstant toute stipulation contraire, sont réputés inclure une clause prévoyant l'obligation pour l'assuré de donner avis à l'assureur de tout sinistre de nature à entraîner la garantie mentionnée au même article L. 125-1, dès qu'il en a eu connaissance, et au plus tard trente jours après la publication de l'arrêté de reconnaissance de l'état de catastrophe naturelle. L'assureur communique à l'assuré le rapport d'expertise définitif relatif au sinistre déclaré. Dans le cas des sinistres causés par le phénomène de sécheresse-réhydratation des sols, l'assureur communique également à l'assuré un compte rendu des constatations effectuées lors de chaque visite. Pour ces sinistres, l'indemnité due par l'assureur doit être utilisée par l'assuré pour réparer les dommages consécutifs aux mouvements de terrain différentiels, sans que cette utilisation ne soit subordonnée à l'adoption préalable de l'arrêté mentionné au troisième alinéa de l'article L. 121-17. Un décret en Conseil d'Etat précise les modalités de mise en œuvre de cette obligation, les cas de dérogation et les conséquences de sa méconnaissance par l'assuré. La police d'assurance indique, pour les contrats souscrits par une personne physique et garantissant les dommages aux biens à usage d'habitation ou aux véhicules terrestres à moteur à usage non professionnel, la possibilité, en cas de litige relatif à l'application de la garantie catastrophe naturelle, de recourir à une contre-expertise. En cas de contestation de l'assuré auprès de l'assureur des conclusions du rapport d'expertise, l'assureur informe l'assuré de sa faculté de faire réaliser une contre-expertise dans les conditions prévues au contrat et de se faire assister par un expert de son choix.
+A compter de la réception de la déclaration du sinistre ou de la date de publication, lorsque celle-ci est postérieure, de la décision administrative constatant l'état de catastrophe naturelle, l'assureur dispose d'un délai d'un mois pour informer l'assuré des modalités de mise en jeu des garanties prévues au contrat et pour ordonner une expertise lorsque l'assureur le juge nécessaire. Il fait une proposition d'indemnisation ou de réparation en nature résultant de cette garantie, dans un délai d'un mois à compter soit de la réception de l'état estimatif transmis par l'assuré en l'absence d'expertise, soit de la réception du rapport d'expertise définitif. A compter de la réception de l'accord de l'assuré sur la proposition d'indemnisation, l'assureur dispose d'un délai d'un mois pour missionner l'entreprise de réparation ou d'un délai de vingt et un jours pour verser l'indemnisation due. A défaut, et sauf cas fortuit ou de force majeure, l'indemnité due par l'assureur porte, à compter de l'expiration de ce dernier délai, intérêt au taux de l'intérêt légal. L'ensemble des délais auxquels sont soumis les assureurs s'applique sans préjudice des stipulations contractuelles plus favorables. Les indemnisations résultant de cette garantie sont soumises à une franchise dont les caractéristiques sont définies par décret. Ces caractéristiques, notamment le montant de cette franchise, tiennent compte de l'aléa ; pour les professionnels et pour les personnes morales de droit privé ou de droit public, elles tiennent compte de l'importance des capitaux assurés, de l'usage et la taille des biens assurés. Pour les véhicules terrestres à moteur et les biens qui ne sont pas destinés à un usage professionnel, elles peuvent tenir compte des franchises applicables aux autres garanties portant sur des aléas naturels prévues dans les contrats mentionnés à l'article L. 125-1 du présent code. Les franchises ne s'appliquent qu'une seule fois en cas de succession d'aléas naturels sur une période courte, selon des modalités définies par décret. Les franchises doivent également être mentionnées dans chaque document fourni par l'assureur et décrivant les conditions d'indemnisation. Ces conditions doivent être rappelées chaque année à l'assuré. Dans la limite du montant de la valeur de la chose assurée au moment du sinistre, les indemnisations dues à l'assuré au titre des sinistres liés aux mouvements de terrain différentiels consécutifs à la sécheresse-réhydratation des sols couvrent les travaux permettant un arrêt des désordres existants consécutifs à l'événement lorsque l'expertise constate une atteinte à la solidité du bâtiment ou un état du bien le rendant impropre à sa destination. Les contrats mentionnés à l'article L. 125-1, nonobstant toute stipulation contraire, sont réputés inclure une clause prévoyant l'obligation pour l'assuré de donner avis à l'assureur de tout sinistre de nature à entraîner la garantie mentionnée au même article L. 125-1, dès qu'il en a eu connaissance, et au plus tard trente jours après la publication de l'arrêté de reconnaissance de l'état de catastrophe naturelle. L'assureur communique à l'assuré le rapport d'expertise définitif relatif au sinistre déclaré. Dans le cas des sinistres causés par le phénomène de sécheresse-réhydratation des sols, l'assureur communique également à l'assuré un compte rendu des constatations effectuées lors de chaque visite. Pour ces sinistres, l'indemnité due par l'assureur doit être utilisée par l'assuré pour réparer les dommages consécutifs aux mouvements de terrain différentiels, sans que cette utilisation ne soit subordonnée à l'adoption préalable de l'arrêté mentionné au troisième alinéa de l'article L. 121-17. Si le montant des travaux de réparation permettant la remise en état effective du bien est supérieur à la valeur de la chose assurée au moment du sinistre ou si les dommages consécutifs aux mouvements de terrain différentiels rendent le terrain impropre à la réparation résiliente, cette obligation d'utilisation de l'indemnité ne s'applique pas. Un décret en Conseil d'Etat précise les modalités de mise en œuvre de cette obligation, les cas de dérogation et les conséquences de sa méconnaissance par l'assuré. La police d'assurance indique, pour les contrats souscrits par une personne physique et garantissant les dommages aux biens à usage d'habitation ou aux véhicules terrestres à moteur à usage non professionnel, la possibilité, en cas de litige relatif à l'application de la garantie catastrophe naturelle, de recourir à une contre-expertise. En cas de contestation de l'assuré auprès de l'assureur des conclusions du rapport d'expertise, l'assureur informe l'assuré de sa faculté de faire réaliser une contre-expertise dans les conditions prévues au contrat et de se faire assister par un expert de son choix.
 
 En tout état de cause, une provision sur les indemnités dues au titre de cette garantie doit être versée à l'assuré dans les deux mois qui suivent la date de remise de l'état estimatif des biens endommagés ou des pertes subies, ou la date de publication, lorsque celle-ci est postérieure, de la décision administrative constatant l'état de catastrophe naturelle.
 
 A l'exception des biens assurés par les collectivités territoriales ou par leurs groupements pour lesquels un plan de prévention des risques naturels prévisibles a été prescrit mais non approuvé dans les délais réglementaires, aucune modulation de franchise à la charge des assurés ne peut être appliquée en raison de l'absence, dans ces collectivités territoriales ou ces groupements, d'un plan de prévention des risques naturels prévisibles prévu à l'article L. 562-1 du code de l'environnement.
 
-> Décret n° 76-666 du 16 juillet 1976 · LOI n°2026-403 du 26 mai 2026 - art. 33
+> Décret n° 76-666 du 16 juillet 1976 · LOI n°2026-1158 du 11 décembre 2026 - art. 6
 
 ### Article L125-2-1
 
 Pour les dommages directs non assurables ayant eu pour cause déterminante des mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols dans les deux cas mentionnés au troisième alinéa de l'article L. 125-1, un décret en Conseil d'Etat précise les obligations incombant aux experts désignés par les assureurs dans la conduite de l'expertise mentionnée à l'article L. 125-2, le contenu du rapport d'expertise ainsi que les modalités et délais d'élaboration de l'expertise.
 
-**Notes :**
+Pour les dommages couverts au titre de la garantie mentionnée au même article L. 125-2, un décret en Conseil d'Etat précise les obligations incombant, d'une part, aux experts désignés par les assureurs dans la conduite de l'expertise mentionnée audit article L. 125-2, le contenu du rapport d'expertise ainsi que les modalités et les délais d'élaboration de l'expertise et, d'autre part, aux experts désignés par les assurés dans la conduite de la contre-expertise mentionnée au même article L. 125-2.
 
-> Conformément à l'article 3 de l'ordonnance n° 2023-78 du 8 février 2023, ces dispositions entrent en vigueur à une date fixée par décret et au plus tard le 1er janvier 2025.
->
-
-> Ordonnance n°2023-78 du 8 février 2023 - art. 1
+> LOI n°2026-1158 du 11 décembre 2026 - art. 6
 
 ### Article L125-2-2
 
@@ -524,6 +537,23 @@ Nonobstant toute disposition contraire, la garantie visée par l'article L. 125-
 
 > Décret n° 76-666 du 16 juillet 1976 · Ordonnance n°2023-78 du 8 février 2023 - art. 1
 
+### Article L125-4-1
+
+Les biens faisant l'objet d'une indemnité résultant de la garantie contre les effets des catastrophes naturelles, au sens de l'article L. 125-1, ne peuvent être réparés que de manière résiliente, sauf si les travaux excèdent le montant de cette indemnité.
+
+Lorsqu'elle n'existe pas préalablement, l'assureur ordonne la réalisation d'une expertise qui détermine les travaux nécessaires pour permettre la réparation résiliente. En cas de refus de l'assuré de réaliser ces travaux en application du premier alinéa du présent article, une augmentation de la franchise est appliquée pour l'indemnisation au titre des catastrophes naturelles des sinistres suivants, y compris en cas de changement d'assureur, selon des conditions définies par décret.
+
+L'assuré n'est pas réputé avoir refusé de réaliser les travaux lorsque, ne disposant pas de la maîtrise juridique nécessaire à leur réalisation, il justifie avoir accompli les diligences nécessaires pour en permettre l'exécution.
+
+Les modalités d'application du présent article, notamment les critères de définition de la résilience, sont déterminées par décret en Conseil d'Etat.
+
+**Notes :**
+
+> Conformément au II de l'article 4 de la loi n° 2026-1158 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du I de l'article 4 de la loi précitée, entrent en vigueur un an après la promulgation de la présente loi.
+>
+
+> LOI n°2026-1158 du 11 décembre 2026 - art. 4 (V)
+
 ### Article L125-5
 
 Sont exclus du champ d'application du présent chapitre les dommages dont l'indemnisation est régie par les dispositions du chapitre Ier du titre VI du livre III du code rural et de la pêche maritime.
@@ -551,7 +581,7 @@ A l'égard des biens et activités situés sur des terrains couverts par un plan
 
 Le bureau central de tarification fixe des abattements spéciaux dont les montants maxima sont déterminés par arrêté, par catégorie de contrat.
 
-Lorsqu'un assuré s'est vu refuser par une entreprise d'assurance, en raison de l'importance du risque de catastrophes naturelles auquel il est soumis, la souscription d'un des contrats mentionnés à l'article L. 125-1 du présent code, il peut saisir le bureau central de tarification, qui impose à l'entreprise d'assurance concernée la souscription du contrat demandé comprenant la garantie contre les effets des catastrophes naturelles. Le refus de souscription par l'entreprise d'assurance mentionne la possibilité de saisir le bureau central de tarification et précise les modalités de saisine de celui-ci. Lorsque le risque présente une importance ou des caractéristiques particulières, le bureau central de tarification peut demander à l'assuré de lui présenter, dans les mêmes conditions, un ou plusieurs autres assureurs afin de répartir le risque entre eux. Le bureau central de tarification statue dans un délai de trois mois sur les demandes qui lui sont adressées.
+Lorsqu'un assuré s'est vu refuser par une entreprise d'assurance, en raison de l'importance du risque de catastrophes naturelles auquel il est soumis, la souscription d'un des contrats mentionnés à l'article L. 125-1 du présent code, il peut saisir, notamment par voie électronique, le bureau central de tarification, qui impose à l'entreprise d'assurance concernée la souscription du contrat demandé comprenant la garantie contre les effets des catastrophes naturelles. Le refus de souscription par l'entreprise d'assurance mentionne la possibilité de saisir le bureau central de tarification et précise les modalités de saisine de celui-ci. Lorsque le risque présente une importance ou des caractéristiques particulières, le bureau central de tarification peut demander à l'assuré de lui présenter, dans les mêmes conditions, un ou plusieurs autres assureurs afin de répartir le risque entre eux. Le bureau central de tarification statue dans un délai de trois mois sur les demandes qui lui sont adressées.
 
 Toute entreprise d'assurance ayant maintenu son refus de garantir un assuré dans les conditions fixées par le bureau central de tarification est considérée comme ne fonctionnant plus conformément à la réglementation en vigueur et encourt le retrait de l'agrément administratif prévu aux articles L. 321-1 ou L. 321-7 à L. 321-9.
 
@@ -559,7 +589,9 @@ Est nulle toute clause des traités de réassurance tendant à exclure le risque
 
 Le préfet ou le président de la caisse centrale de réassurance peuvent saisir le bureau central de tarification lorsque les conditions dans lesquelles un bien ou une activité bénéficie de la garantie prévue de l'article L. 125-1 leur paraissent injustifiées eu égard au comportement de l'assuré ou à l'absence de toute mesure de précaution de nature à réduire la vulnérabilité de ce bien ou de cette activité. Le bureau central de tarification fixe des abattements spéciaux dans les conditions prévues au cinquième alinéa.
 
-> Décret n° 76-666 du 16 juillet 1976 · LOI n°2026-403 du 26 mai 2026 - art. 34 · Code des assurances - art. R*125-1 (Ab) · Code des assurances - art. R*125-10 (Ab) · Code des assurances - art. R*125-11 (Ab) · Code des assurances - art. R*125-2 (Ab)
+Un décret détermine les collèges du bureau central de tarification pour lesquels un second contrat comprenant les mesures de prévention obligatoires mentionnées au 4° du II de l'article L. 562-1 du code de l'environnement est obligatoirement proposé au souscripteur.
+
+> Décret n° 76-666 du 16 juillet 1976 · LOI n°2026-1158 du 11 décembre 2026 - art. 8 · Code des assurances - art. R*125-1 (Ab) · Code des assurances - art. R*125-10 (Ab) · Code des assurances - art. R*125-11 (Ab) · Code des assurances - art. R*125-2 (Ab)
 
 ### Article L125-7
 

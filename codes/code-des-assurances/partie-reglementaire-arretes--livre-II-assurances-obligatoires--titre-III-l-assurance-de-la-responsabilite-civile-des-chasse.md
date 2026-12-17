@@ -2,7 +2,7 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire-arretes — livre-II-assurances-obligatoires — titre-III-l-assurance-de-la-responsabilite-civile-des-chasse"
-version_du: 2026-08-11
+version_du: 2026-12-13
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

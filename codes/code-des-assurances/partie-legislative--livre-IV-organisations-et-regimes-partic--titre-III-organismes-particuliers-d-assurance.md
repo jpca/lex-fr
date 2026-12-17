@@ -2,8 +2,8 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-legislative — livre-IV-organisations-et-regimes-partic — titre-III-organismes-particuliers-d-assurance"
-version_du: 2026-08-11
-articles: 18
+version_du: 2026-12-13
+articles: 19
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -64,6 +64,20 @@ Un compte distinct ouvert dans les écritures de la caisse retrace l'ensemble de
 La caisse centrale de réassurance est habilitée à pratiquer les opérations de réassurance des risques résultant de catastrophes naturelles, avec la garantie de l'Etat, dans des conditions fixées par décret en Conseil d'Etat.
 
 > Loi 64-706 1964-07-10 art. 3 II · Décret 76-666 1976-07-16 · Loi n°90-509 du 25 juin 1990 - art. 2 () JORF 27 juin 1990 en vigueur le 1er août 1990 · Code des assurances - art. R*431-18 (Ab)
+
+##### Article L431-9-1
+
+La caisse centrale de réassurance peut refuser d'apporter sa couverture en réassurance des catastrophes naturelles à toute entreprise d'assurance qui en fait la demande si elle constate un acte abusif.
+
+Constitue un acte abusif :
+
+1° Le fait pour une entreprise d'assurance appartenant à un groupe au sens du 5° de l'article L. 356-1 de mettre en place, dans ce groupe, une organisation ou des mécanismes afin de sélectionner les risques cédés à la caisse centrale de réassurance. Ne constitue pas un tel acte abusif, à elle seule, la mise en place d'une organisation résultant de la spécialisation des activités du groupe, y compris lorsque l'activité concernée est principalement exercée à l'étranger, sans recours à une filiale en France consacrée à son exercice ;
+
+2° Le fait pour une entreprise d'assurance de structurer ses relations contractuelles avec des tiers lorsque cela a pour objet ou pour effet de permettre la sélection des risques cédés à la caisse centrale de réassurance ou d'éviter, en tout ou partie, le paiement des sommes dues à ladite caisse au titre de la couverture des risques de catastrophes naturelles.
+
+Les modalités d'application du présent article sont déterminées dans la convention entre l'Etat et la caisse centrale de réassurance.
+
+> LOI n°2026-1158 du 11 décembre 2026 - art. 6
 
 #### Paragraphe 4 : Risques d'attentats
 

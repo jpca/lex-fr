@@ -2,7 +2,7 @@
 code: "Code des assurances"
 cid_texte: LEGITEXT000006073984
 section: "partie-reglementaire — livre-II-assurances-obligatoires — titre-Ier-l-assurance-des-vehicules-terrestres-a-moteur-et-d"
-version_du: 2026-08-11
+version_du: 2026-12-13
 articles: 53
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073984/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
