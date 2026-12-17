@@ -2,7 +2,7 @@
 code: "Code de la commande publique"
 cid_texte: LEGITEXT000037701019
 section: "partie-legislative — livre-III-dispositions-applicables-aux-m — titre-IX-execution-du-marche"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -369,6 +369,18 @@ Sont tenus de fournir à l'acheteur, si celui-ci en fait la demande, tous les re
 
 > ORDONNANCE n°2015-899 du 23 juillet 2015 - art. 64, II (Ab) · Ordonnance n° 2018-1074 du 26 novembre 2018 - art · LOI n°2026-791 du 16 août 2026 - art. 15
 
+#### Article L2396-5
+
+Sont tenus de permettre et de faciliter la vérification éventuelle, sur pièces ou sur place, de l'exactitude des renseignements mentionnés à l'article L. 2396-4 par les agents de l'administration et de présenter leurs bilans, leurs comptes de résultat ainsi que leur comptabilité analytique et tous les documents de nature à permettre l'établissement des coûts de revient :
+
+1° Les soumissionnaires au marché, lorsque celui-ci est négocié sans publicité ni mise en concurrence préalables ;
+
+2° Les titulaires du marché ;
+
+3° Les entreprises liées aux soumissionnaires ou aux titulaires mentionnés aux 1° et 2° du présent article ainsi que leurs sous-contractants identifiés dans leurs offres et dans le marché, dans des conditions fixées par voie réglementaire.
+
+> LOI n°2026-791 du 16 août 2026 - art. 15
+
 #### Article L2396-6
 
 Au sens de la présente section, les entreprises liées s'entendent comme :
@@ -380,18 +392,6 @@ Au sens de la présente section, les entreprises liées s'entendent comme :
 3° Les entreprises qui sont susceptibles d'exercer une influence dominante sur le soumissionnaire ou le titulaire ;
 
 4° Les entreprises qui sont soumises à l'influence dominante d'une entreprise exerçant elle-même une telle influence dominante sur le soumissionnaire ou le titulaire.
-
-> LOI n°2026-791 du 16 août 2026 - art. 15
-
-#### Article L2396-5
-
-Sont tenus de permettre et de faciliter la vérification éventuelle, sur pièces ou sur place, de l'exactitude des renseignements mentionnés à l'article L. 2396-4 par les agents de l'administration et de présenter leurs bilans, leurs comptes de résultat ainsi que leur comptabilité analytique et tous les documents de nature à permettre l'établissement des coûts de revient :
-
-1° Les soumissionnaires au marché, lorsque celui-ci est négocié sans publicité ni mise en concurrence préalables ;
-
-2° Les titulaires du marché ;
-
-3° Les entreprises liées aux soumissionnaires ou aux titulaires mentionnés aux 1° et 2° du présent article ainsi que leurs sous-contractants identifiés dans leurs offres et dans le marché, dans des conditions fixées par voie réglementaire.
 
 > LOI n°2026-791 du 16 août 2026 - art. 15
 

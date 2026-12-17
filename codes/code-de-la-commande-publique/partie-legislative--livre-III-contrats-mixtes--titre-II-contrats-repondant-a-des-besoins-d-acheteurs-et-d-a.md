@@ -2,7 +2,7 @@
 code: "Code de la commande publique"
 cid_texte: LEGITEXT000037701019
 section: "partie-legislative — livre-III-contrats-mixtes — titre-II-contrats-repondant-a-des-besoins-d-acheteurs-et-d-a"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 5
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

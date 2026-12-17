@@ -2,7 +2,7 @@
 code: "Code de la commande publique"
 cid_texte: LEGITEXT000037701019
 section: "partie-reglementaire — livre-VI-dispositions-relatives-a-l-outr — titre-IV-dispositions-particulieres-a-saint-pierre-et-miquel"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

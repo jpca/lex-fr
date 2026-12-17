@@ -2,7 +2,7 @@
 code: "Code de la commande publique"
 cid_texte: LEGITEXT000037701019
 section: "partie-reglementaire — livre-III-dispositions-relatives-a-l-out — titre-III-dispositions-particulieres-a-saint-martin"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000037701019/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
