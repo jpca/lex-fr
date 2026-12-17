@@ -1082,7 +1082,7 @@ Lorsque tous les membres de l'établissement sont représentés au conseil d'adm
 > 2° Aux communes nouvelles créées à compter du 1er janvier 2017, en application de l'article L. 2113-2 du code général des collectivités territoriales.
 >
 
-> LOI n°2017-86 du 27 janvier 2017 - art. 102 (V) · Décret 73-1022 1973-11-08 JORF 13 novembre 1973
+> Décret 73-1022 1973-11-08 JORF 13 novembre 1973 · LOI n°2017-86 du 27 janvier 2017 - art. 102 (V)
 
 ### Article L324-4
 

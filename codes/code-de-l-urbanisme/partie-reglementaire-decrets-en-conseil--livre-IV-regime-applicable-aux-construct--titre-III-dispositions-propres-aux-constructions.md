@@ -689,7 +689,7 @@ b) Ou lorsque le terrain est situé dans le périmètre d'un site patrimonial re
 
 Un arrêté du ministre chargé de l'urbanisme fixe les modèles nationaux de demande de permis de construire, de déclaration préalable portant sur un projet de construction, sur des travaux sur des constructions existantes sur un changement de destination d'une construction, de déclaration d'ouverture de chantier, de décision et de déclaration attestant l'achèvement et la conformité des travaux.
 
-> Décret n°2019-472 du 20 mai 2019 - art. 1 · Décret 73-1023 1973-11-08
+> Décret 73-1023 1973-11-08 · Décret n°2019-472 du 20 mai 2019 - art. 1
 
 ### Article R*434-2
 

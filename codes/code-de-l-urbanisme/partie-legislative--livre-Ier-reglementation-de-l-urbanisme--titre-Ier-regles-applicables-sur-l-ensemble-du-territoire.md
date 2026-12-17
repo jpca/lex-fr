@@ -463,7 +463,7 @@ Il les classe en fonction de l'intensité décroissante du bruit en zones A et B
 
 La délimitation d'une zone D est facultative à l'exception des aérodromes relevant de l'un des groupes mentionnés à l'article L. 6360-1 du code des transports.
 
-> ORDONNANCE n°2015-1174 du 23 septembre 2015 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code de l'urbanisme - art. L147-4, alinéa 1 (VT) · Code de l'urbanisme - art. L147-5, alinéa 8, phrase 2 (VT)
+> ORDONNANCE n°2015-1174 du 23 septembre 2015 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code de l'urbanisme - art. L147-4, alinéa 1 (VT) · Code de l'urbanisme - art. L147-5, alinéa 8, phrase 2 (VT)
 
 ###### Article L112-8
 

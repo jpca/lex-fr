@@ -3,7 +3,7 @@ code: "Code de l'urbanisme"
 cid_texte: LEGITEXT000006074075
 section: "partie-reglementaire-decrets-en-conseil — livre-IV-regime-applicable-aux-construct — titre-II-dispositions-communes-aux-diverses-autorisations-et"
 version_du: 2026-09-01
-articles: 228
+articles: 230
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074075/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -51,7 +51,7 @@ b) Des constructions mentionnées aux articles R. 421-9 à R. 421-12 ainsi qu'à
 #### Sous-section 2 : Constructions nouvelles dispensées de toute formalité au titre du présent code
 
 
-##### Article R*421-2
+##### Article R421-2
 
 Sont dispensées de toute formalité au titre du présent code, en raison de leur nature ou de leur très faible importance, sauf lorsqu'ils sont implantés dans le périmètre d'un site patrimonial remarquable, dans les abords des monuments historiques ou dans un site classé ou en instance de classement :
 
@@ -75,7 +75,7 @@ f) Les murs dont la hauteur au-dessus du sol est inférieure à deux mètres, sa
 
 g) Les clôtures, en dehors des cas prévus à l'article R. 421-12, ainsi que les clôtures nécessaires à l'activité agricole ou forestière ;
 
-h) Le mobilier urbain ;
+h) (Abrogé) ;
 
 i) Les caveaux et monuments funéraires situés dans l'enceinte d'un cimetière ;
 
@@ -89,10 +89,10 @@ m) Les travaux de ravalement, en dehors des cas prévus à l'article R. 421-17-1
 
 **Notes :**
 
-> Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2024-1023 du 13 novembre 2024 - art. 14 · Décret 70-446 1970-05-26 ART. 2
+> Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Décret 70-446 1970-05-26 ART. 2
 
 ##### Article R*421-3
 
@@ -191,7 +191,7 @@ c) Les dispositifs techniques nécessaires aux systèmes de radiocommunication n
 
 d) Les constructions situées à l'intérieur de l'enceinte des établissements pénitentiaires ;
 
-e) Les constructions situées sur une propriété immobilière de l'Etat, soit au sein d'établissements, d'installations ou d'ouvrages désignés par l'autorité administrative en application de l' article L. 1332-1 du code de la défense , soit destinées elles-mêmes à être désignées par cette autorité, et réalisées pour le compte des services mentionnés à l' article R. 811-1 du code de la sécurité intérieure relevant du ministre de la défense ou du ministre de l'intérieur ;
+e) Les constructions situées sur une propriété immobilière de l'Etat, soit au sein d'établissements, d'installations ou d'ouvrages désignés par l'autorité administrative en application de l'article L. 1332-1 du code de la défense, soit destinées elles-mêmes à être désignées par cette autorité, et réalisées pour le compte des services mentionnés à l'article R. 811-1 du code de la sécurité intérieurerelevant du ministre de la défense ou du ministre de l'intérieur ;
 
 f) Les constructions réalisées dans le cadre d'une opération qualifiée d'opération sensible intéressant la défense nationale en application de l'article L. 2391-1 du code de la défense ;
 
@@ -240,7 +240,7 @@ c) Les constructions répondant aux critères cumulatifs suivants :
 
 - une surface de plancher inférieure ou égale à cinq mètres carrés.
 
-Toutefois, ces dispositions ne sont applicables ni aux éoliennes, ni aux ouvrages de production d'électricité à partir de l'énergie solaire installés au sol, ni aux ombrières intégrant un procédé de production d'énergies renouvelables, ni aux antennes-relais de radiotéléphonie mobile ;
+Toutefois, ces dispositions ne sont applicables ni aux éoliennes, ni aux ouvrages de production d'électricité à partir de l'énergie solaire installés au sol, ni aux ombrières intégrant un procédé de production d'énergies renouvelables ;
 
 d) Les ouvrages et accessoires des lignes de distribution d'énergie électrique dont la tension est inférieure à soixante-trois mille volts ;
 
@@ -254,14 +254,14 @@ h) Les ouvrages de production d'électricité à partir de l'énergie solaire in
 
 i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie supérieure à dix mètres carrés et inférieure ou égale à cent mètres carrés ;
 
-j) Les antennes-relais de radiotéléphonie mobile et leurs systèmes d'accroche, quelle que soit leur hauteur, et les locaux ou installations techniques nécessaires à leur fonctionnement dès lors que ces locaux ou installations techniques ont une surface de plancher et une emprise au sol supérieures à 5 m2 et inférieures ou égales à 20 m2.
+j) Les antennes-relais de radiotéléphonie mobile et leurs systèmes d'accroche, quelle que soit leur hauteur, et les locaux ou installations techniques nécessaires à leur fonctionnement dès lors que ces locaux ou installations techniques ont une surface de plancher et une emprise au sol inférieures ou égales à 20 m2.
 
 **Notes :**
 
-> Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2024-1023 du 13 novembre 2024 - art. 14 · Code de l'urbanisme - art. R421-10 (M) · Décret 70-446 1970-05-26 art. 8-1
+> Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Code de l'urbanisme - art. R421-10 (M) · Décret 70-446 1970-05-26 art. 8-1
 
 ##### Article R*421-10
 
@@ -276,7 +276,7 @@ Dans le périmètre des sites patrimoniaux remarquables et les abords des monume
 
 ##### Article R421-11
 
-I.-Dans le périmètre des sites patrimoniaux remarquables, dans les abords des monuments historiques, dans un site classé ou en instance de classement, dans les réserves naturelles, dans les espaces ayant vocation à être classés dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-4 du code de l'environnement et à l'intérieur du cœur des parcs nationaux délimités en application de l'article L. 331-2 du même code, les constructions nouvelles suivantes doivent être précédés d'une déclaration préalable :
+I. - Dans le périmètre des sites patrimoniaux remarquables, dans les abords des monuments historiques, dans un site classé ou en instance de classement, dans les réserves naturelles, dans les espaces ayant vocation à être classés dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-5 du code de l'environnement et à l'intérieur du cœur des parcs nationaux délimités en application de l'article L. 331-2 du même code, les constructions nouvelles suivantes doivent être précédées d'une déclaration préalable :
 
 a) Les constructions nouvelles répondant aux critères cumulatifs suivants :
 
@@ -290,7 +290,7 @@ b) Les ouvrages de production d'électricité à partir de l'énergie solaire in
 
 c) Les murs, quelle que soit leur hauteur.
 
-II.-En outre, dans les sites classés ou en instance de classement, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, doivent être précédés d'une déclaration préalable :
+II. - En outre, dans les sites classés ou en instance de classement, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, doivent être précédés d'une déclaration préalable :
 
 a) Les habitations légères de loisirs implantées dans les emplacements mentionnés à l'article R. 111-38, quelle que soit leur surface de plancher ;
 
@@ -308,14 +308,16 @@ g) Les terrasses de plain-pied ;
 
 h) Les plates-formes nécessaires à l'activité agricole ;
 
-i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie supérieure à dix mètres carrés et inférieure ou égale à cent mètres carrés.
+i) Les fosses nécessaires à l'activité agricole dont le bassin a une superficie inférieure ou égale à cent mètres carrés.
+
+III. - En outre, dans les sites patrimoniaux remarquables et dans les abords des monuments historiques, les murs de soutènement sont précédés d'une déclaration préalable.
 
 **Notes :**
 
-> Conformément au II de l'article 15 du décret n° 2024-1023 du 13 novembre 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du mois suivant celui de la publication dudit décret, soit le 1er décembre 2024.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret 70-446 1970-05-26 ART. 9 · Décret n°2024-1023 du 13 novembre 2024 - art. 14 · Code de l'urbanisme - art. R421-10-1 (T)
+> Décret 70-446 1970-05-26 ART. 9 · Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Code de l'urbanisme - art. R421-10-1 (T)
 
 ##### Article R*421-12
 
@@ -334,13 +336,13 @@ d) Dans une commune ou partie de commune où le conseil municipal ou l'organe d�
 ### Section 2 : Dispositions applicables aux travaux exécutés sur des constructions existantes et aux changements de destination de ces constructions
 
 
-#### Article R*421-13
+#### Article R421-13
 
 Les travaux exécutés sur des constructions existantes sont dispensés de toute formalité au titre du code de l'urbanisme à l'exception :
 
 a) Des travaux mentionnés aux articles R. 421-14 à R. 421-16, qui sont soumis à permis de construire ;
 
-b) Des travaux mentionnés à l'article R. 421-17, qui doivent faire l'objet d'une déclaration préalable.
+b) Des travaux mentionnés aux articles R. 421-17 et R. 421-17-1, qui doivent faire l'objet d'une déclaration préalable.
 
 Les travaux réalisés sur les constructions et les installations mentionnées aux articles R. 421-8 et R. 421-8-1 ainsi que les travaux relatifs à la reconstruction d'établissements pénitentiaires après mutinerie sont également dispensés de toute formalité au titre du code de l'urbanisme, même s'ils entrent dans le champ des prévisions des a et b du présent article.
 
@@ -352,10 +354,10 @@ Sont également dispensés de toute formalité au titre du présent code, à l'e
 
 **Notes :**
 
-> Conformément au 3° de l'article 16 du décret n° 2026-117 du 20 février 2026, ces dispositions, dans leur rédaction issue du 1° de l'article 16 du décret précité, s'appliquent aux travaux engagés à compter du mois suivant la date de publication dudit décret, à savoir mars 2026.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2026-117 du 20 février 2026 - art. 16 (V) · Code de l'urbanisme - art. R421-12 (M) · Code de l'urbanisme - art. R421-9 (M) · Décret 70-446 1970-05-26 ART. 11 · Décret 73-1023 1973-11-08
+> Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Code de l'urbanisme - art. R421-12 (M) · Code de l'urbanisme - art. R421-9 (M) · Décret 70-446 1970-05-26 ART. 11 · Décret 73-1023 1973-11-08
 
 #### Sous-section 1 : Travaux soumis à permis de construire
 
@@ -375,6 +377,17 @@ d) Les travaux nécessaires à la réalisation d'une opération de restauration 
 Pour l'application du c du présent article, les locaux accessoires d'un bâtiment sont réputés avoir la même destination que le local principal.
 
 > Décret n°2015-1783 du 28 décembre 2015 - art. 6 · Décret 70-446 1970-05-26 ART. 12 · Décret 73-1023 1973-11-08
+
+##### Article R421-15
+
+Dans les espaces remarquables ou milieux du littoral qui sont identifiés dans un document d'urbanisme comme devant être préservés en application de l'article L. 121-23, les travaux sur construction existante mentionnés au 3° de l'article R. 121-5 sont précédés de la délivrance d'un permis de construire.
+
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Décret 70-446 1970-05-26 ART. 13 · Décret 73-1023 1973-11-08
 
 ##### Article R*421-16
 
@@ -519,11 +532,16 @@ Dans le périmètre des sites patrimoniaux remarquables et les abords des monume
 
 > Décret n°2021-1000 du 30 juillet 2021 - art. 12 · Décret 70-446 1970-05-26 ART. 18
 
-##### Article R*421-22
+##### Article R421-22
 
-Dans les espaces remarquables ou milieux du littoral qui sont identifiés dans un document d'urbanisme comme devant être préservés en application de l'article L. 121-23, les aménagements mentionnés aux 1° à 4° de l'article R. 121-5 doivent être précédés de la délivrance d'un permis d'aménager.
+Dans les espaces remarquables ou milieux du littoral qui sont identifiés dans un document d'urbanisme comme devant être préservés en application de l'article L. 121-23, les aménagements au sens du livre IV et mentionnés aux 1°, 2°, 4° et 5° de l'article R. 121-5 doivent être précédés de la délivrance d'un permis d'aménager.
 
-> Décret n°2016-1613 du 25 novembre 2016 - art. 3 · Décret 70-446 1970-05-26 ART. 19 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 5 · Décret 70-446 1970-05-26 ART. 19 · Décret 73-1023 1973-11-08
 
 #### Sous-section 2 : Travaux, installations et aménagements soumis à déclaration préalable
 
@@ -679,7 +697,7 @@ Lorsque la décision est prise au nom de l'Etat, elle émane du maire, sauf dans
 
 > Décret n°2007-18 du 5 janvier 2007 - art. 8 () JORF 6 janvier 2007 en vigueur le 1er octobre 2007 · Décret n°2007-18 du 5 janvier 2007 - art. 9 () JORF 6 janvier 2007 en vigueur le 1er octobre 2007 · Décret 73-1023 1973-11-08
 
-#### Article R*422-2
+#### Article R422-2
 
 Le préfet est compétent pour délivrer le permis de construire, d'aménager ou de démolir et pour se prononcer sur un projet faisant l'objet d'une déclaration préalable dans les communes visées au b de l'article L. 422-1 et dans les cas prévus par l'article L. 422-2 dans les hypothèses suivantes :
 
@@ -699,18 +717,24 @@ f) Pour les ouvrages, constructions ou installations mentionnés à l'article L.
 
 g) Pour les constructions à usage de logement situées dans les secteurs arrêtés par le préfet en application du deuxième alinéa de l'article L. 302-9-1 du code de la construction et de l'habitation et appartenant aux catégories de constructions ou d'aménagements énumérées dans l'arrêté pris en application du même alinéa, et les opérations ayant fait l'objet, pendant la durée d'application de cet arrêté, d'une convention prise sur le fondement du sixième alinéa du même article ;
 
-h) Pour les travaux, constructions et installations réalisés pour le compte de la société SNCF Réseau mentionnée à l'article L. 2111-9 du code des transports ou de sa filiale mentionnée au 5° de cet article dans le cadre des missions de service public qui leur sont confiées par le même articl ;
+h) Pour les travaux, constructions et installations réalisés pour le compte de la société SNCF Réseau mentionnée à l'article L. 2111-9 du code des transports ou de sa filiale mentionnée au 5° de cet article dans le cadre des missions de service public qui leur sont confiées par le même article ;
 
 i) Les travaux, les installations, les constructions et les aménagements d'un projet industriel qualifié par décret de projet d'intérêt national majeur pour la transition écologique ou la souveraineté nationale.
 
 Le préfet peut déléguer sa signature au responsable du service de l'Etat dans le département chargé de l'instruction ou à ses subordonnés, sauf dans le cas prévu au e ci-dessus.
 
+En dehors des cas prévus au e, lorsque le projet se situe à l'intérieur des périmètres des opérations d'intérêt national mentionnées à l'article L. 102-12, sauf dans des secteurs délimités en application de l'article L. 102-14, le préfet est compétent pour délivrer le permis de construire, d'aménager ou de démolir ou pour se prononcer sur un projet faisant l'objet d'une déclaration préalable si, à compter de la réception du projet de décision transmis dans les conditions prévues au premier alinéa de l'article R.* 423-74 du code de l'urbanisme, le maire ne s'est pas prononcé :
+
+1° Dans un délai de quatorze jours sur la demande de permis ;
+
+2° Dans un délai de cinq jours sur la déclaration préalable.
+
 **Notes :**
 
-> Conformément à l'article 4 du décret n° 2024-704 du 5 juillet 2024, ces dispositions s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du lendemain de la date de publication du présent décret.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2024-704 du 5 juillet 2024 - art. 3
+> Décret n°2026-1171 du 11 décembre 2026 - art. 6
 
 #### Article R*422-2-1
 
@@ -1016,7 +1040,7 @@ Lorsque la décision est prise au nom de la commune ou de l'établissement publi
 
 > Décret 73-1023 1973-11-08
 
-#### Article R*423-15
+#### Article R423-15
 
 Dans le cas prévu à l'article précédent, l'autorité compétente peut charger des actes d'instruction :
 
@@ -1030,9 +1054,14 @@ d) Une agence départementale créée en application de l'article L. 5511-1 du c
 
 e) Les services de l'Etat, lorsque la commune ou l'établissement public de coopération intercommunale remplit les conditions fixées à l'article L. 422-8 ;
 
-f) Un prestataire privé, dans les conditions prévues au septième alinéa de l'article L. 423-1.
+f) Un prestataire privé, dans les conditions prévues au huitième alinéa de l'article L. 423-1.
 
-> Décret n°2019-505 du 23 mai 2019 - art. 1 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7 · Décret 73-1023 1973-11-08
 
 #### Article R*423-16
 
@@ -1074,18 +1103,20 @@ Le délai d'instruction court à compter de la réception en mairie d'un dossier
 
 > Décret 73-1023 1973-11-08
 
-##### Article R*423-20
+##### Article R423-20
 
-Par dérogation aux dispositions de l'article R. 423-19, lorsque le permis ou la décision de non-opposition à déclaration préalable ne peut être délivré qu'après enquête publique, le délai d'instruction d'un dossier complet part de la réception par l'autorité compétente du rapport du commissaire enquêteur ou de la commission d'enquête.
+Par dérogation aux dispositions de l'article R. 423-19 :
 
-Les dispositions de l'alinéa précédent ne sont pas applicables quand l'enquête publique porte sur un défrichement.
+ a) Lorsque le permis ou la décision de non-opposition à déclaration préalable ne peut être délivré qu'après enquête publique, le délai d'instruction d'un dossier complet part de la réception par l'autorité compétente, du rapport du commissaire enquêteur ou de la commission d'enquête. Ces dispositions ne sont pas applicables quand l'enquête publique porte sur un défrichement ;
+
+ b) Lorsque la demande de permis est relative à une installation classée pour la protection de l'environnement pour laquelle une demande d'enregistrement a été déposée, le délai d'instruction court à compter de la réception par l'autorité compétente pour délivrer le permis de l'arrêté mentionné à l'article R. 512-46-12 du code de l'environnement.
 
 **Notes :**
 
-> Par décision n° 465921 & 467653 du 4 octobre 2023 du Conseil d’Etat statuant au contentieux, ECLI:FR:CECHR:2023:465921.20231004, l’article 8 du décret du 25 mars 2022 est annulé uniquement en tant qu’il ne prévoit pas d’exception aux dispositions de l’article R*. 424-1 du code de l’urbanisme dans l’hypothèse où une déclaration préalable a fait l’objet d’une évaluation environnementale à la suite de la mise en œuvre de la " clause-filet " prévue au I de l’article R. 122-2-1 du code de l’environnement, dans sa rédaction issue de son article 1er.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2022-422 du 25 mars 2022 - art. 8 · Décret 73-1023 1973-11-08
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7 · Décret 73-1023 1973-11-08
 
 ##### Article R423-21
 
@@ -1144,7 +1175,7 @@ Le délai d'instruction de droit commun prévu par l'article R. 423-23 est major
 
 a) Lorsque le projet est soumis, dans les conditions mentionnées au chapitre V, à un régime d'autorisation ou à des prescriptions prévus par d'autres législations ou réglementations que le code de l'urbanisme ;
 
-b) Lorsque la décision nécessite une dérogation en application des 1° et 3° des articles L. 152-4 et L. 152-6 ;
+b) Lorsque la décision nécessite une dérogation en application des 1° et 3° des articles L. 152-4, L. 152-5-1, L. 152-5-2, L. 152-6, L. 152-6-1, L. 152-6-2, L. 152-6-4, L. 152-6-5, L. 152-6-7, L. 152-6-8 et L. 152-6-9 ;
 
 c) Lorsque le projet est situé dans le périmètre d'un site patrimonial remarquable ou dans les abords des monuments historiques ;
 
@@ -1154,16 +1185,16 @@ e) Lorsque le projet est soumis à participation du public hors procédures part
 
 f) Lorsque le projet est soumis à participation du public en application de l'article R. 423-58-1 ;
 
- g) Lorsque le projet porte sur une construction soumise à l'obligation de démolition et de remise en état dans les conditions prévues au I de l'article L. 121-22-5.
+g) Lorsque le projet porte sur une construction soumise à l'obligation de démolition et de remise en état dans les conditions prévues au I de l'article L. 121-22-5.
 
 **Notes :**
 
-> Conformément à l'article 2 du décret n° 2026-275 du 15 avril 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter de la date d'entrée en vigueur du plan local d'urbanisme ou du document d'urbanisme en tenant lieu ou de la carte communale intégrant les zones mentionnées à l'article L. 121-22-2 du code de l'urbanisme.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2026-275 du 15 avril 2026 - art. 1
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
-###### Article R*423-25
+###### Article R423-25
 
 Le délai d'instruction prévu par le b et le c de l'article R*423-23 est majoré de deux mois :
 
@@ -1179,16 +1210,22 @@ e) Lorsque le permis porte sur un projet soumis à autorisation d'exploitation c
 
 f) Lorsque le projet est soumis à participation du public par voie électronique en application de l'article L. 123-19 du code de l'environnement.
 
-Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de deux mois dans les cas prévus au f du présent article.
+Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de trois mois dans les cas prévus au f du présent article.
+
+Le même délai est majoré de deux mois dans les cas suivants :
+
+ a) Lorsque la déclaration préalable porte sur une installation ou ouvrage mentionné aux articles L. 111-27 à L. 111-29 ;
+
+ b) Lorsqu'il y a lieu de consulter la commission départementale de la nature, des paysages et des sites.
 
 Ces majorations de délai ne sont pas cumulables avec celle prévue par l'article R*423-24.
 
 **Notes :**
 
-> Par décision n° 465921 & 467653 du 4 octobre 2023 du Conseil d’Etat statuant au contentieux, ECLI:FR:CECHR:2023:465921.20231004, l’article 8 du décret du 25 mars 2022 est annulé uniquement en tant qu’il ne prévoit pas d’exception aux dispositions de l’article R*. 424-1 du code de l’urbanisme dans l’hypothèse où une déclaration préalable a fait l’objet d’une évaluation environnementale à la suite de la mise en œuvre de la " clause-filet " prévue au I de l’article R. 122-2-1 du code de l’environnement, dans sa rédaction issue de son article 1er.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2022-422 du 25 mars 2022 - art. 8
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ###### Article R423-25-1
 
@@ -1200,6 +1237,17 @@ Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de de
 >
 
 > Décret n°2017-254 du 27 février 2017 - art. 1
+
+###### Article R423-25-2
+
+Le délai d'instruction prévu par le a de l'article R. 423-23 est majoré de trois mois lorsqu'il y a lieu de consulter le ministre chargé de l'agriculture en application de l'article L. 643-4 du code rural et de la pêche maritime.
+
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ###### Article R*423-26
 
@@ -1231,17 +1279,22 @@ b) Cinq mois lorsqu'un permis de construire porte sur des travaux relatifs à un
 
 > Décret n°2021-872 du 30 juin 2021 - art. 7 · Décret 73-1023 1973-11-08
 
-###### Article R*423-29
+###### Article R423-29
 
 Lorsque le permis doit être précédé d'une autorisation de défrichement en application des articles L. 341-1, L. 341-3 et L. 214-13 du code forestier, le délai d'instruction de droit commun prévu par le b et le c de l'article R*423-23 est porté à :
 
 a) Cinq mois lorsque le défrichement est soumis à reconnaissance de la situation et de l'état des terrains ;
 
-b) Sept mois lorsque le défrichement fait l'objet d'une enquête publique ;
+b) Sept mois lorsque le défrichement fait l'objet d'une enquête publique ou d'une participation du public par voie électronique ;
 
 c) Trois mois dans les autres cas.
 
-> DÉCRET n°2015-836 du 9 juillet 2015 - art. 8 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7 · Décret 73-1023 1973-11-08
 
 ###### Article R423-30
 
@@ -1288,11 +1341,16 @@ Dans le cas prévu à l'article R. 423-21, le délai d'instruction de la demande
 
 > Décret n°2016-718 du 31 mai 2016 - art. 1
 
-###### Article R*423-33
+###### Article R423-33
 
-Les majorations de délai prévues aux articles R. 423-24 et R. 423-25 ne sont pas applicables aux demandes mentionnées aux articles R. 423-26 à R. 423-32-1.
+Les majorations de délai prévues aux articles R. 423-24 à R. 423-25-2 ne sont pas applicables aux demandes mentionnées aux articles R. 423-26 à R. 423-32-1.
 
-> DÉCRET n°2015-218 du 25 février 2015 - art. 1 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret 73-1023 1973-11-08 · Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ##### Paragraphe 2 : Prolongations exceptionnelles du délai d'instruction défini à la sous-section 2
 
@@ -1339,20 +1397,27 @@ Lorsque la Commission européenne est saisie dans les conditions prévues par l'
 
 ###### Article R423-37-2
 
-Lorsque l'autorité compétente pour autoriser le projet impose au maître d'ouvrage l'organisation d'une concertation préalable en application du II de l'article L. 121-17, le délai d'instruction est suspendu jusqu'à la date de publication du bilan de cette concertation.
+Lorsque l'autorité compétente pour autoriser le projet impose au maître d'ouvrage l'organisation d'une concertation préalable en application du II de l'article L. 121-17 du code de l'environnement, le délai d'instruction est suspendu jusqu'à la date de publication du bilan de cette concertation.
 
-> Décret n°2017-626 du 25 avril 2017 - art. 12
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ###### Article R423-37-3
 
 Lorsqu'il apparaît que le projet doit faire l'objet d'une évaluation environnementale et que, par conséquent, le dossier doit être complété par une étude d'impact, le délai d'instruction de la demande ou de la déclaration est suspendu jusqu'à la date de réception par l'autorité compétente en matière d'urbanisme du rapport du commissaire enquêteur ou de la commission d'enquête ou, le cas échéant, de la synthèse des observations du public.
 
+Lorsqu'il apparaît que la demande d'enregistrement d'une installation classée pour la protection de l'environnement doit être instruite selon les règles de la procédure d'autorisation environnementale en application des dispositions du 3° de l'article L. 512-7-2 du code de l'environnement, le délai d'instruction de la demande d'autorisation d'urbanisme est suspendu jusqu'à la date de réception par l'autorité compétente en matière d'urbanisme du rapport du commissaire enquêteur ou, le cas échéant, de la synthèse des observations du public.
+
 **Notes :**
 
-> Conformément au VI de l'article 15 du décret n° 2021-1000, ces dispositions ne s'appliquent pas aux demandes d'enregistrement déposées avant l'entrée en vigueur dudit décret.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2021-1000 du 30 juillet 2021 - art. 12
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ### Section 5 : Notifications de la liste des pièces manquantes et des modifications de délai
 
@@ -1395,11 +1460,16 @@ Si dans le délai d'un mois mentionné à l'article R. 423-38, une nouvelle dema
 
 > Décret 73-1023 1973-11-08
 
-##### Article R*423-41
+##### Article R423-41
 
-Une demande de production de pièce manquante notifiée après la fin du délai d'un mois prévu à l'article R*423-38 ou ne portant pas sur l'une des pièces énumérées par le présent code n'a pas pour effet de modifier les délais d'instruction définis aux articles R*423-23 à R*423-37-1 et notifiés dans les conditions prévues par les articles R*423-42 à R*423-49.
+Une demande de production de pièce manquante notifiée après la fin du délai d'un mois prévu à l'article R*423-38 ou ne portant pas sur l'une des pièces énumérées par le présent code n'a pas pour effet de modifier le point de départ des délais d'instruction définis aux articles R*423-23 à R. 423-37-3 et notifiés dans les conditions prévues par les articles R*423-42 à R.* 423-47.
 
-> Décret n°2019-481 du 21 mai 2019 - art. 6 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7 · Décret 73-1023 1973-11-08
 
 ##### Article R*423-41-1
 
@@ -1441,22 +1511,22 @@ Toutefois, dans le cas prévu au a de l'article R. 423-29, la notification par l
 
 > Décret 73-1023 1973-11-08
 
-##### Article R*423-44
+##### Article R423-44
 
-Lorsque le délai d'instruction fait l'objet d'une prolongation exceptionnelle en application des articles R*423-34 à R*423-37, cette prolongation doit être notifiée au demandeur avant l'expiration du délai d'instruction initialement fixé en application de l'article R*423-23, le cas échéant majoré en application des articles R*423-24 à R*423-33.
+Lorsque le délai d'instruction fait l'objet d'une prolongation ou d'une suspension exceptionnelle en application des articles R*423-34 à R. 423-37-3, cette prolongation doit être notifiée au demandeur avant l'expiration du délai d'instruction initialement fixé en application de l'article R*423-23, le cas échéant majoré en application des articles R*423-24 à R*423-33.
 
-Lorsque le délai d'instruction fait l'objet d'une suspension en application de l'article R*423-37-1, cette suspension doit être notifiée au demandeur. Dans ce cas, le demandeur est informé de la date à laquelle a été saisie la Commission européenne, qui constitue la date de départ de la suspension du délai d'instruction. Il est informé sans délai de la réponse de la Commission et de sa date de réception par l'autorité compétente, à compter de laquelle le délai d'instruction recommence à courir.
+Lorsque le délai d'instruction fait l'objet d'une suspension en application de l'article R*423-37-1, cette suspension doit être notifiée au demandeur dans les conditions prévues au premier alinéa. Dans ce cas, le demandeur est informé de la date à laquelle a été saisie la Commission européenne, qui constitue la date de départ de la suspension du délai d'instruction. Il est informé sans délai de la réponse de la Commission et de sa date de réception par l'autorité compétente, à compter de laquelle le délai d'instruction recommence à courir.
 
-Lorsque le délai d'instruction fait l'objet d'une suspension en application de l'article R. 423-37-3, cette suspension est notifiée au demandeur. La lettre notifiant la suspension du délai d'instruction informe en outre le demandeur qu'à l'issue du délai d'instruction, le silence éventuel de l'autorité compétente vaudra décision implicite de rejet. La date de notification constitue le point de départ de la suspension du délai d'instruction. Le délai d'instruction recommence à courir dès la réception par l'autorité compétente du rapport du commissaire enquêteur ou de la commission d'enquête ou, le cas échéant, de la synthèse des observations du public.
+Lorsque le délai d'instruction fait l'objet d'une suspension en application de l'article R. 423-37-3, cette suspension est notifiée au demandeur dans les conditions prévues au premier alinéa. La lettre notifiant la suspension du délai d'instruction informe en outre le demandeur qu'à l'issue du délai d'instruction, le silence éventuel de l'autorité compétente vaudra décision implicite de rejet. La date de notification constitue le point de départ de la suspension du délai d'instruction. Le délai d'instruction recommence à courir dès la réception par l'autorité compétente du rapport du commissaire enquêteur ou de la commission d'enquête ou, le cas échéant, de la synthèse des observations du public.
 
 Lorsque le projet est évoqué par le ministre chargé des sites, la lettre notifiant la prolongation du délai informe en outre le demandeur qu'à l'issue du délai de huit mois prévu à l'article R*423-37, le silence éventuel de l'autorité compétente vaudra refus tacite du permis.
 
 **Notes :**
 
-> Conformément à l'article 5 du décret n° 2026-291 du 17 avril 2026, ces dispositions, dans leur rédaction issue dudit décret, s'appliquent aux procédures d'inscription et de classement pour lesquelles l'enquête publique est ouverte à compter du 1er juillet 2026. Elles s'appliquent aux demandes d'autorisation spéciale de travaux déposées à compter du 1er juillet 2026.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2026-291 du 17 avril 2026 - art. 2 · Décret 73-1023 1973-11-08
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7 · Décret 73-1023 1973-11-08
 
 ##### Article R*423-44-1
 
@@ -1717,17 +1787,22 @@ En cas de silence gardé par le ministre chargé des sites à l'issue de ce dél
 
 > Décret n°2026-291 du 17 avril 2026 - art. 2
 
-##### Article R*423-62
+##### Article R423-62
 
-Par exception aux dispositions de l'article R. 423-59, le délai à l'issue duquel le préfet, le directeur de l'établissement public d'un parc national ou, le cas échéant, le conseil d'administration, doit se prononcer sur un projet situé dans un espace ayant vocation à être classé dans le coeur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-4 du code de l'environnement ou dans le coeur d'un parc national délimité en application des articles L. 331-1 et L. 331-2 du même code est de :
+Par exception aux dispositions de l'article R. 423-59, le délai à l'issue duquel le préfet, le directeur de l'établissement public d'un parc national ou, le cas échéant, le conseil d'administration, doit se prononcer sur un projet situé dans un espace ayant vocation à être classé dans le coeur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-5 du code de l'environnement ou dans le coeur d'un parc national délimité en application des articles L. 331-1 et L. 331-2 du même code est de :
 
 a) Quarante-cinq jours, si les travaux doivent faire l'objet d'une déclaration préalable ;
 
- b) Quatre mois, si les travaux doivent être précédées de la délivrance d'un permis de construire, d'un permis de démolir ou d'un permis d'aménager.
+b) Quatre mois, si les travaux doivent être précédés de la délivrance d'un permis de construire, d'un permis de démolir ou d'un permis d'aménager.
 
 En cas de silence du préfet ou du directeur de l'établissement public du parc ou, le cas échéant, du conseil d'administration à l'issue de ce délai, leur accord est réputé refusé.
 
-> DÉCRET n°2015-836 du 9 juillet 2015 - art. 3
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ##### Article R*423-63
 
@@ -1832,20 +1907,16 @@ Par exception aux dispositions de l'article R. 423-59, lorsque le projet est sou
 
 > Décret 73-1023 1973-11-08 · Décret n°2016-1110 du 11 août 2016 - art. 4
 
-##### Article R*423-69-1
+##### Article R423-69-1
 
-Par exception aux dispositions de l'article R*423-59, le délai à l'issue duquel l'autorité compétente en matière d'environnement, consultée au titre de l'article L. 122-1 du code de l'environnement, est réputée ne pas avoir d'observations est de :
-
-a) Deux mois lorsque l'autorité compétente en matière d'environnement est le préfet de région ;
-
-b) Trois mois lorsque l'autorité compétente en matière d'environnement est le ministre chargé de l'environnement ou la formation d'autorité environnementale de l'inspection générale de l'environnement et du développement durable.
+Par exception aux dispositions de l'article R*423-59, le délai à l'issue duquel l'autorité environnementale, consultée au titre de l'article L. 122-1 du code de l'environnement, est réputée ne pas avoir d'observations est celui prévu dans les conditions fixées à l'article R. 122-7 du code de l'environnement.
 
 **Notes :**
 
-> Conformément à l'article 8 du décret n° 2022-1025 du 20 juillet 2022, ces dispositions entrent en vigueur le 1er septembre 2022.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2022-1025 du 20 juillet 2022 - art. 3
+> Décret n°2026-1171 du 11 décembre 2026 - art. 7
 
 ##### Article R*423-69-2
 
@@ -2067,15 +2138,20 @@ Dans les cas prévus à l'article précédent, l'architecte des Bâtiments de Fr
 ### Section 2 : Contenu de la décision
 
 
-#### Article R*424-5
+#### Article R424-5
 
 En cas d'autorisation ou de non-opposition à déclaration préalable, la décision mentionne la date d'affichage en mairie ou la date de publication par voie électronique de l'avis de dépôt prévu à l'article R. * 423-6.
 
 Si la décision comporte rejet de la demande, si elle est assortie de prescriptions ou s'il s'agit d'un sursis à statuer, elle doit être motivée.
 
-Il en est de même lorsqu'une dérogation ou une adaptation mineure est accordée.
+Il en est de même lorsqu'une dérogation ou une adaptation mineure est accordée, sauf si la dérogation est accordée en application des 1° à 6° de l'article L. 152-6.
 
-> Décret n°2021-981 du 23 juillet 2021 - art. 1 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 8 · Décret 73-1023 1973-11-08
 
 #### Article R424-5-1
 
@@ -2306,24 +2382,18 @@ Lorsque le commencement des travaux est subordonné à une autorisation ou à un
 ### Section 7 : Prorogation du permis ou de la décision intervenue sur la déclaration préalable
 
 
-#### Article R*424-21
+#### Article R424-21
 
 Le permis de construire, d'aménager ou de démolir ou la décision de non-opposition à une déclaration préalable peut être prorogé deux fois pour une durée d'un an, sur demande de son bénéficiaire si les prescriptions d'urbanisme et les servitudes administratives de tous ordres auxquelles est soumis le projet n'ont pas évolué de façon défavorable à son égard.
 
-Pour les ouvrages de production d'énergie utilisant une des sources d'énergies renouvelables définies à l' article L. 211-2 du code de l'énergie , la demande de prorogation mentionnée au premier alinéa peut être présentée, tous les ans, dans la limite de dix ans à compter de la délivrance de l'autorisation. La troisième décision de prorogation y donnant suite vaut décision de prorogation de la durée de validité de l'enquête publique pour cinq ans en application de l'article R. 123-24 du code de l'environnement.
+Pour les ouvrages de production d'énergie utilisant une des sources d'énergies renouvelables définies à l'article L. 211-2 du code de l'énergie, la demande de prorogation mentionnée au premier alinéa peut être présentée, tous les ans, dans la limite de dix ans à compter de la délivrance de l'autorisation si l'enquête publique associée au projet est en cours de validité selon les conditions fixées à l'article R. 123-24 du code de l'environnement. La troisième décision de prorogation y donnant suite vaut décision de prorogation de la durée de validité de l'enquête publique pour cinq ans en application de l'article R. 123-24 du code de l'environnement.
 
 **Notes :**
 
-> Conformément au I de l'article 15 du décret n° 2021-1000 du 30 juillet 2021, ces dispositions entrent en vigueur le 1er août 2021.
->
-> Conformément à l'article 2 du décret n° 2025-461 du 26 mai 2025 :
->
-> I. - Par dérogation aux conditions posées aux articles R.* 424-21 à R.* 424-23 du code de l'urbanisme, le délai de validité des permis de construire, d'aménager ou de démolir et des décisions de non-opposition à une déclaration préalable intervenus entre le 1er janvier 2021 et le 27 mai 2022 est prorogé d'un an.
->
-> II. - Lorsqu'un permis de construire délivré entre le 1er janvier 2021 et le 27 mai 2022 vaut autorisation d'exploitation commerciale par application de l'article L. 425-4 du code de l'urbanisme, la durée de cette autorisation d'exploitation commerciale est prolongée d'un an.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret 73-1023 1973-11-08 · Décret n°2021-1000 du 30 juillet 2021 - art. 12
+> Décret 73-1023 1973-11-08 · Décret n°2026-1171 du 11 décembre 2026 - art. 8
 
 #### Article R*424-22
 
@@ -2455,11 +2525,16 @@ c) De l'Assemblée de Corse, dans les conditions prévues par l'article R. 332-6
 
 > Décret 73-1023 1973-11-08 · Décret n°2017-1777 du 27 décembre 2017 - art. 1 (V)
 
-#### Article R*425-5
+#### Article R425-5
 
-Lorsque le projet est situé dans un espace ayant vocation à être classé dans le coeur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-4 du code de l'environnement, le permis de construire, le permis d'aménager, le permis de démolir ou la décision prise sur la déclaration préalable tient lieu de l'autorisation spéciale prévue par l'article L. 331-6 du même code dès lors que la décision a fait l'objet de l'accord du préfet.
+Lorsque le projet est situé dans un espace ayant vocation à être classé dans le coeur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-5 du code de l'environnement, le permis de construire, le permis d'aménager, le permis de démolir ou la décision prise sur la déclaration préalable tient lieu de l'autorisation spéciale prévue par l'article L. 331-6 du même code dès lors que la décision a fait l'objet de l'accord du préfet.
 
-> Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 9 · Décret 73-1023 1973-11-08
 
 #### Article R*425-6
 
@@ -2506,11 +2581,16 @@ Lorsque le projet porte sur une construction située dans le rayon défini par l
 
 > Décret n°2026-674 du 27 juillet 2026 - art. 11 (V)
 
-#### Article R*425-9
+#### Article R425-9
 
-Lorsque le projet porte sur une construction susceptible, en raison de son emplacement et de sa hauteur, de constituer un obstacle à la navigation aérienne, le permis de construire ou le permis d'aménager tient lieu de l'autorisation prévue par l'article R. 244-1 du code de l'aviation civile dès lors que la décision a fait l'objet d'un accord du ministre chargé de l'aviation civile et du ministre de la défense.
+Lorsque le projet porte sur une construction susceptible, en raison de son emplacement et de sa hauteur, de constituer un obstacle à la navigation aérienne, le permis de construire ou le permis d'aménager tient lieu de l'autorisation prévue à l'article L. 6352-1 du code des transports dès lors que la décision a fait l'objet d'un accord du ministre chargé de l'aviation civile et du ministre de la défense.
 
-> Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret 73-1023 1973-11-08 · Décret n°2026-1171 du 11 décembre 2026 - art. 9
 
 #### Article R*425-10
 
@@ -2653,11 +2733,16 @@ Lorsque le projet porte sur une construction édifiée sur un immeuble classé m
 
 > Décret 73-1023 1973-11-08
 
-#### Article R*425-24
+#### Article R425-24
 
-Lorsque le projet porte sur un ouvrage ou une installation de stockage souterrain de gaz, de fluides ou de déchets, l'autorisation prévue à l'article 3-1 du code minier, aux articles L. 515-7, L. 541-17 et L. 542-7 du code de l'environnement ou par le décret n° 2006-649 du 2 juin 2006 dispense de la déclaration préalable ou du permis de construire.
+Lorsque le projet porte sur un ouvrage ou une installation de stockage souterrain de gaz, de fluides ou de déchets ou sur l'ouverture de travaux de recherches et d'exploitation des gîtes géothermiques mentionnés à l'article L. 112-1 du code minier, l'autorisation prévue aux articles L. 515-7, L. 541-17 et L. 542-7 du code de l'environnement ou par le décret n° 2006-649 du 2 juin 2006 dispense de la déclaration préalable, du permis de construire ou du permis d'aménager.
 
-> Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret 73-1023 1973-11-08 · Décret n°2026-1171 du 11 décembre 2026 - art. 9
 
 #### Article R*425-25
 

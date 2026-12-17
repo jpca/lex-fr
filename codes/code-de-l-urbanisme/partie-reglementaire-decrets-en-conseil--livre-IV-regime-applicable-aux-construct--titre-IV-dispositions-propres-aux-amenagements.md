@@ -64,7 +64,7 @@ b) Le projet d'aménagement comprenant les pièces mentionnées aux articles R. 
 
 > Décret 73-1023 1973-11-08
 
-#### Article R*441-3
+#### Article R441-3
 
 Le projet d'aménagement comprend une notice précisant :
 
@@ -74,7 +74,7 @@ Le projet d'aménagement comprend une notice précisant :
 
 a) L'aménagement du terrain, en indiquant ce qui est modifié ou supprimé ;
 
-b) La composition et l'organisation du projet, la prise en compte des constructions ou paysages avoisinants, le traitement minéral et végétal des voies et espaces publics et collectifs et les solutions retenues pour le stationnement des véhicules ;
+b) La composition et l'organisation du projet, la prise en compte des constructions ou paysages avoisinants, le traitement minéral et végétal des voies et espaces publics et collectifs et les solutions retenues pour le stationnement des véhicules et, le cas échéant, pour la gestion des eaux pluviales ;
 
 c) L'organisation et l'aménagement des accès au projet ;
 
@@ -82,7 +82,12 @@ d) Le traitement des parties du terrain situées en limite du projet ;
 
 e) Les équipements à usage collectif et notamment ceux liés à la collecte des déchets.
 
-> Décret n°2007-18 du 5 janvier 2007 - art. 8 () JORF 6 janvier 2007 en vigueur le 1er octobre 2007 · Décret n°2007-18 du 5 janvier 2007 - art. 9 () JORF 6 janvier 2007 en vigueur le 1er octobre 2007 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 11 · Décret 73-1023 1973-11-08
 
 #### Article R*441-4
 
@@ -117,14 +122,16 @@ Le dossier joint à la demande de permis d'aménager comprend en outre, selon le
 
 1° L'étude d'impact ou la décision de l'autorité chargée de l'examen au cas par cas dispensant le projet d'évaluation environnementale. L'autorité compétente pour délivrer l'autorisation d'urbanisme vérifie que le projet qui lui est soumis est conforme aux mesures et caractéristiques qui ont justifié la décision de l'autorité chargée de l'examen au cas par cas de ne pas le soumettre à évaluation environnementale ;
 
-2° L'étude d'impact actualisée lorsque le projet relève du III de l'article L. 122-1-1 du code de l'environnement ainsi que les avis de l'autorité environnementale compétente et des collectivités territoriales et leurs groupements intéressés par le projet rendus sur l'étude d'impact actualisée.
+2° L'étude d'impact actualisée lorsque le projet relève du III de l'article L. 122-1-1 du code de l'environnement ainsi que les avis de l'autorité environnementale compétente et des collectivités territoriales et leurs groupements intéressés par le projet rendus sur l'étude d'impact actualisée ;
+
+3° Le bilan de la concertation réalisée en application de l'article L. 300-2 et le document établi en application de l'article R. 300-1 par le maître d'ouvrage pour expliquer les conséquences qu'il a tirées de ce bilan.
 
 **Notes :**
 
-> Par décision n° 465921 & 467653 du 4 octobre 2023 du Conseil d’Etat statuant au contentieux, ECLI:FR:CECHR:2023:465921.20231004, l’article 8 du décret du 25 mars 2022 est annulé uniquement en tant qu’il ne prévoit pas d’exception aux dispositions de l’article R*. 424-1 du code de l’urbanisme dans l’hypothèse où une déclaration préalable a fait l’objet d’une évaluation environnementale à la suite de la mise en œuvre de la " clause-filet " prévue au I de l’article R. 122-2-1 du code de l’environnement, dans sa rédaction issue de son article 1er.
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
 >
 
-> Décret n°2022-422 du 25 mars 2022 - art. 8 · Code de l'urbanisme - art. R442-4-2 (M) · Décret 73-1023 1973-11-08
+> Décret n°2026-1171 du 11 décembre 2026 - art. 11 · Code de l'urbanisme - art. R442-4-2 (M) · Décret 73-1023 1973-11-08
 
 #### Article R*441-6
 
@@ -350,7 +357,7 @@ Le plan prévu par le 2° de l'article R. 441-4 fait apparaître la répartition
 
 > Décret 73-1023 1973-11-08
 
-#### Article R*442-5
+#### Article R442-5
 
 Un projet architectural, paysager et environnemental est joint à la demande. Il tient lieu du projet d'aménagement mentionné au b de l'article R*441-2.
 
@@ -360,11 +367,16 @@ a) Deux vues et coupes faisant apparaître la situation du projet dans le profil
 
 b) Deux documents photographiques permettant de situer le terrain respectivement dans l'environnement proche et, sauf si le demandeur justifie qu'aucune photographie de loin n'est possible, dans le paysage lointain. Les points et les angles des prises de vue sont reportés sur le plan de situation et le plan de masse ;
 
-c) Le programme et les plans des travaux d'aménagement indiquant les caractéristiques des ouvrages à réaliser, le tracé des voies, l'emplacement des réseaux et les modalités de raccordement aux bâtiments qui seront édifiés par les acquéreurs de lots ainsi que les dispositions prises pour la collecte des déchets ;
+c) Le programme et les plans des travaux d'aménagement indiquant les caractéristiques des ouvrages à réaliser, le tracé des voies, l'emplacement des réseaux et les modalités de raccordement aux bâtiments qui seront édifiés par les acquéreurs de lots ainsi que les dispositions prises pour la collecte des déchets et pour la gestion des eaux pluviales ;
 
 d) Un document graphique faisant apparaître une ou plusieurs hypothèses d'implantation des bâtiments.
 
-> Décret n°2012-274 du 28 février 2012 - art. 5 · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 11 · Décret 73-1023 1973-11-08
 
 #### Article R*442-6
 
@@ -610,9 +622,14 @@ Le dossier de demande comporte également, selon les cas :
 
 Le permis d'aménager impose le respect des normes d'urbanisme, d'insertion dans les paysages, d'aménagement, d'équipement et de fonctionnement visées, selon les cas, aux articles R. 111-35 ou R. 111-36. Il fixe le nombre maximum d'emplacements.
 
-Pour les terrains de camping, il fixe le nombre d'emplacements réservés indistinctement aux tentes, aux caravanes et aux résidences mobiles de loisirs et délimite, lorsque l'implantation d'habitations légères de loisirs est envisagée, leurs emplacements.
+Pour les terrains de camping, il fixe le nombre d'emplacements réservés indistinctement aux tentes, aux caravanes et aux résidences mobiles de loisirs et délimite, lorsque l'implantation d'habitations légères de loisirs est envisagée, les emplacements de ces habitations.
 
-> Décret n°2015-1783 du 28 décembre 2015 - art. 6 · Code de l'urbanisme - art. R440-13 (T) · Décret 73-1023 1973-11-08
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 11 · Code de l'urbanisme - art. R440-13 (T) · Décret 73-1023 1973-11-08
 
 #### Article R*443-7
 

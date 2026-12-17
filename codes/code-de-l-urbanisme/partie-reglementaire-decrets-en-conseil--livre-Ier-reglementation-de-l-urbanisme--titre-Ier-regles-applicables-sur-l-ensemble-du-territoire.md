@@ -674,9 +674,14 @@ Les dispositions de la présente section ne sont applicables ni sur les foires, 
 
 ##### Article R111-32
 
-Le camping est librement pratiqué, hors de l'emprise des routes et voies publiques, dans les conditions fixées par la présente sous-section, avec l'accord de celui qui a la jouissance du sol, sous réserve, le cas échéant, de l'opposition du propriétaire.
+Le camping est librement pratiqué, hors de l'emprise des routes et voies publiques, dans les conditions fixées par la présente sous-section, avec l'accord de celui qui a la jouissance du sol et à condition, le cas échéant, que le propriétaire du sol ne s'y oppose pas.
 
-> Décret n°2015-1783 du 28 décembre 2015 - art · Code de l'urbanisme - art. R*111-41 (Ab)
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1171 du 11 décembre 2026 - art. 1 · Code de l'urbanisme - art. R*111-41 (Ab)
 
 ##### Article R111-33
 
@@ -726,12 +731,21 @@ Sont regardées comme des habitations légères de loisirs les constructions dé
 ##### Article R111-38
 
 Les habitations légères de loisirs peuvent être implantées :
-1° Dans les parcs résidentiels de loisirs spécialement aménagés à cet effet ;
-2° Dans les villages de vacances classés en hébergement léger en application du code du tourisme ;
-3° Dans les dépendances des maisons familiales de vacances agréées en application du code du tourisme ;
-4° Dans les terrains de camping régulièrement créés, à l'exception de ceux créés par une déclaration préalable ou créés sans autorisation d'aménager, par une déclaration en mairie, sur le fondement des dispositions du code de l'urbanisme dans leur rédaction antérieure au 1er octobre 2007 ou constituant des aires naturelles de camping. Dans ce cas, le nombre d'habitations légères de loisirs doit demeurer inférieur soit à trente-cinq lorsque le terrain comprend moins de 175 emplacements, soit à 20 % du nombre total d'emplacements dans les autres cas.
 
-> Décret n°2015-1783 du 28 décembre 2015 - art · Code de l'urbanisme - art. R*111-32, Alinéas 1 à 6 (Ab)
+1° Dans les parcs résidentiels de loisirs spécialement aménagés à cet effet ;
+
+2° Dans les villages de vacances classés en hébergement léger en application du code du tourisme ;
+
+3° Dans les dépendances des maisons familiales de vacances agréées en application du code du tourisme ;
+
+4° Dans les terrains de camping régulièrement créés, à l'exception de ceux créés par une déclaration préalable ou créés sans autorisation d'aménager, par une déclaration en mairie, sur le fondement des dispositions du code de l'urbanisme dans leur rédaction antérieure au 1er octobre 2007 ou constituant des aires naturelles de camping. Dans ce cas, le nombre d'habitations légères de loisirs doit demeurer inférieur soit à cinquante-cinq lorsque le terrain comprend moins de 175 emplacements, soit à 40 % du nombre total d'emplacements dans les autres cas.
+
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2015-1783 du 28 décembre 2015 - art · Décret n°2026-1171 du 11 décembre 2026 - art. 1 · Code de l'urbanisme - art. R*111-32, Alinéas 1 à 6 (Ab)
 
 ##### Article R111-39
 

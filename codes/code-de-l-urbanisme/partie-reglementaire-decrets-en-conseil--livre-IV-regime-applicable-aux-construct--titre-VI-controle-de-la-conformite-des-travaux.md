@@ -118,11 +118,16 @@ a) Lorsque les travaux concernent un immeuble inscrit au titre des monuments his
 
 b) Lorsqu'il s'agit de travaux soumis aux dispositions des articles R. 122-1 à R. 146-35 du code de la construction et de l'habitation relatifs aux immeubles de grande hauteur, soit aux dispositions des articles R. 123-1 à R. 143-47 du code de la construction et de l'habitation relatifs aux établissements recevant du public ; dans ce cas, il est effectué en liaison avec le directeur départemental des services d'incendie et de secours, sauf lorsqu'il s'agit d'établissements recevant du public de 5e catégorie ne disposant pas de locaux d'hébergement ;
 
-c) Lorsqu'il s'agit de travaux réalisés soit à l'intérieur d'un espace ayant vocation à être classé dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-4 du code de l'environnement, soit à l'intérieur du cœur d'un parc national délimité en application de l'article L. 331-2 du même code, soit à l'intérieur d'une réserve naturelle créée en application de l'article L. 332-1 du même code ;
+c) Lorsqu'il s'agit de travaux réalisés soit à l'intérieur d'un espace ayant vocation à être classé dans le cœur d'un futur parc national dont la création a été prise en considération en application de l'article R. 331-5 du code de l'environnement, soit à l'intérieur du cœur d'un parc national délimité en application de l'article L. 331-2 du même code, soit à l'intérieur d'une réserve naturelle créée en application de l'article L. 332-1 du même code ;
 
 d) Lorsqu'il s'agit de travaux réalisés dans un secteur couvert par un plan de prévention des risques naturels prévisibles ou par un plan de prévention des risques technologiques établi en application du code de l'environnement, ou par un plan de prévention des risques miniers établi en application du code minier. Toutefois, le récolement n'est pas obligatoire lorsque le plan de prévention n'impose pas d'autre règle que le respect de normes paracycloniques ou parasismiques ou l'obligation de réaliser une étude préalable permettant de déterminer l'aptitude du terrain à recevoir la construction compte tenu de la destination ou sous-destination de celle-ci.
 
-> Décret n°2021-872 du 30 juin 2021 - art. 7
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 13
 
 ### Article R462-8
 
@@ -134,11 +139,16 @@ Le récolement porte sur la conformité des travaux aux seules dispositions ment
 
 ### Article R462-9
 
-Lorsqu'elle estime que les travaux ne sont pas conformes à l'autorisation, l'autorité compétente pour délivrer le permis ou prendre la décision sur la déclaration préalable met en demeure, dans le délai prévu à l'article R. 462-6, le maître de l'ouvrage de déposer un dossier modificatif ou de mettre les travaux en conformité avec l'autorisation accordée.
+Lorsqu'elle estime que les travaux ne sont pas conformes à l'autorisation, l'autorité compétente pour délivrer le permis ou prendre la décision sur la déclaration préalable met en demeure, dans le délai prévu à l'article R. 462-6, le bénéficiaire de déposer un dossier modificatif ou de mettre les travaux en conformité avec l'autorisation accordée.
 
 Cette mise en demeure est notifiée par lettre recommandée avec demande d'avis de réception postal. Elle rappelle les sanctions encourues.
 
-> Décret 73-1023 1973-11-08 · Décret n°2021-981 du 23 juillet 2021 - art. 1
+**Notes :**
+
+> Conformément à l'article 16 du décret n° 2026-1171 du 11 décembre 2026, ces dispositions, dans leur rédaction issue du décret précité, s'appliquent aux demandes d'autorisation d'urbanisme déposées à compter du premier jour du deuxième mois suivant la publication dudit décret, à savoir le 1er février 2027.
+>
+
+> Décret n°2026-1171 du 11 décembre 2026 - art. 13 · Décret 73-1023 1973-11-08
 
 ### Article R462-10
 
