@@ -1550,7 +1550,7 @@ Un décret en Conseil d'Etat précise les modalités d'application du présent 1
 
 **Notes :**
 
-> Conformément à l'article 48 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
+> Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025 dans sa rédaction résultant de l'article 17 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de ladite ordonnance n° 2025-1247, entrent en vigueur le 1*er* janvier 2027.
 >
 
 #### Article L80 C
@@ -1608,8 +1608,7 @@ Les sanctions fiscales ne peuvent être prononcées avant l'expiration d'un dél
 
 #### Article L80 E
 
-La décision d'appliquer les majorations et amendes prévues aux articles 1729, 1732,
-1735 ter et 1740 A bis du code général des impôts est prise par un agent de catégorie A détenant au moins un grade fixé par décret qui vise à cet effet le document comportant la motivation des pénalités.
+La décision d'appliquer les majorations et amendes prévues aux articles 1729, 1732, 1735 ter et 1740 A bis du code général des impôts est prise par un agent de catégorie A détenant au moins un grade fixé par décret qui vise à cet effet le document comportant la motivation des pénalités.
 
 **Notes :**
 
