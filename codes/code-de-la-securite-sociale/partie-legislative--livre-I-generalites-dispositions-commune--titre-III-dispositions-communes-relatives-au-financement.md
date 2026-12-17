@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-legislative — livre-I-generalites-dispositions-commune — titre-III-dispositions-communes-relatives-au-financement"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 146
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -204,7 +204,7 @@ Par dérogation à l'article L. 131-6-4, les chefs d'exploitation ou d'entrepris
 > Conformément à la formule exécutoire de la loi n° 2025-1403 du 30 décembre 2025, ces dispositions, dans leur rédaction résultant de la loi précitée, entrent en vigueur immédiatement.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 23 (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 23 (M)
 
 ## Chapitre 1 bis : Mesures visant à garantir les ressources de la sécurité sociale
 
@@ -2405,7 +2405,7 @@ Par dérogation au premier alinéa du présent article, ne sont pas assujetties 
 > Conformément au II de l’article 4 de la loi n° 2023-270 du 14 avril 2023, ces dispositions sont applicables aux indemnités versées à l'occasion des ruptures de contrat de travail intervenant à compter du 1er septembre 2023.
 >
 
-> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (V) · LOI n°2023-270 du 14 avril 2023 - art. 4 (V)
+> LOI n°2015-1785 du 29 décembre 2015 - art. 15 (M) · LOI n°2023-270 du 14 avril 2023 - art. 4 (V)
 
 #### Article L137-16
 

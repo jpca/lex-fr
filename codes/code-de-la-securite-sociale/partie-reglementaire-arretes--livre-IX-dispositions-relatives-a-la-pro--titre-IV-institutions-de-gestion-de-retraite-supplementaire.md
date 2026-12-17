@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-arretes — livre-IX-dispositions-relatives-a-la-pro — titre-IV-institutions-de-gestion-de-retraite-supplementaire"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

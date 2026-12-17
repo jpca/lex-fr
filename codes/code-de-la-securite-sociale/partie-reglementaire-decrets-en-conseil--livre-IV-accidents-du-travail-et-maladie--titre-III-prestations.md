@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-IV-accidents-du-travail-et-maladie — titre-III-prestations"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 84
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -207,7 +207,7 @@ La limite maximale de la rémunération annuelle mentionnée au premier alinéa 
 
 Pour l'application du deuxième alinéa de l'article L. 433-2, le taux de l'indemnité journalière est porté à 80 % du salaire journalier, à partir du vingt-neuvième jour après celui de l'arrêt de travail consécutif à l'accident.
 
-> Décret 46-2959 1946-12-31 art. L449 al. 1 ELEMENTS REGLEMENTAIRES · Décret 85-1353 1985-12-17 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006 · Code de la sécurité sociale. - art. L433-2 (M) · Code de la sécurité sociale. - art. R433-2 (M) · Code de la sécurité sociale. - art. R433-2 (V)
+> Décret 46-2959 1946-12-31 art. L449 al. 1 ELEMENTS REGLEMENTAIRES · Décret 85-1353 1985-12-17 · Décret n°2006-111 du 2 février 2006 - art. 1 () JORF 5 février 2006 · Code de la sécurité sociale. - art. L433-2 (M) · Code de la sécurité sociale. - art. R433-2 (M) · Code de la sécurité sociale. - art. R433-4 (M)
 
 ### Article R433-4
 

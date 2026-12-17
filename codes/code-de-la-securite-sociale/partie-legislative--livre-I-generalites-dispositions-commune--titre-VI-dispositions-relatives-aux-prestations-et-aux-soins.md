@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-legislative — livre-I-generalites-dispositions-commune — titre-VI-dispositions-relatives-aux-prestations-et-aux-soins"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 410
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -689,7 +689,7 @@ Pour assurer les services définis au présent article, les organismes mentionn�
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> Loi n°75-3 du 3 janvier 1975 - art. 20 (Ab) · Décret 82-628 1982-07-21 art. 9 ELEMENTS LEGISLATIFS · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V) · Code de la sécurité sociale. - art. R161-10 (M)
+> Loi n°75-3 du 3 janvier 1975 - art. 20 (Ab) · Décret 82-628 1982-07-21 art. 9 ELEMENTS LEGISLATIFS · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M) · Code de la sécurité sociale. - art. R161-10 (M)
 
 ###### Article L161-17-1
 
@@ -1010,7 +1010,7 @@ Le premier alinéa ne s'applique pas :
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> Décret n° 85-1353 du 17 décembre 1985 · LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 ###### Article L161-22-1-1
 
@@ -1090,7 +1090,7 @@ Le deuxième alinéa du présent article est d'ordre public.
 > Par dérogation, ledit article n'est pas applicable lorsque le titulaire de la pension est entré en jouissance, avant cette date, d'une autre pension de vieillesse de base, à l'exception d'une pension liquidée au titre des 1° à 5° de l'article L. 161-22-1-2 du code de la sécurité sociale dans sa rédaction résultant dudit article.
 >
 
-> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (V)
+> LOI n°2025-1403 du 30 décembre 2025 - art. 102 (M)
 
 ###### Sous-paragraphe 2 : Retraite progressive
 

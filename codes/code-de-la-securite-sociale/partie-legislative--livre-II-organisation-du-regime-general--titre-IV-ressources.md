@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-legislative — livre-II-organisation-du-regime-general — titre-IV-ressources"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 110
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -513,7 +513,7 @@ L'exonération définie à l'article L. 241-19 est applicable, dans les mêmes c
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · Code de la sécurité sociale. - art. L131-4-3 (VT)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · Code de la sécurité sociale. - art. L131-4-3 (VT)
 
 ## Chapitre 2 : Assiette, taux et calcul des cotisations
 

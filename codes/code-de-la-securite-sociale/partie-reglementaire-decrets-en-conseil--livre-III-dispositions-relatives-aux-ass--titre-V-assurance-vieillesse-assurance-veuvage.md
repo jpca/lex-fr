@@ -2,8 +2,8 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-en-conseil — livre-III-dispositions-relatives-aux-ass — titre-V-assurance-vieillesse-assurance-veuvage"
-version_du: 2026-11-01
-articles: 69
+version_du: 2026-11-06
+articles: 68
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -326,12 +326,6 @@ Entre le 1er octobre et le 31 décembre de chaque année, les sportifs de haut n
 
 #### Sous-section 2 : Bénéficiaires de l'indemnité de soins aux tuberculeux
 
-
-##### Article R351-14
-
-Entre le 1er octobre et le 31 décembre de chaque année, les sportifs de haut niveau inscrits sur la liste mentionnée au premier alinéa de l'article L. 221-2 du code du sport au cours de l'année civile précédente et qui sont susceptibles d'obtenir la validation d'au moins un trimestre au titre de cette même année civile en application des dispositions du 9° de l'article R. 351-12 du présent code déposent une demande auprès de la Caisse nationale d'assurance vieillesse. La demande de l'intéressé est accompagnée de pièces justificatives dont la liste est fixée par arrêté du ministre chargé de la sécurité sociale et du ministre chargé des sports. La Caisse nationale d'assurance vieillesse procède à l'instruction des demandes et informe les intéressés de sa décision avant le 30 avril de l'année suivante.
-
-> Décret n° 85-1353 du 17 décembre 1985 · Décret n°2019-1394 du 18 décembre 2019 - art. 2 · Code de la sécurité sociale L342-1 ELEMENTS REGLEMENTAIRES
 
 ##### Article R351-15
 

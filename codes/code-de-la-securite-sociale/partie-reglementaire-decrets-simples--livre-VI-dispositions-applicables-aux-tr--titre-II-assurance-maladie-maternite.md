@@ -2,7 +2,7 @@
 code: "Code de la sécurité sociale"
 cid_texte: LEGITEXT000006073189
 section: "partie-reglementaire-decrets-simples — livre-VI-dispositions-applicables-aux-tr — titre-II-assurance-maladie-maternite"
-version_du: 2026-11-01
+version_du: 2026-11-06
 articles: 28
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006073189/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -112,7 +112,7 @@ En application du I de l'article L. 621-3, le taux de base de la cotisation d'as
 
 ### Article D621-3
 
-I. - Le taux de la cotisation prévue à l'article L. 621-2 est fixé à 0,50 % pour les travailleurs indépendants mentionnés à l'article L. 631-1 et à 0,30 % pour ceux mentionnés à l'article L. 640-1. Cette cotisation est assise sur l'assiette de cotisations définie aux articles L. 131-6 à L. 131-6-2 pour la part de cette assiette n'excédant pas cinq fois le plafond annuel prévu au premier alinéa de l'article L. 241-3 en vigueur au 1er janvier de l'année au titre de laquelle la cotisation est due pour les travailleurs indépendants mentionnés à l'article L. 631-1 et trois fois ce même plafond pour ceux mentionnés à l'article L. 640-1.
+I. - Le taux de la cotisation prévue à l'article L. 621-2 est fixé à 0,50 % pour les travailleurs indépendants mentionnés à l'article L. 631-1 et à 0,40 % pour ceux mentionnés à l'article L. 640-1. Cette cotisation est assise sur l'assiette de cotisations définie aux articles L. 131-6 à L. 131-6-2 pour la part de cette assiette n'excédant pas cinq fois le plafond annuel prévu au premier alinéa de l'article L. 241-3 en vigueur au 1er janvier de l'année au titre de laquelle la cotisation est due pour les travailleurs indépendants mentionnés à l'article L. 631-1 et trois fois ce même plafond pour ceux mentionnés à l'article L. 640-1.
 
 La cotisation prévue au premier alinéa, y compris celle due au titre des première et deuxième années d'activité, ne peut être calculée sur une assiette inférieure à 40 % de la valeur annuelle du plafond de la sécurité sociale mentionné au premier alinéa de l'article L. 241-3.
 
@@ -122,10 +122,10 @@ Les personnes mentionnées à l'article L. 640-1 bénéficiaires d'une pension d
 
 **Notes :**
 
-> Conformément à l'article 6 du décret n° 2026-1017 du 2 novembre 2026, ces dispositions, dans leur rédaction résultant dudit décret, s'appliquent aux pensions prenant effet à compter du 1er janvier 2027.
+> Conformément à l'article 14 du décret n° 2026-1179 du 15 décembre 2026, ces dispositions, dans leur rédaction résultant de l'article 1er du décret précité, s'appliquent aux cotisations dues au titre des périodes courant, à compter du 1er janvier 2027.
 >
 
-> Décret n°2026-1017 du 2 novembre 2026 - art. 3
+> Décret n°2026-1179 du 15 décembre 2026 - art. 1
 
 ### Article D621-4
 
