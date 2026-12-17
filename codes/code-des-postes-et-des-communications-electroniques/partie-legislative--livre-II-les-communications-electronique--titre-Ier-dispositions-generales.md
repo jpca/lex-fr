@@ -499,7 +499,7 @@ Ne sont pas concernées par la présente section :
 
 2° Sous réserve des dispositions du IV de l'article L. 33-1, les installations utilisant des fréquences dont l'assignation est confiée à l'Autorité de régulation de la communication audiovisuelle et numérique, et dont l'objet exclusif est la diffusion de services de communication audiovisuelle.
 
-> LOI n°2021-1382 du 25 octobre 2021 - art. 33 · Décret n°62-273 du 12 mars 1962 · Code des postes, télégraphes et téléphones L72 al. 1 et 4 · Décret-loi 1851-12-27 art. 1 · Loi 1837-05-02 1837-05-06 art. unique · Loi 1923-06-30 art. 85
+> Décret n°62-273 du 12 mars 1962 · Code des postes, télégraphes et téléphones L72 al. 1 et 4 · Décret-loi 1851-12-27 art. 1 · LOI n°2021-1382 du 25 octobre 2021 - art. 33 · Loi 1837-05-02 1837-05-06 art. unique · Loi 1923-06-30 art. 85
 
 #### Article L33-1
 
