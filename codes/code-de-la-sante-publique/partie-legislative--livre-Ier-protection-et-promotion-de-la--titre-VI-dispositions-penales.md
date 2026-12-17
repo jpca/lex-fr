@@ -180,7 +180,7 @@ III.-Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait d
 
 Comme il est dit à l'article 511-19-2 du code pénal ci-après reproduit :
 
-Art. 511-19-2.-Est puni de deux ans d'emprisonnement et de 30 000 Euros d'amende :
+Art. 511-19-2.-Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende :
 
 “ 1° Le fait de conserver des embryons ou des cellules souches embryonnaires sans avoir obtenu l'une des autorisations ou sans avoir effectué l'une des déclarations mentionnées à l'article L. 2151-9 du code de la santé publique ou alors que cette autorisation est retirée ou suspendue ou que le directeur général de l'Agence de la biomédecine a suspendu ou interdit la conservation en application de l'avant-dernier alinéa du même article L. 2151-9 ;
 

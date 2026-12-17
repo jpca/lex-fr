@@ -1742,7 +1742,7 @@ Le directeur général de l'agence régionale de santé recueille l'avis de l'hy
 
 Dans le cas où le périmètre de protection sollicité est situé dans des départements différents, le préfet du département où est envisagé le lieu d'exploitation de la source coordonne la procédure.
 
-> Décret n°2010-344 du 31 mars 2010 - art. 41 · Décret 1856-09-08 art. 1 · Décret n°1856-09-08 du 8 septembre 1856 - art. 1 (Ab)
+> Décret 1856-09-08 art. 1 · Décret n°2010-344 du 31 mars 2010 - art. 41 · Décret n°1856-09-08 du 8 septembre 1856 - art. 1 (Ab)
 
 ###### Article R1322-18
 
@@ -1754,7 +1754,7 @@ Après la clôture de l'enquête, le commissaire enquêteur ou le président de 
 
 Le commissaire enquêteur ou le président de la commission d'enquête envoie le dossier de l'enquête, avec ses conclusions motivées, au préfet, dans les quinze jours à compter de la réponse du demandeur, ou de l'expiration du délai imparti à ce dernier pour produire sa réponse.
 
-> Décret 1856-09-08 art. 2 · Décret n°2003-462 du 21 mai 2003 · Décret n°2020-1094 du 27 août 2020 - art. 2 · Décret n°1856-09-08 du 8 septembre 1856 - art. 2 (Ab)
+> Décret n°2003-462 du 21 mai 2003 · Décret n°2020-1094 du 27 août 2020 - art. 2 · Décret 1856-09-08 art. 2 · Décret n°1856-09-08 du 8 septembre 1856 - art. 2 (Ab)
 
 ###### Article R1322-19
 

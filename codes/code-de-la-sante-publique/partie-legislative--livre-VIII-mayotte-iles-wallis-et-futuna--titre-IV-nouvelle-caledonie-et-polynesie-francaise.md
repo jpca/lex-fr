@@ -194,7 +194,7 @@ Les articles L. 3115-1, L. 3115-2, L. 3115-6 et L. 3115-7, dans leur version ré
 
 L'article L. 3115-10 est applicable en Nouvelle-Calédonie et en Polynésie française dans sa rédaction résultant de la loi n° 2020-546 du 11 mai 2020 prorogeant l'état d'urgence sanitaire et complétant ses dispositions, sous réserve des adaptations prévues au présent chapitre.
 
-> LOI n°2020-546 du 11 mai 2020 - art. 12 (V)
+> LOI n°2020-546 du 11 mai 2020 - art. 12 (M)
 
 ### Article L3845-2
 

@@ -344,7 +344,7 @@ Les sociétés civiles professionnelles d'infirmiers ou d'infirmières ne peuven
 
  Les sociétés civiles professionnelles de masseurs-kinésithérapeutes ne peuvent comprendre plus de six associés.
 
-> Décret 92-741 1992-07-29 art. 6 · Décret n°92-741 du 29 juillet 1992 - art. 6 (Ab) · Décret 2004-802 2004-07-29 · Décret n°2006-393 du 30 mars 2006 - art. 8 () JORF 1er avril 2006 · Code de la santé publique - art. R4381-13 (M) · Code de la santé publique - art. R4381-13 (V)
+> Décret 92-741 1992-07-29 art. 6 · Décret n°92-741 du 29 juillet 1992 - art. 6 (Ab) · Décret 2004-802 2004-07-29 · Décret n°2006-393 du 30 mars 2006 - art. 8 () JORF 1er avril 2006 · Code de la santé publique - art. R4381-13 (M) · Code de la santé publique - art. R4381-39 (M)
 
 ###### Article R4381-27
 
@@ -352,7 +352,7 @@ La société est constituée sous la condition suspensive de son inscription sur
 
 Les dispositions du présent article ne sont pas applicables aux sociétés constituées de professionnels relevant d'un ordre, et qui font l'objet d'une inscription au tableau dans les conditions fixées par les articles R. 4113-28 à R. 4113-33.
 
-> Décret 92-741 1992-07-29 art. 7 · Décret n°92-741 du 29 juillet 1992 - art. 7 (Ab) · Décret n°2010-344 du 31 mars 2010 - art. 148 · Code de la santé publique - art. R4381-14 (M) · Code de la santé publique - art. R4381-14 (V) · Code de la santé publique - art. R4381-40 (M)
+> Décret 92-741 1992-07-29 art. 7 · Décret n°92-741 du 29 juillet 1992 - art. 7 (Ab) · Décret n°2010-344 du 31 mars 2010 - art. 148 · Code de la santé publique - art. R4381-14 (M) · Code de la santé publique - art. R4381-40 (M) · Code de la santé publique - art. R4381-40 (T)
 
 ###### Article R4381-28
 
@@ -366,7 +366,7 @@ a) D'une copie du diplôme, certificat ou autre titre d'infirmier ou de masseur-
 
 b) De l'indication du numéro d'enregistrement à la préfecture de ce diplôme, certificat ou titre.
 
-> Décret 92-741 1992-07-29 art. 8 · Décret n°92-741 du 29 juillet 1992 - art. 8 (Ab) · Décret n°2010-344 du 31 mars 2010 - art. 148 · Code de la santé publique - art. R4381-15 (V) · Code de la santé publique - art. R4381-41 (M) · Code de la santé publique - art. R4381-41 (T)
+> Décret 92-741 1992-07-29 art. 8 · Décret n°92-741 du 29 juillet 1992 - art. 8 (Ab) · Décret n°2010-344 du 31 mars 2010 - art. 148 · Code de la santé publique - art. R4381-15 (M) · Code de la santé publique - art. R4381-15 (V) · Code de la santé publique - art. R4381-41 (M)
 
 ###### Article R4381-29
 
