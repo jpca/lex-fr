@@ -2,7 +2,7 @@
 code: "Code général de la fonction publique"
 cid_texte: LEGITEXT000044416551
 section: "partie-legislative — livre-VI-temps-de-travail-et-conges — titre-IV-conges-lies-a-des-activites-civiques"
-version_du: 2026-08-19
+version_du: 2026-10-31
 articles: 14
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -118,12 +118,6 @@ Le fonctionnaire bénéficiant d'un congé pour accomplir une activité dans la 
 
 > Ordonnance n°2021-1574 du 24 novembre 2021 - art · LOI n°2026-791 du 16 août 2026 - art. 41 (V)
 
-### Article L644-8
-
-Le fonctionnaire bénéficiant d'un congé pour accomplir une activité dans la réserve opérationnelle pénitentiaire est soumis au chapitre IV du titre Ier du livre Ier du code pénitentiaire.
-
-> LOI n°2026-791 du 16 août 2026 - art. 41 (V)
-
 ### Article L644-6
 
 Le fonctionnaire en activité a droit à un congé non rémunéré pour l'accomplissement d'un volontariat d'appelé du service national en application de l'article L. 121-2 du code du service national, pour la durée de celui-ci.
@@ -137,5 +131,11 @@ La durée du congé est assimilée à une période de service effectif et ne peu
 ### Article L644-7
 
 Le fonctionnaire bénéficiant d'un congé pour accomplir une activité dans la réserve opérationnelle de l'administration des douanes est soumis au chapitre II du titre III du livre Ier du code des douanes.
+
+> LOI n°2026-791 du 16 août 2026 - art. 41 (V)
+
+### Article L644-8
+
+Le fonctionnaire bénéficiant d'un congé pour accomplir une activité dans la réserve opérationnelle pénitentiaire est soumis au chapitre IV du titre Ier du livre Ier du code pénitentiaire.
 
 > LOI n°2026-791 du 16 août 2026 - art. 41 (V)

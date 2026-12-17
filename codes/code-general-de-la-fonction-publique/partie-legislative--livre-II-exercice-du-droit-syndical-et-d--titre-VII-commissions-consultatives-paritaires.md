@@ -2,7 +2,7 @@
 code: "Code général de la fonction publique"
 cid_texte: LEGITEXT000044416551
 section: "partie-legislative — livre-II-exercice-du-droit-syndical-et-d — titre-VII-commissions-consultatives-paritaires"
-version_du: 2026-08-19
+version_du: 2026-10-31
 articles: 2
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044416551/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
