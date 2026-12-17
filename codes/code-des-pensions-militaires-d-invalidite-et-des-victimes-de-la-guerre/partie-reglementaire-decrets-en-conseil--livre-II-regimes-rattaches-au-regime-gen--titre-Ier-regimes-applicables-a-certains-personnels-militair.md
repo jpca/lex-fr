@@ -2,7 +2,7 @@
 code: "Code des pensions militaires d'invalidité et des victimes de la guerre"
 cid_texte: LEGITEXT000006074068
 section: "partie-reglementaire-decrets-en-conseil — livre-II-regimes-rattaches-au-regime-gen — titre-Ier-regimes-applicables-a-certains-personnels-militair"
-version_du: 2025-12-15
+version_du: 2026-10-31
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074068/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
