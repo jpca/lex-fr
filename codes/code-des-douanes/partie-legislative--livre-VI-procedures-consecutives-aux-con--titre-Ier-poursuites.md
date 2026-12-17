@@ -2,7 +2,7 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-legislative — livre-VI-procedures-consecutives-aux-con — titre-Ier-poursuites"
-version_du: 2026-08-01
+version_du: 2026-08-20
 articles: 23
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -39,7 +39,7 @@ L'action pour l'application des sanctions fiscales peut également être exercé
 > Conformément à l'article 11 de l'ordonnance n° 2026-265 du 8 avril 2026, ces dispositions entrent en vigueur le 1er mai 2026.
 >
 
-> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 3 de l'article L. 235 du livre des procédures fiscales (VT) · Alinéas 3 et 4 de l'article 343 du code des douanes (VT)
+> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 3 de l'article L. 235 du livre des procédures fiscales (Ab) · Alinéas 3 et 4 de l'article 343 du code des douanes (VT)
 
 #### Article L611-4
 
@@ -50,7 +50,7 @@ L'administration exerce l'action en paiement des droits et taxes compromis ou é
 > Conformément à l'article 11 de l'ordonnance n° 2026-265 du 8 avril 2026, ces dispositions entrent en vigueur le 1er mai 2026.
 >
 
-> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 2 de l'article 1800 du code général des impôts (VT) · Code général des impôts, CGI. - art. 1804 B (VT) · Alinéa 4 de l'article L. 235 du livre des procédures fiscales (VT) · Alinéa 11, ecqc. le paiement des droits et taxes, de l'article 369 du code des douanes (VT) · Alinéa 5, première phrase, de l'article 343 du code des douanes (VT)
+> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 2 de l'article 1800 du code général des impôts (VT) · Code général des impôts, CGI. - art. 1804 B (VT) · Alinéa 4 de l'article L. 235 du livre des procédures fiscales (Ab) · Alinéa 11, ecqc. le paiement des droits et taxes, de l'article 369 du code des douanes (VT) · Alinéa 5, première phrase, de l'article 343 du code des douanes (VT)
 
 #### Article L611-5
 
@@ -94,7 +94,7 @@ L'administration agit en justice et est représentée devant la juridiction comp
 > Conformément à l'article 11 de l'ordonnance n° 2026-265 du 8 avril 2026, ces dispositions entrent en vigueur le 1er mai 2026.
 >
 
-> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 2, première phrase de l'article L. 235 du livre des procédures fiscales (VT)
+> Ordonnance n°2026-265 du 8 avril 2026 - art · Alinéa 2, première phrase de l'article L. 235 du livre des procédures fiscales (Ab)
 
 #### Article L611-10
 

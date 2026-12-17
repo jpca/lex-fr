@@ -2,7 +2,7 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-legislative — livre-III-paiement-et-recouvrement-des-d — titre-II-modalites-de-paiement-et-de-recouvrement"
-version_du: 2026-08-01
+version_du: 2026-08-20
 articles: 33
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

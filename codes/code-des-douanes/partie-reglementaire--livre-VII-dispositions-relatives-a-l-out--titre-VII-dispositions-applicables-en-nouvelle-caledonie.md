@@ -2,8 +2,8 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-VII-dispositions-applicables-en-nouvelle-caledonie"
-version_du: 2026-08-01
-articles: 22
+version_du: 2026-08-20
+articles: 23
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -52,23 +52,26 @@ Sont applicables en Nouvelle-Calédonie les articles suivants mentionnés dans l
  |
 
 Articles applicables
- |
 
-Dans leur rédaction résultant du décret
+ | Dans leur rédaction résultant du décret
 
  |
 
 R. 131-1 et R. 131-2
- |
 
+ |
 Décret n° 2026-266 du 8 avril 2026
 
-**Notes :**
+ |
 
-> Conformément à l'article 12 du décret n° 2026-266 du 8 avril 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er mai 2026.
->
+R. 132-1 à R. 132-20
 
-> Décret n°2026-266 du 8 avril 2026 - art
+ |
+Décret n° 2026-1168 du 11 décembre 2026
+
+II. - Pour l'application du I, à l'article R. 132-9, le mot : "interrégional" est remplacé par le mot : "régional".
+
+> Décret n°2026-266 du 8 avril 2026 - art · Décret n°2026-1168 du 11 décembre 2026 - art. 2
 
 #### Article D771-4
 
@@ -96,6 +99,14 @@ II. - Pour l'application du I, à l'article D. 131-3, les mots : « directeur in
 >
 
 > Décret n°2026-266 du 8 avril 2026 - art
+
+#### Article R761-5
+
+I. - Les dispositions du chapitre II du titre III du livre Ier prises par décret en Conseil d'Etat sont applicables de plein droit en Polynésie française.
+
+ II. - Pour l'application du I, à l'article R. 132-9, le mot : "interrégional" est remplacé par le mot : "régional".
+
+> Décret n°2026-1168 du 11 décembre 2026 - art. 2
 
 ## Chapitre II : CONDITIONS D'APPLICATION DES DISPOSITIONS DU LIVRE II RELATIF AU RÉGIME DOUANIER DES MARCHANDISES ET DES FLUX FINANCIERS
 

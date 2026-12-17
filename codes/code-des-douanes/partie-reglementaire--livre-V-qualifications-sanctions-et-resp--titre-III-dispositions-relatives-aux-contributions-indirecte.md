@@ -2,7 +2,7 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-reglementaire — livre-V-qualifications-sanctions-et-resp — titre-III-dispositions-relatives-aux-contributions-indirecte"
-version_du: 2026-08-01
+version_du: 2026-08-20
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

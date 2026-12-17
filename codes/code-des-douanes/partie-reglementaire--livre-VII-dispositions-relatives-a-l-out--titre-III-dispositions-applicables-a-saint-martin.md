@@ -2,7 +2,7 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-III-dispositions-applicables-a-saint-martin"
-version_du: 2026-08-01
+version_du: 2026-08-20
 articles: 27
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -58,14 +58,11 @@ Les dispositions du titre II du livre Ier prises par décret sont applicables de
 
 #### Article R731-4
 
-Les dispositions du titre III du livre Ier prises par décret en Conseil d'Etat sont applicables de plein droit à Saint-Martin.
+I. - Les dispositions du titre III du livre Ier prises par décret en Conseil d'Etat sont applicables de plein droit à Saint-Martin.
 
-**Notes :**
+II. - Pour l'application du I, à l'article R. 132-9, les mots : "directeur interrégional des douanes et droits indirects" sont remplacés par les mots : "directeur régional des douanes de Guadeloupe".
 
-> Conformément à l'article 12 du décret n° 2026-266 du 8 avril 2026, ces dispositions, dans leur rédaction résultant du décret précité, entrent en vigueur le 1er mai 2026.
->
-
-> Décret n°2026-266 du 8 avril 2026 - art
+> Décret n°2026-266 du 8 avril 2026 - art · Décret n°2026-1168 du 11 décembre 2026 - art. 2
 
 #### Article D731-5
 

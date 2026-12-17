@@ -2,8 +2,8 @@
 code: "Code des douanes"
 cid_texte: LEGITEXT000006071570
 section: "partie-reglementaire — livre-VII-dispositions-relatives-a-l-out — titre-Ier-dispositions-applicables-aux-collectivites-regies"
-version_du: 2026-08-01
-articles: 11
+version_du: 2026-08-20
+articles: 13
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071570/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -35,6 +35,18 @@ Pour l'application de l'article D. 131-3 à Mayotte, les mots : « Le directeur 
 >
 
 > Décret n°2026-266 du 8 avril 2026 - art
+
+### Article R711-3
+
+Pour l'application de l'article R. 132-9 en Guyane et en Guadeloupe, après le mot : "interrégional" sont insérés les mots : "ou régional".
+
+> Décret n°2026-1168 du 11 décembre 2026 - art. 2
+
+### Article R711-4
+
+Pour l'application de l'article R. 132-9 à La Réunion et à Mayotte, le mot : "interrégional" est remplacé par le mot : "régional".
+
+> Décret n°2026-1168 du 11 décembre 2026 - art. 2
 
 ## Chapitre II : CONDITIONS D'APPLICATION DES DISPOSITIONS DU LIVRE II RELATIF AU RÉGIME DOUANIER DES MARCHANDISES ET DES FLUX FINANCIERS
 
