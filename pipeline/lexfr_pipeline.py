@@ -970,7 +970,8 @@ def cmd_update(args) -> int:
     applied = set(st.get("applied") or [])
     pending = [n for n in sorted(urls) if DAILY_RE.match(n) and n not in applied
                and n[5:19].replace("-", "") > gstamp]
-    if not pending:
+    full = bool(getattr(args, "full", False))
+    if not pending and not full:
         log("aucune nouvelle archive DILA")
         return 0
     touched = set()
@@ -981,7 +982,11 @@ def cmd_update(args) -> int:
         st["applied"].append(n)
         log(f"appliqué {n}")
     save_state(st)
-    changed, metas, deleted = render_codes(st, only_cids=touched)
+    if full:
+        log("mode --full : rendu complet de tous les codes")
+        changed, metas, deleted = render_codes(st)
+    else:
+        changed, metas, deleted = render_codes(st, only_cids=touched)
     st["last_render_utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     save_state(st)
     commits = []
@@ -1003,6 +1008,10 @@ def cmd_update(args) -> int:
         log(summary)
         if commits:
             print(summary)
+        if not msg.startswith("ok"):
+            # un push raté n'est PAS un succès silencieux
+            log(f"FATAL push: {msg}")
+            return 3
     else:
         log("flux appliqués mais aucun contenu de code modifié")
     return 0
@@ -1054,7 +1063,10 @@ def main() -> int:
     fi.add_argument("--push", action="store_true")
     fi.add_argument("--force", action="store_true")
     fi.set_defaults(func=stage_finish)
-    sub.add_parser("update").set_defaults(func=cmd_update)
+    up = sub.add_parser("update")
+    up.add_argument("--full", action="store_true",
+                    help="re-rend TOUS les codes et commit chaque différence (rattrapage)")
+    up.set_defaults(func=cmd_update)
     r = sub.add_parser("render")
     r.add_argument("--code")
     r.set_defaults(func=cmd_render)
