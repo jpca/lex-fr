@@ -442,7 +442,7 @@ III.-Les règles relatives aux activités économiques exercées par les sociét
 > Conformément au D du XX de l’article 73 de la loi n° 2023-1322 du 29 décembre 2023, ces dispositions s'appliquent à compter du 1er juillet 2024.
 >
 
-> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (V) · Code rural - art. L311-1 · Code du tourisme. - art. L343-2 (T)
+> LOI n°2023-1322 du 29 décembre 2023 - art. 73 (M) · Code rural - art. L311-1 · Code du tourisme. - art. L343-2 (T)
 
 ### Section 2 : Parcs nationaux et régionaux
 
@@ -484,7 +484,7 @@ Les règles relatives à la circulation des véhicules à moteur sur les voies e
 
 Les règles relatives aux itinéraires de randonnée sont fixées par les articles L. 361-1 et L. 361-2 du code de l'environnement.
 
-> Ordonnance 2004-1391 2004-12-20 JORF 24 décembre 2004 · Loi n°2006-437 du 14 avril 2006 - art. 26 () JORF 15 avril 2006 · Code du tourisme. - art. L343-5 (T) · Code du tourisme. - art. L343-7 (T) · Code du tourisme. - art. L343-7 (V)
+> Ordonnance 2004-1391 2004-12-20 JORF 24 décembre 2004 · Loi n°2006-437 du 14 avril 2006 - art. 26 () JORF 15 avril 2006 · Code du tourisme. - art. L343-5 (T) · Code du tourisme. - art. L343-7 (M) · Code du tourisme. - art. L343-7 (T)
 
 ### Section 4 : Voies vertes
 
