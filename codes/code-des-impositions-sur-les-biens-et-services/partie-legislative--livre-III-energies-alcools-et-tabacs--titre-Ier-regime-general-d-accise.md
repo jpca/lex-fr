@@ -2,7 +2,7 @@
 code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-III-energies-alcools-et-tabacs — titre-Ier-regime-general-d-accise"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 175
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -757,7 +757,7 @@ Lorsque les grandeurs mentionnées à l'article L. 312-19 sont différentes pour
 
 Les tarifs résultant de cette conversion sont arrondis à l'unité.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ###### Article L312-27
 
@@ -828,7 +828,7 @@ Un décret détermine les modalités d'application du présent article en foncti
 > Jusqu'à l'entrée en vigueur du décret prévu à l'article L. 312-33 du code des impositions sur les biens et services, en cas de changement de tarif de la taxe au cours d'une période de facturation, les quantités concernées sont réparties en fonction des tarifs proportionnellement au nombre de jours de chaque période (7° de l'article 38 de l'ordonnance n° 2021-1843 du 22 décembre 2021).
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code des douanes - art. 266 quinquies C, 8, B, al. 4 (Ab) · Code des douanes - art. 266 quinquies, 8, a, al. 3 (Ab)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code des douanes - art. 266 quinquies C, 8, B, al. 4 (Ab) · Code des douanes - art. 266 quinquies, 8, a, al. 3 (Ab)
 
 ###### Sous-Paragraphe 3 : Neutralité technologique des processus de cogénération
 
@@ -1660,7 +1660,7 @@ Pour les gaz naturels et l'électricité, lorsque le redevable mentionné au a d
 
 Il peut être renoncé à ce transfert selon des modalités déterminées par décret.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ##### Article L312-95-1
 
@@ -1696,7 +1696,7 @@ Est redevable de l'accise sur les produits assimilés à des produits énergéti
 
 Est redevable de l'accise lors du changement de tarif mentionné à l'article L. 312-91 la personne qui possède le produit.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code des douanes - art. 266 bis (Ab) · Code des douanes - art. 266 quater, 3 (Ab)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code des douanes - art. 266 bis (Ab) · Code des douanes - art. 266 quater, 3 (Ab)
 
 ### Section 6 : Constatation de l'accise
 
@@ -1761,7 +1761,7 @@ d) Les gaz de pétrole et autres hydrocarbures gazeux, à l'état liquide, à l'
 
 3° Les produits mentionnés aux 6° à 9° du même article L. 312-3.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ##### Article L312-101
 
@@ -2102,7 +2102,7 @@ Le tarif particulier prévu à l'article L. 313-25 s'applique, sans préjudice d
 > Conformément à l'article 1 du décret n° 2023-24 du 23 janvier 2023, ces dispositions entrent en vigueur le lendemain de la publication dudit décret, à savoir le 26 janvier 2023.
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 403 (Ab), I, 1°
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 403 (Ab), I, 1°
 
 ##### Paragraphe 3 : Spiritueux consommés outre-mer
 
@@ -2800,7 +2800,7 @@ Sont exonérés de l'accise les produits d'avitaillement consommés à bord des 
 
 L'exonération prévue au premier alinéa du présent article s'applique lorsque la consommation des produits qui y est mentionnée est autorisée.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 302 F bis (Ab), 3°
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 302 F bis (Ab), 3°
 
 ### Section 4 : Exigibilité
 

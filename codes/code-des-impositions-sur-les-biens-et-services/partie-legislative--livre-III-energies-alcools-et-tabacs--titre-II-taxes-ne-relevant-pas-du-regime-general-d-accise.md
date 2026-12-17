@@ -2,7 +2,7 @@
 code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-III-energies-alcools-et-tabacs — titre-II-taxes-ne-relevant-pas-du-regime-general-d-accise"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 49
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -387,7 +387,7 @@ Les règles relatives au fait générateur de la taxe sur les installations nucl
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Article L322-48
 
@@ -404,7 +404,7 @@ Le fait générateur de la taxe intervient :
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 3 : Montant de la taxe
 
@@ -420,7 +420,7 @@ Les règles relatives au montant de la taxe sur les installations nucléaires de
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Sous-Paragraphe 1 : Règles de calcul
 
@@ -438,7 +438,7 @@ Le premier alinéa du présent article n'est applicable ni aux usines de convers
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Article L322-52
 
@@ -451,7 +451,7 @@ Le tarif de base est réduit lorsque l'installation est à l'arrêt.
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Sous-Paragraphe 2 : Règles de détermination des tarifs annuels
 
@@ -467,7 +467,7 @@ Les tarifs annuels sont déterminés pour chaque catégorie d'installations ment
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 4 : Exigibilité
 
@@ -483,7 +483,7 @@ Les règles relatives à l'exigibilité de la taxe sur les installations nucléa
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 5 : Personnes soumises aux obligations fiscales
 
@@ -499,7 +499,7 @@ Les règles relatives aux personnes soumises aux obligations fiscales pour la ta
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Article L322-60
 
@@ -512,7 +512,7 @@ Est redevable de la taxe le titulaire de l'autorisation de l'installation mentio
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 6 : Constatation de la taxe
 
@@ -528,7 +528,7 @@ Les règles relatives à la constatation de la taxe sur les installations nuclé
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Article L322-62
 
@@ -541,7 +541,7 @@ Par dérogation à l'article L. 161-1, la taxe est constatée par le président 
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 7 : Paiement de la taxe
 
@@ -557,7 +557,7 @@ Les règles relatives au paiement de la taxe sur les installations nucléaires d
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 8 : Contrôle, recouvrement et contentieux
 
@@ -573,7 +573,7 @@ Les règles relatives au contrôle, au recouvrement et au contentieux de la taxe
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ###### Article L322-65
 
@@ -594,7 +594,7 @@ b) Le B du III de l'article 55 de la loi n° 2010-1658 du 29 décembre 2010 de f
 > Conformément au IX dudit article, les taxes prévues font l'objet, au titre de 2026, d'un acompte dans les conditions prévues au chapitre II du titre VII du livre Ier dudit code.
 >
 
-> LOI n°2025-127 du 14 février 2025 - art. 18 (V)
+> LOI n°2025-127 du 14 février 2025 - art. 18 (M)
 
 ##### Paragraphe 9 : Affectation
 

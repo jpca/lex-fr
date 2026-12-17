@@ -2,7 +2,7 @@
 code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-IV-autres-impositions-sectorielles — titre-II-mobilites"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 233
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -2375,7 +2375,7 @@ Est exonéré, dans la limite d'un véhicule par bénéficiaire, tout véhicule 
 
 3° Les personnes qui assument la charge effective et permanente d'un enfant titulaire de l'une des cartes mentionnées au 1° ou au 2° et relevant du même foyer.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1012 ter, V, 2° (Ab)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1012 ter, V, 2° (Ab)
 
 ###### Article L421-70
 
@@ -2738,7 +2738,7 @@ Est exonéré, dans la limite d'un véhicule par bénéficiaire, tout véhicule 
 
 3° Les personnes qui assument la charge effective et permanente d'un enfant titulaire de l'une des cartes mentionnées au 1° ou 2° et relevant du même foyer.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1012 ter A, V, 1° (MMN)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1012 ter A, V, 1° (MMN)
 
 ###### Article L421-81
 
@@ -2932,7 +2932,7 @@ Lorsque plusieurs tarifs sont susceptibles de s'appliquer au cours d'une même j
 
 Le présent sous-paragraphe est applicable aux véhicules affectés à des fins économiques sur le territoire de taxation par une entreprise dans les conditions mentionnées au 2° de l'article L. 421-95.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1010 quinquies, I, al. 2, II, C, al. 1 à 3 (MMN)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1010 quinquies, I, al. 2, II, C, al. 1 à 3 (MMN)
 
 ###### Article L421-110
 
@@ -2960,7 +2960,7 @@ Lorsque les frais pris en charge par l'entreprise affectataire sont déterminés
 
 Lorsqu'une même personne physique recourt successivement à plusieurs véhicules au cours d'une même année civile, ce pourcentage est déterminé, pour chacun de ces véhicules, à partir de la somme des distances relatives à tous ces véhicules.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1010 quinquies, II, C, al. 1 à 3 (MMN)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1010 quinquies, II, C, al. 1 à 3 (MMN)
 
 ###### Article L421-111
 
@@ -3347,7 +3347,7 @@ Est exonéré tout véhicule constitué d'un châssis routier sur lequel sont in
 
 Est exonéré tout véhicule affecté aux besoins de la défense nationale, de la protection civile, des services de lutte contre les incendies et des autres services d'urgence, des forces de police, de gendarmerie et de la douane.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1010 nonies, IV, 1° (MMN)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1010 nonies, IV, 1° (MMN)
 
 ###### Article L421-150
 
@@ -3427,7 +3427,7 @@ Aux fins prévues aux premier ou deuxième alinéas du présent article, les per
 
 Lorsqu'il est recouru à la faculté prévue au présent article, l'ensemble des personnes mentionnées aux premier ou deuxième alinéas sont solidairement tenues au paiement de la taxe.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1010 nonies, II, al. 4 (MMN)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1010 nonies, II, al. 4 (MMN)
 
 #### Sous-section 6 : Constatation des taxes
 
@@ -4160,7 +4160,7 @@ Le montant de la majoration est déterminé par la région où se produit l'emba
 
 Les règles relatives à l'exigibilité de la taxe sur le transport aérien de passagers sont déterminées par les dispositions du titre IV du livre Ier.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1609 quatervicies A, II, al. 4, ph. 2 (M)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1609 quatervicies A, II, al. 4, ph. 2 (M)
 
 #### Sous-section 5 : Personnes soumises aux obligations fiscales
 
@@ -4250,7 +4250,7 @@ Les règles relatives à la taxe sur le transport aérien de marchandises sont d
 > La déclaration et le paiement de la taxe restent régis, pour les faits générateurs intervenant du 1er janvier 2022 au 31 décembre 2024, par l'article 302 K du code général des impôts (2° de l'article 38 de l'ordonnance n° 2021-1843 du 22 décembre 2021 et décret n° 2024-610 du 26 juin 2024).
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 302 bis K, V, al. 1, al. 2 (M)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 302 bis K, V, al. 1, al. 2 (M)
 
 #### Article L422-42
 
@@ -4272,7 +4272,7 @@ Le territoire de taxation comprend, outre le territoire unique mentionné à l'a
 
 Les dispositions du présent code relatives à la taxe sur le transport aérien de marchandises sont applicables dans les collectivités mentionnées aux 1° à 4°.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1609 quatervicies, VI, ph. 1 (M)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1609 quatervicies, VI, ph. 1 (M)
 
 #### Article L422-44
 
@@ -4307,7 +4307,7 @@ Est exonéré du tarif unitaire mentionné au 1° de l'article L. 422-45 tout em
 
 2° Les territoires des collectivités de Polynésie française et de Nouvelle Calédonie.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 302 bis K, I, 4 (M)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 302 bis K, I, 4 (M)
 
 #### Article L422-47
 
@@ -4404,7 +4404,7 @@ Ce tarif est déterminé par arrêté conjoint du ministre chargé du budget, du
 > Conformément au B du XIII de l’article 9 de la loi n° 2022-1157 du 16 août 2022, la modification du montant maximum pour le groupe 1 s'applique à compter du 1er avril 2022.
 >
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 1609 quatervicies A, IV, al. 2, al. 3 à 6 (M)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 1609 quatervicies A, IV, al. 2, al. 3 à 6 (M)
 
 #### Article L422-55
 
@@ -4627,7 +4627,7 @@ Est soumis à la taxe le titre de conduite mentionné à l'article L. 5271-1 du 
 
 La présente section est applicable aux titres délivrés et aux examens réalisés en vue de la navigation sur le territoire de taxation mentionné à l'article L. 423-40-1.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V) · Code général des impôts, CGI. - art. 963, IVT et V (V)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M) · Code général des impôts, CGI. - art. 963, IVT et V (V)
 
 #### Article L423-40-1
 
@@ -4641,7 +4641,7 @@ Le territoire de taxation comprend, outre le territoire unique mentionné à l'a
 
 Les dispositions du présent code relatives à la taxe sur le permis de conduire des bateaux de plaisance à moteur sont applicables dans les collectivités mentionnées aux 1° à 3°.
 
-> LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 #### Article L423-41
 

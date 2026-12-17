@@ -2,7 +2,7 @@
 code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-IV-autres-impositions-sectorielles — titre-VII-activites-industrielles-et-artisanales"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 32
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -179,7 +179,7 @@ c) Les pâtes d'autres matières fibreuses cellulosiques que le bois ;
 
 5° Les biens des industries de la construction métallique au sens de l'article L. 471-17.
 
-> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des impositions sur les biens et services - art. L471-34 (V) · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Ordonnance n°2021-1843 du 22 décembre 2021 - art · Code des impositions sur les biens et services - art. L471-34 (V) · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ###### Article L471-35
 
@@ -197,7 +197,7 @@ Par dérogation au 4° de l'article L. 471-22, ne constituent pas un fait géné
 
 6° Les biens des industries des corps gras au sens de l'article L. 471-19.
 
-> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, B, V, C, V, al. 1, F, IV, G, V (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (V)
+> Loi n° 2003-1312 du 30 décembre 2003 - art. 71, B, V, C, V, al. 1, F, IV, G, V (Ab) · Ordonnance n°2021-1843 du 22 décembre 2021 - art · LOI n°2022-1157 du 16 août 2022 - art. 9 (M)
 
 ### Section 3 : Montant
 

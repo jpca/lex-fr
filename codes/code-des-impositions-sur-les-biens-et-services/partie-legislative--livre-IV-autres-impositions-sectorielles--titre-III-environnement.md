@@ -2,7 +2,7 @@
 code: "Code des impositions sur les biens et services"
 cid_texte: LEGITEXT000044595989
 section: "partie-legislative — livre-IV-autres-impositions-sectorielles — titre-III-environnement"
-version_du: 2026-09-01
+version_du: 2026-10-10
 articles: 81
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000044595989/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -245,11 +245,11 @@ Le tarif de base est, pour chaque catégorie d'installations, compris entre les 
 
  | Anciens réacteurs nucléaires transformés en installation entreposant leurs propres déchets radioactifs
  | de 0,1 à 0,5
- | de 0,03 à 0,3
+ | de 0,03 à 0,5
 
  | Autres installations d'entreposage de substances radioactives
  | de 0,1 à 0,5
- | de 0,03 à 0,3
+ | de 0,03 à 0,5
 
  | Installations de stockage de déchets radioactifs
  | de 2,2 à 6,8
