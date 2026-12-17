@@ -2,7 +2,7 @@
 code: "Code de déontologie des architectes"
 cid_texte: LEGITEXT000006074232
 section: "titre-II-devoirs-professionnels"
-version_du: 1992-09-23
+version_du: 2026-07-01
 articles: 45
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006074232/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
