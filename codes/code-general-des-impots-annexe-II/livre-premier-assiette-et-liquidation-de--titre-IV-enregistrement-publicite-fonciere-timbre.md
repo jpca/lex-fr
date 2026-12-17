@@ -2,7 +2,7 @@
 code: "Code général des impôts, annexe II"
 cid_texte: LEGITEXT000006069569
 section: "livre-premier-assiette-et-liquidation-de — titre-IV-enregistrement-publicite-fonciere-timbre"
-version_du: 2026-07-11
+version_du: 2026-07-29
 articles: 31
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069569/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

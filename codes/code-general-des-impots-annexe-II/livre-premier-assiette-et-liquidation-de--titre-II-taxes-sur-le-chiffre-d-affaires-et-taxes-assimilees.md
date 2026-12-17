@@ -2,7 +2,7 @@
 code: "Code général des impôts, annexe II"
 cid_texte: LEGITEXT000006069569
 section: "livre-premier-assiette-et-liquidation-de — titre-II-taxes-sur-le-chiffre-d-affaires-et-taxes-assimilees"
-version_du: 2026-07-11
+version_du: 2026-07-29
 articles: 132
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069569/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -1059,7 +1059,7 @@ En cas de rejet total ou partiel de sa demande de remboursement, les motifs de c
 
 Dans le cas où un remboursement a été obtenu de façon frauduleuse ou d'une manière incorrecte, le service des impôts procède directement à la mise en recouvrement des sommes indûment versées, ainsi que des pénalités et intérêts éventuels.
 
- Lorsque des pénalités ou des intérêts ont été mis en recouvrement mais n'ont pas été payés, le service des impôts est autorisé à suspendre tout remboursement supplémentaire à l'assujetti concerné à concurrence du montant non payé.
+Lorsque des pénalités ou des intérêts ont été mis en recouvrement mais n'ont pas été payés, le service des impôts est autorisé à suspendre tout remboursement supplémentaire à l'assujetti concerné à concurrence du montant non payé.
 
 > Décret n°2010-413 du 27 avril 2010 - art. 1
 
