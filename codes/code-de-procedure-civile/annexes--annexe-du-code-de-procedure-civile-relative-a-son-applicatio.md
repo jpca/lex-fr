@@ -638,7 +638,7 @@ Le président de la chambre commerciale statue en référé et sur requête conf
 
 **Notes :**
 
-> Conformément à l'article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l'article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 19

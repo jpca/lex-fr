@@ -22,7 +22,7 @@ La convention de procédure participative aux fins de résolution amiable, par l
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -33,7 +33,7 @@ La convention fixe la répartition des frais entre les parties sous réserve des
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -44,7 +44,7 @@ La conclusion d'une convention de procédure participative aux fins de résoluti
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -60,7 +60,7 @@ La communication entre les parties se fait par l'intermédiaire de leurs avocats
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -79,7 +79,7 @@ La convention de procédure participative aux fins de résolution amiable s'éte
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -90,7 +90,7 @@ Lorsqu'un accord mettant fin à tout ou partie du différend a pu être conclu, 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -104,7 +104,7 @@ Conformément aux deuxième et troisième alinéas de l'article 2066 du code civ
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17

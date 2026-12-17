@@ -24,7 +24,7 @@ L'accord destiné à la résolution amiable du différend est négocié et concl
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -35,7 +35,7 @@ L'accord qui met un terme à tout ou partie du différend qui oppose les parties
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -48,7 +48,7 @@ Lorsque l'accord concerne un mineur capable de discernement, notamment lorsqu'il
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -59,7 +59,7 @@ Lorsqu'un accord issu d'une médiation, telle que définie par l'article 3 de la
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -78,7 +78,7 @@ Ils valent titre exécutoire.
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -94,7 +94,7 @@ L'accord sur la rémunération du médiateur, conclu conformément au premier al
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17 · Décret n°2025-660 du 18 juillet 2025, v. init
@@ -110,7 +110,7 @@ Le juge n'homologue l'accord des parties que si son objet est licite et s'il ne 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -128,7 +128,7 @@ La demande d'homologation est formée par requête par l'ensemble des parties à
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -143,7 +143,7 @@ La décision qui rejette la demande d'homologation doit être motivée.
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -165,7 +165,7 @@ Le greffier n'appose la formule exécutoire qu'après avoir vérifié sa compét
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -178,7 +178,7 @@ Le double de la demande ainsi que la copie de l'acte et, le cas échéant, la d�
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -191,7 +191,7 @@ La demande est formée, instruite et jugée selon les règles de la procédure a
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17

@@ -17,7 +17,7 @@ La conciliation et la médiation régies par le présent titre s'entendent de to
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -28,7 +28,7 @@ La conciliation est menée par le juge ou un conciliateur de justice, tiers bén
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -55,7 +55,7 @@ La médiation est menée par un médiateur, tiers en principe rémunéré, qui n
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -66,7 +66,7 @@ Le conciliateur de justice et le médiateur accomplissent leur mission avec impa
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -110,7 +110,7 @@ Le juge saisi du litige ou chargé de l'instruction de l'affaire peut, à la dem
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -127,7 +127,7 @@ L'audience de règlement amiable a pour finalité la résolution amiable du diff
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -148,7 +148,7 @@ Les parties sont convoquées à l'audience de règlement amiable par tous moyens
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -165,7 +165,7 @@ A l'issue de l'audience, les parties peuvent demander au juge chargé de l'audie
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -203,7 +203,7 @@ L'article 1528-3 est applicable à la réunion d'information mentionnée au prem
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -214,7 +214,7 @@ Si le conciliateur de justice ou le médiateur l'estime nécessaire, il peut org
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -227,7 +227,7 @@ Le conciliateur de justice ou le médiateur informe le juge de l'absence d'une p
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -245,7 +245,7 @@ A moins qu'il n'en soit disposé autrement, le juge saisi du litige peut, même 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -287,7 +287,7 @@ La décision désignant le conciliateur de justice ou ordonnant la médiation es
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -317,7 +317,7 @@ La durée initiale de la mission de conciliation ou de médiation ne peut excéd
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -328,7 +328,7 @@ La décision qui désigne le conciliateur de justice ou ordonne une médiation, 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -342,7 +342,7 @@ Pour procéder à la conciliation ou à la médiation, le conciliateur de justic
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -353,7 +353,7 @@ Le conciliateur de justice ou le médiateur ne disposent pas de pouvoirs d'instr
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -364,7 +364,7 @@ Les parties peuvent être assistées devant le conciliateur de justice ou le mé
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -377,7 +377,7 @@ En aucun cas la conciliation ou la médiation ne dessaisit le juge, qui peut pre
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -390,7 +390,7 @@ Le conciliateur de justice ou le médiateur tient le juge informé des difficult
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -407,7 +407,7 @@ Le juge peut mettre fin, à tout moment, à la conciliation ou la médiation sur
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -428,7 +428,7 @@ La rémunération du médiateur est fixée, à l'issue de sa mission, en accord 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -441,7 +441,7 @@ L'accord issu d'une conciliation judiciaire peut être constaté dans un écrit 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -458,7 +458,7 @@ En dehors ou au cours d'une instance, des personnes qu'un différend oppose peuv
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -469,7 +469,7 @@ Le conciliateur de justice ou le médiateur peut s'adjoindre, avec l'accord des 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -480,7 +480,7 @@ Le conciliateur de justice ou le médiateur peut, avec l'accord des parties, se 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -493,7 +493,7 @@ Lorsqu'une instance est en cours, le délai de péremption est interrompu, en ca
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -504,7 +504,7 @@ L'établissement de l'accord issu d'une conciliation ou d'une médiation convent
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17
@@ -518,7 +518,7 @@ Le recours à un mode amiable conventionnel de règlement des différends ne fai
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 17

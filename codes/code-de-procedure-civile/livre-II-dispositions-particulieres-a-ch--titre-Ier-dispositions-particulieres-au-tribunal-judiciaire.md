@@ -453,7 +453,7 @@ Lorsque les parties et leurs avocats justifient avoir conclu une convention de p
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 10
@@ -580,7 +580,7 @@ Le juge de la mise en état peut enjoindre aux parties de rencontrer un concilia
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 10
@@ -591,7 +591,7 @@ Le juge de la mise en état homologue, dans les conditions de la section II du c
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 10
@@ -805,7 +805,7 @@ Le juge de la mise en état demeure saisi jusqu'à l'ouverture des débats ou ju
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 10
@@ -865,7 +865,7 @@ L'ordonnance de clôture peut être révoquée, d'office ou à la demande des pa
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 10
@@ -1144,7 +1144,7 @@ En l'absence de conciliation, l'affaire est immédiatement jugée ou, si elle n'
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles sont applicables aux instances en cours à cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 11

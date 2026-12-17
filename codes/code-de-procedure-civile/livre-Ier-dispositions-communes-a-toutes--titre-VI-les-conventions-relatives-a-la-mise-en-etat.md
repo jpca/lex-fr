@@ -19,7 +19,7 @@ Les affaires instruites conventionnellement font l'objet d'un audiencement prior
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 128 (V)
@@ -40,7 +40,7 @@ Les conventions relatives à la mise en état peuvent avoir pour objet d'instrui
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 129 (M)
@@ -54,7 +54,7 @@ Lorsque l'instruction conventionnelle ne prend pas la forme d'une convention de 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 128 (T) · Code de procédure civile - art. 129-1 (V)
@@ -68,7 +68,7 @@ Les conventions ayant pour objet l'instruction de l'affaire en la forme simplifi
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 129 (T) · Code de procédure civile - art. 129-2 (M)
@@ -83,7 +83,7 @@ Les parties qui décident, une fois la juridiction saisie, d'instruire leur affa
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 129-1 (T) · Code de procédure civile - art. 129-3 (V)
@@ -98,7 +98,7 @@ La conclusion de la convention :
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3 · Code de procédure civile - art. 129-2 (T) · Code de procédure civile - art. 129-4 (VT)
@@ -112,7 +112,7 @@ Outre les dispositions du présent code, la convention de procédure participati
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -123,7 +123,7 @@ La convention fixe la répartition des frais de la procédure participative entr
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -138,7 +138,7 @@ Les parties peuvent conclure une convention de procédure participative aux fins
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -153,7 +153,7 @@ La conclusion d'une convention de procédure participative aux fins de mise en �
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -166,7 +166,7 @@ La communication entre les parties se fait par l'intermédiaire de leurs avocats
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -177,7 +177,7 @@ La convention de procédure participative aux fins de mise en état est modifié
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -198,7 +198,7 @@ La convention de procédure participative aux fins de mise en état prend fin pa
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -209,7 +209,7 @@ Si à l'issue de la procédure participative aux fins de mise en état l'affaire
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -238,7 +238,7 @@ Il appartient au technicien, avant d'accepter sa mission, de révéler toute cir
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -253,7 +253,7 @@ Le technicien accomplit sa mission avec conscience, diligence et impartialité, 
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -268,7 +268,7 @@ Le juge peut être saisi par la partie la plus diligente en cas de difficulté r
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -281,7 +281,7 @@ A la demande du technicien ou après avoir recueilli son accord, les parties peu
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -294,7 +294,7 @@ Les parties communiquent sans délai au technicien les documents qu'il estime n�
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -305,7 +305,7 @@ Tout tiers intéressé peut, avec l'accord des parties et du technicien, être a
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -318,7 +318,7 @@ Si les parties le demandent, le technicien joint à son rapport leurs observatio
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
@@ -331,7 +331,7 @@ A l'issue des opérations, le technicien remet un rapport écrit aux parties.
 
 **Notes :**
 
-> Conformément à l’article 26 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
+> Conformément à l’article 25 du décret n° 2025-660 du 18 juillet 2025, ces dispositions entrent en vigueur le 1er septembre 2025. Elles s'appliquent aux instances introduites à compter de cette date.
 >
 
 > Décret n° 75-1123 du 5 décembre 1975 · Décret n°2025-660 du 18 juillet 2025 - art. 3
