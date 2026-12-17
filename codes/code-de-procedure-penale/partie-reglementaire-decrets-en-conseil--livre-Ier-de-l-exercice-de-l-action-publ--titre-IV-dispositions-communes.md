@@ -710,15 +710,15 @@ II. - Peuvent être destinataires, à raison de leurs attributions et dans la li
 
 #### Article R40-38-8
 
-Conformément aux dispositions de l'article L. 235-1 du code de la sécurité intérieure, les empreintes digitales et palmaires et informations enregistrées dans le fichier, à l'exclusion de celles mentionnées aux 8° et 9° du I de l'article R. 40-38-2, peuvent être consultées, en vue de faire l'objet de comparaisons, au profit des agents d'organismes de coopération internationale en matière de police judiciaire ou par les agents des services de police ou de justice d'États étrangers, aux fins et dans les conditions prévues :
+Conformément aux dispositions de l'article L. 235-1 du code de la sécurité intérieure, les empreintes digitales et palmaires et informations enregistrées dans le fichier peuvent être consultées, en vue de faire l'objet de comparaisons, au profit des agents d'organismes de coopération internationale en matière de police judiciaire ou par les agents des services de police ou de justice d'États étrangers, aux fins et dans les conditions prévues :
 
-1° Par la décision 2008/615/ JAI du Conseil du 23 juin 2008 relative à l'approfondissement de la coopération transfrontalière, notamment en vue de lutter contre le terrorisme et la criminalité transfrontalière ;
+1° Par le règlement (UE) 2024/982 du 13 mars 2024 relatif à la consultation et l'échange automatisé de données dans le cadre de la coopération policière (règlement Prüm II) ;
 
-2° Par tout acte pris en application du titre V de la troisième partie du traité sur le fonctionnement de l'Union européenne et poursuivant des buts analogues, en tout ou partie, à ceux de la décision mentionnée au 1° ;
+2° Par tout acte pris en application du titre V de la troisième partie du traité sur le fonctionnement de l'Union européenne et poursuivant des buts analogues, en tout ou partie, à ceux du règlement mentionné au 1° ;
 
 3° Par tout engagement liant, aux fins et dans les conditions définies à l'article L. 235-1 du code de la sécurité intérieure, la France à des organismes internationaux ou à des Etats étrangers, lorsque ces organismes et ces Etats garantissent un niveau de protection suffisant en matière de protection de la vie privée, de libertés et de droits fondamentaux des personnes à l'égard de données à caractère personnel, au sens des articles 112 à 114 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
 
-> Décret n°2024-374 du 23 avril 2024 - art. 1
+> Décret n°2026-1172 du 14 décembre 2026 - art. 1
 
 #### Article R40-38-9
 
@@ -746,19 +746,23 @@ Les pouvoirs qui lui sont confiés s'exercent sans préjudice du contrôle effec
 
 #### Article R40-38-11
 
-I. - S'agissant des données et informations collectées dans un cadre extra judiciaire, le droit d'opposition ne s'applique pas au présent traitement en application de l'article 23 du règlement (UE) 2016/679 du 27 avril 2016 relatif à la protection des personnes physiques à l'égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/ CE et des articles 56 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+I. ‒ Conformément aux articles 23 du règlement (UE) 2016/679 du 27 avril 2016 et 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés, le droit d'opposition ne s'applique pas au traitement.
 
-Les droits d'accès, de rectification et ceux relatifs à la limitation des données mentionnés aux articles 15,16 et 18 du Règlement (UE) 2016/679 du 27 avril 2016 précité et aux articles 49 à 51, de la loi.
+II. ‒ Les droits d'accès, de rectification et à la limitation des données s'exercent auprès du chef du service national de police scientifique dans les conditions prévues aux articles 15, 16 et 18 du règlement (UE) 2016/679 du 27 avril 2016.
 
-II. - S'agissant des données et informations collectées dans un cadre judiciaire, le droit d'opposition prévu à l'article 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ne s'applique pas au présent traitement.
+Afin de garantir la sécurité publique et la prévention et la détection d'infractions pénales, ainsi que les enquêtes et les poursuites en la matière ou l'exécution de sanctions pénales, y compris la protection contre les menaces pour la sécurité publique et la prévention de telles menaces, les droits d'information, d'accès, de rectification et à la limitation des données peuvent faire l'objet de restrictions en application de l'article 23 du même règlement.
 
-Les droits d'accès, de rectification et ceux relatifs à la limitation des données mentionnés aux articles 105 et 106 de la loi du 6 janvier 1978 précitée s'exercent auprès du chef du service national de police scientifique.
+La personne concernée par ces restrictions exerce ses droits auprès de la Commission nationale de l'informatique et des libertés dans les conditions prévues aux articles 52 et 118 de la loi n° 78-17 du 6 janvier 1978 précitée.
 
-Afin d'éviter de gêner des enquêtes, des recherches ou des procédures administratives ou judiciaires, ou d'éviter de nuire à la prévention ou à la détection d'infractions pénales, aux enquêtes ou aux poursuites en la matière ou à l'exécution de sanctions pénales, les droits d'accès et de rectification peuvent faire l'objet de restrictions en application des 2° et 3° du II et du III de l'article 107 de la même loi.
+III. ‒ Conformément aux articles 105 et 106 de la loi n° 78-17 du 6 janvier 1978 précitée, les droits d'accès, de rectification et à la limitation des données s'exercent auprès du chef du service national de police scientifique.
 
-La personne concernée par ces restrictions exerce ses droits auprès de la commission nationale de l'informatique et des libertés dans les conditions prévues à l'article 108 de la même loi.
+Afin d'éviter de nuire à la prévention ou à la détection d'infractions pénales, aux enquêtes ou aux poursuites en la matière ou à l'exécution de sanctions pénales ou de protéger la sécurité publique, les droits d'accès, de rectification et à la limitation des données peuvent faire l'objet de restrictions en application des 2° et 3° du II et du III de l'article 107 de la même loi.
 
-> Décret n°2024-374 du 23 avril 2024 - art. 1
+La personne concernée par ces restrictions exerce ses droits auprès de la Commission nationale de l'informatique et des libertés dans les conditions prévues à l'article 108 de la même loi.
+
+IV. ‒ Le droit d'effacement des données mentionné à l'article 17 du règlement (UE) 2016/679 du 27 avril 2016 et à l'article 106 de la loi n° 78-17 du 6 janvier 1978 précitée s'exerce dans les conditions prévues au 2° du III de l'article R. 40-38-5 et à l'article R. 40-38-6 auprès du procureur de la République de la juridiction dans le ressort de laquelle la procédure a été menée et a donné lieu à l'enregistrement.
+
+> Décret n°2026-1172 du 14 décembre 2026 - art. 1
 
 ## Chapitre III : Des logiciels de rapprochement judiciaire
 
