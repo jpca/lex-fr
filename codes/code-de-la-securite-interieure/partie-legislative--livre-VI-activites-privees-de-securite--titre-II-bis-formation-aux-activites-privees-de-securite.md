@@ -2,8 +2,8 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-VI-activites-privees-de-securite — titre-II-bis-formation-aux-activites-privees-de-securite"
-version_du: 2026-10-01
-articles: 26
+version_du: 2026-12-17
+articles: 24
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -260,18 +260,6 @@ Le contrat de travail du salarié qui cesse de remplir les conditions posées au
 
 ## Chapitre III : Conditions d'organisation des examens
 
-
-### Article L625-6
-
-Est puni de trois ans d'emprisonnement et de 45 000 € d'amende le fait de diriger, en violation de l'article L. 625-2, un organisme exerçant une activité mentionnée à l'article L. 625-1, ou d'exercer en fait, directement ou par personne interposée, la direction ou la gestion d'une telle personne morale, en lieu et place de ses représentants légaux.
-
-> LOI n°2015-994 du 17 août 2015 - art. 40
-
-### Article L625-7
-
-Est puni de six mois d'emprisonnement et de 7 500 € d'amende le fait de mettre obstacle à l'accomplissement des contrôles prévus aux articles L. 634-1 et L. 634-3, lorsqu'ils sont relatifs à l'activité mentionnée à l'article L. 625-1.
-
-> LOI n°2015-994 du 17 août 2015 - art. 40
 
 ### Article L625-13
 

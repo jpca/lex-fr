@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-IV-police-nationale-et-gendarmerie — titre-III-dispositions-communes"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 41
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

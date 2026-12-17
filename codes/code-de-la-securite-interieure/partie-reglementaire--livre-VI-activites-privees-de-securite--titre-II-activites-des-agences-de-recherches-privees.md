@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-VI-activites-privees-de-securite — titre-II-activites-des-agences-de-recherches-privees"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 41
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,8 +2,8 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-reglementaire — livre-III-polices-administratives-specia — titre-Ier-armes-et-munitions"
-version_du: 2026-10-01
-articles: 337
+version_du: 2026-12-17
+articles: 334
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -172,276 +172,6 @@ IV.-Ne sont pas des armes au sens du présent titre :
 ### Section 2 : Classement des matériels de guerre, armes et munitions
 
 
-#### Article R311-2
-
-Les matériels de guerre, armes, munitions et éléments désignés par le présent titre sont classés dans les catégories suivantes :
-
-I. - Armes de catégorie A :
-
-Les matériels de guerre et armes interdits à l'acquisition et à la détention qui relèvent de la catégorie A sont les suivants :
-
-Rubrique 1 :
-
-Les armes et les éléments d'arme interdits à l'acquisition et à la détention qui relèvent de la catégorie A1 sont les suivants :
-
-1° Armes à feu camouflées sous la forme d'un autre objet ;
-
-2° Armes à feu de poing, quel que soit le type ou le système de fonctionnement, permettant le tir de plus de vingt et une munitions sans qu'intervienne un réapprovisionnement, dès lors qu'un système d'alimentation d'une capacité supérieure à vingt cartouches fait partie intégrante de l'arme à feu ou, s'il est amovible, y a été inséré ;
-
-3° Armes à feu d'épaule à répétition semi-automatique à percussion annulaire permettant le tir de plus de trente et une munitions sans qu'intervienne un réapprovisionnement, dès lors qu'un chargeur d'une capacité supérieure à trente cartouches fait partie intégrante de l'arme à feu ou, s'il est amovible, y a été inséré ;
-
-3° bis Armes à feu d'épaule à répétition semi-automatique à percussion centrale permettant de tirer plus de onze coups sans recharger, dès lors :
-
-a) Qu'un chargeur d'une capacité supérieure à dix cartouches fait partie intégrante de l'arme à feu ;
-
-b) ou qu'un chargeur amovible d'une capacité supérieure à dix cartouches y a été inséré ;
-
-3° ter Armes à feu d'épaule à répétition semi-automatique alimentées par bande quelle qu'en soit la capacité ;
-
-3° quater Armes à feu d'épaule à répétition manuelle permettant le tir de plus de trente et une munitions sans qu'intervienne un réapprovisionnement, dès lors qu'un chargeur d'une capacité supérieure à trente cartouches fait partie intégrante de l'arme à feu ou, s'il est amovible, y a été inséré ;
-
-4° Armes à feu à canons rayés et leurs munitions dont le projectile a un diamètre maximum supérieur ou égal à 20 mm à l'exception des armes conçues pour tirer exclusivement des projectiles non métalliques ;
-
-5° Armes à feu à canon lisse et leurs munitions d'un calibre supérieur au calibre 8, à l'exclusion des armes de catégorie C ou D, classées par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-6° Munitions dont le projectile est supérieur ou égal à 20 mm, à l'exception de celles utilisées par les armes classées en catégorie C ;
-
-7° Eléments de ces armes et éléments de ces munitions ;
-
-8° Système d'alimentation d'arme de poing contenant plus de 20 munitions ;
-
-9° Système d'alimentation d'arme d'épaule à percussion annulaire contenant plus de 30 munitions ;
-
-9° bis Système d'alimentation d'arme d'épaule à répétition semi-automatique à percussion centrale contenant plus de 10 munitions ;
-
-9° ter Système d'alimentation d'arme d'épaule à répétition manuelle et à percussion centrale contenant plus de trente munitions ;
-
-10° Armes ou type d'armes présentant des caractéristiques techniques équivalentes et qui, pour des raisons tenant à leur dangerosité, à l'ordre public ou à la sécurité nationale, sont classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-11° Armes à feu à répétition automatique transformées en armes à feu à répétition semi-automatique, en armes à feu à répétition manuelle ou en armes à feu à un coup ;
-
-12° Armes à feu d'épaule à répétition semi-automatique dont la longueur peut être réduite à moins de 60 cm à l'aide d'une crosse repliable ou télescopique, ou d'une crosse démontable sans outils, sans qu'elles perdent leur fonctionnalité ;
-
-13° Couteaux, coutelas et machettes, à lame fixe disposant d'un côté tranchant, d'une extrémité pointue, d'un côté dentelé et présentant en complément soit plus d'un trou dans la lame, soit plusieurs pointes acérées ;
-
-14° Armes contondantes dites " coups de poing américains " d'un modèle postérieur au 1er janvier 1900 qui par leur conception permettent à quatre doigts d'être protégés et de maintenir l'arme tout en accentuant l'efficacité vulnérante de la frappe.
-
-Sont comprises dans cette catégorie les armes mixtes combinant une arme telle que décrite au précédent alinéa avec toute autre arme définie au R. 311-1, à l'exception de celles classées dans les autres catégories.
-
-Rubrique 2 :
-
-Les armes relevant des matériels de guerre, les matériels destinés à porter ou à utiliser au combat les armes à feu, les matériels de protection contre les gaz de combat, qui sont classés en catégorie A2, sont les suivants :
-
-1° Armes à feu à répétition automatique, leurs éléments spécifiquement conçus pour elles et tout dispositif additionnel pouvant se monter sur une arme à feu à répétition semi-automatique permettant le tir en rafale de projectiles ou s'assimilant au tir en rafale par l'augmentation de sa vitesse de tir ;
-
-2° Munitions à projectiles perforants, explosifs ou incendiaires et leurs éléments ;
-
-3° Armes auxquelles un rayon laser ou des ondes électromagnétiques de grande puissance confèrent des capacités de mise hors de combat ou de destruction ;
-
-4° Canons, obusiers, mortiers, lance-roquettes et lance-grenades, de tous calibres, lance-projectiles et systèmes de projection spécifiquement destinés à l'usage militaire ou au maintien de l'ordre, ainsi que leurs tourelles, affûts, bouches à feu, tubes de lancement, lanceurs à munition intégrée, culasses, traîneaux, freins et récupérateurs ;
-
-5° Munitions et éléments de munitions pour les armes énumérées au 4° ;
-
-6° Bombes, torpilles, mines, missiles, grenades, engins incendiaires, chargés ou non chargés, leurres ; équipements de lancement ou de largage pour les matériels visés au présent alinéa ; artifices et appareils, chargés ou non chargés, destinés à faire éclater les engins ou munitions visés au 5° et au 6° ;
-
-7° Engins nucléaires explosifs, leurs composants spécifiques et les matériels ou logiciels spécialisés de développement, de fabrication et d'essai ;
-
-8° Véhicules de combat blindés ou non blindés, équipés à poste fixe ou munis d'un dispositif spécial permettant le montage ou le transport d'armes ainsi que leurs blindages et leurs tourelles ;
-
-9° Aéronefs plus lourds ou plus légers que l'air, montés ou non, à voilure fixe ou tournante, pilotés ou non pilotés, conçus pour les besoins militaires ainsi que leurs éléments suivants : moteurs, fuselages, cellules, ailes, empennages ;
-
-10° Navires de guerre de toutes espèces ainsi que leurs blindages, tourelles, affûts, rampes et tubes de lancement et les éléments suivants de ces navires : systèmes de combat, chaufferies nucléaires, accumulateurs d'électricité pour sous-marins, systèmes de propulsion anaérobies ;
-
-11° Moteurs aéronautiques spécialement conçus ou modifiés pour les missiles ;
-
-12° Matériels de transmission et de télécommunication conçus pour les besoins militaires ou pour la mise en œuvre des forces et leurs logiciels spécialement conçus ; matériels de contre-mesures électroniques et leurs logiciels spécialement conçus ;
-
-13° Moyens de cryptologie spécialement conçus ou modifiés pour porter, utiliser ou mettre en œuvre les armes, soutenir ou mettre en œuvre les forces armées ;
-
-14° Matériels d'observation ou de prise de vues conçus pour l'usage militaire ; matériels de visée ou de vision nocturne ou par conditions de visibilité réduite utilisant l'intensification de lumière ou l'infrarouge passif destinés exclusivement à l'usage militaire et matériels utilisant les mêmes technologies qui peuvent être mis en œuvre sans l'aide des mains ;
-
-15° Matériels, y compris les calculateurs, de navigation, de détection, d'identification, de pointage, de visée ou de désignation d'objectif, de conduite de tir, pour l'utilisation des armes et matériels de la présente catégorie ;
-
-16° Matériels de détection ou de brouillage des communications conçus pour l'usage militaire ou la sécurité nationale ;
-
-17° Matériels, spécialement conçus pour l'usage militaire, de détection et de protection contre les agents biologiques ou chimiques et contre les risques radiologiques ;
-
-18° Armes ou type d'armes, matériels ou type de matériels présentant des caractéristiques techniques équivalentes classés dans cette catégorie pour des raisons d'ordre public ou de sécurité nationale définies par arrêté conjoint des ministres de la défense, de l'intérieur et des ministres chargés des douanes et de l'industrie ;
-
-19° Armes spécifiquement destinées à détruire ou à rendre inopérants des aéronefs circulant sans personne à bord conçues pour l'usage militaire ou la sécurité nationale ;
-
-II. - Armes de catégorie B :
-
-Les armes soumises à autorisation pour l'acquisition et la détention, qui relèvent de la catégorie B, sont les suivantes :
-
-1° Armes à feu de poing et armes converties en armes de poing non comprises dans les autres catégories ;
-
-2° Armes à feu d'épaule :
-
-a) A répétition semi-automatique, à percussion centrale, dont le projectile a un diamètre inférieur à 20 mm, d'une capacité supérieure à 3 coups ou équipées d'un système d'alimentation amovible et n'excédant pas 11 coups sans qu'intervienne un réapprovisionnement ;
-
-a bis) A répétition semi-automatique à percussion annulaire, dont le projectile a un diamètre inférieur à 20 mm, d'une capacité supérieure à 3 coups ou équipées d'un système d'alimentation amovible et n'excédant pas 31 coups sans qu'intervienne un réapprovisionnement ;
-
-b) A répétition manuelle, dont le projectile a un diamètre inférieur à 20 mm, d'une capacité supérieure à 11 coups et n'excédant pas 31 coups sans qu'intervienne un réapprovisionnement ;
-
-c) Dont la longueur totale minimale est inférieure ou égale à 80 centimètres ou dont la longueur du canon est inférieure ou égale à 45 centimètres ;
-
-d) A canon lisse à répétition ou semi-automatiques dont la longueur totale minimale est inférieure ou égale à 80 cm ou dont la longueur du canon est inférieure ou égale à 60 cm ;
-
-e) A répétition semi-automatique ayant l'apparence d'une arme automatique ;
-
-f) A répétition manuelle munies d'un dispositif de rechargement à pompe suivantes :
-
--armes à canon lisse ;
-
--armes à canon rayé autres que celles répondant aux caractéristiques énoncées au b du 1° du III ou celles mentionnées au d du même 1° ;
-
-3° Armes à feu fabriquées pour tirer une balle ou plusieurs projectiles non métalliques et munitions classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-4° Armes chambrant les calibres suivants, quel que soit leur type ou le système de fonctionnement ainsi que leurs munitions, douilles et douilles amorcées, à l'exception de celles classées dans la catégorie A :
-
-a) Calibre 7,62 × 39 ;
-
-b) Calibre 5,56 × 45 ;
-
-c) Calibre 5,45 × 39 ;
-
-d) Calibre 12,7 × 99 ;
-
-e) Calibre 14,5 × 114 ;
-
-5° Eléments des armes classées aux 1°, 2°, 3° et 4° de la présente catégorie ;
-
-6° Armes à impulsion électrique permettant de provoquer un choc électrique à distance et leurs munitions ;
-
-7° Armes à impulsion électrique de contact permettant de provoquer un choc électrique à bout touchant classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-8° Générateurs d'aérosols incapacitants ou lacrymogènes d'une capacité supérieure à 100 ml ou classés dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-9° Armes ou type d'armes présentant des caractéristiques techniques équivalentes qui, pour des raisons tenant à leur dangerosité, à l'ordre public ou à la sécurité nationale, sont classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-10° Munitions à percussion centrale et leurs éléments conçus pour les armes de poing mentionnées au 1° à l'exception de celles classées en catégorie C par un arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-11° Système d'alimentation des armes mentionnées au II ;
-
-12° Armes à répétition manuelle, qui, après chaque coup tiré, sont rechargées par introduction dans le canon d'une munition prélevée dans un système d'alimentation et transportée à l'aide d'un mécanisme par la seule action du tireur sur la détente ;
-
-13° Munitions à étui métallique à poudre noire et à percussion centrale, ainsi que leurs éléments, conçus pour les armes de poing classées au e du IV, à l'exception :
-
-- des munitions et éléments classés au 6° du III ;
-
-- des munitions et éléments de munitions classés aux j et j bis du IV ;
-
-14° Armes incapacitantes, au sens du 14° de l'article R. 311-1, qui projettent un dispositif d'immobilisation mécanique.
-
-III. - Armes de catégorie C :
-
-Les armes soumises à déclaration pour l'acquisition et la détention, qui relèvent de la catégorie C, sont les suivantes :
-
-1° Armes à feu d'épaule :
-
-a) A répétition semi-automatique dont le projectile a un diamètre inférieur à 20 mm équipées de systèmes d'alimentation inamovibles permettant le tir de 3 munitions au plus sans qu'intervienne le réapprovisionnement ;
-
-b) A répétition manuelle dont le projectile a un diamètre inférieur à 20 mm équipées de systèmes d'alimentation permettant le tir de 11 munitions au plus, sans qu'intervienne le réapprovisionnement ;
-
-c) A un coup par canon ;
-
-d) A répétition manuelle à canon rayé munies d'un dispositif de rechargement à pompe chambré pour les calibres 8, 10, 12, 14, 16, 20, 24, 28, 32, 36 et 410, d'une capacité inférieure ou égale à 5 coups, dont la longueur totale est supérieure à 80 cm, dont la longueur du canon est supérieure à 60 cm et dont la crosse est fixe ;
-
-2° Eléments de ces armes ;
-
-3° Armes à feu fabriquées pour tirer une balle ou plusieurs projectiles non métalliques classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-4° Armes et lanceurs dont le projectile est propulsé de manière non pyrotechnique avec une énergie à la bouche supérieure ou égale à 20 joules ;
-
-5° Armes ou type d'armes présentant des caractéristiques équivalentes qui, pour des raisons tenant à leur dangerosité, à l'ordre public ou à la sécurité nationale sont classées dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-6° Munitions et éléments de munitions classés dans cette catégorie selon les modalités prévues au 10° de la catégorie B ;
-
-7° Munitions et éléments de munitions classés dans cette catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-8° Autres munitions et éléments de munitions des armes de catégorie C ;
-
-9° Armes à feu des catégories A, B ou C neutralisées selon les modalités définies par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-10° Système d'alimentation des armes mentionnées au III ;
-
-11° Munitions à étui ou culot métallique à poudre noire et à percussion centrale, ainsi que leurs éléments, conçus pour les armes d'épaule classées au e du IV, à l'exception :
-
-- des munitions et éléments classés au 6° du présent III ;
-
-- des munitions et éléments de munitions classés aux j et j bis du IV ;
-
-12° Armes d'alarme et de signalisation ;
-
-IV. - Armes de catégorie D :
-
-Les armes et matériels dont l'acquisition et la détention sont libres, qui relèvent de la catégorie D, sont les suivants :
-
-a) Tous objets susceptibles de constituer une arme dangereuse pour la sécurité publique dont :
-
-- les armes non à feu camouflées ;
-
-- les poignards, les couteaux-poignards, les matraques, les projecteurs hypodermiques et les autres armes figurant sur un arrêté du ministre de l'intérieur ;
-
-b) Générateurs d'aérosols lacrymogènes ou incapacitants d'une capacité inférieure ou égale à 100 ml sauf ceux classés dans une autre catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-c) Armes à impulsions électriques de contact permettant de provoquer un choc électrique à bout touchant sauf celles classées dans une autre catégorie par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-d) Armes classées aux e, f ou g qui ont été neutralisées ;
-
-e) Armes historiques et de collection dont le modèle est antérieur au 1er janvier 1900, à l'exception de celles classées dans une autre catégorie, en raison de leur dangerosité avérée, notamment en raison de leur année de fabrication, par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes.
-
-Le contrôle de la date du modèle et de l'année de fabrication des armes importées est effectué dans les cas et selon des modalités qui sont définis par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes ;
-
-f) Reproductions d'arme dont le modèle est antérieur au 1er janvier 1900 ne pouvant tirer que des munitions sans étui métallique, sauf celles dont la technique de fabrication améliore la précision et la durabilité de l'arme.
-
-Ces reproductions d'armes historiques et de collection ne peuvent être importées, mises sur le marché ou cédées que si elles sont conformes aux caractéristiques techniques définies par arrêté conjoint du ministre de l'intérieur et des ministres chargés de l'industrie et des douanes et constatées dans un procès-verbal d'expertise effectuée par un établissement technique désigné par le ministre de l'intérieur, dans les cas et les conditions déterminés par l'arrêté interministériel prévu ci-dessus.
-
-Les reproductions d'armes historiques et de collection qui ne satisfont pas à ces dispositions relèvent, selon leurs caractéristiques techniques, du régime applicable aux armes des catégories A, B ou C ;
-
-g) Armes historiques et de collection dont le modèle est postérieur au 1er janvier 1900 et qui sont énumérées par un arrêté conjoint du ministre de l'intérieur et de la défense compte tenu de leur intérêt culturel, historique ou scientifique ;
-
-h) Armes et lanceurs dont le projectile est propulsé de manière non pyrotechnique avec une énergie à la bouche comprise entre 2 et 20 joules ;
-
-h bis) Projectiles conçus pour les armes et lanceurs classés au h du présent IV et au 4° du III, à l'exception de ceux classés au 6°, 7°, 8° et 11° du III ;
-
-i) Munitions utilisables dans les armes d'alarme et de signalisation et éléments de ces munitions ;
-
-j) Eléments des munitions sans étui métallique conçus pour les armes à poudre noire classées aux e et f du présent IV ;
-
-j bis) Munitions à étui ou culot métallique à percussion centrale chargées à poudre noire et fabriquées avant 1900 et leurs éléments, ainsi que munitions à étui ou culot métallique conçus pour les armes à poudre noire autres que ceux à percussion centrale et leurs éléments ;
-
-k) Matériels de guerre dont le modèle est antérieur au 1er janvier 1946, à l'exception des armes mentionnées au 9° du III, et dont la neutralisation est effectivement garantie par l'application de procédés techniques définis par arrêté du ministre de la défense ;
-
-l) Matériels de guerre dont le modèle est postérieur au 1er janvier 1946 dont la neutralisation est effectivement garantie dans les conditions prévues au k et qui sont énumérés par arrêté du ministre de la défense.
-
-**Notes :**
-
-> Conformément au II de l'article 2 du décret n° 2025-894 du 5 septembre 2025, les personnes qui détiennent des armes mentionnées aux 13° et 14° de l'article R. 311-2 du même code dans sa rédaction issue du I de l'article 2 disposent d'un délai de trois mois pour les remettre à l'Etat aux fins de destruction dans les conditions fixées au 4° du R. 312-74.
->
-
-> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 2 (VT) · Décret n°2025-894 du 5 septembre 2025 - art. 2 (V)
-
-#### Article R311-3
-
-Les mesures de classement des armes dans les catégories définies à l'article R. 311-2, autres que celles prévues par arrêtés interministériels, sont prises par le ministre de l'intérieur, à l'exclusion de celles des armes et matériels de guerre de la catégorie A2, prises par le ministre de la défense.
-
-A cette fin, toute arme des catégories A, B ou C fabriquée, transformée, introduite ou importée en France, sous réserve, dans ces deux derniers cas, des dispositions respectivement prévues aux articles R. 316-17 et R. 316-32 et qui, à ce titre, est réglementairement soumise à épreuve obligatoire, au sens de la convention relative à la reconnaissance réciproque des poinçons d'épreuve des armes à feu portatives et du règlement avec annexes I et II, faits à Bruxelles le 1er juillet 1969, fait concomitamment l'objet d'une décision de classement du ministre de l'intérieur ou du ministre des armées dans le cas d'une arme classée en catégorie A2, préalablement à sa mise sur le marché.
-
-Les armes d'alarme et de signalisation sont transmises au banc national d'épreuve de Saint-Etienne aux fins d'expertise des caractéristiques définies au 1° bis du II de l'article R. 311-1.
-
-Pour instruire ces décisions de classement, le ministre de l'intérieur peut solliciter l'avis d'experts techniques, au sein d'un réseau constitué, notamment, du banc national d'épreuve de Saint-Etienne, des laboratoires de police technique et scientifique de la direction générale de la police nationale et de la direction générale de la gendarmerie nationale ainsi que des services désignés par ces directions. Le cas échéant, il peut également solliciter le concours d'un établissement technique désigné par le ministre de la défense, s'il s'agit d'armes susceptibles de présenter des caractéristiques techniques comparables à celles définies à la rubrique 2 du I de l'article R. 311-2.
-
-**Notes :**
-
-> Conformément au I de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-> Conformément au III de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions sont applicables en Polynésie française et en Nouvelle-Calédonie.
->
-
-> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 3, I (VT) · Décret n°2024-615 du 27 juin 2024 - art. 1
-
 #### Article R311-3-1
 
 S'il s'avère que le matériel relève de la compétence du ministre de la défense, au titre de l'article R. 2332-1 du code de la défense, le ministre de l'intérieur lui transmet le dossier de classement dans les meilleurs délais.
@@ -462,13 +192,13 @@ En vue de garantir leur traçabilité, toutes les armes à feu portatives des ca
 
 Toutefois, ne sont pas enregistrées :
 
-a) Les armes à feu importées en France bénéficiant des dérogations à l'obligation d'autorisation préalable prévues par l'article R. 316-32 et par l'arrêté pris en application de l'article R. 2335-4 du code de la défense, à l'exception de l'importation des armes à percussion annulaire mentionnées aux 1° et 2° de la catégorie C ;
+a) Les armes à feu importées en France bénéficiant des dérogations à l'obligation d'autorisation préalable prévues par l'article R. 316-32 et par l'arrêté pris en application de l'article R. 2335-4 du code de la défense ;
 
-b) Les armes à feu introduites en France bénéficiant des dérogations à l'obligation d'accord préalable prévues par l'article R. 316-17, à l'exception des transferts définitifs mentionnés au 3° de cet article.
+b) Les armes à feu introduites en France bénéficiant des dérogations à l'obligation d'accord préalable prévues par l'article R. 316-17.
 
 En tant que de besoin, le ministre de la défense peut déroger aux règles de traçabilité définies au présent article pour les armes à feu de la catégorie A2.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 3, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2022-144 du 8 février 2022 - art. 1
+> Décret n°2013-700 du 30 juillet 2013 - art. 3, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 4
 
 #### Article R311-4-1
 
@@ -603,7 +333,7 @@ Dans tous les cas, les demandes d'autorisation doivent être accompagnées des p
 
 1° Pièce justificative de l'identité du demandeur en cours de validité ;
 
-2° Pièces justificatives du domicile ou du lieu d'exercice de l'activité ;
+2° Pièces justificatives du domicile ou du lieu d'exercice de l'activité datant de moins d'un an ;
 
 3° Déclaration remplie lisiblement et signée faisant connaître le nombre des matériels de guerre et des armes détenues au moment de la demande, leurs catégories, calibres, marques, modèles et numéros ;
 
@@ -613,7 +343,7 @@ Dans tous les cas, les demandes d'autorisation doivent être accompagnées des p
 
 6° Déclaration sur l'honneur de la possession des installations mentionnées aux articles R. 314-3 à R. 314-5 et R. 314-8 à R. 314-10.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 12, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2022-144 du 8 février 2022 - art. 2
+> Décret n°2013-700 du 30 juillet 2013 - art. 12, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 5
 
 ###### Article R312-5
 
@@ -633,13 +363,9 @@ c) Le nombre des membres inscrits ;
 
 4° Pour les autorisations mentionnées au 2° de l'article R. 312-40 :
 
-a) Extrait d'acte de naissance avec mentions marginales datant de moins de trois mois ;
+a) Extrait d'acte de naissance avec mentions marginales ou certificat de non-inscription au répertoire civil et au répertoire civil annexe délivré par le service central d'état civil pour les personnes physiques majeures ou émancipées n'ayant pas d'acte de naissance français, datant de moins de trois mois ;
 
-b) Licence en cours de validité, d'une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cette licence dispense de la production du certificat médical prévu à l'article L. 312-6 du présent code lorsque :
-
--sa délivrance ou son renouvellement a nécessité la production d'un certificat médical datant de moins d'un an et mentionnant l'absence de contre-indication à la pratique du tir ;
-
--et qu'elle est tamponnée par un médecin ou accompagnée dudit certificat médical ;
+b) Licence en cours de validité, d'une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cette licence dispense de la production du certificat médical prévu à l'article L. 312-6 du présent code lorsque sa délivrance ou son renouvellement a nécessité la production d'un certificat médical datant de moins d'un an et mentionnant l'absence de contre-indication à la pratique du tir ;
 
 c) Avis favorable concernant l'acquisition et la détention d'armes à l'exclusion de leurs éléments, délivré par une fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du tir. Cet avis favorable est subordonné à la pratique régulière du tir. Un arrêté conjoint du ministre de l'intérieur, du ministre chargé de l'outre-mer et du ministre chargé des sports précise la liste des fédérations, les conditions et les modalités de délivrance des avis favorables, en distinguant la première délivrance et les renouvellements d'autorisation de détention d'armes ;
 
@@ -677,7 +403,7 @@ c) Pour les personnes morales, les pièces justificatives de l'identité et de l
 
 10° Pour la demande d'exemption prévue à l'article R. 312-45-1, justification de la pratique du tir sportif de vitesse apportée par la fourniture d'un certificat de la Fédération française de tir.
 
-> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 12, II (VT) · Décret n°2022-901 du 17 juin 2022 - art. 18
+> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 12, II (VT) · Décret n°2026-1175 du 14 décembre 2026 - art. 6
 
 ###### Article R312-6
 
@@ -969,33 +695,35 @@ Peuvent être autorisées à acquérir et à détenir des matériels de guerre, 
 
 ###### Article R312-31
 
-Les experts agréés en armes et munitions près la Cour de cassation ou près d'une cour d'appel peuvent être autorisés à acquérir et à détenir des armes, munitions ou éléments de la catégorie A1, du 1° de la catégorie A2 et de la catégorie B, en nombre nécessaire aux besoins exclusifs de leur activité.
+Les experts agréés en armes et munitions près la Cour de cassation ou près d'une cour d'appel peuvent être autorisés à acquérir et à détenir des armes, munitions, systèmes d'alimentations ou éléments de la catégorie A1, du 1° de la catégorie A2 et de la catégorie B, en nombre nécessaire aux besoins exclusifs de leur activité.
 
-L'autorisation ne peut porter que sur la détention d'un seul exemplaire d'une arme définie par sa marque, son modèle, son calibre et son mode de tir. Il en est de même pour les éléments d'arme. Les experts peuvent acquérir et détenir 10 000 munitions tous calibres confondus au titre de cette autorisation. Les armes ou éléments d'arme détenus en plus de ceux autorisés au titre du présent article doivent avoir fait l'objet d'une autorisation ou d'une déclaration.
+Les experts peuvent détenir 15 000 munitions tous calibres confondus au titre de cette autorisation.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 29, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 3
+> Décret n°2013-700 du 30 juillet 2013 - art. 29, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 7
 
 ###### Article R312-32
 
-L'expert doit disposer d'un local fixe et permanent où il conserve ses armes et où il établit le siège de son activité. Il doit tenir jour par jour un registre spécial dont les feuillets sont conformes au modèle fixé par l'arrêté prévu à l'article R. 311-6, est inscrite sans blanc ni rature la liste des armes, éléments d'arme et munitions acquis, détenus, prêtés, cédés, détruits ou consommés.
+L'expert doit disposer d'un local fixe et permanent où il conserve ses armes et où il établit le siège de son activité. Il doit tenir jour par jour un registre informatique ou un registre spécial dont les feuillets sont conformes au modèle fixé par l'arrêté prévu à l'article R. 311-6, dans lequel est inscrite sans blanc ni rature la liste des armes, éléments d'arme et systèmes d'alimentations acquis, détenus, prêtés, cédés ou détruits.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 29, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 3
+> Décret n°2013-700 du 30 juillet 2013 - art. 29, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 8
 
 ###### Article R312-33
 
-Chaque acquisition ou cession d'armes, d'éléments d'arme ou de munitions mentionnés à l'article R. 312-31 est déclarée au préfet compétent par l'expert à l'aide de l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
+Chaque acquisition ou cession d'armes, d'éléments d'arme ou de systèmes d'alimentation mentionnés à l'article R. 312-31 est déclarée au préfet compétent par l'expert à l'aide de l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
 
 Les préfets sont chargés du contrôle de ce registre. Les experts agréés sont tenus, aux fins de contrôle, de donner accès aux locaux où sont stockées les armes et de présenter ce registre et toute pièce justificative aux autorités de police ainsi qu'aux agents habilités du ministère de la défense ou aux agents des douanes.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 29, III (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 3
+> Décret n°2013-700 du 30 juillet 2013 - art. 29, III (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 9
 
 ###### Article R312-34
 
 L'expert agréé fournit l'attestation de sa réinscription sur les listes de la Cour de cassation ou d'une cour d'appel dans le mois qui suit la date de cette réinscription.
-En cas de radiation avant le terme quinquennal de l'inscription, la Cour de cassation ou la cour d'appel informe le préfet du département du lieu où l'expert exerce son activité.
+
+En cas de radiation avant le terme de l'inscription, la Cour de cassation ou la cour d'appel informe le préfet du département du lieu où l'expert exerce son activité.
+
 En cas de cessation d'activité, l'expert en informe dans le délai d'un mois le préfet du département du lieu où il exerce son activité.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 29, IV (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art
+> Décret n°2013-700 du 30 juillet 2013 - art. 29, IV (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 10
 
 ###### Article R312-35
 
@@ -1049,30 +777,25 @@ L'autorisation peut être retirée à tout moment.
 
 Peuvent être autorisés pour la pratique du tir sportif à acquérir et à détenir des armes, munitions et leurs éléments des 3° bis et 7° de la rubrique 1 du I et des 1°, 2°, 4°, 5°, 9° et 10° du II de l'article R. 311-2 :
 
-1° Les associations sportives agréées membres d'une fédération sportive ayant reçu, du ministre chargé des sports au titre de l'article L. 131-14 du code du sport, délégation pour la pratique du tir, dans la limite :
+1° Les associations sportives agréées et les personnes morales mentionnées aux 2° et 4° de l'article L. 131-3 du code du sport membres d'une fédération sportive ayant reçu, du ministre chargé des sports au titre de l'article L. 131-14 du même code, délégation pour la pratique du tir, dans la limite :
 
-a) De 25 armes pour les associations qui comptent entre 15 et 199 adhérents ;
+a) De 25 armes pour les personnes morales qui comptent entre 15 et 199 adhérents ;
 
-b) De 50 armes pour les associations qui comptent entre 200 et 499 adhérents ;
+b) De 50 armes pour les personnes morales qui comptent entre 200 et 499 adhérents ;
 
-c) De 100 armes pour les associations qui comptent 500 adhérents ou plus.
+c) De 100 armes pour les personnes morales qui comptent 500 adhérents ou plus.
 
-Ces associations sont en outre autorisées à acquérir et à détenir, dans le cadre des quotas énoncés à l'alinéa précédent, des armes relevant du 11° de la rubrique 1 du I de l'article R. 311-2 ;
+Ces personnes morales sont en outre autorisées à acquérir et à détenir, dans le cadre des quotas énoncés à l'alinéa précédent, des armes relevant du 11° de la rubrique 1 du I de l'article R. 311-2 ;
 
-2° Les personnes majeures et les tireurs sélectionnés de moins de dix-huit ans participant à des compétitions internationales, membres des associations mentionnées au 1° du présent article, dans la limite de quinze armes.
+2° Les personnes majeures et les tireurs sélectionnés de moins de dix-huit ans participant à des compétitions internationales, membres des personnes morales mentionnées au 1° du présent article, dans la limite de quinze armes.
 
 Les personnes âgées de douze ans au moins, ne participant pas à des compétitions internationales, peuvent être autorisées à détenir des armes de poing à percussion annulaire à un coup du 1° de la catégorie B, dans la limite de trois.
 
-Sauf dans le cadre des compétitions internationales, ces armes ne peuvent être utilisées que dans les stands de tir des associations mentionnées au 1° du présent article.
+Sauf dans le cadre des compétitions internationales, ces armes ne peuvent être utilisées que dans les stands de tir des personnes morales mentionnées au 1° du présent article.
 
 La fédération sportive ayant reçu du ministre chargé des sports au titre de l'article L. 131-14 du code du sport, délégation pour la pratique du tir atteste que les armes et éléments d'armes du 3° bis et du 7° de la rubrique 1 du I de l'article R. 311-2 répondent aux spécifications requises pour la pratique d'une discipline de tir officiellement reconnue.
 
-**Notes :**
-
-> Conformément aux II et III de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur à une date fixée par arrêté du ministre de l'intérieur et au plus tard le 1er janvier 2024.
->
-
-> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 34, I (VT) · Décret n°2023-557 du 3 juillet 2023 - art. 3
+> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 34, I (VT) · Décret n°2026-1175 du 14 décembre 2026 - art. 11
 
 ###### Article R312-41-1
 
@@ -1103,23 +826,25 @@ R. 312-41-1 et R. 312-44-1, à l'exception des carcasses ou, le cas échéant, d
 
 ###### Article R312-43-1
 
-I. − Les personnes non adhérentes d'associations sportives agréées membres de la fédération française de tir, d'associations affiliées à la fédération française de ball-trap et de tir à balle ou d'association ayant pour objet statutaire la gestion de la chasse qui souhaitent être admises dans les installations desdites associations ou fédérations pour participer à des séances de tir d'initiation présentent, lors de leur admission, une pièce justificative d'identité et une invitation délivrée sous la responsabilité du président. Elles ne peuvent participer à plus de deux séances de tir d'initiation par période de douze mois.
+I. − Les personnes non adhérentes d'associations sportives agréées ou des personnes morales mentionnées aux 2° et 4° de l'article L. 131-3 du code du sport, affiliées à la fédération française de tir, à la fédération française de ski ou à la fédération française de ball-trap et de tir à balle ou non adhérentes d'association ayant pour objet statutaire la gestion de la chasse qui souhaitent être admises dans les installations desdites associations ou fédérations pour participer à des séances de tir d'initiation présentent, lors de leur admission, une pièce justificative d'identité et une invitation délivrée sous la responsabilité du président. Elles ne peuvent participer à plus de deux séances de tir d'initiation par période de douze mois.
 
-Ces séances ne peuvent être proposées et organisées que par les associations ou fédérations mentionnées à l'alinéa précédent, à l'exclusion de toute autre personne physique ou morale.
+Ces séances ne peuvent être proposées et organisées que par les associations, fédérations ou autres personnes morales mentionnées à l'alinéa précédent, à l'exclusion de toute autre personne physique ou morale.
 
 Les représentants de la fédération concernée s'assurent au préalable de l'absence d'inscription de la personne au fichier national des interdits d'acquisition et de détention d'armes. En cas d'inscription, le signalement en est fait sans délai au commissariat de police ou à la brigade de gendarmerie territorialement compétent.
 
-La manipulation des armes et le tir se font sous le contrôle direct d'une personne qualifiée mandatée à cet effet par le président.
+La manipulation des armes et le tir se font sous le contrôle direct d'une personne qualifiée mandatée à cet effet par le représentant légal.
 
 L'organisateur tient à jour la liste nominative des personnes reçues à ce titre mentionnant la date de la séance à laquelle elles ont participé et le type d'armes utilisées. Cette liste est tenue à la disposition des agents habilités de l'Etat.
 
-II. − Les armes proposées aux personnes participant à des séances de tirs d'initiation sont mises à leur disposition par l'association ou la fédération.
+II. − Les armes proposées aux personnes participant à des séances de tirs d'initiation sont mises à leur disposition par l'association, la fédération, la personne morale ou l'un de leurs adhérents.
 
 Seules peuvent être utilisées :
 
-- pour les séances organisées par les associations sportives agréées membres de la fédération française de tir ou par cette fédération, des armes de poing à percussion centrale de la catégorie B, des armes à percussion annulaire de la catégorie B ou des armes de la catégorie C ;
+- pour les séances organisées par les personnes morales membres de la fédération française de tir ou par cette fédération, des armes de poing à percussion centrale de la catégorie B, des armes à percussion annulaire de la catégorie B ou des armes de la catégorie C ;
 
-- pour les séances organisées par les associations affiliées à la fédération française de ball-trap et de tir à balle, des armes à percussion centrale de la catégorie C ;
+- pour les séances organisées par les personnes morales affiliées à la fédération française de ball-trap et de tir à balle, des armes à percussion centrale de la catégorie C ;
+
+- pour les séances organisées par les personnes morales affiliées ou membres de la fédération française de ski ayant pour objet la pratique du biathlon, des armes à percussion annulaire de la catégorie C ;
 
 - pour les séances organisées par les associations ayant pour objet statutaire la gestion de la chasse, des armes à percussion centrale de la catégorie C.
 
@@ -1131,7 +856,7 @@ III. − Les dispositions du présent article ne sont pas applicables aux person
 
 Les organisateurs de ces séances en garantissent la sécurité et le respect des dispositions applicables aux disciplines correspondantes.
 
-> Décret n°2022-144 du 8 février 2022 - art. 2
+> Décret n°2026-1175 du 14 décembre 2026 - art. 12
 
 ###### Sous-paragraphe 9 : Tir forain
 
@@ -1147,9 +872,9 @@ Les exploitants de tir forain dans la limite du tiers du total des armes qu'ils 
 
 ###### Article R312-44-1
 
-Peuvent être autorisés par le préfet, sous réserve, pour les personnes physiques, du respect des dispositions de l'article L. 312-6, à acquérir et à détenir des armes et leurs éléments relevant de la catégorie B dans la limite de quinze, les organismes privés délivrant un enseignement et une formation professionnelle en vue de l'obtention du certificat de qualification professionnelle mentionné au b du 2° de l'article R. 313-3.
+Peuvent être autorisés par le préfet, sous réserve, pour les personnes physiques, du respect des dispositions de l'article L. 312-6, à acquérir et à détenir des armes et leurs éléments relevant de la catégorie B dans la limite de quinze, les organismes privés délivrant un enseignement et une formation professionnelle en vue de l'obtention de la certification professionnelle mentionnée au b du 2° de l'article R. 313-3.
 
-> Décret n°2018-542 du 29 juin 2018 - art. 3
+> Décret n°2026-1175 du 14 décembre 2026 - art. 13
 
 ##### Paragraphe 7 : Acquisition et détention des systèmes d'alimentation, des réducteurs de son et des munitions
 
@@ -1196,16 +921,11 @@ Le détenteur d'une arme peut acquérir, pendant la durée de l'autorisation men
 
 1° 50 cartouches par arme au titre de l'article R. 312-39 ;
 
-2° 1 000 cartouches par arme au titre de l'article R. 312-30 ;
+2° (Abrogé) ;
 
-3° 3 000 cartouches par arme au titre du 2° de l'article R. 312-40 .
+3° 3 000 cartouches par arme au titre du 2° de l'article R. 312-40.
 
-**Notes :**
-
-> Conformément aux II et III de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur à une date fixée par arrêté du ministre de l'intérieur et au plus tard le 1er janvier 2024.
->
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 39 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 3
+> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 39 (VT) · Décret n°2026-1175 du 14 décembre 2026 - art. 14
 
 ###### Article R312-47-1
 
@@ -1256,9 +976,9 @@ c) 300 000 munitions lorsqu'elles comptent 500 adhérents ou plus ;
 
 ###### Article R312-50
 
-Tout titulaire d'un titre d'acquisition ou de détention d'arme informe de son changement d'adresse le préfet du département dans lequel se situe le nouveau domicile.
+Tout titulaire d'un titre d'acquisition ou de détention d'arme déclare son changement d'adresse au préfet du département dans lequel se situe le nouveau domicile. Cette déclaration est accompagnée d'un justificatif de domicile datant de moins d'un an.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 20 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 3
+> Décret n°2013-700 du 30 juillet 2013 - art. 20 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 15
 
 ###### Article R312-51
 
@@ -1286,7 +1006,7 @@ Dans les cas prévus aux 1°, 3° et 5° de l'article R. 312-74, le professionne
 
 ###### Article R312-52
 
-L'acquisition par des personnes majeures des armes et leurs éléments de la catégorie C s'effectue dans les conditions prévues aux articles R. 312-53 à R. 312-58-1.
+L'acquisition par des personnes majeures des armes et leurs éléments de la catégorie C s'effectue dans les conditions prévues aux articles R. 312-53 à R. 312-59.
 
 Les armes et leurs éléments des catégories C peuvent être détenus par des mineurs s'ils ont plus de seize ans, y sont autorisés par une personne exerçant l'autorité parentale, sauf si celle-ci est inscrite au fichier national des interdits d'acquisition et de détention d'armes, et, hormis pour les armes des e au g de la catégorie D, sont titulaires du permis de chasser, délivré en France ou à l'étranger, ou de toute autre pièce tenant lieu de permis de chasser étranger accompagné d'un titre de validation délivré en France de l'année en cours ou de l'année précédente.
 
@@ -1296,7 +1016,7 @@ Les armes, leurs éléments, les munitions et leurs éléments des h et h bis de
 
 Les mineurs de plus de douze ans sont autorisés à utiliser les lanceurs de paintball du h de la catégorie D sur les terrains de paintball déclarés en application du code du sport.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 8 (VT) · Décret n°2013-700 du 30 juillet 2013 - art. 42 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 4
+> Décret n°2013-700 du 30 juillet 2013 - art. 8 (VT) · Décret n°2013-700 du 30 juillet 2013 - art. 42 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 16
 
 ###### Article R312-53
 
@@ -1314,7 +1034,7 @@ La présentation de l'un des titres prévus à cet article supplée à la produc
 
 N'est pas subordonnée à la présentation de l'un des titres prévus au premier alinéa de l'article R. 312-53 :
 
-1° L'acquisition des armes, munitions et de leurs éléments des 1°, 2°, 3° et 8° de la catégorie C lorsqu'elle est faite en vue du transfert vers un autre Etat membre de l'Union européenne ou de l'exportation vers un pays tiers. Cette acquisition est subordonnée à la présentation de l'autorisation d'exportation lorsqu'elle est exigible ;
+1° L'acquisition des armes, munitions et de leurs éléments des 1°, 2°, 3° et 8° de la catégorie C lorsqu'elle est faite en vue du transfert vers un autre Etat membre de l'Union européenne ou de l'exportation vers un pays tiers. Cette acquisition est subordonnée à la présentation de l'autorisation d'exportation lorsqu'elle est exigible ou du permis de transfert ;
 
 2° L'acquisition des armes du 3° de la catégorie C ;
 
@@ -1322,28 +1042,13 @@ N'est pas subordonnée à la présentation de l'un des titres prévus au premier
 
 3° bis L'acquisition des armes du 12° de la catégorie C ;
 
-4° L'acquisition des armes, des munitions ou de leurs éléments de la catégorie C lorsqu'elle est faite par une association agréée pour la pratique du tir sportif, du ball-trap ou du biathlon ou par un exploitant de tir forain ;
+4° L'acquisition des armes, des munitions ou de leurs éléments de la catégorie C lorsqu'elle est faite par une personne morale mentionnée à l'article R. 312-58 ;
 
-5° L'acquisition des armes, munitions ou leurs éléments de la catégorie C par les experts agréés en armes et munitions près la Cour de cassation ou près d'une cour d'appel lorsqu'ils sont titulaires d'une autorisation accordée en application de l'article R. 312-31 ;
-
-6° L'acquisition des armes de la catégorie C par les entreprises qui se livrent à leur location à des sociétés de production de films ou de spectacles, ainsi que par les théâtres nationaux ;
-
-7° L'acquisition des armes de la catégorie C par une personne morale mentionnée au troisième alinéa de l'article R. 312-58 ;
-
-8° L'acquisition des armes de la catégorie C par les personnes morales dont les statuts ont pour objet la formation.
+5° L'acquisition des armes, munitions ou leurs éléments de la catégorie C par les experts agréés en armes et munitions près la Cour de cassation ou près d'une cour d'appel lorsqu'ils sont titulaires d'une autorisation accordée en application de l'article R. 312-31.
 
 Les armes de la catégorie C ainsi acquises dans le cadre de leur activité sont soumises aux dispositions des articles R. 312-32, R. 312-33, R. 312-34 et R. 312-36.
 
-**Notes :**
-
-> Conformément au I de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-> Conformément au II de l'article 16 du décret n° 2024-615 du 27 juin 2024, les personnes qui, à cette date, possèdent un nombre d'armes ou éléments d'armes excédant les quotas prévus aux articles R. 312-40 et R. 312-41-1 du code de la sécurité intérieure se dessaisissent d'un nombre suffisant d'armes ou d'éléments d'armes, dans les conditions prévues aux articles R. 312-74 et R. 312-75 du même code, ou font neutraliser ou transformer les armes concernées avant le 1er janvier 2025.
->
-> Conformément au III de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions sont applicables en Polynésie française et en Nouvelle-Calédonie.
->
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 44 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2024-615 du 27 juin 2024 - art. 2
+> Décret n°2013-700 du 30 juillet 2013 - art. 44 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 17
 
 ###### Article R312-55
 
@@ -1363,20 +1068,21 @@ Dans les cas prévus aux 1°, 3° et 5° de l'article R. 312-74, le professionne
 
 ###### Article R312-56
 
-Toute personne physique qui acquiert en France auprès d'un armurier, ou d'un particulier en présence d'un armurier ou par l'intermédiaire d'un courtier agréé, une arme ou un élément d'arme de la catégorie C procède à une déclaration, sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
+Toute personne physique qui acquiert en France auprès d'un armurier, ou d'un particulier en présence d'un armurier ou par l'intermédiaire d'un courtier agréé, une arme ou un élément d'arme de la catégorie C est tenue de procéder à une déclaration de cette arme ou élément d'arme.
 
-Elle remet cette déclaration à l'armurier ou au courtier qui la transmet au préfet du département du domicile du déclarant. La déclaration est accompagnée d'une copie de l'un des titres prévus au premier alinéa de l'article R. 312-53 et d'une copie de la pièce justificative de l'identité du déclarant en cours de validité.
+Cette déclaration est effectuée selon l'une des modalités suivantes :
 
-Pour les armes du 3°, du 9° et du 12° de la catégorie C, la déclaration peut être accompagnée du seul certificat médical mentionné à l'article L. 312-6, datant de moins d'un mois, attestant que l'état de santé physique et psychique du déclarant n'est pas incompatible avec leur détention. Le préfet en délivre récépissé.
+1° Pour les personnes tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, la déclaration de l'arme est réputée effectuée lorsque, après s'être fait présenter un des titres prévus au premier alinéa de l'article R. 312-53 et une copie de la pièce justificative de l'identité de l'acquéreur en cours de validité, l'armurier ou le courtier agréé transfère l'arme sur le râtelier numérique de l'acquéreur et que figurent sur le compte de ce dernier les pièces justificatives précédemment mentionnées ainsi qu'un justificatif de domicile datant de moins d'un an ;
 
-**Notes :**
+Toutefois, la déclaration des armes du 3°, du 9° et du 12° de la catégorie C est réputée effectuée lorsque, après s'être fait présenter une copie de la pièce d'identité de l'acquéreur en cours de validité, l'armurier ou le courtier agréé transfère l'arme sur le râtelier numérique de l'acquéreur et que figurent sur le compte de ce dernier une copie de la pièce d'identité précitée, un certificat médical mentionné à l'article L. 312-6, datant de moins d'un mois, attestant que l'état de santé physique et psychique du déclarant n'est pas incompatible avec leur détention, ainsi qu'un justificatif de domicile datant de moins d'un an ;
 
-> Conformément au I de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-> Conformément au III de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions sont applicables en Polynésie française et en Nouvelle-Calédonie.
->
+2° Lors de l'achat d'élément d'arme pour toute personne physique et lors de l'achat d'arme et élément d'arme pour les personnes physiques n'étant pas tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, l'acquéreur procède à une déclaration, sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 46 ecqc l'acquisition (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2024-615 du 27 juin 2024 - art. 2
+Il remet cette déclaration à l'armurier ou au courtier qui la transmet au préfet du département du domicile du déclarant. La déclaration est accompagnée d'une copie de l'un des titres prévus au premier alinéa de l'article R. 312-53, d'une copie de la pièce justificative de l'identité du déclarant en cours de validité et d'un justificatif de domicile datant de moins d'un an.
+
+Pour les armes du 3°, du 9° et du 12° de la catégorie C, la déclaration est accompagné du certificat médical mentionné à l'article L. 312-6, datant de moins d'un mois, attestant que l'état de santé physique et psychique du déclarant n'est pas incompatible avec leur détention, ainsi que d'un justificatif de domicile datant de moins d'un an. Le préfet en délivre récépissé.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 46 ecqc l'acquisition (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 18
 
 ###### Article R312-57
 
@@ -1386,32 +1092,37 @@ Le préfet demande au déclarant de produire un certificat médical datant de mo
 
 ###### Article R312-58
 
-Toute personne morale ayant pour objet statutaire la pratique du tir sportif ou du ball-trap, la gestion de la chasse, la formation ou l'exploitation d'un stand de tir forain et qui acquiert une arme ou un élément d'arme de la catégorie C auprès d'un particulier en présence d'un armurier ou auprès d'un armurier ou par l'intermédiaire d'un courtier fait faire, par son représentant légal, une déclaration pour une arme de la catégorie C sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
+Sans préjudice des dispositions de l'article R. 312-27, peuvent acquérir des armes, éléments d'armes et munitions de catégorie C :
 
-Cette déclaration est transmise par l'armurier ou le courtier agréé au préfet du département dans lequel se trouve situé le siège de l'association, de l'entreprise, ou du lieu d'élection de domicile, au sens de l' article L. 264-1 du code de l'action sociale et des familles , du stand de tir forain. Elle est accompagnée d'une copie des statuts de la personne morale et de la pièce justificative de l'identité de son représentant légal en cours de validité ainsi que du certificat médical mentionné à l'article L. 312-6, placé sous pli fermé, datant de moins d'un mois, attestant que l'état de santé physique et psychique de ce représentant légal n'est pas incompatible avec la détention des armes concernées. Toutefois, la production de l'un des titres prévus à l'article R. 312-53 supplée à la production de ce certificat médical.
+1° Les personnes morales à but non lucratif mentionnées à l'article L. 312-2-1, ainsi que les personnes morales mentionnées aux articles R. 312-44 et R. 312-44-1 ;
 
-Toute personne morale, dont les statuts n'ont pas cet objet et figurant sur une liste fixée par arrêté du ministre de l'intérieur, peut, sur autorisation du préfet du département du lieu d'exercice de l'activité pour laquelle cette arme ou cet élément d'arme est susceptible d'être utilisé, acquérir une arme ou un élément d'arme de la catégorie C pour les nécessités de son activité. L'acquisition de l'arme ou de l'élément d'arme est déclarée dans les conditions du présent article.
+2° Les théâtres nationaux ainsi que les entreprises se livrant à la location d'armes à des sociétés de production de films ou de spectacles. Ces personnes morales sont autorisées à acquérir des munitions inertes ou à blanc. Les producteurs de films et les directeurs d'entreprises de spectacles ou organisateurs de spectacles, locataires de ces armes, sont autorisés à remettre ces armes, sous leur responsabilité, aux acteurs et figurants pendant le temps nécessaire au tournage ou au spectacle. Ces dispositions sont applicables aux locataires et utilisateurs des armes en cause ;
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 48 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2022-144 du 8 février 2022 - art. 2
+3° Toute autre personne morale à but lucratif autorisée à cette fin par le préfet du département du lieu d'implantation du siège social, pour les nécessités de son activité. La demande d'autorisation est accompagnée d'un rapport de la personne morale décrivant les modalités de conservation et d'utilisation des armes, munitions ou leurs éléments, la liste des fonctions ou postes de travail entraînant l'utilisation de ces dernières et les formations ou titres exigés à cet effet.
 
-###### Article R312-58-1
+Lorsque l'activité de la personne morale visée au présent 3° s'étend sur l'ensemble du territoire national ou hors du territoire national, l'autorisation est délivrée par le ministre de l'intérieur.
 
-Les entreprises se livrant à la location d'armes à des sociétés de production de films ou de spectacles ainsi que les théâtres nationaux, qui acquièrent une arme de spectacle ou une arme d'alarme et de signalisation auprès d'un particulier en présence d'un armurier ou auprès d'un armurier ou par l'intermédiaire d'un courtier font faire, par leur représentant légal, une déclaration pour une arme de la catégorie C sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
+L'autorisation mentionnée au présent 3° peut être retirée, pour des raisons d'ordre public ou de sécurité des personnes, par le préfet territorialement compétent ou, le cas échéant, par le ministre de l'intérieur.
 
-Les producteurs de films et les directeurs d'entreprises de spectacles ou organisateurs de spectacles, locataires de ces armes, sont autorisés à remettre ces armes, sous leur responsabilité, aux acteurs et figurants pendant le temps nécessaire au tournage ou au spectacle.
+> Décret n°2013-700 du 30 juillet 2013 - art. 48 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 19
 
-Les entreprises mentionnées au premier alinéa peuvent être autorisées à acquérir et à détenir des munitions inertes ou à blanc. Ces dispositions sont applicables aux locataires et utilisateurs des armes en cause.
+###### Article R312-59
 
-Cette déclaration est transmise selon les modalités prévues à l'article R. 312-58.
+Les personnes morales mentionnées à l'article R. 312-58 qui acquièrent une arme ou un élément d'arme de la catégorie C auprès d'un particulier en présence d'un armurier ou auprès d'un armurier ou par l'intermédiaire d'un courtier agréé sont tenues de :
 
-**Notes :**
+1° Présenter à l'armurier ou au courtier agréé :
 
-> Conformément au I de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions entrent en vigueur le 1er juillet 2024.
->
-> Conformément au III de l'article 16 du décret n° 2024-615 du 27 juin 2024, ces dispositions sont applicables en Polynésie française et en Nouvelle-Calédonie.
->
+a) Le cas échéant, l'autorisation mentionnée au 3° de l'article R. 312-58 ainsi que la pièce d'identité en cours de validité du représentant légal ;
 
-> Décret n°2024-615 du 27 juin 2024 - art. 2
+b) Dans tous les autres cas, une attestation sur l'honneur, dûment datée et signée par le représentant légal, attestant que la personne se présentant pour procéder à cette acquisition est régulièrement mandatée à cette fin, ainsi qu'une copie de la pièce d'identité en cours de validité du représentant légal et, le cas échéant, de la pièce d'identité en cours de validité de la personne mandatée ;
+
+2° Procéder à une déclaration de cette arme ou élément d'arme. Cette déclaration est effectuée selon une des modalités suivantes :
+
+a) Pour les personnes tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, la déclaration d'une arme est réputée effectuée lorsque l'armurier ou le courtier agréé, après avoir procédé aux vérifications des pièces mentionnées au 1°, transfère l'arme sur le râtelier numérique de l'acquéreur et que figurent sur le compte de ce dernier une copie des statuts de la personne morale et de la pièce justificative de l'identité de son représentant légal en cours de validité ;
+
+b) Lors de l'achat d'élément d'arme pour toute personne morale ainsi que lors de l'achat d'arme et élément d'arme pour les personnes morales n'étant pas tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, l'acquéreur fait établir, par son représentant légal, une déclaration pour une arme de la catégorie C sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6. Après s'être fait présenter les pièces justificatives exigées au 1°, l'armurier ou le courtier agréé transfère cette déclaration au préfet du département dans lequel est situé le siège de l'association, de l'entreprise, ou du lieu d'élection de domicile, au sens de l'article L. 264-1 du code de l'action sociale et des familles, de l'exploitant du stand de tir forain. Elle est accompagnée d'une copie des statuts de la personne morale et de la pièce justificative de l'identité de son représentant légal en cours de validité.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 51 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 19
 
 ##### Paragraphe 2 : Acquisition et détention de munitions
 
@@ -1859,9 +1570,9 @@ Un arrêté du ministre de l'intérieur fixe les conditions selon lesquelles est
 
 Pour l'application de l'article L. 312-11, le détenteur se dessaisit de l'arme, des munitions ou de leurs éléments dans le délai de trois mois qui suit la notification de la décision lui ordonnant de s'en dessaisir, selon l'une des modalités suivantes :
 
-1° Vente à un armurier ou à un particulier dans les conditions fixées aux articles R. 314-16, R. 314-17, R. 314-19 ou R. 314-20 ;
+1° Vente à un armurier ou à un particulier dans les conditions fixées aux articles R. 314-16, R. 314-17 ou R. 314-19 ;
 
-2° (Abrogé)
+2° (Abrogé) ;
 
 3° Destruction par un armurier dans les conditions fixées à l'article R. 314-24 ;
 
@@ -1871,7 +1582,7 @@ Pour l'application de l'article L. 312-11, le détenteur se dessaisit de l'arme,
 
 En cas de risque pour l'ordre public ou la sécurité des personnes, le préfet peut fixer un délai inférieur au délai prévu au premier alinéa.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 69, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2024-615 du 27 juin 2024 - art. 2
+> Décret n°2013-700 du 30 juillet 2013 - art. 69, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 21
 
 ##### Article R312-75
 
@@ -2027,7 +1738,7 @@ e) Nature de l'activité exercée ;
 
 f) Nom, prénoms, nationalité, date et lieu de naissance du représentant légal ;
 
-g) Autres pièces justificatives nécessaires à l'acquisition et à la détention d'armes mentionnées aux articles L. 312-4, L. 312-6-2, R. 312-4, R. 312-5, R. 312-25-1, R. 312-39-1, R. 312-58, R. 312-58-1 et R. 312-66-5.
+g) Autres pièces justificatives nécessaires à l'acquisition et à la détention d'armes mentionnées aux articles L. 312-4, L. 312-6-2, R. 312-4, R. 312-5, R. 312-25-1, R. 312-39-1, R. 312-58, R. 312-59 et R. 312-66-5.
 
 II. − Données d'identification des armes et éléments d'armes :
 
@@ -2109,7 +1820,7 @@ Il est interdit de sélectionner dans le traitement mentionné à l'article R. 3
 
 Le traitement ne comporte pas de dispositif de reconnaissance faciale à partir de l'image numérisée de la photographie mentionnée au b du 1° du I de l'article R. 312-85.
 
-> Décret n°2020-487 du 28 avril 2020 - art. 1
+> Décret n°2026-1175 du 14 décembre 2026 - art. 22
 
 ##### Article R312-86
 
@@ -2249,17 +1960,33 @@ Un arrêté du ministre de l'intérieur fixe les modalités de ce dispositif d'a
 
 #### Article R312-93
 
-Lors de la création du compte individualisé mentionné à l'article R. 312-91, la personne y enregistre une copie des pièces suivantes :
+Lors de la création du compte individualisé mentionné à l'article R. 312-91, la personne y enregistre les pièces suivantes :
 
 1° Une pièce d'identité en cours de validité ;
 
 2° Le cas échéant, un des titres prévus au premier alinéa de l'article R. 312-53 ;
 
-3° Un justificatif de domicile.
+3° Un justificatif de domicile datant de moins d'un an ;
+
+4° Le cas échéant, l'autorisation préfectorale prévue à l'article R. 312-39 ;
+
+5° Le cas échéant, l'autorisation mentionnée au deuxième alinéa de l'article R. 312-25.
 
 En cas de changement d'adresse, la formalité prévue à l'article R. 312-50 est remplie par la mise à jour de la pièce prévue au 3°.
 
-> Décret n°2024-615 du 27 juin 2024 - art. 2
+> Décret n°2026-1175 du 14 décembre 2026 - art. 23
+
+#### Article R312-94
+
+Lors de la création du compte individualisé mentionné à l'article R. 312-91 pour une personne morale, son représentant légal y enregistre les pièces suivantes :
+
+1° Une copie de la pièce d'identité du représentant légal ;
+
+2° Le numéro unique d'identification ou, le cas échéant, l'identifiant au répertoire national des associations ;
+
+3° Le cas échéant, l'autorisation sur le fondement de laquelle l'arme ou l'élément d'arme est acquis et détenu.
+
+> Décret n°2026-1175 du 14 décembre 2026 - art. 24
 
 ## Chapitre III : Fabrication et commerce
 
@@ -2369,7 +2096,7 @@ b) Aux lanceurs de paintball ainsi qu'aux projectiles spécifiquement conçus po
 
 c) A l'installation de dispositifs fixes relevant du 8° de la catégorie B ;
 
-d) Aux ventes occasionnelles effectuées entre particuliers d'armes relevant des e, f ou g de la catégorie D ;
+d) (Abrogé) ;
 
 e) A la collecte et au recyclage des déchets issus de l'activité de tir dans le cadre de la filière à responsabilité élargie du producteur des articles de sport et de loisirs au titre du 2° du II de l'article R. 543-330 du code de l'environnement ;
 
@@ -2377,12 +2104,7 @@ f) A la prise en charge logistique, au dépôt et au transport de munitions de c
 
 2° Afin d'obtenir l'agrément, sont dispensés d'avoir à justifier des compétences professionnelles mentionnées au 2° de l'article R. 313-3 ou au 8° de l'article R. 313-33 les personnes se livrant aux activités relatives aux armes relevant des b et c de la catégorie D.
 
-**Notes :**
-
-> Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, les dispositions du 2° de l'article R. 313-1-1 entrent en vigueur le 1er janvier 2024.
->
-
-> Décret n°2023-557 du 3 juillet 2023 - art. 8
+> Décret n°2026-1175 du 14 décembre 2026 - art. 25
 
 ##### Article R313-2
 
@@ -2394,13 +2116,13 @@ Toute demande de renouvellement est effectuée selon les modalités du présent 
 
 Les documents suivants sont joints à la demande d'agrément :
 
-1° Un document établissant l'identité de l'intéressé ainsi qu'un extrait d'acte de naissance avec mentions marginales datant de moins de trois mois ;
+1° Un document établissant l'identité de l'intéressé ainsi qu'un extrait d'acte de naissance avec mentions marginales ou un certificat de non-inscription au répertoire civil et au répertoire civil annexe délivré par le service central d'état civil pour les personnes n'ayant pas d'acte de naissance français, datant de moins de trois mois ;
 
 2° Le cas échéant, un document établissant les compétences professionnelles de l'intéressé consistant en la copie :
 
 a) Soit d'un diplôme délivré par la France ou d'un diplôme ou titre équivalent délivré par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, sanctionnant une compétence professionnelle dans les métiers de l'armurerie ou de l'armement ;
 
-b) Soit d'un certificat de qualification professionnelle élaboré par la branche professionnelle de l'armurerie, agréé par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
+b) Soit d'une certification professionnelle élaborée par la branche professionnelle de l'armurerie, agréé par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
 
 c) Soit, pour le dirigeant de l'entreprise, d'un diplôme de niveau IV délivré par la France, par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, ou tout document justifiant d'une expérience professionnelle d'au moins six ans dans les métiers de l'armurerie. Dans ce cas, chacun des établissements de l'entreprise doit comporter dans son personnel au moins un salarié titulaire de l'un des diplômes, titres ou certificats de qualification mentionnés aux alinéas précédents.
 
@@ -2414,12 +2136,7 @@ b) Pour les ressortissants étrangers, un document équivalent au bulletin n° 2
 
 Tout document rédigé dans une langue étrangère est accompagné de sa traduction en français.
 
-**Notes :**
-
-> Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 92 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 8
+> Décret n°2013-700 du 30 juillet 2013 - art. 92 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 26
 
 ##### Article R313-3-1
 
@@ -2431,7 +2148,7 @@ Le préfet en accuse réception dans un délai d'un mois à compter de sa récep
 
 ##### Article R313-4
 
-I.-Les certificats de qualification professionnelle mentionnés au b du 2° de l'article R. 313-3 attestent notamment de compétences relatives à la maîtrise :
+I. - Les certifications professionnelles mentionnées au b du 2° de l'article R. 313-3 attestent notamment de compétences relatives à la maîtrise :
 
 1° De l'encadrement législatif et réglementaire de l'acquisition et de la détention des armes, éléments d'arme et munitions auxquels ils se rapportent ;
 
@@ -2441,7 +2158,7 @@ I.-Les certificats de qualification professionnelle mentionnés au b du 2° de l
 
 4° Du savoir-faire technique dans le domaine des armes, des éléments d'arme et munitions concernés.
 
-I bis.-Sont en outre établis des certificats de qualification professionnelle spécifiques permettant d'exercer de manière distincte chacune des activités suivantes :
+I bis. - Sont en outre établies des certifications professionnelles spécifiques permettant d'exercer de manière distincte chacune des activités suivantes :
 
 a) Ventes aux enchères publiques mentionnées aux articles R. 313-21 et R. 313-22 ;
 
@@ -2453,24 +2170,19 @@ d) Vente exclusive de munitions et éléments de munitions relevant des catégor
 
 e) Vente habituelle ou professionnelle d'armes à feu relevant des e, f ou g de la catégorie D ou de munitions et éléments de munitions de la catégorie D.
 
-II.-Les certificats de qualification professionnelle sont agréés dans les conditions suivantes :
+II. - Les certifications professionnelles sont agréées dans les conditions suivantes :
 
-1° Un arrêté du ministre de l'intérieur détermine le cahier des charges auquel chaque certificat de qualification professionnelle doit satisfaire ;
+1° Un arrêté du ministre de l'intérieur détermine le cahier des charges auquel chaque certification professionnelle doit satisfaire ;
 
-2° Les formations dispensées en vue de l'obtention de chacun des certificats de qualification professionnelle élaborés par la branche professionnelle de l'armurerie doivent être conformes au cahier des charges correspondant ;
+2° Les formations dispensées en vue de l'obtention de chacune des certifications professionnelles élaborées par la branche professionnelle de l'armurerie doivent être conformes au cahier des charges correspondant ;
 
-3° Un arrêté du ministre de l'intérieur agrée chaque certificat de qualification professionnelle ;
+3° Un arrêté du ministre de l'intérieur agrée chaque certification professionnelle ;
 
-4° L'organisme en charge de la délivrance d'un certificat de qualification professionnelle présente, sur toute demande de l'autorité administrative, un rapport sur son activité et les formations dispensées ;
+4° L'organisme en charge de la délivrance d'une certification professionnelle présente, sur toute demande de l'autorité administrative, un rapport sur son activité et les formations dispensées ;
 
 5° L'agrément peut être retiré si la formation dispensée ne respecte pas le cahier des charges.
 
-**Notes :**
-
-> Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 93 (VT) · Décret n°2023-557 du 3 juillet 2023 - art. 8
+> DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2013-700 du 30 juillet 2013 - art. 93 (VT) · Décret n°2026-1175 du 14 décembre 2026 - art. 27
 
 ##### Article R313-4-1
 
@@ -2497,9 +2209,9 @@ L'agrément mentionné à l'article R. 313-1 peut être refusé :
 
 L'agrément est refusé au demandeur :
 
-1° Qui fait l'objet d'une mesure de protection juridique en application de l' article 425 du code civil ;
+1° Qui fait l'objet d'une mesure de protection juridique en application de l'article 425 du code civil ;
 
-2° Qui a fait ou fait l'objet d'une admission en soins psychiatriques en application de l' article 706-135 du code de procédure pénale ;
+2° Qui a fait ou fait l'objet d'une admission en soins psychiatriques en application de l'article 706-135 du code de procédure pénale ;
 
 3° Qui a été ou est hospitalisé sans son consentement en raison de troubles mentaux en application des articles L. 3212-1 à L. 3213-11 du code de la santé publique ;
 
@@ -2782,34 +2494,21 @@ Par dérogation aux dispositions de l'article R. 313-17 :
 
 2° Sans préjudice de l'application éventuelle desdispositions de l'article L. 310-2 du code de commerce, des ventes au détail hors d'un local fixe et permanent peuvent être autorisées à l'occasion de manifestations autres que celles définies par l'article L. 762-2 du code de commerce par le préfet du département du lieu où elles se tiennent.
 
-Seules peuvent être autorisées à y vendre des armes, des éléments d'arme et des munitions de la catégorie C et des a, b, c, h, i , j, j bis et h bis de la catégorie D les personnes titulaires :
+Ne peuvent être exposés ou cédés que des armes et éléments d'armes de catégories C et des a à j bis de la catégorie D.
 
-a) Soit de l'autorisation d'un local de vente au détail délivrée dans les conditions prévues à l'article R. 313-8 ;
+Les autorisations mentionnées au 2° sont délivrées lorsque les conditions suivantes sont remplies :
 
-b) (Abrogé)
+a) Un titulaire de l'agrément prévu à l'article R. 313-1 est présent pour les manifestations rassemblant jusqu'à cinquante exposants présentant à la vente les armes autorisées. Un titulaire de cet agrément est présent par tranche de cinquante exposants supplémentaires ;
 
-c) Soit d'une autorisation spéciale délivrée par le préfet attestant que les conditions de la vente des armes, des éléments d'arme et des munitions ne présentent pas de risque pour l'ordre et la sécurité publics ;
+b) Les conditions d'exposition et de vente des armes et éléments d'armes ne présentent pas de risque pour l'ordre et la sécurité publics.
 
-d) (Abrogé)
+La vente entre particuliers des armes, leurs éléments ou leurs munitions de la catégorie C s'effectue dans les conditions prévues à l'article R. 313-23. La vente entre particuliers des armes de la catégorie D s'effectue sous le contrôle d'un titulaire de l'agrément prévu à l'article R. 313-1 ou de l'autorisation mentionnée à l'article R. 313-8 qui s'assure du classement de l'arme.
 
-Les organisateurs de ces manifestations commerciales où sont présentés ou vendus des armes, leurs éléments ou leurs munitions sont tenus de vérifier que les exposants possèdent l'une de ces autorisations ;
-
-Les ventes entre particuliers dans le cadre de ces manifestations commerciales sont réalisées dans les conditions prévues à l'article R. 313-23 ;
+Les organisateurs de ces manifestations commerciales sont tenus de vérifier que les prescriptions du présent article sont respectées pendant toute la durée de ces dernières.
 
 3° Lors des rencontres organisées sur les sites accueillant des participants aux activités de paintball, la vente de lanceurs de paintball classés au 4° de la catégorie C et au h de la catégorie D peut être réalisée par des commerçants autorisés.
 
-**Notes :**
-
-> Conformément au I de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur à une date fixée par arrêté conjoint du ministre de l'intérieur et du ministre chargé des douanes et au plus tard le 1er septembre 2023. Le II de l'article 3 de l'arrêté du 29 août 2023 (NOR : IOMA2318619A) a fixé la date d'entrée en vigueur au 1er septembre 2023.
->
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 107 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 10
-
-#### Article R313-20-1
-
-Lors des manifestations autorisées conformément aux dispositions du 2° de l'article R. 313-20, sont seules autorisées à vendre des armes à feu des d, e, f ou g de la catégorie D les personnes qui sont titulaires d'un agrément mentionné à l'article R. 313-1.
-
-> Décret n°2023-557 du 3 juillet 2023 - art. 10
+> Décret n°2013-700 du 30 juillet 2013 - art. 107 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 28
 
 #### Article R313-21
 
@@ -2837,15 +2536,13 @@ Les armes et leurs éléments destinés à la vente aux enchères publiques sont
 
 #### Article R313-23
 
-En application de l'article L. 313-5, les matériels, armes, munitions et leurs éléments A, B et C acquis entre particuliers, directement ou à distance, sont livrés, dans le respect des dispositions des articles R. 315-12 et suivants, dans les locaux mentionnés aux premier et troisième alinéas de l'article L. 313-3.
+En application de l'article L. 313-5, les matériels, armes, munitions et leurs éléments des catégories A, B et C acquis entre particuliers, directement ou à distance, sont livrés, dans le respect des dispositions des articles R. 315-12 et suivants, dans les locaux mentionnés aux premier et troisième alinéas de l'article L. 313-3.
 
-L'armurier procède à la vérification de l'identité de l'acquéreur, le cas échéant, de son autorisation d'acquisition et de détention, ou des pièces mentionnées à l'article L. 312-4-1. Dans ce dernier cas, il établit la déclaration mentionnée à ce même article.
-
-Il procède à la consultation préalable du fichier des interdits d'acquisition et de détention d'armes.
+L'armurier procède à la vérification de l'identité de l'acquéreur, à la consultation du fichier des interdits d'acquisition et de détention d'armes et, le cas échéant, à la vérification de l'autorisation d'acquisition et de détention de l'acquéreur, ou des pièces mentionnées à l'article L. 312-4-1. Dans ce dernier cas, il établit la déclaration mentionnée à ce même article.
 
 La transaction est mentionnée sur le registre spécial prévu aux articles R. 313-24 et R. 313-40.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 133 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2022-144 du 8 février 2022 - art. 3
+> Décret n°2013-700 du 30 juillet 2013 - art. 133 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 30
 
 ### Section 4 : Obligations de l'armurier et du courtier dans la procédure de cession des armes et munitions
 
@@ -2974,13 +2671,13 @@ Toute demande de renouvellement est effectuée selon les modalités prévues au 
 
 ##### Article R313-29
 
-I. – L'autorisation ne peut être accordée :
+I. - L'autorisation ne peut être accordée :
 
 1° Aux personnes :
 
-a) Qui font l'objet d'une mesure de protection juridique en application de l' article 425 du code civil ;
+a) Qui font l'objet d'une mesure de protection juridique en application de l'article 425 du code civil ;
 
-b) Qui ont fait ou font l'objet d'une admission en soins psychiatriques en application de l' article 706-135 du code de procédure pénale ;
+b) Qui ont fait ou font l'objet d'une admission en soins psychiatriques en application de l'article 706-135 du code de procédure pénale ;
 
 c) Qui ont été ou sont hospitalisées sans leur consentement en raison de troubles mentaux ;
 
@@ -2988,7 +2685,7 @@ d) Dont l'état psychique est manifestement incompatible avec la détention d'un
 
 e) Qui ont fait ou font l'objet d'une décision d'interdiction d'acquisition et de détention d'armes devenue définitive ;
 
-f) Qui ont fait ou font l'objet d'une interdiction d'exercer une activité commerciale ;
+f) Qui ont fait ou font l'objet d'une interdiction d'exercer une activité commerciale ou dont la fonction ou la profession est incompatible avec toute activité de caractère commercial, qu'elle soit exercée directement ou par personnes interposées ;
 
 g) Qui ont fait ou font l'objet dans un Etat autre que la France de mesures équivalentes à celles définies aux a à f.
 
@@ -3002,13 +2699,13 @@ b) Pour les sociétés de personnes : associés et gérants de nationalité fran
 
 c) Pour les sociétés par actions et les sociétés à responsabilité limitée : gérants, commandités, membres du conseil d'administration, du directoire ou du conseil de surveillance de nationalité française ou ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen ; majorité du capital détenue par des Français ou des ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen. L'Etat peut subordonner l'octroi des autorisations à la forme nominative des actions.
 
-II. – L'autorisation peut être refusée lorsque le demandeur ou une personne appartenant aux organes de surveillance dans la société ou le groupement d'intérêt économique demandeur ou y exerçant une fonction d'administrateur, de gérance ou de direction a été condamné à une peine d'emprisonnement avec ou sans sursis supérieure à trois mois, figurant sur le bulletin n° 2 de son casier judiciaire ou dans un document équivalent pour les ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.
+II. - L'autorisation peut être refusée lorsque le demandeur ou une personne appartenant aux organes de surveillance dans la société ou le groupement d'intérêt économique demandeur ou y exerçant une fonction d'administrateur, de gérance ou de direction a été condamné à une peine d'emprisonnement avec ou sans sursis supérieure à trois mois, figurant sur le bulletin n° 2 de son casier judiciaire ou dans un document équivalent pour les ressortissants d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen.
 
-III. – A titre exceptionnel, le ministre de l'intérieur peut, pour des raisons de sécurité nationale, accorder des autorisations dérogeant aux conditions définies au b et au c du 2° du I.
+III. - A titre exceptionnel, le ministre de l'intérieur peut, pour des raisons de sécurité nationale, accorder des autorisations dérogeant aux conditions définies au b et au c du 2° du I.
 
 Le ministre de l'intérieur peut également autoriser, par dérogation à ces conditions, l'exercice, à l'exclusion de toute autre activité commerciale, du commerce à l'importation et à l'exportation d'armes de la catégorie B qui ne sont pas soumises à contrôle à l'exportation en application de l'article L. 2335-2 du code de la défense et à contrôle de transfert intracommunautaire en application de l'article L. 2335-9 du même code. Dans ce cas, la demande est faite conformément aux dispositions des articles R. 313-33 à R. 313-38. Le titulaire de la dérogation est soumis aux dispositions sur le contrôle prévues par les articles L. 2332-4 et L. 2332-5 du code de la défense et aux sanctions administratives applicables aux titulaires d'autorisation de fabrication ou de commerce de catégorie B.
 
-> Décret n°2018-542 du 29 juin 2018 - art. 12
+> Décret n°2026-1175 du 14 décembre 2026 - art. 31
 
 ##### Article R313-29-1
 
@@ -3046,7 +2743,7 @@ A la demande d'autorisation sont joints les renseignements suivants :
 
 4° Pour les groupements d'intérêt économique : nom du ou des administrateurs ; en cas de constitution avec capital, renseignements concernant la nationalité des titulaires des parts de capital et la part du capital détenue par les titulaires français ;
 
-5° Un extrait d'acte de naissance avec mentions marginales datant de moins de trois mois pour le demandeur et pour chacune des personnes exerçant, dans la société ou le groupement d'intérêt économique demandeur, une fonction de direction ou de gérance ;
+5° Un extrait d'acte de naissance avec mentions marginales ou un certificat de non-inscription au répertoire civil et au répertoire civil annexe délivré par le service central d'état civil pour les personnes n'ayant pas d'acte de naissance français, datant de moins de trois mois pour le demandeur et pour chacune des personnes exerçant, dans la société ou le groupement d'intérêt économique demandeur, une fonction de direction ou de gérance ;
 
 6° Le cas échéant, nature des fabrications exécutées pour les services de l'Etat et indication sommaire de leur importance ;
 
@@ -3056,11 +2753,11 @@ A la demande d'autorisation sont joints les renseignements suivants :
 
 a) Soit d'un diplôme délivré par la France ou d'un diplôme ou titre équivalent délivré par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, sanctionnant une compétence professionnelle dans les métiers de l'armurerie ou de l'armement ;
 
-b) Soit d'un certificat de qualification professionnelle élaboré par la branche professionnelle de l'armurerie, agréé par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
+b) Soit d'une certification professionnelle élaborée par la branche professionnelle de l'armurerie, agréée par arrêté du ministre de l'intérieur et correspondant aux activités auxquelles le demandeur entend se livrer ;
 
 c) Soit, pour le dirigeant de l'entreprise, d'un diplôme de niveau IV délivré par la France, par un autre Etat membre de l'Union européenne ou par un autre Etat partie à l'accord sur l'Espace économique européen, ou de tout document justifiant d'une expérience professionnelle d'au moins six ans dans les métiers de l'armurerie.
 
-Dans ce cas, chacun des établissements de l'entreprise doit comporter dans son personnel au moins un salarié titulaire de l'un des diplômes, titres ou certificats de qualification mentionnés aux alinéas précédents ;
+Dans ce cas, chacun des établissements de l'entreprise doit comporter dans son personnel au moins un salarié titulaire de l'un des diplômes, titres ou certification professionnelle mentionnée aux alinéas précédents ;
 
 d) Soit, pour le commerce autre que de détail, de l'un des documents visés au a, b ou c ou de tout document justifiant d'une expérience professionnelle d'au moins dix ans dans les métiers de l'armurerie ;
 
@@ -3068,12 +2765,7 @@ d) Soit, pour le commerce autre que de détail, de l'un des documents visés au 
 
 La pièce justificative d'identité fait foi de la nationalité du requérant.
 
-**Notes :**
-
-> Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> Décret n°2023-557 du 3 juillet 2023 - art. 11
+> Décret n°2026-1175 du 14 décembre 2026 - art. 32
 
 ##### Article R313-33-1
 
@@ -3229,13 +2921,17 @@ II. – Le fabricant ou commerçant cédant est ensuite tenu :
 
 1° De procéder à la consultation du fichier national des interdits d'acquisition et de détention d'armes ;
 
-2° De compléter les volets n° 1 et 2 de l'autorisation ou du récépissé qui lui est présenté en inscrivant les indications qu'il lui incombe d'y porter ;
+a) De compléter les volets n° 1 et 2 de l'autorisation ou du récépissé qui lui est présenté en inscrivant les indications qu'il lui incombe d'y porter ;
 
-3° D'inscrire la cession sur le registre spécial mentionné à l'article R. 313-40 ;
+b) D'inscrire la cession sur le registre spécial mentionné à l'article R. 313-40 ;
 
-4° De remettre à l'acquéreur le volet n° 1 et d'adresser le volet n° 2 à l'autorité administrative qui a reçu la demande.
+c) De remettre à l'acquéreur le volet n° 1 et d'adresser le volet n° 2 à l'autorité administrative qui a reçu la demande ;
 
-> Décret n°2022-144 du 8 février 2022 - art. 3
+2° Lors de la cession d'une arme et munitions des catégories A1 et B à un demandeur tenu d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, de transférer ces armes et munitions sur le râtelier numérique du demandeur ;
+
+3° Lors de la cession d'élément d'arme des catégories A1 et B à tout demandeur et la cession d'une arme, d'un élément d'arme et de munitions des catégories A1 et B à un demandeur n'étant pas tenu d'être titulaire d'un compte individualisé mentionné à l'article R. 312-91 :
+
+> Décret n°2026-1175 du 14 décembre 2026 - art. 33
 
 ##### Article R313-45
 
@@ -3479,7 +3175,7 @@ Pour tout contrat de location, les entreprises propriétaires des armes doivent 
 
 ##### Article R314-8
 
-Lorsque les armes ne sont pas utilisées, les fédérations sportives ayant reçu du ministre chargé des sports, au titre de l' article L. 131-14 du code du sport , délégation pour la pratique du tir et les associations sportives agréées pour la pratique du tir doivent prendre les mesures de sécurité suivantes :
+Lorsque les armes ne sont pas utilisées, les fédérations sportives ayant reçu du ministre chargé des sports, au titre de l'article L. 131-14 du code du sport, délégation pour la pratique du tir et les personnes morales agréées pour la pratique du tir doivent prendre les mesures de sécurité suivantes :
 
 1° Les armes des catégories A et B sont conservées dans des coffres-forts ou des armoires fortes scellés dans les murs ou dans des chambres fortes. Elles peuvent également être conservées dans des resserres comportant une porte blindée et dont les ouvertures sont protégées par des barreaux ou des volets métalliques. Les munitions correspondantes sont conservées dans les mêmes conditions ;
 
@@ -3487,11 +3183,19 @@ Lorsque les armes ne sont pas utilisées, les fédérations sportives ayant reç
 
 Les munitions sont conservées dans des conditions en interdisant l'accès libre.
 
-Les armes, munitions et leurs éléments sont conservés dans les installations de la fédération ou de l'association.
+Les armes, munitions et leurs éléments sont conservés dans les installations de la fédération ou de la personne morale.
 
-Par dérogation à l'alinéa qui précède, les associations agréées pour la pratique du tir mentionnées au a du 1° de l'article R. 312-40 dont les installations ne permettent pas de remplir les conditions de conservation fixées aux 1° et 2° du présent article peuvent conserver dix armes au plus dans un autre lieu, sous réserve que celui-ci respecte les dispositions des articles R. 314-3 ou R. 314-4. Seules les personnes responsables désignées par le président de l'association ont accès à ces armes.
+Par dérogation à l'alinéa qui précède, les personnes morales agréées pour la pratique du tir mentionnées au 1° de l'article R. 312-40 dont les installations ne permettent pas de remplir les conditions de conservation fixées aux 1° et 2° du présent article peuvent conserver des armes dans un autre lieudans la limite de cinquante armes et dans les conditions suivantes :
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 116 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2024-615 du 27 juin 2024 - art. 3
+a) Les armes peuvent être conservées chez des personnes membres de la personne morale, désignées par le responsable légal de la personne morale et sous sa responsabilité, dans un maximum de dix armes par personne ;
+
+b) Les personnes désignées par le représentant légal de la personne morale sont titulaires des autorisations ou titres requis pour la détention des armes concernées et les conservent dans les conditions prévues aux articles R. 314-2 à R. 314-4 ;
+
+c) Le représentant légal de la personne morale informe la préfecture du lieu de détention des armes et tient un registre qui liste les armes conservées en indiquant leur catégorie, type, marque, modèle, calibre et numéro de série, ainsi que le nom et l'adresse de la personne qui les conserve. Ce registre est présenté sur demande des agents habilités de l'Etat.
+
+Seules les personnes responsables désignées par le représentant légal de la personne morale ont accès à ces armes.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 116 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 34
 
 #### Sous-section 5 : Tir forain
 
@@ -3572,37 +3276,45 @@ Lorsque l'activité relève de l'article R. 312-24, le préfet du lieu d'exercic
 
 ##### Article R314-16
 
-Toute personne qui n'est pas titulaire d'une autorisation de fabrication ou de commerce et qui transfère la propriété d'une arme, d'un élément d'arme ou de munitions des catégories A et B doit en faire la déclaration au préfet qui lui a accordé l'autorisation ou délivré le récépissé valant autorisation d'acquisition et de détention.
+Le transfert de la propriété d'une arme, d'un élément d'armes ou de munitions des catégories A et B par une personne qui n'est pas titulaire d'une autorisation de fabrication ou de commerce à un fabricant ou à un commerçant autorisé s'effectue selon les modalités suivantes :
 
-Lorsque l'arme, l'élément d'arme ou les munitions sont transférés à un fabricant ou à un commerçant autorisé, ce dernier :
+1° Pour les personnes tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91, la cession est réputée effectuée lorsque le fabricant ou commerçant autorisé transfère l'arme, l'élément d'arme ou les munitions sur son livre de police dématérialisé mentionné à l'article R. 313-54 ;
 
-1° Annule l'acquisition correspondante portée sur l'autorisation ou sur le récépissé valant autorisation délivré à la personne opérant le transfert et adresse copie de ce document au préfet compétent ;
+2° Les personnes physiques n'étant pas tenues d'être titulaires d'un compte individualisé mentionné à l'article R. 312-91 font la déclaration de ce transfert au préfet qui leur a accordé l'autorisation ou délivré le récépissé valant autorisation d'acquisition et de détention. Dans ce cas, le fabricant ou commerçant autorisé :
 
-2° Inscrit le transfert sur les registres spéciaux mentionnés à l'article R. 313-40 et à l'article R. 2332-18 du code de la défense.
+a) Annule l'acquisition correspondante portée sur l'autorisation ou sur le récépissé valant autorisation délivrée à la personne opérant le transfert et adresse copie de ce document au préfet compétent ;
 
-Lorsque l'arme, l'élément d'arme ou les munitions sont transférés à un particulier, celui-ci doit être régulièrement autorisé à les acquérir et à les détenir dans les conditions fixées à la sous-section 2 de la section 1 du chapitre II.
+b) Inscrit le transfert sur les registres spéciaux mentionnés à l'article R. 313-40 et à l'article R. 2332-18 du code de la défense.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 15, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 15
+Lorsque le transfert ne peut pas être effectué selon les modalités mentionnées au 1°, la procédure définie au 2° s'applique.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 15, I (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 35
 
 ##### Article R314-17
 
-Dans le cas prévu au dernier alinéa de l'article R. 314-16, le transfert est :
+I. − Le transfert de la propriété d'une arme, d'un élément d'arme ou de munitions des catégories A et B par une personne qui n'est pas titulaire d'une autorisation de fabrication ou de commerce à un particulier s'effectue par l'intermédiaire d'une personne détentrice d'une autorisation mentionnée à l'article R. 313-28. Ce transfert est réputé effectué lorsque :
 
-1° Soit opéré en présence d'un commerçant autorisé qui s'assure de l'identité des parties et se fait présenter les documents nécessaires à l'acquisition ainsi que l'arme, l'élément d'arme ou les munitions, objet de la transaction ;
+a) Le commerçant autorisé ou le courtier agréé s'est assuré de l'identité des parties ainsi que des caractéristiques de l'arme, de l'élément d'arme ou des munitions, objet de la transaction et s'est fait présenter les documents nécessaires à l'acquisition ;
 
-2° Soit constaté par un courtier agréé qui s'assure de l'identité des parties ainsi que des caractéristiques de l'arme, de l'élément d'arme ou des munitions, objet de la transaction et se fait présenter les documents nécessaires à l'acquisition.
+b) Le commerçant autorisé ou le courtier agréé s'est assuré que l'acquéreur est régulièrement autorisé à acquérir et à détenir l'arme, l'élément d'arme ou les munitions objets de la transaction dans les conditions fixées à la sous-section 2 de la section 1 du chapitre II ;
 
-Les professionnels mentionnés au deuxième alinéa procèdent à la consultation du fichier national des interdits d'acquisition et de détention d'armes.
+c) Lorsque la cession est opérée en présence d'un commerçant autorisé, ce dernier s'est fait présenter l'arme, l'élément d'arme ou les munitions, objet de la transaction ;
 
-Les professionnels mentionnés aux deuxième et troisième alinéas :
+d) Les professionnels mentionnés au a ont procédé à la consultation du fichier national des interdits d'acquisition et de détention d'armes ou, à défaut de l'habilitation mentionnée à l'article R. 312-81, la cession ou la transaction s'effectue selon les dispositions de l'article R. 313-23.
 
-1° Portent la mention de la cession correspondante sur l'autorisation ou sur le récépissé valant autorisation d'acquisition et de détention de la personne opérant le transfert ;
+II. − Le commerçant autorisé ou le courtier agréé :
 
-2° Complètent les volets n° s 1 et 2 de l'autorisation ou du récépissé valant autorisation d'acquisition et de détention dont le bénéficiaire de l'opération de transfert doit être titulaire, remettent le volet n° 1 à l'intéressé et transmettent le volet n° 2 au préfet qui l'a émis.
+1° Transfère l'arme et les munitions par l'intermédiaire du compte individualisé mentionné à l'article R. 312-91 pour les personnes tenues d'être titulaires d'un tel compte ;
 
-A défaut d'habilitation mentionnée à l'article R. 312-81, la cession ou la transaction s'effectue selon les dispositions de l'article R. 313-23.
+2° Lorsque le transfert porte sur un élément d'arme ou bien sur une arme, un élément d'arme et des munitions transférés par une personne physique n'étant pas tenue d'être titulaire d'un compte individualisé mentionné à l'article R. 312-91 :
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 15, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 15
+a) Porte le transfert sur l'autorisation ou sur le récépissé valant autorisation d'acquisition et de détention du bénéficiaire du transfert ;
+
+b) Porte la mention de cette cession sur l'autorisation ou sur le récépissé valant autorisation d'acquisition et de détention de la personne opérant le transfert ;
+
+c) Complète les volets nos 1 et 2 de l'autorisation ou du récépissé valant autorisation d'acquisition et de détention dont le bénéficiaire de l'opération de transfert doit être titulaire, remet le volet n° 1 à l'intéressé et transmet le volet n° 2 au préfet qui l'a émis.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 15, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 35
 
 ##### Article R314-18
 
@@ -3619,25 +3331,9 @@ Selon que cette nouvelle acquisition est réalisée auprès d'un commerçant aut
 
 ##### Article R314-19
 
-Toute personne physique qui transfère à un armurier, ou à un particulier en présence d'un armurier ou par l'intermédiaire d'un courtier agréé la propriété d'une arme ou d'un élément d'arme de la catégorie C procède à une déclaration sur l'imprimé conforme au modèle fixé par l'arrêté prévu à l'article R. 311-6.
+Le transfert de la propriété d'une arme ou d'un élément d'arme de la catégorie C entre particuliers s'effectue par l'intermédiaire d'un professionnel mentionné à l'article L. 313-2 et titulaire d'une autorisation mentionnée à l'article L. 313-3. L'acquéreur de cette arme ou élément d'arme procède à une déclaration selon les modalités prévues à l'article R. 312-56.
 
-Cette déclaration est transmise par l'armurier ou le courtier agréé au préfet du département du domicile du déclarant.
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 46 ecqc la cession (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 15
-
-##### Article R314-20
-
-Tout particulier qui transfère à un autre particulier la propriété d'une arme ou d'un élément d'arme de la catégorie C :
-
-1° S'assure de l'identité de l'acquéreur et se fait présenter les documents nécessaires à l'acquisition ;
-
-2° Adresse le récépissé de sa déclaration ou éventuellement de son enregistrement rayé de la mention " vendu " au préfet du lieu de domicile dans les conditions prévues à l'article R. 312-56 ;
-
-3° Conserve pendant une durée de cinq ans copies des documents présentés par l'acquéreur.
-
-Cette vente est opérée en présence d'un armurier ou constatée par un courtier agréé.
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 50 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 15
+> Décret n°2013-700 du 30 juillet 2013 - art. 46 ecqc la cession (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 36
 
 #### Sous-section 3 : Armes acquises, cédées ou transférées à l'étranger
 
@@ -3711,15 +3407,21 @@ Sont interdits :
 
 ##### Article R315-2
 
-1° Le permis de chasser délivré en France ou à l'étranger ou toute autre pièce tenant lieu de permis de chasser étranger, accompagné d'un titre français de validation en cours vaut titre de port légitime pour les armes, éléments d'arme et munitions de la catégorie C ainsi que pour les armes du a de la catégorie D pour leur utilisation en action de chasse ou pour toute activité qui y est liée ;
+Vaut, selon les cas, titre de port ou de transport légitime :
 
-2° Le permis de chasser délivré en France ou à l'étranger ou toute autre pièce tenant lieu de permis de chasser étranger, vaut titre de transport légitime des armes, éléments d'arme et munitions de catégorie C ainsi que des armes du a de la catégorie D, destinés à être utilisés en action de chasse ou pour toute activité qui y est liée ;
+1° Le permis de chasser délivré en France ou à l'étranger ou toute autre pièce tenant lieu de permis de chasser étranger, accompagné d'un titre français de validation en cours pour le port des armes, éléments d'arme et munitions de la catégorie C ainsi que pour les armes du a de la catégorie D pour leur utilisation en action de chasse ou pour toute activité qui y est liée ;
 
-3° La licence de tir en cours de validité délivrée par une fédération sportive ayant reçu délégation du ministre chargé des sports au titre de l'article L. 131-14 du code des sports pour la pratique du tir vaut titre de transport légitime des armes, éléments d'arme, systèmes d'alimentation et munitions des catégories A, B et C ainsi que des armes, éléments d'arme et munitions de la catégorie D utilisés dans la pratique du sport relevant de ladite fédération ;
+2° Le permis de chasser délivré en France ou à l'étranger ou toute autre pièce tenant lieu de permis de chasser étranger, pour le transport des armes, éléments d'arme et munitions de catégorie C ainsi que des armes du a de la catégorie D, destinés à être utilisés en action de chasse ou pour toute activité qui y est liée ;
 
-4° La carte de collectionneur vaut titre de transport légitime des armes de catégorie C pour les activités liées à l'exposition dans un musée ouvert au public, à la conservation, à la connaissance ou à l'étude des armes.
+3° La licence de tir en cours de validité délivrée par une fédération sportive ayant reçu délégation du ministre chargé des sports au titre de l'article L. 131-14 du code des sports pour la pratique du tir, pour le transport des armes, éléments d'arme, systèmes d'alimentation et munitions des catégories A, B et C ainsi que des armes, éléments d'arme et munitions de la catégorie D utilisés dans la pratique du sport relevant de ladite fédération ;
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 121, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 16
+4° La carte de collectionneur, pour le transport des armes de catégorie C pour les activités liées à l'exposition dans un musée ouvert au public, à la conservation, à la connaissance ou à l'étude des armes ;
+
+5° La licence en cours de validité de la fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du ball-trap, pour le transport des armes, éléments d'armes et munitions de la catégorie C utilisés dans la pratique du sport relevant de cette fédération ;
+
+ 6° La licence en cours de validité de la fédération sportive ayant reçu, au titre de l'article L. 131-14 du code du sport, délégation du ministre chargé des sports pour la pratique du biathlon, accompagnée d'une attestation de cette fédération certifiant la pratique spécifique par le détenteur du biathlon, pour le transport des armes, éléments d'armes et munitions de la catégorie C utilisés dans la pratique du sport relevant de cette fédération.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 121, II (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 37
 
 ##### Article R315-3
 
@@ -3731,7 +3433,9 @@ La justification de la participation à une reconstitution historique ou une man
 
 Les armes à feu mentionnées aux 2° et 3° de l'article R. 315-1 sont transportées de manière à ne pas être immédiatement utilisables, soit en recourant à un dispositif technique répondant à cet objectif, soit par démontage d'un de leurs éléments.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 121, IV (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 16
+Le transport des armes placées sous scellés judiciaires par les personnes mentionnées à l'article R. 312-31 est effectué dans des conditions garantissant la sécurité des personnes et des biens.
+
+> Décret n°2013-700 du 30 juillet 2013 - art. 121, IV (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 38
 
 #### Sous-section 2 : Situations particulières
 
@@ -4014,13 +3718,13 @@ Par dérogation aux articles R. 316-14 à R. 316-19, la détention d'armes à fe
 
 ###### Article R316-9
 
-La détention d'une arme, d'un élément d'arme, de munitions ainsi que, le cas échéant, d'éléments de munition au cours d'un voyage dans un ou plusieurs Etats membres n'est permise à un résident français que s'il obtient une carte européenne d'arme à feu et peut justifier que son déplacement s'effectue dans un but de chasse, de tir sportif ou de participation à une reconstitution historique.
+La détention d'une arme, d'un élément d'arme, de munitions ainsi que, le cas échéant, d'éléments de munition au cours d'un voyage dans un ou plusieurs Etats membres n'est permise à un résident français que s'il obtient une carte européenne d'arme à feu et peut justifier que son déplacement s'effectue dans un but de chasse, de pratique du tir sportif, du ball-trap, ou du biathlon, ou de participation à une reconstitution historique.
 
 A défaut de cette justification ou si le voyage s'effectue vers un Etat membre qui interdit l'acquisition et la détention de l'arme concernée ou la soumet à autorisation, le résident français doit disposer d'une autorisation préalable de l'Etat membre de destination.
 
 Ces documents doivent être présentés à toute réquisition des autorités habilitées.
 
-> Décret n°2018-542 du 29 juin 2018 - art. 18
+> Décret n°2026-1175 du 14 décembre 2026 - art. 39
 
 ###### Article R316-10
 
@@ -4036,7 +3740,7 @@ Cette autorisation peut être donnée pour un ou plusieurs voyages et pour une p
 
 ###### Article R316-11
 
-Par dérogation aux dispositions de l'article R. 316-10, les chasseurs, les tireurs sportifs et les acteurs de reconstitutions historiques peuvent venir en France ou transiter par la France en vue de pratiquer leur activité, avec une ou plusieurs armes à feu, sans autorisation préalable, dans les conditions suivantes :
+Par dérogation aux dispositions de l'article R. 316-10, les chasseurs, les tireurs sportifs, de ball-trap ou de biathlon et les acteurs de reconstitutions historiques peuvent venir en France ou transiter par la France en vue de pratiquer leur activité, avec une ou plusieurs armes à feu, sans autorisation préalable, dans les conditions suivantes :
 
 1° Etre en possession de la carte européenne d'arme à feu mentionnant cette ou ces armes ;
 
@@ -4044,11 +3748,13 @@ Par dérogation aux dispositions de l'article R. 316-10, les chasseurs, les tire
 
 3° Les tireurs sportifs peuvent détenir jusqu'à six armes des catégories A, B, et C, le cas échéant accompagnées de leurs éléments, de leurs systèmes d'alimentation et de leurs munitions ;
 
+3° bis Les tireurs de ball-trap et de biathlon peuvent détenir jusqu'à six armes de catégorie C, le cas échéant accompagnées de leurs éléments, de leurs systèmes d'alimentation et de leurs munitions ;
+
 4° Les acteurs de reconstitutions historiques peuvent détenir jusqu'à trois armes neutralisées.
 
-En outre, les chasseurs doivent justifier qu'ils voyagent dans un but de chasse, les tireurs sportifs présenter une invitation écrite ou la preuve de leur inscription à une compétition officielle de tir mentionnant la date et le lieu de cette compétition, et les acteurs de reconstitutions historiques présenter l'invitation de l'organisateur de cette manifestation. La carte européenne, l'invitation écrite ou la preuve de l'inscription sont présentées à toute réquisition des autorités habilitées.
+En outre, les chasseurs doivent justifier qu'ils voyagent dans un but de chasse, les tireurs sportifs, de ball-trap et de biathlon présenter une invitation écrite ou la preuve de leur inscription à une compétition officielle de tir mentionnant la date et le lieu de cette compétition, la preuve de leur inscription à un stage d'entrainement en vue de la préparation d'une telle compétition mentionnant la date et le lieu de ce stage ou une attestation de la fédération française de ski pour la pratique des entrainements individuels de biathlon et les acteurs de reconstitutions historiques présenter l'invitation de l'organisateur de cette manifestation. La carte européenne, l'invitation écrite ou la preuve de l'inscription sont présentées à toute réquisition des autorités habilitées.
 
-> Décret n°2024-615 du 27 juin 2024 - art. 5
+> Décret n°2026-1175 du 14 décembre 2026 - art. 40
 
 ##### Paragraphe 4 : Acquisition et détention en vue d'un transfert vers un autre Etat membre
 
@@ -4274,15 +3980,15 @@ Les dispositions des articles R. 316-4 et R. 316-5 s'appliquent également à la
 
 #### Article R316-26
 
-I. – L'acquisition et la détention, en France, par un résident d'un autre Etat membre de l'Union européenne des armes des 13° et 14° de la catégorie A1, des 6°, 7° et 8° de la catégorie B et des armes des a, b, c, g, h, i, j et k de la catégorie D sont régies par les dispositions du chapitre II du présent titre.
+I. - L'acquisition et la détention, en France, par un résident d'un autre Etat membre de l'Union européenne des armes des 13° et 14° de la catégorie A1, des 6°, 6° bis, 7° et 8° de la catégorie B et des armes des a, b, c, g, h, i, j et k de la catégorie D sont régies par les dispositions du chapitre II du présent titre.
 
-II. – En application de l'article L. 2335-17 du code de la défense, le transfert à partir d'un autre Etat membre de l'Union européenne vers la France, des armes, munitions et leurs éléments des 13° et 14° de la catégorie A1, des 6°, 7°, 8° et 9° de la catégorie B et des armes des a, b et c de la catégorie D est soumis à l'autorisation mentionnée à l'article R. 316-29.
+II. - En application de l'article L. 2335-17 du code de la défense, le transfert à partir d'un autre Etat membre de l'Union européenne vers la France, des armes, munitions et leurs éléments des 13° et 14° de la catégorie A1, des 6°, 6° bis, 7°, 8° et 9° de la catégorie B et des armes des a, b et c de la catégorie D est soumis à l'autorisation mentionnée à l'article R. 316-29.
 
-III. – Le transfert des armes, munitions et leurs éléments mentionnés au II, renvoyés vers la France après exposition ou réparation, est dispensé d'autorisation.
+III. - Le transfert des armes, munitions et leurs éléments mentionnés au II, renvoyés vers la France après exposition ou réparation, est dispensé d'autorisation.
 
-IV. – L'autorisation de port et de transport délivrée par le ministre de l'intérieur en application des articles R. 315-5 ou R. 315-6 vaut autorisation de transfert temporaire en France des armes et des munitions correspondantes.
+IV. - L'autorisation de port et de transport délivrée par le ministre de l'intérieur en application des articles R. 315-5 ou R. 315-6 vaut autorisation de transfert temporaire en France des armes et des munitions correspondantes.
 
-> Décret n°2025-894 du 5 septembre 2025 - art. 6
+> Décret n°2026-1175 du 14 décembre 2026 - art. 41
 
 #### Article R316-27
 
@@ -4600,7 +4306,7 @@ Lorsque l'autorisation d'importation dans le pays tiers ne prévoit pas de péri
 
 ##### Article R316-46
 
-I. – Pour la mise en œuvre du 1 de l'article 9 du règlement du 14 mars 2012 mentionné à l'article R. 316-38, la licence d'exportation n'est pas exigée pour les armes à feu, leurs éléments et leurs systèmes d'alimentation, ainsi que leurs munitions, dans la limite de 800 cartouches pour les chasseurs et 1 200 cartouches pour les tireurs sportifs lorsqu'ils sont exportés temporairement en tant qu'effets personnels, par des chasseurs et des tireurs sportifs, sous réserve que ces personnes justifient des raisons de leur voyage à toute réquisition des autorités habilitées, notamment en présentant une invitation ou une autre preuve de leur activité de chasse ou de tir sportif dans le pays tiers de destination.
+I. - Pour la mise en œuvre du 1 de l'article 9 du règlement du 14 mars 2012 mentionné à l'article R. 316-38, la licence d'exportation n'est pas exigée pour les armes à feu, leurs éléments et leurs systèmes d'alimentation, ainsi que leurs munitions, dans la limite de 800 cartouches pour les chasseurs et 1 200 cartouches pour les tireurs sportifs, tireurs de ball-trap ou biathlètes lorsqu'ils sont exportés temporairement en tant qu'effets personnels, par des chasseurs et des tireurs sportifs, tireurs de ball-trap ou biathlètes, sous réserve que ces personnes justifient des raisons de leur voyage à toute réquisition des autorités habilitées, notamment en présentant une invitation ou une autre preuve de leur activité de chasse, de biathlon, de ball-trap ou de tir sportif dans le pays tiers de destination.
 
 Parmi ces personnes :
 
@@ -4610,11 +4316,11 @@ Parmi ces personnes :
 
 3° Celles qui résident dans un autre Etat membre et qui quittent le territoire douanier de l'Union européenne par la France présentent aux autorités habilitées la carte européenne d'arme à feu délivrée par les autorités de l'Etat membre dans lequel elles résident.
 
-II. – La licence d'exportation n'est pas exigée pour les armes à feu, le cas échéant accompagnées de leurs éléments et de leurs systèmes d'alimentation, qui sont réexportées, en tant qu'effets personnels, par les chasseurs et les tireurs sportifs en suite d'admission temporaire dans le cadre d'activités de chasse ou de tir sportif, sous réserve que ces armes restent la propriété d'une personne établie hors du territoire douanier de l'Union et qu'elles soient réexportées à cette personne.
+II. - La licence d'exportation n'est pas exigée pour les armes à feu, le cas échéant accompagnées de leurs éléments et de leurs systèmes d'alimentation, qui sont réexportées, en tant qu'effets personnels, par les chasseurs et les tireurs sportifs en suite d'admission temporaire dans le cadre d'activités de chasse, de biathlon, de ball-trap ou de tir sportif, sous réserve que ces armes restent la propriété d'une personne établie hors du territoire douanier de l'Union et qu'elles soient réexportées à cette personne.
 
 Ce régime est prévu par le règlement (UE) 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l'Union.
 
-> Décret n°2024-615 du 27 juin 2024 - art. 5
+> Décret n°2026-1175 du 14 décembre 2026 - art. 42
 
 ##### Article R316-47
 
@@ -4788,23 +4494,26 @@ Est puni de l'amende prévue pour les contraventions de la quatrième classe le 
 #### Article R317-3
 
 Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait pour :
-1° Toute personne qui transfère son domicile dans un autre département de ne pas respecter l'obligation d'information prévue à l'article R. 312-50 ;
-2° Toute personne qui transfère la propriété d'une arme ou d'un élément d'arme soumis à déclaration de la catégorie C de ne pas accomplir les formalités prévues à l'article R. 314-20 ;
+
+1° Toute personne qui transfère son domicile dans un autre département de ne pas accomplir les formalités prévues à l'article R. 312-50 ;
+
+2° Toute personne qui transfère la propriété d'une arme ou d'un élément d'arme soumis à déclaration de la catégorie C de ne pas accomplir les formalités prévues à l'article R. 314-19 ;
+
 3° Toute personne qui entre en possession d'un matériel, d'une arme ou d'un élément d'arme de la catégorie C de ne pas faire la déclaration prévue à l'article R. 312-55.
 
-> Décret n°2013-700 du 30 juillet 2013 - art. 165 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2018-542 du 29 juin 2018 - art. 23
+> Décret n°2013-700 du 30 juillet 2013 - art. 165 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 43
 
 #### Article R317-3-1
 
-Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait pour toute fédération sportive ayant reçu du ministre chargé des sports, au titre de l' article L. 131-14 du code du sport , délégation pour la pratique du tir d'acquérir ou de détenir un nombre d'armes supérieur à celui prévu dans la décision mentionnée à l'article R. 312-39-1.
+Est puni de l'amende prévue pour les contraventions de la quatrième classe le fait pour toute fédération sportive ayant reçu du ministre chargé des sports, au titre de l'article L. 131-14 du code du sport, délégation pour la pratique du tir d'acquérir ou de détenir un nombre d'armes supérieur à celui prévu dans la décision mentionnée à l'article R. 312-39-1.
 
 > Décret n°2018-542 du 29 juin 2018 - art. 23
 
 #### Article R317-3-2
 
-Est puni de l'amende prévue pour les contraventions de quatrième classe, le fait pour toute personne de proposer et d'organiser une séance de tir d'initiation à une personne qui n'est adhérente ni d'associations sportives agréées membres de la fédération française de tir, ni d'association affiliées à la fédération française de ball-trap et de tir à balle, ni d'une personne morale ayant pour objet statutaire la gestion de la chasse sans respecter les conditions fixées par l'article R. 312-43-1.
+Est puni de l'amende prévue pour les contraventions de quatrième classe, le fait pour toute personne de proposer et d'organiser une séance de tir d'initiation à une personne qui n'est adhérente ni d'associations sportives agréées membres de la fédération française de tir, ni de personnes morales affiliées à la fédération française de ball-trap et de tir à balle, ni de personnes morales affiliées à la fédération française de ski ayant pour objet la pratique du biathlon, ni d'une personne morale ayant pour objet statutaire la gestion de la chasse sans respecter les conditions fixées par l'article R. 312-43-1.
 
-> Décret n°2022-144 du 8 février 2022 - art. 7
+> Décret n°2026-1175 du 14 décembre 2026 - art. 44
 
 #### Article R317-4
 
@@ -4895,16 +4604,11 @@ Est puni de la peine d'amende prévue pour les contraventions de la 4ème classe
 
 #### Article R317-9
 
-Est puni de l'amende prévue pour les contraventions de la cinquième classe le fait pour toute personne d'exercer à titre individuel l'activité qui consiste en la fabrication, le commerce, l'échange, la location, la location-vente, le prêt, la modification, la réparation ou la transformation d'une arme, d'élément d'arme et de munitions, la négociation ou l'organisation d'opérations en vue de l'achat, de la vente, de la fourniture ou du transfert d'armes, de munitions ou de leurs éléments essentiels, ou de diriger ou gérer une personne morale exerçant cette activité, sans être titulaire de l'agrément prévu à l'article L. 313-1, lorsque celui-ci est exigé en vertu des dispositions des articles R. 313-1, R. 313-1-1 ou R. 313-20-1.
+Est puni de l'amende prévue pour les contraventions de la cinquième classe le fait pour toute personne d'exercer à titre individuel l'activité qui consiste en la fabrication, le commerce, l'échange, la location, la location-vente, le prêt, la modification, la réparation ou la transformation d'une arme, d'élément d'arme et de munitions, la négociation ou l'organisation d'opérations en vue de l'achat, de la vente, de la fourniture ou du transfert d'armes, de munitions ou de leurs éléments essentiels, ou de diriger ou gérer une personne morale exerçant cette activité, sans être titulaire de l'agrément prévu à l'article L. 313-2, lorsque celui-ci est exigé en vertu des dispositions des articles R. 313-1, R. 313-1-1 ou R. 313-20.
 
 La récidive de la contravention prévue au présent article est réprimée conformément aux articles 132-11 et 132-15 du code pénal.
 
-**Notes :**
-
-> Conformément au VI de l'article 19 du décret n° 2023-557 du 3 juillet 2023, ces dispositions entrent en vigueur le 1er janvier 2024.
->
-
-> Décret n°2013-700 du 30 juillet 2013 - art. 171 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2023-557 du 3 juillet 2023 - art. 13
+> Décret n°2013-700 du 30 juillet 2013 - art. 171 (VT) · DÉCRET n°2014-1253 du 27 octobre 2014 - art · Décret n°2026-1175 du 14 décembre 2026 - art. 45
 
 #### Article R317-9-1
 

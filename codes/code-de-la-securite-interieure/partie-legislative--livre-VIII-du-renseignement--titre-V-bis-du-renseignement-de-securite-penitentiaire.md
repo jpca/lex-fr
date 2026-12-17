@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-VIII-du-renseignement — titre-V-bis-du-renseignement-de-securite-penitentiaire"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 1
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

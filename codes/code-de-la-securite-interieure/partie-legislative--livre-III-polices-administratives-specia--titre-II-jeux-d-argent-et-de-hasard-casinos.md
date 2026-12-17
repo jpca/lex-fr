@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-III-polices-administratives-specia — titre-II-jeux-d-argent-et-de-hasard-casinos"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 69
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -742,7 +742,7 @@ Les casinos et les groupements, clubs et sociétés organisant des jeux d'argent
 > Conformément à l'article 50 de l’ordonnance n° 2019-1015 du 2 octobre 2019, ces dispositions entrent en vigueur le 1er janvier 2020.
 >
 
-> LOI n°2017-257 du 28 février 2017 - art. 34 (V) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe · Ordonnance n°2019-1015 du 2 octobre 2019 - art. 9
+> LOI n°2017-257 du 28 février 2017 - art. 34 (V) · Ordonnance n°2019-1015 du 2 octobre 2019 - art. 9 · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
 
 ### Article L323-3
 

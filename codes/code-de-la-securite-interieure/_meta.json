@@ -1,5 +1,5 @@
 {
- "articles": 2890,
+ "articles": 2885,
  "cid": "LEGITEXT000025503132",
  "etat": "VIGUEUR",
  "fichiers": 99,
@@ -8,10 +8,11 @@
  "nature": "CODE",
  "titre": "Code de la sécurité intérieure",
  "titrefull": "Code de la sécurité intérieure",
- "version_du": "2026-10-01",
+ "version_du": "2026-12-17",
  "versions_a_venir": [
   "2026-12-31",
   "2027-01-01",
+  "2028-01-01",
   "2029-01-01",
   "2222-02-22"
  ]

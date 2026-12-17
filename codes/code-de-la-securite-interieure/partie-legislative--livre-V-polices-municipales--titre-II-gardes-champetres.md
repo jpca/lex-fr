@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-V-polices-municipales — titre-II-gardes-champetres"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 6
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -67,15 +67,13 @@ II.-Le présent article est applicable dans les départements de la Moselle, du 
 
 > LOI n°2021-646 du 25 mai 2021 - art. 11
 
-### Article L522-3
+### Article L522-5
 
-Les gardes champêtres sont au nombre des agents mentionnés au 4° de l'article 15 du code de procédure pénale.
+La carte professionnelle, la tenue, la signalisation des véhicules de service et les types d'équipement dont sont dotés les gardes champêtres font l'objet d'une identification commune de nature à n'entraîner aucune confusion avec ceux utilisés par la police nationale et la gendarmerie nationale. Leurs caractéristiques et leurs normes techniques sont fixées par arrêté du ministre de l'intérieur.
 
-Ils exercent leurs fonctions dans les conditions prévues aux articles 15, 22 à 25 et 27 du même code.
+ Le port de la carte professionnelle et celui de la tenue sont obligatoires pendant le service.
 
-Pour l'exercice des attributions fixées à l'avant-dernier alinéa de l'article L. 521-1 du présent code, les gardes champêtres agissent en application des dispositions du 3° de l'article 21 du code de procédure pénale.
-
-> LOI n°2023-580 du 10 juillet 2023 - art. 49 · Ordonnance n°2025-1091 du 19 novembre 2025 - art. 55 · Code général des collectivités territoriales - art. L2213-19 (VT) · Ordonnance n°2012-351 du 12 mars 2012 - art. Annexe
+> LOI n°2021-646 du 25 mai 2021 - art. 17
 
 ## Chapitre III : Dispositions applicables dans les départements de la Moselle, du Bas-Rhin et du Haut-Rhin
 

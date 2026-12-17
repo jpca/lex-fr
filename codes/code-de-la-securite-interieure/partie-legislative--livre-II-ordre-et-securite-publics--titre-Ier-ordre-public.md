@@ -2,7 +2,7 @@
 code: "Code de la sécurité intérieure"
 cid_texte: LEGITEXT000025503132
 section: "partie-legislative — livre-II-ordre-et-securite-publics — titre-Ier-ordre-public"
-version_du: 2026-10-01
+version_du: 2026-12-17
 articles: 33
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025503132/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -206,18 +206,6 @@ En cas de condamnation pour le délit prévu à l'article L. 211-15, le tribunal
 
 > LOI n°2026-798 du 18 août 2026 - art. 3
 
-##### Article L211-15-5
-
-Lorsqu'un rassemblement mentionné à l'article L. 211-5 s'est tenu soit sans déclaration préalable, soit en violation d'une interdiction prononcée par le représentant de l'Etat dans le département ou, à Paris, par le préfet de police, soit sans l'autorisation du propriétaire ou de l'exploitant du terrain ou du local où il s'est déroulé, les personnes commettant l'infraction mentionnée à l'article L. 211-15 sont solidairement responsables de tous les dommages causés par ce rassemblement.
-
- Les personnes solidairement responsables sont tenues de remettre en état le terrain ou le local concerné.
-
- Le propriétaire et l'exploitant du terrain ou du local peuvent se constituer partie civile devant la juridiction pénale saisie des faits prévus au même article L. 211-15 aux fins d'obtenir réparation de l'intégralité de leur préjudice ainsi que la remise en état du terrain ou du local concerné.
-
- Le produit des confiscations prononcées en application de l'article L. 211-15-1 peut être affecté, par décision de la juridiction, à l'indemnisation des propriétaires et des exploitants victimes des dommages mentionnés au premier alinéa du présent article.
-
-> LOI n°2026-798 du 18 août 2026 - art. 5
-
 ##### Article L211-15-3
 
 Les personnes morales déclarées responsables pénalement, dans les conditions prévues à l'article 121-2 du code pénal, de l'infraction définie à l'article L. 211-15 du présent code encourent, outre l'amende suivant les modalités prévues à l'article 131-38 du code pénal, les peines prévues aux 8° et 12° de l'article 131-39 du même code.
@@ -231,6 +219,18 @@ Le fait de participer à un rassemblement mentionné à l'article L. 211-15 dont
 L'action publique peut être éteinte, y compris en cas de récidive, dans les conditions prévues aux articles 495-17 à 495-25 du code de procédure pénale, par le versement d'une amende forfaitaire d'un montant de 500 euros. Le montant de l'amende forfaitaire minorée est de 400 euros et le montant de l'amende forfaitaire majorée est de 1 000 euros.
 
 > LOI n°2026-798 du 18 août 2026 - art. 3
+
+##### Article L211-15-5
+
+Lorsqu'un rassemblement mentionné à l'article L. 211-5 s'est tenu soit sans déclaration préalable, soit en violation d'une interdiction prononcée par le représentant de l'Etat dans le département ou, à Paris, par le préfet de police, soit sans l'autorisation du propriétaire ou de l'exploitant du terrain ou du local où il s'est déroulé, les personnes commettant l'infraction mentionnée à l'article L. 211-15 sont solidairement responsables de tous les dommages causés par ce rassemblement.
+
+ Les personnes solidairement responsables sont tenues de remettre en état le terrain ou le local concerné.
+
+ Le propriétaire et l'exploitant du terrain ou du local peuvent se constituer partie civile devant la juridiction pénale saisie des faits prévus au même article L. 211-15 aux fins d'obtenir réparation de l'intégralité de leur préjudice ainsi que la remise en état du terrain ou du local concerné.
+
+ Le produit des confiscations prononcées en application de l'article L. 211-15-1 peut être affecté, par décision de la juridiction, à l'indemnisation des propriétaires et des exploitants victimes des dommages mentionnés au premier alinéa du présent article.
+
+> LOI n°2026-798 du 18 août 2026 - art. 5
 
 #### Sous-section 3 : Attroupements
 
