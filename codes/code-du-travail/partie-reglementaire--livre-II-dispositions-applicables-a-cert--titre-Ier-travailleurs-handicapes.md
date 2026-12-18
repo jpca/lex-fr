@@ -3,7 +3,7 @@ code: "Code du travail"
 cid_texte: LEGITEXT000006072050
 section: "partie-reglementaire — livre-II-dispositions-applicables-a-cert — titre-Ier-travailleurs-handicapes"
 version_du: 2026-11-06
-articles: 141
+articles: 142
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072050/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1877,10 +1877,21 @@ L'association procède annuellement à l'évaluation des actions qu'elle conduit
 
 #### Article R5214-21
 
-L'association transmet au ministre chargé de l'emploi, pour approbation, le projet de répartition des contributions pour l'année en cours, au plus tard au 31 mars de chaque année.
- Elle lui adresse également le rapport d'utilisation des contributions pour l'année écoulée.
+L'association transmet au ministre chargé de l'emploi, au plus tard le 15 janvier de chaque année, le projet de répartition des contributions pour l'année en cours. Elle lui adresse également, au plus tard le 31 mars, le rapport d'utilisation des contributions pour l'année écoulée.
 
-> Décret n°2008-244 du 7 mars 2008 - art. (V) · Code du travail - art. R323-8 (Ab)
+> Décret n°2026-1187 du 14 décembre 2026 - art. 1 · Code du travail - art. R323-8 (Ab)
+
+#### Article R5214-21-1
+
+Le projet de répartition des contributions est approuvé par le ministre chargé de l'emploi dans les deux mois à compter de la réception du projet. Dans le cas où aucune décision n'a été notifiée à l'association, il est réputé approuvé à l'expiration de ce délai.
+
+Lorsque le ministre chargé de l'emploi demande par écrit la communication d'informations ou de documents complémentaires nécessaires à l'appréciation du projet, il fixe un délai pour la réception de ces pièces pendant lequel le délai mentionné au premier alinéa est suspendu.
+
+En cas de refus d'approbation par le ministre chargé de l'emploi, le conseil d'administration de l'association procède à une nouvelle délibération dans un délai d'un mois à compter de la notification de cette décision.
+
+Pendant ce délai et jusqu'à l'approbation du nouveau projet par le ministre chargé de l'emploi, l'association est autorisée à engager des dépenses dans la limite mensuelle d'un douzième du budget approuvé l'année précédente et uniquement pour assurer la continuité de ses missions.
+
+> Décret n°2026-1187 du 14 décembre 2026 - art. 1
 
 #### Article R5214-22
 
