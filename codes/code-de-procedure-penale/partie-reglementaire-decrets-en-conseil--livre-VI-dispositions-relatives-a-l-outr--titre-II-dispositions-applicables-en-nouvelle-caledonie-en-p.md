@@ -2,7 +2,7 @@
 code: "Code de procédure pénale"
 cid_texte: LEGITEXT000006071154
 section: "partie-reglementaire-decrets-en-conseil — livre-VI-dispositions-relatives-a-l-outr — titre-II-dispositions-applicables-en-nouvelle-caledonie-en-p"
-version_du: 2026-10-23
+version_du: 2026-12-18
 articles: 89
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

@@ -2,7 +2,7 @@
 code: "Code de procédure pénale"
 cid_texte: LEGITEXT000006071154
 section: "partie-reglementaire-decrets-en-conseil — livre-Ier-de-l-exercice-de-l-action-publ — titre-II-des-enquetes"
-version_du: 2026-10-23
+version_du: 2026-12-18
 articles: 17
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071154/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
