@@ -96,11 +96,11 @@ Dans ces cas, le contrat a pour effet de transférer aux associations et aux org
 
 ##### Article L2222-9
 
-Les biens mobiliers dont, à l'occasion d'une procédure pénale, la propriété a été transférée à l'Etat suite à une décision judiciaire définitive peuvent être affectés, à titre gratuit, dans les conditions déterminées par arrêté interministériel, aux services judiciaires ou à des services de police, des unités de gendarmerie, des formations de la marine nationale, des services de l'administration pénitentiaire, des établissements publics placés sous la tutelle du ministère de la justice, des services de l'administration des douanes ou des services de l'Office français de la biodiversité lorsque ces services ou unités effectuent des missions de police judiciaire.
+Les biens mobiliers dont, à l'occasion d'une procédure pénale, la propriété a été transférée à l'Etat suite à une décision judiciaire définitive peuvent être affectés, à titre gratuit, dans les conditions déterminées par arrêté interministériel, aux services judiciaires ou à des services de police, des unités de gendarmerie, des formations de la marine nationale, des services placés sous l'autorité du ministre de la justice, des établissements publics placés sous la tutelle du ministère de la justice, des services de l'administration des douanes ou des services de l'Office français de la biodiversité lorsque ces services ou unités effectuent des missions de police judiciaire.
 
 Lorsque les mêmes biens n'ont pas été affectés à l'un des services mentionnés au premier alinéa, ils peuvent être affectés, à titre gratuit, à l'établissement public national à caractère administratif d'un parc national créé en application de l'article L. 331-2 du code de l'environnement, au syndicat mixte d'aménagement et de gestion d'un parc naturel régional mentionné à l'article L. 333-3 du même code, à des fondations ou à des associations reconnues d'utilité publique ou à des fédérations sportives délégataires définies à l'article L. 131-14 du code du sport.
 
-> Ordonnance n° 2006-460 du 21 avril 2006 · LOI n°2025-532 du 13 juin 2025 - art. 9 · Code du domaine de l'Etat - art. L69-2 (Ab)
+> Ordonnance n° 2006-460 du 21 avril 2006 · LOI n°2026-1185 du 16 décembre 2026 - art. 4 · Code du domaine de l'Etat - art. L69-2 (Ab)
 
 ### Section 2 : Gestion confiée à des tiers
 
