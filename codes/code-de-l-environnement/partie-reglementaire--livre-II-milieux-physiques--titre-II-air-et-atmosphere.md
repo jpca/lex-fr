@@ -3630,7 +3630,7 @@ Le préfet valide la déclaration mentionnée au premier alinéa du présent art
 
 En cas d'absence de la déclaration mentionnée au premier alinéa du présent article, ou si l'inspection des installations classées constate, avant l'expiration du délai mentionné au III de l'article L. 229-7, par une décision motivée, qu'elle n'est pas conforme aux conditions fixées par l'arrêté prévu à l'article L. 229-6 relatif au type d'installation concernée, le préfet met en œuvre la procédure prévue à l'article R. 229-33 et, le cas échéant, procède au calcul d'office des émissions conformément aux actes d'exécution mentionnés à l'article 14 de la directive 2003/87/ CE du 13 octobre 2003.
 
-> Décret n°2007-397 du 22 mars 2007 · Décret n°2024-546 du 14 juin 2024 - art. 12 · Code rural - art. R*229-20 (Ab) · Code rural R229-20 · Décret 2004-832 2004-08-19 art. 8 · Décret n°2004-832 du 19 août 2004 - art. 8 (Ab)
+> Décret 2004-832 2004-08-19 art. 8 · Décret n°2007-397 du 22 mars 2007 · Décret n°2024-546 du 14 juin 2024 - art. 12 · Code rural - art. R*229-20 (Ab) · Code rural R229-20 · Décret n°2004-832 du 19 août 2004 - art. 8 (Ab)
 
 ###### Article R229-21
 
