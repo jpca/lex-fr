@@ -3,7 +3,7 @@ code: "Code pénitentiaire"
 cid_texte: LEGITEXT000045476241
 section: "partie-reglementaire — livre-II-detention-en-etablissement-peni — titre-II-maintien-de-la-securite"
 version_du: 2026-12-01
-articles: 111
+articles: 120
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000045476241/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -417,6 +417,132 @@ La personne concernée par ces restrictions exerce ses droits auprès de la Comm
 III. − Le droit d'opposition prévu à l'article 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ne s'applique pas au traitement mentionné à la présente section.
 
 > Décret n°2026-1165 du 11 décembre 2026 - art. 1
+
+### Section 6 : Caméras installées sur des aéronefs
+
+
+#### Sous-section 1 : Caméras installées sur des aéronefs sans équipage à bord
+
+
+##### Article R223-28
+
+Au sens de la présente sous-section, on entend par “aéronef” tout appareil capable de s'élever ou de circuler dans les airs, exploité sans équipage à bord, et sous le contrôle d'un télépilote.
+
+On entend par “télépilote” toute personne physique autorisée à opérer un aéronef, soit en le manœuvrant manuellement à distance, soit, lorsque l'aéronef évolue de manière automatisée, en surveillant sa trajectoire et en restant à même de modifier cette trajectoire à tout moment.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-29
+
+Dans le cadre des missions et dans les conditions prévues à l'article L. 223-21, les personnels autorisés à opérer un aéronef peuvent procéder à un enregistrement des opérations auxquelles ils procèdent.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-30
+
+Le ministre de la justice est autorisé à mettre en œuvre, dans les conditions prévues par la présente sous-section, un traitement de données à caractère personnel issu de la captation, de l'enregistrement et, le cas échéant, de la transmission d'images au moyen de caméras installées sur des aéronefs fournis par le service. Ce traitement a pour finalités celles prévues au I de l'article L. 223-21 du code pénitentiaire.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-31
+
+Les catégories de données à caractère personnel et informations enregistrées dans le traitement sont :
+
+1° Les images captées par les caméras installées sur les aéronefs ;
+
+2° Les dates et les plages horaires d'enregistrement ;
+
+3° L'identification du télépilote lors de l'enregistrement des données ;
+
+4° Le lieu ou la zone géographique où ont été collectées les données.
+
+Les données enregistrées dans le traitement sont susceptibles de faire apparaître, directement ou indirectement, des données mentionnées au I de l'article 6 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-32
+
+Les enregistrements sont conservés, le cas échéant après transfert, sur un support informatique dès la fin de la mission au cours de laquelle ils ont été réalisés.
+
+Hors les cas de transmission prévus au premier alinéa de l'article L. 223-22, les enregistrements ne peuvent être consultés qu'à l'issue de l'opération et, le cas échéant, après leur transfert sur ce support.
+
+Les supports informatiques sur lesquels sont conservés ou transférés les enregistrements sont équipés de dispositifs techniques sécurisés permettant de garantir l'intégrité des enregistrements jusqu'à leur effacement ainsi que la traçabilité de l'opération de transfert mentionnée au présent article.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-33
+
+I. − Dans la limite de leurs attributions respectives et de leur besoin d'en connaître, ont accès aux données et informations mentionnées à l'article R. 223-31 :
+
+1° Le chef d'établissement, le directeur interrégional des services pénitentiaires et le directeur général de l'administration pénitentiaire et leurs adjoints ;
+
+2° Les personnels de l'administration pénitentiaire individuellement désignés et habilités par les autorités mentionnées au 1° de cet article.
+
+Ces personnes sont habilitées à procéder à l'extraction des données et informations mentionnées à l'article R. 223-31, pour les besoins exclusifs d'une procédure judiciaire, administrative ou disciplinaire ou dans le cadre d'une action de formation des agents.
+
+II. - Peuvent être destinataires des données mentionnées au 1° de l'article R. 223-31, pendant la durée de l'intervention, à raison de leurs attributions et dans la limite du besoin d'en connaître :
+
+1° Les personnels de l'administration pénitentiaire requis au sein de la cellule de crise ou impliqués dans la conduite, la coordination et l'exécution de l'intervention ;
+
+2° Les autorités administratives et judiciaires compétentes pour les besoins de l'intervention.
+
+III. − Dans la limite de leurs attributions respectives et de leur besoin d'en connaître dans le cadre d'une procédure judiciaire, administrative ou disciplinaire, ou dans le cadre d'une action de formation des agents, peuvent être destinataires de tout ou partie des données et informations enregistrées dans le traitement :
+
+1° Les personnels du ministère de la justice en charge de traiter, pour le compte du ministère, les recours administratifs et les contentieux lorsque ces recours et contentieux concernent des faits ayant donné lieu ou ayant pu donner lieu à un enregistrement ;
+
+2° L'autorité hiérarchique exerçant le pouvoir disciplinaire envers les agents, les membres des instances disciplinaires, les personnels en charge de l'instruction des dossiers présentés à ces instances ;
+
+3° Les personnes participant à l'exercice du pouvoir disciplinaire envers les personnes détenues ;
+
+4° Les personnels chargés de l'instruction, du traitement ou du suivi des procédures administratives, d'inspection et de contrôle ;
+
+5° Les personnels de l'administration pénitentiaire chargés de la prévention des risques et de la sécurité pénitentiaire ;
+
+6° Les personnels chargés de la formation des agents et de l'élaboration des supports pédagogiques.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-34
+
+Les données et informations mentionnées à l'article R. 223-31 sont conservées pendant une durée maximale de sept jours à compter de la fin du déploiement du dispositif aéroporté.
+
+Lorsque les données ont, dans le délai de sept jours, été extraites et transmises pour les besoins d'une procédure judiciaire, administrative ou disciplinaire, elles sont conservées selon les règles propres à chacune de ces procédures.
+
+Le délai de quarante-huit heures mentionné au II de l'article L. 223-21 ne s'applique pas aux enregistrements comportant des images de l'intérieur des cellules recueillies à l'occasion d'un incident grave portant atteinte à l'ordre, à la discipline ou à la sécurité de l'établissement pénitentiaire. Ces enregistrements sont alors conservés selon les modalités et pour la durée prévus aux premier et deuxième alinéas du présent article.
+
+Les données mentionnées au 1° de l'article R. 223-31 utilisées à des fins pédagogiques et de formation sont anonymisées.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-35
+
+Chaque opération de collecte, de consultation, d'extraction, de communication et d'effacement de données fait l'objet d'un enregistrement ou d'une consignation dans un registre spécialement ouvert à cet effet. Cette consignation comprend :
+
+1° L'identification des personnes habilitées procédant à ces opérations ;
+
+2° La date et l'heure de l'opération ainsi que son motif en cas d'extraction ;
+
+3° Le service destinataire des données ;
+
+4° L'identification de la caméra installée sur l'aéronef dont les enregistrements sont issus.
+
+Ces données sont conservées pour une durée d'un an.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
+
+##### Article R223-36
+
+I. − L'information générale du public est réalisée sur le site internet du ministère de la justice et par affichage au sein des établissements pénitentiaires.
+
+II. − Les droits d'information, d'accès, de rectification, d'effacement et à la limitation des données prévus aux articles 104 à 106 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés s'exercent directement auprès de l'autorité hiérarchique du télépilote qui a procédé à l'enregistrement.
+
+Les droits d'accès, de rectification et d'effacement des données peuvent faire l'objet des restrictions prévues aux 2° et 3° du II et au III de l'article 107 de la même loi, pour les motifs mentionnés aux 1°, 2°, 3° et 5° du I du même article.
+
+La personne concernée par ces restrictions exerce ses droits auprès de la Commission nationale de l'informatique et des libertés dans les conditions prévues à l'article 108 de la même loi.
+
+III. − Le droit d'opposition prévu à l'article 110 de la loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés ne s'applique pas au traitement mentionné à la présente sous-section.
+
+> Décret n°2026-1188 du 16 décembre 2026 - art. 1
 
 ## Chapitre IV : PLACEMENT ET PRISE EN CHARGE DANS DES QUARTIERS SÉCURISÉS
 
