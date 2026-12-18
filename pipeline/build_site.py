@@ -266,7 +266,7 @@ def build(sources, out):
             f'<a class="card" href="profil/{prof}/"><span class="t">{labels[prof]}</span>'
             f'<span class="d"><br/>{len(days)} jour(s) analysés<br/>dernier : '
             f'{fr_date(last) if last != "—" else "—"}</span></a>')
-    body = ('<p>Vous pouvez consulter différentes analyses du même contenu, en fonction de vos besoins.'
+    body = ('<p>Voici différentes analyses des changements dans les codes législatifs et réglementaires français en vigueur.'
             f'<div class="grid">{"".join(cards)}</div>')
     (out / "index.html").write_text(
         page("Analyses des changements", "Veille automatique du flux open data DILA pour legifrance.gouv.fr",
