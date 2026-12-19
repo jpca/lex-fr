@@ -3,7 +3,7 @@ code: "Code forestier (nouveau)"
 cid_texte: LEGITEXT000025244092
 section: "partie-legislative — livre-II-bois-et-forets-relevant-du-regi — titre-II-office-national-des-forets"
 version_du: 2026-10-11
-articles: 22
+articles: 25
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000025244092/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -174,7 +174,7 @@ Les ressources de l'Office national des forêts doivent permettre de faire face 
 
 1° Les produits des bois et forêts de l'Etat mentionnés au 1° du I de l'article L. 211-1 ainsi que le produit des réparations, restitutions, dommages-intérêts, recettes d'ordre et produits divers afférents à ces bois et forêts ;
 
-2° Les frais de garderie et d'administration fixés dans les conditions prévues par l'article L. 224-1 et versés par les collectivités et autres personnes morales mentionnées au 2° du I de l'article L. 211-1 ;
+2° Les contributions obligatoires prévues par l'article L. 224-1 et versées par les collectivités et autres personnes morales mentionnées au 2° du I de l'article L. 211-1 ;
 
 3° Une subvention du budget général dans le cas où le montant des ressources prévues à l'article L. 224-1 n'atteindrait pas la valeur réelle des dépenses de l'office résultant de ses interventions de conservation et de régie dans les bois et forêts de ces collectivités et autres personnes morales ;
 
@@ -182,7 +182,7 @@ Les ressources de l'Office national des forêts doivent permettre de faire face 
 
 D'autres catégories de ressources définies par décret pourront être affectées à l'établissement.
 
-> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · Code forestier - art. L123-1 (VT)
+> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V) · Code forestier - art. L123-1 (VT)
 
 ### Article L223-2
 
@@ -208,23 +208,85 @@ L'Office national des forêts ne peut acquérir d'immeubles que s'ils sont desti
 
 > Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · Code forestier - art. L124-1 (VT), ecqc patrimoine
 
-## Chapitre IV : Frais de garderie et d'administration
+## Chapitre IV : Contributions obligatoires
 
 
 ### Article L224-1
 
-Moyennant les perceptions ordonnées par la loi pour indemniser l'Office national des forêts des frais de garderie et d'administration des bois et forêts relevant du régime forestier, toutes les opérations de conservation et de régie dans les bois et forêts des collectivités et autres personnes morales définies au 2° du I de l'article L. 211-1 sont faites, sans aucun frais, par l'établissement public.
+Les collectivités territoriales et autres personnes morales mentionnées au 2° du I de l'article L. 211-1 versent à l'Office national des forêts :
+
+ 1° Une contribution aux frais de garderie et d'administration, dont le taux et l'assiette sont définis à l'article L. 224-3 ;
+
+ 2° Une contribution additionnelle, dont le tarif et l'assiette sont définis à l'article L. 224-4.
+
+ Aucune autre rétribution ne peut être réclamée par l'Office national des forêts à ces collectivités territoriales et à ces personnes morales, au titre de sa mission de mise en œuvre du régime forestier.
 
 Les poursuites dans l'intérêt de ces collectivités et autres personnes morales pour délits ou contraventions commis dans leurs bois et forêts, ainsi que la perception des restitutions et dommages-intérêts prononcés en leur faveur, sont effectuées sans frais par la direction générale des finances publiques, en même temps que celles qui ont pour objet le recouvrement des amendes dans l'intérêt de l'Etat.
 
 Aucun droit de vacation ni de prélèvement ne peut être exigé de ces collectivités et autres personnes morales, ni pour les agents de l'office, ni pour le remboursement soit des frais des instances dans lesquelles l'office succomberait, soit de ceux qui seraient admis en non-valeur du fait de l'insolvabilité des personnes condamnées.
 
-> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · Code forestier - art. L147-1 (VT)
+> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V) · Code forestier - art. L147-1 (VT)
 
 ### Article L224-2
 
-Les coupes de toutes natures sont en priorité affectées au paiement des frais de garde, de la taxe foncière et des sommes qui reviennent au Trésor public.
+Les coupes de toutes natures sont en priorité affectées au paiement des contributions obligatoires mentionnées à l'article L. 224-1, de la taxe foncière et des sommes qui reviennent au Trésor public.
 
 Dans les communes dont les coupes sont délivrées en nature pour l'affouage et qui n'auraient pas d'autres ressources, il est distrait une portion suffisante des coupes, pour être vendue aux enchères avant toute distribution, et le prix en être employé au paiement de ces charges.
 
-> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · Code forestier - art. L147-2 (VT)
+> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V) · Code forestier - art. L147-2 (VT)
+
+### Article L224-3
+
+I. - L'assiette de la contribution aux frais de garderie et d'administration mentionnée au 1° de l'article L. 224-1 est constituée de tous les produits, y compris en nature, des parcelles relevant du régime forestier perçus par les personnes morales mentionnées au 2° du I de l'article L. 211-1, incluant ceux issus de la chasse, de la pêche et des conventions ou des concessions de toute nature liées à l'utilisation ou à l'occupation de ces parcelles et excluant ceux tirés de l'exploitation du sous-sol, des installations de production d'énergies renouvelables, des ouvrages de distribution et de transport de gaz et d'électricité et des installations de télécommunications ainsi que les dons, legs et subventions.
+
+ Les produits pris en compte sont ceux hors taxe constatés en comptabilité au cours de l'année civile.
+
+ Le montant des produits en nature est calculé sur la base des tarifs par produit fixés par le représentant de l'Etat dans le département, sur proposition de l'Office national des forêts, pour chaque année au titre de laquelle l'imposition est due.
+
+ Pour les produits de ventes de bois façonnés, le montant est diminué des frais d'exploitation et de transport hors taxe.
+
+ II. - Le taux de la contribution est fixé à 12 %.
+
+ Toutefois, dans les communes classées en zone de montagne, ce taux est fixé à 10 %.
+
+ III. - Le fait générateur de la contribution est constitué par l'achèvement de l'année civile au cours de laquelle est détenue une parcelle relevant du régime forestier.
+
+> LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V)
+
+### Article L224-4
+
+I. - La contribution additionnelle mentionnée au 2° de l'article L. 224-1 est fixée au tarif annuel de 2 euros par hectare de parcelle relevant du régime forestier et dotée d'un document de gestion, au sens de l'article L. 122-3, ou, à défaut, pour laquelle l'Office national des forêts a proposé à la personne morale propriétaire un tel document.
+
+ II. - Les surfaces prises en compte pour le calcul de la contribution sont celles figurant dans les arrêtés préfectoraux ayant approuvé les documents de gestion en vigueur au 1er janvier de l'année au titre de laquelle la contribution est due ou, à défaut, celles figurant, à la même date, dans les documents de gestion qui ont été proposés à la personne morale propriétaire par l'Office national des forêts.
+
+ III. - Le fait générateur de la contribution est constitué par la détention, au 1er janvier de l'année au titre de laquelle l'imposition est due, par la personne morale propriétaire, d'une parcelle relevant du régime forestier et bénéficiant d'un document de gestion ou, à défaut, ayant fait l'objet d'une proposition d'un tel document par l'Office national des forêts.
+
+> LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V)
+
+### Article L224-5
+
+I. - L'Office national des forêts est compétent, dans les conditions prévues au présent article, pour constater et collecter les contributions mentionnées aux articles L. 224-3 et L. 224-4, contrôler les éléments sur la base desquels elles sont établies, instruire les réclamations et suivre les contentieux.
+
+ A cette fin, pour l'application des dispositions du code général des impôts et du livre des procédures fiscales mentionnées au présent article, les références à l'administration, à l'administration fiscale ou à l'administration des impôts s'entendent de références à l'Office national des forêts.
+
+ II. - Pour l'établissement de la contribution aux frais de garderie et d'administration, les personnes morales mentionnées au 2° du I de l'article L. 211-1 transmettent à l'Office national des forêts, au plus tard le 1er mars de chaque année, une déclaration des produits et des frais mentionnés au I de l'article L. 224-3, selon un modèle établi par lui.
+
+ III. - L'Office national des forêts contrôle les déclarations mentionnées au II du présent article, dans les conditions prévues aux articles L. 10, L. 11, L. 54 B, L. 54 C, L. 81, L. 83, L. 92, L. 102 B, L. 103, L. 103 A, L. 186, L. 188, L. 188 C et L. 189 du livre des procédures fiscales.
+
+ Lorsque le contrôle de l'imposition ne peut avoir lieu du fait du contribuable ou de tiers, les produits et les frais mentionnés au I de l'article L. 224-3 du présent code sont évalués d'office, dans les conditions prévues aux articles L. 74, L. 76, L. 76 A et L. 76 B du livre des procédures fiscales.
+
+ Lorsqu'il constate une insuffisance, une inexactitude, une omission ou une dissimulation dans les éléments servant de base au calcul de la contribution aux frais de garderie et d'administration, les rectifications correspondantes sont effectuées selon la procédure de rectification contradictoire définie à l'article L. 57 du même code.
+
+ IV. - Les manquements aux obligations de déclaration et de communication de documents pour l'établissement de l'assiette de la contribution aux frais de garderie et d'administration ainsi qu'aux règles de facturation sont sanctionnés dans les conditions prévues aux articles 1728, 1729, 1729 A bis, 1734 et 1737 du code général des impôts et à l'article L. 80 D du livre des procédures fiscales.
+
+ V. - Les ordonnateurs de l'Office national des forêts émettent les titres de recettes relatifs aux contributions mentionnées aux articles L. 224-3 et L. 224-4 du présent code.
+
+ La date de paiement de ces contributions est fixée au quinzième jour du deuxième mois suivant celui de l'émission du titre de recettes.
+
+ Tout retard dans le paiement des sommes dues au titre de ces contributions donne lieu à l'application de la majoration prévue à l'article 1730 du code général des impôts.
+
+ VI. - Les agents comptables de l'Office national des forêts mettent en œuvre, pour le recouvrement des contributions mentionnées aux articles L. 224-3 et L. 224-4 du présent code et des amendes et majorations prévues aux IV et V du présent article, les procédures prévues aux chapitres Ier à III du titre IV du livre des procédures fiscales.
+
+ VII. - Les réclamations amiables et contentieuses relatives aux contributions mentionnées aux articles L. 224-3 et L. 224-4 du présent code sont traitées dans les conditions prévues au chapitre Ier du titre III du livre des procédures fiscales.
+
+> LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V)

@@ -22,7 +22,7 @@ I. – Relèvent du régime forestier, constitué des dispositions du présent l
 
 2° Les bois et forêts susceptibles d'aménagement, d'exploitation régulière ou de reconstitution qui appartiennent aux collectivités et personnes morales suivantes, ou sur lesquels elles ont des droits de propriété indivis, et auxquels ce régime a été rendu applicable dans les conditions prévues à l'article L. 214-3 :
 
-a) Les régions, la collectivité territoriale de Corse, les départements, les communes ou leurs groupements, les sections de communes ;
+a) Les collectivités territoriales, leurs groupements et les sections de communes ;
 
 b) Les établissements publics ;
 
@@ -32,7 +32,7 @@ d) Les sociétés mutualistes et les caisses d'épargne.
 
 II. – Cessent de relever du régime forestier les bois et forêts de l'Etat mis à disposition d'une administration de l'Etat ou d'un établissement public national pour l'exercice de leurs missions.
 
-> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · Code forestier - art. L111-1 (VT), al 1 à 3 et 6
+> Ordonnance n°2012-92 du 26 janvier 2012 - art. (V) · LOI n°2026-1195 du 17 décembre 2026 - art. 1 (V) · Code forestier - art. L111-1 (VT), al 1 à 3 et 6
 
 ### Article L211-2
 
