@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-IV-administration-generale-de-la-s — titre-V-regles-deontologiques-et-expertise-sanitaire"
-version_du: 2026-11-30
+version_du: 2026-12-19
 articles: 43
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

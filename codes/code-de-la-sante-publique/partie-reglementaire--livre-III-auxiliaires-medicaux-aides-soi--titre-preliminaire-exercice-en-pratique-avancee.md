@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-reglementaire — livre-III-auxiliaires-medicaux-aides-soi — titre-preliminaire-exercice-en-pratique-avancee"
-version_du: 2026-11-30
+version_du: 2026-12-19
 articles: 12
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -101,11 +101,11 @@ L'infirmier est autorisé à exercer en pratique avancée dans l'un des domaines
 
 1° Obtenir le diplôme d'Etat d'infirmier en pratique avancée délivré par les universités dans les conditions définies à l'article D. 636-81 du code de l'éducation, dans la mention correspondant au domaine d'intervention ;
 
-2° Justifier de trois années minimum d'exercice en équivalent temps plein de la profession d'infirmier ;
+2° Justifier de six mois minimum d'exercice en équivalent temps plein de la profession d'infirmier ;
 
 3° Etre enregistré auprès du service ou de l'organisme désigné à cette fin par un arrêté du ministre chargé de la santé.
 
-> Décret n°2019-510 du 23 mai 2019 - art. 1
+> Décret n°2026-1205 du 16 décembre 2026 - art. 1
 
 #### Article R4301-8-1
 

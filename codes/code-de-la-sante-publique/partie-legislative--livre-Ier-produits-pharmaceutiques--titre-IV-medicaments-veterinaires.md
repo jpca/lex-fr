@@ -2,7 +2,7 @@
 code: "Code de la santé publique"
 cid_texte: LEGITEXT000006072665
 section: "partie-legislative — livre-Ier-produits-pharmaceutiques — titre-IV-medicaments-veterinaires"
-version_du: 2026-11-30
+version_du: 2026-12-19
 articles: 65
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006072665/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
@@ -48,15 +48,17 @@ Les bonnes pratiques de laboratoire doivent garantir la qualité et l'intégrit�
 
 Par dérogation aux dispositions du paragraphe 1 de l'article 5 du règlement (UE) 2019/6 du 11 décembre 2018, les médicaments vétérinaires mentionnés au paragraphe 6 du même article sont soumis à une procédure d'enregistrement. La demande d'enregistrement est soumise au directeur général de l'Agence nationale de l'alimentation, de l'environnement et du travail.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 3
+ La fabrication de ces médicaments est réalisée en conformité avec les bonnes pratiques fixées par décision du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
+
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5141-5-2
 
-L'entreprise titulaire de l'autorisation de mise sur le marché informe l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail, au préalable ou en cas d'urgence de manière concomitante, de toute action qu'elle engage pour suspendre la commercialisation, retirer du marché ou retirer un lot déterminé ainsi que de tout risque de rupture de stock d'un médicament vétérinaire susceptible d'induire un risque pour la santé humaine, la santé ou le bien-être des animaux.
+L'entreprise titulaire de l'autorisation de mise sur le marché ou d'une autorisation octroyée conformément à l'article L. 5141-10 informe l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail, au préalable ou en cas d'urgence de manière concomitante, de toute action qu'elle engage pour suspendre la commercialisation, retirer du marché ou retirer un lot déterminé ainsi que de tout risque de rupture de stock d'un médicament vétérinaire susceptible d'induire un risque pour la santé humaine, la santé ou le bien-être des animaux.
 
- Les modalités selon lesquelles s'effectuent les déclarations prévues à l'article 58 du règlement (UE) 2019/6 du 11 décembre 2018 sont fixées par décision du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
+Les modalités selon lesquelles s'effectuent les déclarations prévues au premier alinéa sont fixées par décision du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 3
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5141-8
 
@@ -242,7 +244,7 @@ Sont déterminées, en tant que de besoin, par décret en Conseil d'Etat :
 
 10° Les règles applicables à la pharmacovigilance des médicaments vétérinaires prévues aux articles 73,76 et 79 du règlement (UE) 2019/6 du 11 décembre 2018 et des médicaments à usage humain utilisés au titre du 3° de l'article L. 5143-4 ;
 
-11° (Abrogé) ;
+11° Les règles relatives à l'étiquetage, à la notice et à la dénomination des médicaments vétérinaires mentionnés à l'article L. 5141-5-1 ;
 
 12° Les modalités d'application du présent titre en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte et à Saint-Barthélemy et à Saint-Martin ;
 
@@ -260,7 +262,7 @@ Sont déterminées, en tant que de besoin, par décret en Conseil d'Etat :
 
 Sauf dans le cas mentionné au 12° du présent article, les décrets mentionnés au premier alinéa sont pris après avis de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail.
 
-> LOI n°2023-171 du 9 mars 2023 - art. 26 (V) · Code de la santé publique - art. L5141-15 (T)
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3 · Code de la santé publique - art. L5141-15 (T)
 
 ## Chapitre II : Préparation industrielle et vente en gros
 
@@ -297,27 +299,21 @@ La préparation des médicaments vétérinaires ne relevant pas du champ d'appli
 
 ### Article L5142-1-3
 
-Lorsqu'elle exerce son activité sur le territoire national, la personne qualifiée en pharmacovigilance mentionnée au paragraphe 8 de l'article 77 du règlement (UE) 2019/6 du 11 décembre 2018 possède un local professionnel.
+Lorsqu'elle exerce son activité sur le territoire national, la personne qualifiée en pharmacovigilance mentionnée au paragraphe 8 de l'article 77 du règlement (UE) 2019/6 du 11 décembre 2018 dispose d'un local professionnel.
 
- Son activité est subordonnée à une déclaration auprès du directeur général de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail.
-
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 4
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5142-1-4
 
-Le représentant local ou régional mentionné au paragraphe 3 de l'article 77 du règlement (UE) 2019/6 du 11 décembre 2018 exerce ses missions dans un local professionnel situé sur le territoire national.
+Lorsqu'il exerce son activité sur le territoire national, le représentant local ou régional mentionné au paragraphe 3 de l'article 77 du règlement (UE) 2019/6 du 11 décembre 2018 dispose d'un local professionnel.
 
- Son activité est subordonnée à une déclaration auprès du directeur général de l'Agence nationale de la sécurité sanitaire de l'alimentation, de l'environnement et du travail.
-
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 4
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5142-1-5
 
-I.-Le titulaire d'une autorisation de mise sur le marché qui n'effectue pas lui-même les opérations de publicité mentionnées aux articles 119 et 120 du règlement (UE) 2019/6 du 11 décembre 2018 déclare auprès du directeur général de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail le nom de la personne à qui il a confié ces opérations sur le territoire national, ses coordonnées et l'adresse de son local professionnel.
+I. - Le titulaire d'une autorisation de mise sur le marché qui n'effectue pas lui-même les opérations de publicité mentionnées aux articles 119 et 120 du règlement (UE) 2019/6 du 11 décembre 2018 déclare auprès du directeur général de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail le nom de la personne à qui il a confié ces opérations sur le territoire national, ses coordonnées et l'adresse du local professionnel dont cette personne est tenue de disposer.
 
- II.-Lorsqu'il désigne un représentant en application du paragraphe 1 de l'article 58 du règlement (UE) 2019/6 du 11 décembre 2018, le titulaire d'une autorisation de mise sur le marché déclare auprès du directeur général de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail le nom de son représentant sur le territoire national, ses coordonnées et l'adresse de son local professionnel.
-
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 4
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5142-2
 
@@ -393,25 +389,25 @@ Le commerce parallèle d'un médicament vétérinaire dans les conditions prévu
 
 Sont déterminés, en tant que de besoin, par décret en Conseil d'Etat pris après avis de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail :
 
- 1° La durée et le contenu de la formation des personnes qualifiées mentionnées au paragraphe II de l'article L. 5142-1 et des personnes responsables mentionnées au paragraphe III du même article, la durée et le contenu de l'expérience pratique dont elles doivent justifier, leurs droits et obligations ainsi que les conditions dans lesquelles elles peuvent se faire remplacer ou assister par d'autres personnes qualifiées ou responsables ;
+1° La durée et le contenu de la formation des personnes qualifiées mentionnées au paragraphe II de l'article L. 5142-1 et des personnes responsables mentionnées au paragraphe III du même article, la durée et le contenu de l'expérience pratique dont elles doivent justifier, leurs droits et obligations ainsi que les conditions dans lesquelles elles peuvent se faire remplacer ou assister par d'autres personnes qualifiées ou responsables ;
 
- 2° Les modalités d'exercice de la location gérance ;
+2° Les modalités d'exercice de la location gérance ;
 
- 3° Les conditions dans lesquelles interviennent les décisions accordant, renouvelant, suspendant ou supprimant l'autorisation prévue à l'article L. 5142-2, ainsi que les règles de procédure applicables aux recours ouverts contre lesdites décisions ;
+3° Les conditions dans lesquelles interviennent les décisions accordant, renouvelant, suspendant ou supprimant l'autorisation prévue à l'article L. 5142-2, ainsi que les règles de procédure applicables aux recours ouverts contre lesdites décisions ;
 
- 4° Les conditions auxquelles est subordonnée la publicité concernant les établissements mentionnés aux articles L. 5142-1-1 et L. 5142-1-2 ;
+4° Les conditions auxquelles est subordonnée la publicité concernant les établissements mentionnés aux articles L. 5142-1-1 et L. 5142-1-2 ;
 
- 5° Les conditions auxquelles est subordonnée l'autorisation d'importer des médicaments vétérinaires prévue à l'article L. 5142-7 ;
+5° Les conditions auxquelles est subordonnée l'autorisation d'importer des médicaments vétérinaires prévue à l'article L. 5142-7 ;
 
- 6° La durée et le contenu de la formation et de l'expérience pratique dont doivent justifier les personnes qualifiées mentionnées aux articles L. 5142-1-1 et L. 5142-1-2 ;
+6° La durée et le contenu de la formation et de l'expérience pratique dont doivent justifier les personnes qualifiées mentionnées aux articles L. 5142-1-1 et L. 5142-1-2 ;
 
- 7° Les modalités de présentation et le contenu des déclarations prévues aux articles L. 5142-1-3 à L. 5142-1-5 ;
+7° (Abrogé) ;
 
- 8° Les modalités de présentation des demandes tendant à obtenir les autorisations de préparer les autovaccins prévues à l'article L. 5142-1-1 et celles prévues à l'article L. 5142-1-2, le contenu du dossier présenté à l'appui de ces demandes, ainsi que les conditions dans lesquelles interviennent les décisions accordant, modifiant, renouvelant, suspendant ou supprimant ces autorisations ;
+8° Les modalités de présentation des demandes tendant à obtenir les autorisations de préparer les autovaccins prévues à l'article L. 5142-1-1 et celles prévues à l'article L. 5142-1-2, le contenu du dossier présenté à l'appui de ces demandes, ainsi que les conditions dans lesquelles interviennent les décisions accordant, modifiant, renouvelant, suspendant ou supprimant ces autorisations ;
 
- 9° Les modalités selon lesquelles est accordée l'autorisation de commerce parallèle mentionnée à l'article 102 du règlement (UE) 2019/6 du 11 décembre 2018.
+9° Les modalités selon lesquelles est accordée l'autorisation de commerce parallèle mentionnée à l'article 102 du règlement (UE) 2019/6 du 11 décembre 2018.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 4 · Code de la santé publique - art. L617-11 (Ab) · Code de la santé publique - art. L617-18 (Ab) · Code de la santé publique L617-18 1°, 3°, 11°, L617-11
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3 · Code de la santé publique - art. L617-11 (Ab) · Code de la santé publique - art. L617-18 (Ab) · Code de la santé publique L617-18 1°, 3°, 11°, L617-11
 
 ## Chapitre III : Préparation extemporanée et vente au détail
 
@@ -424,7 +420,7 @@ La préparation extemporanée des médicaments vétérinaires par les personnes 
 
 ### Article L5143-2
 
-I.-Seuls peuvent préparer extemporanément, détenir en vue de leur cession aux utilisateurs et délivrer au détail, à titre gratuit ou onéreux, les médicaments vétérinaires :
+I. - Seuls peuvent préparer extemporanément, détenir en vue de leur cession aux utilisateurs et délivrer au détail, à titre gratuit ou onéreux, les médicaments vétérinaires :
 
 1° Les pharmaciens titulaires d'une officine ;
 
@@ -432,15 +428,15 @@ I.-Seuls peuvent préparer extemporanément, détenir en vue de leur cession aux
 
 La même faculté est accordée aux titulaires du diplôme d'Etat de docteur vétérinaire ou de docteur en pharmacie désignés par le directeur de l'école vétérinaire comme responsable de la pharmacie pour le traitement des animaux admis en consultation ou hospitalisés ainsi qu'aux vétérinaires des armées pour les animaux relevant du ministère de la défense et ceux relevant d'autres ministères dont ils assurent personnellement, les soins et la surveillance sanitaire dans le cadre d'un protocole d'accord interministériel.
 
-II.-Le présent article n'est pas applicable à la détention en vue de la cession aux utilisateurs ni à la délivrance au détail, à titre gratuit ou onéreux :
+II. - Le I du présent article n'est pas applicable à la détention en vue de la cession aux utilisateurs ni à la délivrance au détail, à titre gratuit ou onéreux :
 
 a) De produits antiparasitaires destinés au traitement externe des animaux de compagnie, à l'exception de ceux qui sont soumis à prescription obligatoire d'un vétérinaire en application de l'article L. 5143-5 ou dont l'autorisation de mise sur le marché indique, qu'ils ne sont pas à appliquer en l'état sur l'animal ;
 
 b) De médicaments vétérinaires soumis à enregistrement conformément à l'article L. 5141-5-1.
 
-III.-Un décret en Conseil d'Etat, pris après avis de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, fixe les conditions dans lesquelles les médicaments vétérinaires non soumis à ordonnance vétérinaire peuvent être vendus à distance en application de l'article 104 du règlement (UE) 2019/6, notamment l'obligation de déclarer les sites de vente à distance, les conditions auxquelles ils doivent répondre, ainsi que l'autorité administrative compétente chargée du contrôle de cette activité.
+III. - Un décret en Conseil d'Etat, pris après avis de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, fixe les conditions dans lesquelles les médicaments vétérinaires non soumis à ordonnance vétérinaire peuvent être vendus à distance en application de l'article 104 du règlement (UE) 2019/6, notamment l'obligation de déclarer les sites de vente à distance, les conditions auxquelles ils doivent répondre, ainsi que l'autorité administrative compétente chargée du contrôle de cette activité.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 5 · Code de la santé publique - art. L610 (Ab) · Code de la santé publique - art. L610 (M)
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3 · Code de la santé publique - art. L610 (Ab) · Code de la santé publique - art. L610 (M)
 
 ### Article L5143-4
 
@@ -474,11 +470,11 @@ I.-Est subordonnée à la rédaction par un vétérinaire d'une ordonnance, qui 
 
 Les groupements reconnus de producteurs, les groupements professionnels agricoles dont l'action concourt à l'organisation de la production animale et qui justifient d'un encadrement technique et sanitaire suffisant et d'une activité économique réelle d'une part, les groupements de défense sanitaire d'autre part, peuvent, s'ils sont agréés à cet effet par l'autorité administrative, acheter aux établissements titulaires d'une autorisation de distribution en gros, détenir et délivrer à leurs membres, pour l'exercice exclusif de leur activité, les médicaments vétérinaires nécessaires à la mise en œuvre des programmes sanitaires d'élevage visés à l'article L. 5143-7, à l'exclusion de ceux subordonnés à la présentation d'une ordonnance vétérinaire.
 
-Toutefois, ces groupements peuvent également acheter en gros et détenir ceux des médicaments vétérinaires subordonnés à la présentation d'une ordonnance vétérinaire contenant des substances qui figurent sur une liste arrêtée conjointement par les ministres chargés de l'agriculture et de la santé et sur proposition de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail et qui sont nécessaires à la mise en oeuvre des programmes sanitaires d'élevage visés à l'article L. 5143-7. Cette liste ne peut comprendre de substances antimicrobiennes. Ces produits sont délivrés aux adhérents au programme sanitaire d'élevage du groupement sur présentation d'une ordonnance du vétérinaire du groupement, qui revêt la forme d'une prescription détaillée, adaptant aux caractéristiques propres de chaque élevage, le programme sanitaire agréé.
+Toutefois, ces groupements peuvent également acheter en gros et détenir ceux des médicaments vétérinaires subordonnés à la présentation d'une ordonnance vétérinaire contenant des substances qui figurent sur une liste fixée par décision du directeur général de l'Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail et qui sont nécessaires à la mise en oeuvre des programmes sanitaires d'élevage visés à l'article L. 5143-7. Cette liste ne peut comprendre de substances antimicrobiennes. Ces produits sont délivrés aux adhérents au programme sanitaire d'élevage du groupement sur présentation d'une ordonnance du vétérinaire du groupement, qui revêt la forme d'une prescription détaillée, adaptant aux caractéristiques propres de chaque élevage, le programme sanitaire agréé.
 
 Ils peuvent également acheter aux établissements agréés pour la fabrication ou la distribution d'aliments médicamenteux et détenir les aliments médicamenteux fabriqués à partir des médicaments vétérinaires contenant des substances figurant sur cette même liste.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 5 · Code de la santé publique - art. L612 (Ab) · Code de la santé publique L612 alinéas 1, 2
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3 · Code de la santé publique - art. L612 (Ab) · Code de la santé publique L612 alinéas 1, 2
 
 ### Article L5143-7
 
@@ -514,17 +510,17 @@ Il est interdit de solliciter auprès du public des commandes de médicaments v�
 
 Les personnes mentionnées à l'article L. 5143-2 peuvent confier l'exécution d'une préparation extemporanée, par un contrat écrit :
 
- 1° A une officine de pharmacie qui exerce cette activité de sous-traitance conformément aux dispositions de l'article L. 5125-1 ;
+1° A une officine de pharmacie qui exerce cette activité de sous-traitance conformément aux dispositions de l'article L. 5125-1 ;
 
- 2° Pour certaines catégories de préparations, à un établissement bénéficiaire d'une autorisation de fabrication de médicaments vétérinaires ;
+2° Pour certaines catégories de préparations, à un établissement bénéficiaire d'une autorisation de fabrication de médicaments vétérinaires. L'exercice de cette activité est soumis à une déclaration auprès du directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail ;
 
- 3° Par dérogation à l'article L. 5143-2, au responsable de la pharmacie d'une école vétérinaire désigné par son directeur. L'exercice de cette activité de sous-traitance est soumis à une autorisation préalable délivrée par le directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
+3° Par dérogation à l'article L. 5143-2, au responsable de la pharmacie d'une école vétérinaire désigné par son directeur. L'exercice de cette activité de sous-traitance est soumis à une autorisation préalable délivrée par le directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
 
- Cette activité de sous-traitance fait l'objet d'un rapport annuel transmis par le pharmacien titulaire de l'officine, par la personne qualifiée de l'établissement pharmaceutique ou par le responsable de la pharmacie de l'école vétérinaire au directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail.
+Cette activité de sous-traitance fait l'objet d'un rapport annuel transmis par le pharmacien titulaire de l'officine, par la personne qualifiée de l'établissement pharmaceutique ou par le responsable de la pharmacie de l'école vétérinaire au directeur général de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, à la demande de ce dernier.
 
- Ces préparations sont réalisées en conformité avec les bonnes pratiques mentionnées à l'article L. 5143-1.
+Ces préparations sont réalisées en conformité avec les bonnes pratiques mentionnées à l'article L. 5143-1.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 5
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5143-10
 
@@ -686,9 +682,9 @@ Le directeur général de l'Agence nationale de la sécurité sanitaire de l'ali
 
 15° L'obligation, pour le titulaire d'une autorisation de mise sur le marché, d'introduire toute demande de modification des termes de l'autorisation de mise sur le marché à la demande de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail, conformément au paragraphe 4 de l'article 129 et à l'article 130 du même règlement ;
 
-16° L'obligation de posséder un local professionnel conformément à l'article L. 5142-1-3 ;
+16° L'obligation, pour le professionnel concerné, de disposer d'un local professionnel conformément aux articles L. 5142-1-3 à L. 5142-1-5 ;
 
-17° L'obligation, pour les établissements mentionnés à l'article L. 5142-1, de respecter les bonnes pratiques mentionnées au paragraphe 6 de l'article 77, au paragraphe 2 de l'article 93, et au paragraphe 8 de l'article 95 du même règlement ;
+17° L'obligation, pour les établissements mentionnés à l'article L. 5142-1, de respecter les bonnes pratiques mentionnées au paragraphe 6 de l'article 77, au paragraphe 2 de l'article 93, au paragraphe 8 de l'article 95 et au paragraphe 6 de l'article 99 du même règlement ;
 
 18° L'obligation de réaliser des essais non cliniques ou cliniques en conformité avec les bonnes pratiques mentionnées à l'article L. 5141-4 ;
 
@@ -696,9 +692,17 @@ Le directeur général de l'Agence nationale de la sécurité sanitaire de l'ali
 
 20° L'obligation de se conformer aux décisions du directeur de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail prises en application des articles L. 5145-2-1, L. 5145-2-2 et L. 5145-3 ;
 
+21° L'obligation, pour le titulaire de l'autorisation de mise sur le marché mentionnée à l'article 36 du règlement (UE) 2019/6 de respecter les conditions qu'elle fixe ;
+
+ 22° L'obligation, pour les personnes physiques ou morales mentionnées à l'article L. 5142-1-1, de respecter les bonnes pratiques objets des certificats prévus à l'article 94 du règlement (UE) 2019/6 ;
+
+ 23° L'obligation, pour les personnes physiques ou morales mentionnées à l'article L. 5142-1-2, de respecter les bonnes pratiques mentionnées au même article ;
+
+ 24° L'obligation, pour les personnes physiques ou morales mentionnées aux articles L. 5142-1-1 et L. 5142-1-2 de détenir l'autorisation et de se conformer aux exigences en matière de pharmacovigilance prévues par ces articles.
+
 Le montant de la sanction financière est fixé en fonction de la gravité des faits et de la situation financière de l'entreprise dans la limite de 50 000 euros et celui de l'astreinte journalière dans la limite de 2 500 euros. Le montant de la sanction financière est doublé en cas de réitération des pratiques sanctionnées.
 
-> LOI n°2023-171 du 9 mars 2023 - art. 26 (V)
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 #### Article L5145-6
 
@@ -723,13 +727,13 @@ Des décrets en Conseil d'Etat précisent, en tant que de besoin :
 
 #### Article L5145-8
 
-Lorsqu'un manquement aux règles de détention, de prescription, de délivrance ou d'utilisation des médicaments vétérinaires prévues au présent chapitre est constaté, et sauf urgence, l'autorité administrative met en demeure l'intéressé de satisfaire à ces obligations dans un délai qu'elle détermine. Elle l'invite à présenter ses observations écrites ou orales dans le même délai en se faisant assister, le cas échéant, par un conseil de son choix ou en se faisant représenter. Si, à l'expiration de ce délai, l'intéressé n'a pas obtempéré à cette injonction, ou sans délai en cas d'urgence, l'autorité administrative peut ordonner la suspension de l'activité en cause jusqu'à ce que l'exploitant se soit conformé à son injonction.
+Lorsqu'un manquement aux règles de détention, de prescription, de délivrance ou d'utilisation des médicaments vétérinaires prévues au présent titre est constaté, et sauf urgence, l'autorité administrative met en demeure l'intéressé de satisfaire à ces obligations dans un délai qu'elle détermine. Elle l'invite à présenter ses observations écrites ou orales dans le même délai en se faisant assister, le cas échéant, par un conseil de son choix ou en se faisant représenter. Si, à l'expiration de ce délai, l'intéressé n'a pas obtempéré à cette injonction, ou sans délai en cas d'urgence, l'autorité administrative peut ordonner la suspension de l'activité en cause jusqu'à ce que l'exploitant se soit conformé à son injonction.
 
- L'autorité administrative peut également, dans les mêmes conditions, prononcer la fermeture administrative provisoire de l'établissement.
+L'autorité administrative peut également, dans les mêmes conditions, prononcer la fermeture administrative provisoire de l'établissement.
 
- Un décret en Conseil d'Etat précise les modalités d'application du présent article.
+Un décret en Conseil d'Etat précise les modalités d'application du présent article.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 7
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 #### Article L5145-9
 
@@ -756,7 +760,7 @@ I.-Lorsqu'un manquement aux dispositions de l'article 104 du règlement (UE) 201
 
 ### Article L5146-1
 
-I.-Le contrôle de l'application des dispositions du règlement (UE) 2019/6 du Parlement européen et du Conseil 11 décembre 2018 relatif aux médicaments vétérinaires, du présent titre, et des dispositions prises pour leur application, est assuré concurremment par :
+I. - Le contrôle de l'application des dispositions du règlement (UE) 2019/6 du Parlement européen et du Conseil 11 décembre 2018 relatif aux médicaments vétérinaires, du présent titre, et des dispositions prises pour leur application, est assuré concurremment par :
 
 1° Les inspecteurs de l'Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail dans son domaine de compétence ;
 
@@ -764,15 +768,17 @@ I.-Le contrôle de l'application des dispositions du règlement (UE) 2019/6 du P
 
 3° Les vétérinaires mentionnés à l'article L. 206-3 du code rural et de la pêche maritime ;
 
-4° Les agents de la concurrence, de la consommation et de la répression des fraudes, qui disposent à cet effet des pouvoirs prévus au I de l'article L. 511-22 du code de la consommation.
+4° Les agents de la concurrence, de la consommation et de la répression des fraudes, qui disposent à cet effet des pouvoirs prévus au I de l'article L. 511-22 du code de la consommation ;
+
+5° Les agents mentionnés à l'article L. 5313-1, pour le contrôle des bonnes pratiques visées au paragraphe 6 de l'article 99 du règlement (UE) 2019/6 dans les établissements autorisés conformément aux articles L. 5142-1 et L. 5124-1 cumulant une activité de distribution en gros de médicaments à usage humain et de médicaments vétérinaires.
 
 Les agents mentionnés aux 1° et 3° du présent article agissent conformément aux articles L. 1421-1, L. 1421-2, L. 1421-2-1, L. 1421-3 et L. 5127-2.
 
 La consignation prévue à l'article L. 5127-2 peut également porter sur des produits présentant ou susceptibles de présenter un danger pour la santé animale. L'article L. 5425-1 est applicable en cas de mise sur le marché ou d'utilisation de produits consignés en application du présent article.
 
-II.-Le contrôle de l'application des dispositions relatives à l'acquisition, la détention, la prescription et la délivrance des médicaments vétérinaires, pour les organismes relevant de l'autorité ou de la tutelle du ministre de la défense et pour les formations militaires relevant de l'autorité du ministre de l'intérieur, est assuré par les praticiens des armées chargés de missions de contrôle et d'inspection.
+II. - Le contrôle de l'application des dispositions relatives à l'acquisition, la détention, la prescription et la délivrance des médicaments vétérinaires, pour les organismes relevant de l'autorité ou de la tutelle du ministre de la défense et pour les formations militaires relevant de l'autorité du ministre de l'intérieur, est assuré par les praticiens des armées chargés de missions de contrôle et d'inspection.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 8 · Code de la santé publique - art. L617-20 (Ab) · Code de la santé publique - art. L617-20 (M)
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3 · Code de la santé publique - art. L617-20 (Ab) · Code de la santé publique - art. L617-20 (M)
 
 ### Article L5146-2
 
@@ -812,19 +818,19 @@ Lorsqu'ils interviennent à la demande de l'agence, ces agents agissent conform�
 
 ### Article L5146-4-1
 
-Les agents mentionnés aux 2°, 3° et au 4° du I de l'article L. 5146-1 peuvent ordonner la dénaturation immédiate ou la destruction, par toute filière agréée d'élimination, des produits suivants :
+Les agents mentionnés aux 1° à 4° du I de l'article L. 5146-1 peuvent ordonner la dénaturation immédiate ou la destruction, par toute filière agréée d'élimination, des produits suivants :
 
- 1° Les médicaments vétérinaires périmés ou dépourvus de date de péremption placés dans le stock utilisable ;
+1° Les médicaments vétérinaires périmés ou dépourvus de date de péremption placés dans le stock utilisable ;
 
- 2° Les médicaments vétérinaires reconnus impropres à leur utilisation ou susceptibles de présenter un danger pour la santé publique ;
+2° Les médicaments vétérinaires reconnus impropres à leur utilisation ou susceptibles de présenter un danger pour la santé publique ;
 
- 3° Les médicaments vétérinaires non-autorisés ou non conformes à la réglementation en vigueur.
+3° Les médicaments vétérinaires non-autorisés ou non conformes à la réglementation en vigueur.
 
- Ces opérations sont à la charge et effectuées sous la responsabilité du détenteur des produits. Elles sont relatées et justifiées dans un rapport d'inspection qui mentionne les observations éventuelles du détenteur des produits.
+Ces opérations sont à la charge et effectuées sous la responsabilité du détenteur des produits. Elles sont relatées et justifiées dans un rapport d'inspection qui mentionne les observations éventuelles du détenteur des produits.
 
- Une copie du rapport d'inspection est remise au détenteur des produits.
+Une copie du rapport d'inspection est remise au détenteur des produits.
 
-> Ordonnance n°2022-414 du 23 mars 2022 - art. 8
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 3
 
 ### Article L5146-5
 
