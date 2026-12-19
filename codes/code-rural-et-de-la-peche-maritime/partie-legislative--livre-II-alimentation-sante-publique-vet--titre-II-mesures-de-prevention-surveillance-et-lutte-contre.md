@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-II-alimentation-sante-publique-vet — titre-II-mesures-de-prevention-surveillance-et-lutte-contre"
 version_du: 2026-11-19
-articles: 41
+articles: 42
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -160,6 +160,16 @@ Pour prévenir des maladies mentionnées à l'article L. 221-1, l'autorité admi
 3° Imposer à toute personne qui constate la mort d'animaux de la faune sauvage dans des conditions anormales laissant suspecter l'apparition de maladies de le déclarer sans délai au maire ou à un vétérinaire sanitaire.
 
 > Ordonnance n°2021-1370 du 20 octobre 2021 - art. 4
+
+#### Article L223-6-3
+
+Sous réserve des dispositions relatives à la conservation d'espèces animales prévues à la section 1 du chapitre Ier du titre Ier du livre IV du code de l'environnement, l'autorité administrative peut habiliter des piégeurs agréés pour les opérations de destruction mentionnées aux articles L. 427-6 et L. 427-8 du même code, à capturer ou à prélever des spécimens des espèces d'animaux non domestiques sensibles aux maladies animales réglementées énumérées à l'article L. 221-1 du présent code ou susceptibles de les transmettre, afin de prévenir, surveiller ou lutter contre ces maladies.
+
+L'Etat est responsable, même en l'absence de faute, des dommages causés ou subis par les piégeurs agréés et habilités dans l'exercice de cette mission, à l'exception des dommages résultant d'une faute personnelle.
+
+Un décret en Conseil d'Etat précise les conditions d'application du présent article, et notamment les conditions de l'habilitation mentionnée au premier alinéa ainsi que les modalités de la rétribution des piégeurs agréés et habilités.
+
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 1
 
 #### Article L223-7
 

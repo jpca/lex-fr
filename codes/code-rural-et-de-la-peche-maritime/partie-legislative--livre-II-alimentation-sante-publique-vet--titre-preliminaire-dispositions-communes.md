@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-II-alimentation-sante-publique-vet — titre-preliminaire-dispositions-communes"
 version_du: 2026-11-19
-articles: 46
+articles: 47
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -331,6 +331,22 @@ II. - Le vétérinaire sanitaire peut réaliser l'inspection ante mortem en deho
  Dans des conditions fixées par décret en Conseil d'Etat, l'autorité administrative peut retirer à un vétérinaire sanitaire la possibilité de réaliser l'inspection mentionnée au précédent alinéa.
 
 > Ordonnance n°2019-1110 du 30 octobre 2019 - art. 2
+
+#### Article L203-7-1
+
+I. - Les actes relevant des mesures de prévention, de surveillance et de lutte contre la rage peuvent être pratiqués sur les carnivores domestiques dont les propriétaires ou les détenteurs résident en France par les vétérinaires établis sur le territoire de la Principauté de Monaco inscrits, après avis du conseil national de l'ordre des vétérinaires mentionné à l'article L. 242-3-1, sur une liste tenue et publiée par le ministre chargé de l'agriculture.
+
+II. - Un vétérinaire ne peut être inscrit sur la liste prévue au I que s'il réunit les conditions suivantes :
+
+1° Il est de nationalité monégasque, française ou ressortissant d'un Etat membre de l'Union européenne ou d'un autre Etat partie à l'accord sur l'Espace économique européen ;
+
+2° Il est titulaire de l'un des diplômes, certificats ou titres énumérés à l'article L. 241-2 ;
+
+3° S'il exerce au sein d'une société d'exercice vétérinaire, cette société répond aux conditions fixées au II de l'article L. 241-17 ;
+
+4° Il a suivi la formation mentionnée au second alinéa de l'article L. 203-1 et respecte les modalités techniques, administratives et financières de mise en œuvre des mesures de prévention, de surveillance et de lutte contre la rage.
+
+> Ordonnance n°2026-1199 du 17 décembre 2026 - art. 2
 
 ### Section 2 : Le vétérinaire mandaté par l'autorité administrative
 

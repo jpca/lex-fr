@@ -3,7 +3,7 @@ code: "Code rural et de la pêche maritime"
 cid_texte: LEGITEXT000006071367
 section: "partie-legislative — livre-II-alimentation-sante-publique-vet — titre-V-la-protection-des-vegetaux"
 version_du: 2026-11-19
-articles: 111
+articles: 116
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071367/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -16,7 +16,7 @@ licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 
 ### Article L250-1
 
-I.-Les dispositions du présent chapitre s'appliquent, sans préjudice des dispositions spécifiques prévues par les chapitres Ier à VIII du présent titre, à la recherche et à la constatation des manquements aux dispositions prévues par le droit de l'Union européenne, le présent titre, le titre III du livre V du code de l'environnement et les textes réglementaires pris pour leur application, dans les domaines :
+I. - Les dispositions du présent chapitre s'appliquent, sans préjudice des dispositions spécifiques prévues par les chapitres Ier à VIII du présent titre, à la recherche et à la constatation des manquements aux dispositions prévues par le droit de l'Union européenne, le II de l'article L. 201-4 du présent code, le présent titre, le titre III du livre V du code de l'environnement et les textes réglementaires pris pour leur application, dans les domaines :
 
 1° De la dissémination dans l'environnement d'organismes végétaux génétiquement modifiés ;
 
@@ -32,17 +32,17 @@ I.-Les dispositions du présent chapitre s'appliquent, sans préjudice des dispo
 
 7° De la culture des variétés rendues tolérantes aux herbicides.
 
-II.-Les dispositions du présent chapitre s'appliquent également aux autres activités officielles au sens du règlement (UE) 2017/625 du 15 décembre 2017, notamment celles réalisées dans le cadre de la surveillance biologique du territoire définie à l'article L. 251-1.
+II. - Les dispositions du présent chapitre s'appliquent également aux autres activités officielles au sens du règlement (UE) 2017/625 du 15 mars 2017, notamment celles réalisées dans le cadre de la surveillance biologique du territoire définie à l'article L. 251-1.
 
-> Ordonnance n°2021-1659 du 15 décembre 2021 - art. 1
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 1
 
 ### Article L250-3
 
-Pour l'exercice de leur mission, les agents habilités à procéder à l'inspection et au contrôle en vue d'assurer le respect des dispositions du présent titre, des dispositions réglementaires prises pour son application et des dispositions du droit de l'Union européenne ayant le même objet peuvent être accompagnés et assistés de tout fonctionnaire ou agent qualifié de l'Etat.
+Pour l'exercice de leur mission, les agents habilités à procéder à l'inspection et au contrôle en vue d'assurer le respect des dispositions du présent titre, du II de l'article L. 201-4, des dispositions réglementaires prises pour leur application et des dispositions du droit de l'Union européenne ayant le même objet peuvent être accompagnés et assistés de tout fonctionnaire ou agent qualifié de l'Etat.
 
 Ces derniers peuvent procéder seuls aux vérifications par simple contrôle documentaire.
 
-> ORDONNANCE n°2015-616 du 4 juin 2015 - art. 6
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 2
 
 ### Article L250-5
 
@@ -60,6 +60,24 @@ Ils ont accès, pour le contrôle des opérations faisant appel à l'informatiqu
 
 > Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
 
+### Article L250-5-1
+
+Les agents habilités à procéder à l'inspection et au contrôle en vue d'assurer le respect des mesures édictées en application du présent titre, du II de l'article L. 201-4, des dispositions réglementaires prises pour leur application et des dispositions du droit de l'Union européenne ayant le même objet, et les agents de l'administration fiscale peuvent se communiquer, spontanément ou sur demande, les informations et documents détenus ou recueillis dans le cadre de l'exercice de leurs missions respectives et nécessaires à l'exercice de ces missions, sans que puissent y faire obstacle les dispositions relatives au secret professionnel.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 3
+
+### Article L250-5-2
+
+Dans le cadre des inspections et contrôles, les opérateurs responsables des envois de végétaux, de produits végétaux ou d'autres objets mentionnés aux 5° et 6° de l'article L. 250-1 et aux articles L. 253-1 et L. 255-1 sont tenus, préalablement au contrôle :
+
+1° D'identifier les risques d'exposition à des substances chimiques liés aux produits soumis au contrôle ;
+
+2° De communiquer aux agents chargés des contrôles les informations dont ils disposent relatives à ces risques ;
+
+3° De prendre les mesures de prévention nécessaires pour éviter l'exposition des agents chargés des contrôles à ces substances, sans que ces mesures puissent faire obstacle à leur accès aux lieux et marchandises faisant l'objet du contrôle.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 3
+
 ### Article L250-6
 
 I.-Dans le cadre des inspections et contrôles que nécessite l'application du présent titre, les agents mentionnés au I de l'article L. 250-5 peuvent prélever tout végétal, produit végétal ou autre objet au sens de l'article L. 201-2 ainsi que tout produit parmi ceux mentionnés aux articles L. 253-1 et L. 255-1, toute denrée alimentaire ou aliment pour animaux d'origine végétale, transformés ou non, et tout échantillon de sol ou d'eau dans des conditions définies par décret en Conseil d'Etat.
@@ -72,41 +90,49 @@ III.-Toutes précautions sont prises afin d'assurer la confidentialité des secr
 
 ### Article L250-7
 
-I. ― Si des végétaux, des produits végétaux ou d'autres objets au sens de l'article L. 201-2 ou des produits mentionnés aux 5° et 6° de l'article L. 250-1 et aux articles L. 251-1, L. 253-1 et L. 255-1, présentent ou sont susceptibles de présenter un danger pour la santé publique, la sécurité des consommateurs ou l'environnement, les agents mentionnés au I de l'article L. 250-5 peuvent, dans des conditions fixées par décret en Conseil d'Etat, ordonner la destruction, la consignation, le retrait ou le rappel, en un ou plusieurs lieux, du ou des lots de produits précédemment cités, ainsi que des végétaux et des animaux présentant des anomalies ou des effets indésirables susceptibles d'être liés à la dissémination d'organismes génétiquement modifiés. Ils peuvent prendre toute autre mesure qu'ils jugent nécessaire.
+I. ― Si des végétaux, des produits végétaux ou d'autres objets au sens de l'article L. 201-2 ou des produits mentionnés aux 4°, 5° et 6° de l'article L. 250-1 et aux articles L. 251-1, L. 253-1 et L. 255-1, présentent ou sont susceptibles de présenter un danger pour la santé publique, la sécurité des consommateurs, la santé des végétaux ou l'environnement, les agents mentionnés au I de l'article L. 250-5 peuvent ordonner la destruction, la consignation, le retrait ou le rappel, en un ou plusieurs lieux, du ou des lots de produits précédemment cités, ainsi que des végétaux et des animaux présentant des anomalies ou des effets indésirables susceptibles d'être liés à la dissémination d'organismes génétiquement modifiés. Ils peuvent prendre toute autre mesure qu'ils jugent nécessaire.
 
 II. ― Tout opérateur qui, ayant acquis un ou plusieurs lots, a connaissance de la décision de consignation, de retrait ou de rappel est tenu d'en informer celui qui lui a fourni la marchandise et ceux à qui il l'a cédée.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 4
+
+### Article L250-7-1
+
+En cas de manquement aux dispositions relevant des domaines mentionnés au I de l'article L. 250-1 et entrant dans le champ d'application du règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017, les agents habilités à procéder à l'inspection et au contrôle de ces dispositions peuvent, dans la limite de leurs attributions, ordonner les mesures prévues au paragraphe 2 de l'article 138 de ce règlement.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 5
 
 ### Article L250-8
 
-Les frais engendrés par les mesures de police administrative prises en application du présent titre, notamment les mesures de consignation, de prélèvement, de destruction, de retrait ou de rappel et de mise en quarantaine, sont à la charge du propriétaire ou du détenteur des produits en cause
+Les frais engendrés par les mesures de police administrative prises en application du présent titre, notamment les mesures de consignation, de prélèvement et d'analyse, de destruction, de retrait ou de rappel et de mise en quarantaine, sont à la charge du propriétaire ou du détenteur des produits en cause ou du responsable de la dissémination des végétaux génétiquement modifiés dans l'environnement.
 
-> Ordonnance n°2010-460 du 6 mai 2010 - art. 5
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 6
 
 ### Article L250-9
 
-I.-Est puni de six mois d'emprisonnement et de 15 000 € d'amende le fait de ne pas respecter une mesure ordonnée en application du I de l'article L. 250-7 dans les conditions fixées par l'autorité administrative.
+I. - Est puni de six mois d'emprisonnement et de 150 000 € d'amende le fait de ne pas respecter une mesure ordonnée en application du I de l'article L. 250-7 ou de l'article L. 250-7-1.
 
-Est puni de 3 750 € d'amende le fait de ne pas procéder à l'information prévue au II du même article.
+Est puni de 3 750 € d'amende le fait de ne pas procéder à l'information prévue au II de l'article L. 250-7.
 
-II.-Les personnes physiques coupables de l'un des délits prévus au I encourent également les peines complémentaires suivantes :
+II. - Les personnes physiques coupables de l'un des délits prévus au I encourent également les peines complémentaires suivantes :
 
--la peine de confiscation dans les conditions prévues par l'article 131-21 du code pénal ;
+- la peine de confiscation dans les conditions prévues par l'article 131-21 du code pénal ;
 
--l'interdiction pour une durée de cinq ans au plus d'exercer une activité professionnelle ou sociale dès lors que les facilités que procure cette activité ont été sciemment utilisées pour préparer ou commettre l'infraction. Cette interdiction n'est toutefois pas applicable à l'exercice d'un mandat électif ou de responsabilités syndicales ;
+- l'interdiction pour une durée de cinq ans au plus d'exercer une activité professionnelle ou sociale dès lors que les facilités que procure cette activité ont été sciemment utilisées pour préparer ou commettre l'infraction. Cette interdiction n'est toutefois pas applicable à l'exercice d'un mandat électif ou de responsabilités syndicales ;
 
--l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal.
+- l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal.
 
-III.-Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du même code, les peines complémentaires prévues par les 2°, 4°, 8° et 9° de l'article 131-39 de ce code. ;
+III. - Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du même code, les peines complémentaires prévues par les 2°, 4°, 8° et 9° de l'article 131-39 de ce code. ;
 
-> ORDONNANCE n°2015-1242 du 7 octobre 2015 - art. 2
+IV. - Le montant de l'amende prévue au premier alinéa du I peut être porté à 300 000 € en cas d'atteinte grave à la santé publique, la sécurité des consommateurs, la santé des végétaux ou l'environnement.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 7
 
 ### Article L250-10
 
-Lorsque les agents habilités constatent un manquement ou une infraction au présent titre, ils peuvent enjoindre à l'intéressé de se conformer à ses obligations dans un délai qu'ils fixent.
+Lorsque les agents habilités constatent un manquement ou une infraction au présent titre, aux mesures édictées en application du II de l'article L. 201-4, aux dispositions réglementaires prises pour leur application ou aux dispositions du droit de l'Union européenne ayant le même objet, ils peuvent enjoindre à l'intéressé de se conformer à ses obligations dans un délai qu'ils fixent.
 
-> LOI n°2025-533 du 13 juin 2025 - art. unique
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 8
 
 ## Chapitre Ier : La surveillance biologique du territoire
 
@@ -149,7 +175,7 @@ Pour l'application des dispositions du présent livre, les organismes nuisibles 
 
  6° Les autres organismes nuisibles figurant sur une liste établie par l'autorité administrative, pour lesquels il peut être nécessaire, dans un but d'intérêt collectif, de mettre en œuvre des mesures de prévention, de surveillance ou de lutte.
 
-> LOI n° 2003-591 du 2 juillet 2003 · Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4 · Code rural L951-3 · Ordonnance 2000-550 2000-06-22
+> LOI n° 2003-591 du 2 juillet 2003 · Code rural L951-3 · Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4 · Ordonnance 2000-550 2000-06-22
 
 #### Article L251-3-1
 
@@ -176,13 +202,11 @@ Conformément à l'article 15 du règlement (UE) 2017/625 du 15 mars 2017, les p
 
 ##### Article L251-9
 
-Sauf cas d'urgence, la destruction de végétaux ne peut être exécutée qu'après constatation contradictoire de l'état des lieux, en présence du maire ou de son délégué, d'un agent habilité mentionné à l'article L. 250-3 et du propriétaire ou usager des terrains ou magasins ou de son représentant dûment appelés ; de cette opération, il est dressé procès-verbal signé des parties.
+Les propriétaires ou détenteurs dont les végétaux, produits végétaux ou autres objets ont fait l'objet d'une mesure de destruction ordonnée par les agents habilités ou édictée en application du II de l'article L. 201-4 peuvent prétendre à une indemnisation selon des modalités déterminées par arrêté conjoint des ministres chargés de l'agriculture et de l'économie s'ils remplissent les deux conditions suivantes :
 
-Les propriétaires ou détenteurs dont les végétaux, produits végétaux ou autres objets ont fait l'objet d'une mesure de destruction ordonnée par les agents habilités peuvent prétendre à une indemnisation selon des modalités déterminées par arrêté conjoint des ministres chargés de l'agriculture et de l'économie s'ils remplissent les deux conditions suivantes :
+- avoir respecté les obligations d'information prévues aux deuxième et dernier alinéas de l'article L. 201-7 ;
 
--avoir respecté les obligations d'information prévues aux deuxième et dernier alinéas de l'article L. 201-7 ;
-
--avoir versé des cotisations au titre d'un mécanisme de solidarité pour ce risque, dans des conditions fixées par décret, ou être assuré pour ce risque.
+- avoir versé des cotisations au titre d'un mécanisme de solidarité pour ce risque, dans des conditions fixées par décret, ou être assuré pour ce risque.
 
 Par dérogation à l'alinéa précédent, l'autorité administrative peut prendre en charge les coûts directs des mesures de lutte, en l'absence de cotisation au titre d'un mécanisme de solidarité, lors de la première découverte d'un des organismes nuisibles mentionnés aux 1°, 2°, 4° et 5° de l'article L. 251-3 et dont la France était jusqu'alors indemne.
 
@@ -190,17 +214,15 @@ Des arrêtés conjoints des ministres chargés de l'agriculture et de l'économi
 
 Toute infraction aux dispositions du présent titre et aux règlements pris pour leur application entraîne la perte de l'indemnité.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4 · Code rural L951-9
+> Code rural L951-9 · Ordonnance n°2026-1200 du 17 décembre 2026 - art. 9
 
 ##### Article L251-10
 
-Si un propriétaire ou détenteur refuse d'effectuer dans les délais prescrits et conformément aux arrêtés pris en la matière les mesures de prévention, de surveillance ou de lutte imposées, un agent habilité prend les mesures nécessaires pour l'exécution de ces arrêtés. Il les notifie aux intéressés par lettre recommandée, avant leur exécution ; il adresse copie de cette notification au préfet du département et au maire de la commune sur le territoire de laquelle les opérations doivent avoir lieu.
+Lorsque le propriétaire ou le détenteur de végétaux est inconnu ou n'a pas exécuté dans les délais prescrits les mesures édictées en application du présent titre, du II de l'article L. 201-4, des dispositions réglementaires prises pour leur application ou des dispositions du droit de l'Union européenne ayant le même objet, l'autorité administrative peut faire exécuter d'office ces mesures, directement ou dans les conditions prévues à l'article L. 201-13.
 
-Le préfet peut exécuter d'office ces mesures, soit directement, soit dans les conditions prévues à l'article L. 201-13.
+ Le coût des mesures exécutées en application du premier alinéa du présent article est supporté par le propriétaire ou le détenteur de végétaux. Faute de paiement dans un délai de trois mois, l'autorité administrative procède au recouvrement de la somme, majorée de 25 %.
 
-Le coût de ces mesures est recouvré par ledit groupement. Faute de paiement par les intéressés dans un délai de trois mois, ou toutes les fois que le traitement est assuré par le service chargé de la protection des végétaux, le recouvrement en est opéré, comme en matière de contributions directes, sur un rôle dressé par un agent habilité à cet effet et rendu exécutoire par le préfet. Au cas de recouvrement par voie de rôle, la somme due par les intéressés est majorée de 25 %.
-
-> Code rural L951-10 · Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
+> Code rural L951-10 · Ordonnance n°2026-1200 du 17 décembre 2026 - art. 10
 
 ##### Article L251-11
 
@@ -213,11 +235,27 @@ L'Etat, les régions, les départements et les communes sont astreints, en ce qu
 
 ##### Article L251-14
 
-En application du règlement (UE) 2016/2031 du 26 octobre 2016, dans le cadre des contrôles officiels sur les végétaux, produits végétaux et autres objets introduits ou mis en circulation sur le territoire de l'Union, lorsqu'est constatée ou suspectée la présence d'un organisme nuisible réglementé conformément aux 1°, 2°, 3°, 4° ou 5° de l'article L. 251-3 du présent code, ou susceptible de l'être conformément à l'article 29 de ce règlement, ou lorsque des végétaux, produits végétaux ou autres objets ne respectent pas les exigences fixées par le même règlement ou les actes délégués, actes d'exécution ou dispositions nationales pris pour son application, les agents habilités par l'autorité administrative peuvent ordonner la destruction, la consignation, le retrait ou le rappel de tout ou partie du lot ou toutes autres mesures qu'ils jugent appropriées pour s'assurer du respect de ces exigences dans un délai qu'ils déterminent. Le cas échéant, ils peuvent annuler et retirer le passeport phytosanitaire de l'unité commerciale concernée.
+En application du règlement (UE) 2016/2031 du 26 octobre 2016, dans le cadre des contrôles officiels sur les végétaux, produits végétaux et autres objets introduits ou mis en circulation sur le territoire de l'Union, lorsqu'est constatée ou suspectée la présence d'un organisme nuisible réglementé conformément aux 1°, 2°, 3°, 4° ou 5° de l'article L. 251-3 du présent code, ou susceptible de l'être conformément à l'article 29 de ce règlement, ou lorsque des végétaux, produits végétaux ou autres objets ne respectent pas les exigences fixées par le même règlement ou les actes délégués, actes d'exécution ou dispositions nationales pris pour son application, les agents habilités à procéder à l'inspection et au contrôle du respect des dispositions mentionnées au I de l'article L. 250-1 ou par l'autorité administrative peuvent ordonner la destruction, la consignation, le retrait ou le rappel de tout ou partie du lot ou toutes autres mesures qu'ils jugent appropriées pour s'assurer du respect de ces exigences dans un délai qu'ils déterminent. Le cas échéant, ils peuvent annuler et retirer le passeport phytosanitaire de l'unité commerciale concernée.
+
+Ils peuvent également ordonner toutes mesures qu'ils jugent appropriées lorsque les véhicules, machines ou matériaux d'emballage mentionnés au paragraphe 1 de l'article 59 du règlement (UE) 2016/2031 du 26 octobre 2016 ne respectent pas les exigences prévues par ce paragraphe.
 
 En cas d'inexécution des mesures dans les délais prescrits, les agents habilités font procéder à la destruction d'office du lot aux frais du propriétaire ou du détenteur.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4 · Code rural L951-14
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 11 · Code rural L951-14
+
+##### Article L251-14-1
+
+Un arrêté conjoint des ministres chargés de l'agriculture et des douanes fixe, eu égard aux risques qu'ils présentent et selon une fréquence et des modalités qu'il détermine, la liste des végétaux, produits végétaux et autres objets relevant de l'article 44 du règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 soumis à contrôle officiel en poste de contrôle frontalier.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 12
+
+##### Article L251-14-2
+
+Lorsque les certificats officiels ou autres attestations officielles accompagnant des végétaux, produits végétaux ou autres objets introduits sur le territoire de l'Union ne respectent pas les exigences fixées par le règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 ou des actes délégués ou d'exécution pris pour son application, les agents habilités à procéder à l'inspection et au contrôle de ces dispositions peuvent, dans la limite de leurs attributions, ordonner les mesures prévues au paragraphe 3 de son article 66.
+
+Les agents habilités à procéder à l'inspection et au contrôle officiel des végétaux, produits végétaux ou autres objets prévu à l'article 47 du même règlement prennent les mesures prévues au paragraphe 6 de l'article 66 de ce règlement dans les conditions qu'il prévoit.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 12
 
 ##### Article L251-17
 
@@ -272,7 +310,7 @@ C.-En cas de non-respect des exigences visées au A ci-dessus, il est fait appli
 
 #### Article L251-20
 
-I.-Est puni de deux ans d'emprisonnement et de 300 000 € d'amende, sauf lorsqu'il est réalisé dans le cadre d'une dérogation prévue par le règlement (UE) 2016/2031 du 26 octobre 2016 :
+I. - Est puni de deux ans d'emprisonnement et de 300 000 € d'amende, sauf lorsqu'il est réalisé dans le cadre d'une dérogation prévue par le règlement (UE) 2016/2031 du 26 octobre 2016 :
 
 1° Le fait d'introduire sur le territoire métropolitain, de détenir ou de transporter un organisme mentionné au 1° de l'article L. 251-3, quel que soit le stade de son évolution ;
 
@@ -280,35 +318,41 @@ I.-Est puni de deux ans d'emprisonnement et de 300 000 € d'amende, sauf lorsqu
 
 3° Le fait d'introduire sur le territoire métropolitain, de détenir ou de transporter un organisme mentionné aux 4° ou 5° de l'article L. 251-3, quel que soit le stade de son évolution ;
 
-4° Le fait d'importer sur le territoire métropolitain des végétaux, produits végétaux ou autres objets mentionnés au point c du paragraphe 1 de l'article 47 du règlement (UE) 2017/625 du 15 mars 2017 originaires de pays tiers à l'Union européenne, ayant fait l'objet d'une mesure d'interdiction en application des articles 40 ou 42 du règlement (UE) 2016/2031 du 26 octobre 2016, ou n'ayant pas été présentés au contrôle officiel en poste de contrôle frontalier prévu à l'article 49 du même règlement.
+4° Le fait d'importer sur le territoire métropolitain des végétaux, produits végétaux ou autres objets mentionnés au point c du paragraphe 1 de l'article 47 du règlement (UE) 2017/625 du 15 mars 2017 originaires ou en provenance de pays tiers à l'Union européenne, sans les avoir présentés au contrôle officiel en poste de contrôle frontalier prévu à l'article 49 du même règlement ;
 
-II.-Est puni de six mois d'emprisonnement et de 150 000 € d'amende :
+5° Le fait d'importer sur le territoire métropolitain des végétaux, produits végétaux ou autres objets ayant fait l'objet d'une mesure d'interdiction en application des articles 40 ou 42 du règlement (UE) 2016/2031 du 26 octobre 2016 ;
 
-1° Le fait de ne pas respecter les prescriptions édictées en application des articles L. 250-7 ou L. 251-14 ;
+6° Le fait d'importer sur le territoire métropolitain des végétaux, produits végétaux ou autres objets soumis à des contrôles officiels relevant de l'article 44 du règlement (UE) 2017/625 du 15 mars 2017 sans les avoir présentés aux contrôles officiels auxquels ils sont soumis en application de l'article L. 251-14-1 ;
 
-2° Le fait de ne pas respecter les obligations d'inscription et de déclaration prévues aux chapitres V et VI du règlement (UE) 2016/2031 du 26 octobre 2016 ;
+7° Le fait d'importer sur le territoire métropolitain des végétaux, produits végétaux ou autres objets dont l'entrée dans l'Union a été refusée en application des articles 44 ou 66 du règlement (UE) 2017/625 du 15 mars 2017.
+
+II. - Est puni de six mois d'emprisonnement et de 150 000 € d'amende :
+
+1° Le fait de ne pas respecter les prescriptions édictées en application des articles L. 251-14 ou L. 251-14-2 ;
+
+2° (Abrogé) ;
 
 3° Le fait de ne pas déférer dans le délai imparti à une injonction adressée en application de l'article L. 250-10 du présent code.
 
-III.-Les amendes prononcées en application des I et II peuvent être portées, de manière proportionnée aux avantages tirés du manquement, à 10 % du chiffre d'affaires moyen annuel, calculé sur les trois derniers chiffres d'affaires annuels connus à la date des faits.
+III. - Les amendes prononcées en application des I et II peuvent être portées à respectivement 450 000 € et 300 000 € en cas d'atteinte grave à la santé publique, la sécurité des consommateurs, la santé des végétaux ou l'environnement.
 
-IV.-Les personnes coupables de l'une des infractions prévues au présent article encourent également la peine complémentaire de l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal pour les personnes physiques et par le 9° de l'article 131-39 du même code pour les personnes morales.
+IV. - Les personnes coupables de l'une des infractions prévues au présent article encourent également la peine complémentaire de l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal pour les personnes physiques et par le 9° de l'article 131-39 du même code pour les personnes morales.
 
-> LOI n°2025-533 du 13 juin 2025 - art. unique · Code rural L951-20
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 13 · Code rural L951-20
 
 #### Article L251-21
 
-I. (Supprimé).
+I. - Est puni d'un an d'emprisonnement et de 75 000 € d'amende le fait, pour toute personne utilisant des végétaux génétiquement modifiés, de ne pas respecter les obligations prévues aux III et IV de l'article L. 251-1.
 
-II.-Est puni de six mois d'emprisonnement et de 30 000 euros d'amende :
+II. - Est puni de six mois d'emprisonnement et de 30 000 euros d'amende :
 
-1° Le non-respect par les opérateurs de leurs obligations mentionnées au IV de l'article L. 251-1 ;
+1° (Abrogé) ;
 
 2° L'inexécution des mesures prises en application du V de l'article L. 251-1.
 
-III.-Les personnes coupables de l'une des infractions prévues au présent article encourent également la peine complémentaire de l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal pour les personnes physiques et par le 9° de l'article 131-39 du même code pour les personnes morales.
+III. - Les personnes coupables de l'une des infractions prévues au présent article encourent également la peine complémentaire de l'affichage ou la diffusion de la décision prononcée dans les conditions prévues par l'article 131-35 du code pénal pour les personnes physiques et par le 9° de l'article 131-39 du même code pour les personnes morales.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4 · Code rural L951-21
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 14 · Code rural L951-21
 
 #### Article L251-22
 
@@ -1273,7 +1317,9 @@ Les règles applicables aux exploitants produisant, au stade de la production pr
 
 Lorsque, du fait d'une méconnaissance des prescriptions générales de la législation relative à la sécurité alimentaire ou des règles sanitaires, une exploitation produisant des denrées alimentaires ou des aliments pour animaux d'origine végétale présente ou est susceptible de présenter une menace pour la santé publique, les agents mentionnés au I de l'article L. 250-5 peuvent ordonner la réalisation de travaux, d'opérations de nettoyage, d'actions de formation du personnel et d'autres mesures correctives ainsi que le renforcement des autocontrôles.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
+En cas de nécessité, l'autorité administrative peut ordonner la fermeture de tout ou partie de l'établissement ou l'arrêt d'une ou plusieurs de ses activités jusqu'à la réalisation des mesures permettant la réouverture de l'établissement ou la reprise des activités sans risque pour la santé publique.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 15
 
 #### Article L257-9
 
@@ -1295,21 +1341,21 @@ Lorsqu'un règlement ou une décision de la Communauté européenne contiennent 
 
 #### Article L257-12
 
-I.-Est puni de six mois d'emprisonnement et de 7 500 euros d'amende le fait de ne pas respecter les prescriptions et mesures ordonnées en application des articles L. 250-7 et L. 257-8.
+I. - Est puni de six mois d'emprisonnement et de 150 000 € d'amende le fait de ne pas respecter les prescriptions et mesures ordonnées en application de l'article L. 257-8.
 
-II.-Les personnes physiques encourent également les peines complémentaires suivantes :
+II. - Les personnes physiques encourent également les peines complémentaires suivantes :
 
--l'interdiction pour une durée de cinq ans au plus d'émettre des chèques autres que ceux qui permettent le retrait de fonds par un tireur auprès du tiré ou ceux qui sont certifiés et d'utiliser des cartes de paiement ;
+- l'interdiction pour une durée de cinq ans au plus d'émettre des chèques autres que ceux qui permettent le retrait de fonds par un tireur auprès du tiré ou ceux qui sont certifiés et d'utiliser des cartes de paiement ;
 
--la confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit ;
+- la confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le produit ;
 
--l'interdiction pour une durée de cinq ans au plus d'exercer une activité professionnelle ou sociale dès lors que les facilités que procure cette activité ont été sciemment utilisées pour préparer ou commettre l'infraction. Cette interdiction n'est toutefois pas applicable à l'exercice d'un mandat électif ou de responsabilités syndicales ;
+- l'interdiction pour une durée de cinq ans au plus d'exercer une activité professionnelle ou sociale dès lors que les facilités que procure cette activité ont été sciemment utilisées pour préparer ou commettre l'infraction. Cette interdiction n'est toutefois pas applicable à l'exercice d'un mandat électif ou de responsabilités syndicales ;
 
--l'affichage de la décision prononcée ou la diffusion de celle-ci soit par la presse écrite, soit par tout moyen de communication au public par voie électronique.
+- l'affichage de la décision prononcée ou la diffusion de celle-ci soit par la presse écrite, soit par tout moyen de communication au public par voie électronique.
 
-III.-Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, des infractions définies au présent article encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du code pénal, les peines prévues par les 2°, 4°, 7°, 8° et 9° de l'article 131-39 du même code.
+III. - Les personnes morales déclarées responsables pénalement, dans les conditions prévues par l'article 121-2 du code pénal, des infractions définies au présent article encourent, outre l'amende suivant les modalités prévues par l'article 131-38 du code pénal, les peines prévues par les 2°, 4°, 7°, 8° et 9° de l'article 131-39 du même code.
 
-> Ordonnance n°2019-1110 du 30 octobre 2019 - art. 4
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 16
 
 ## Chapitre VIII : Macro-organismes non indigènes utiles aux végétaux
 
