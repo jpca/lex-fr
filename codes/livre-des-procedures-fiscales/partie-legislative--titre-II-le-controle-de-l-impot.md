@@ -3,7 +3,7 @@ code: "Livre des procédures fiscales"
 cid_texte: LEGITEXT000006069583
 section: "partie-legislative — titre-II-le-controle-de-l-impot"
 version_du: 2026-10-01
-articles: 323
+articles: 324
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069583/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -1417,7 +1417,7 @@ Ces dispositions s'appliquent en cas d'opposition à la mise en oeuvre du contr�
 
 Ces dispositions s'appliquent également au contrôle du contribuable mentionné au I de l'article L. 16 B lorsque l'administration a constaté dans les conditions prévues au IV bis du même article, dans les locaux occupés par ce contribuable, ou par son représentant en droit ou en fait s'il s'agit d'une personne morale, qu'il est fait obstacle à l'accès aux pièces ou documents sur support informatique, y compris distant, à leur lecture ou à leur saisie.
 
-> CGI 1649 septies D · Décret 54-1073 1954-11-04 ART. 8 (LOI 54-809 1954-08-14 ART. UNIQUE) · Décret 57-734 1957-06-28 ART. 1 (LOI 57-716 1957-06-26 ART. 1) · LOI n°2023-1322 du 29 décembre 2023 - art. 122
+> CGI 1649 septies D · Décret 57-734 1957-06-28 ART. 1 (LOI 57-716 1957-06-26 ART. 1) · Décret 54-1073 1954-11-04 ART. 8 (LOI 54-809 1954-08-14 ART. UNIQUE) · LOI n°2023-1322 du 29 décembre 2023 - art. 122
 
 #### IV : Notification et suite des impositions d'office
 
@@ -1426,7 +1426,7 @@ Ces dispositions s'appliquent également au contrôle du contribuable mentionné
 
 Le contribuable qui a fait l'objet d'une imposition d'office conserve le droit de présenter une réclamation conformément à l'article L. 190.
 
-> CGI 104 (AL. 1 DERNIERE LIGNE) · CGI 181 B (P.) · CGI 288 (P.) · Décret 1934-07-20 ANNEXE ART. 91 (LOI 1934-07-06 ART. 13) · Décret 81-859 1981-09-15
+> CGI 104 (AL. 1 DERNIERE LIGNE) · CGI 181 B (P.) · CGI 288 (P.) · Décret 81-859 1981-09-15 · Décret 1934-07-20 ANNEXE ART. 91 (LOI 1934-07-06 ART. 13)
 
 ##### Article L76 AA
 
@@ -1800,7 +1800,7 @@ Le résultat du traitement définitif de ces dossiers par l'administration des f
 
 Les administrations de l'Etat, des départements et des communes, les entreprises concédées ou contrôlées par l'Etat, les départements et les communes, ainsi que les établissements ou organismes de toute nature soumis au contrôle de l'autorité administrative, doivent communiquer à l'administration, sur sa demande, les documents de service qu'ils détiennent sans pouvoir opposer le secret professionnel.
 
-> Décret 1948-12-09 art. 2126 · Loi n°48-1268 du 17 août 1948 - art. 5, v. init · CGI 1987 (al. 1) · LOI n°2018-898 du 23 octobre 2018 - art. 15 (V) · Décret 71-290 1971-04-15 art. 5 · Loi 1920-07-31 art. 31
+> CGI 1987 (al. 1) · Décret 1948-12-09 art. 2126 · Décret 71-290 1971-04-15 art. 5 · LOI n°2018-898 du 23 octobre 2018 - art. 15 (V) · Loi 1920-07-31 art. 31 · Loi 1933-02-28 art. 38
 
 ##### Article L83 A
 
@@ -2387,7 +2387,7 @@ Le secret s'étend à toutes les informations recueillies à l'occasion de ces o
 > Conformément à l’article 43 de l’ordonnance n° 2023-1210 du 20 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024 et sont applicables aux impositions pour lesquelles le fait générateur intervient à compter de cette date.
 >
 
-> CGI 2006 (AL. 1) · Décret 53-701 1953-08-09 art. 4 (al. 3) · Loi n°71-575 du 16 juillet 1971 - art. 20 (V) · Loi 1917-07-31 art. 51 · Ordonnance n°2023-1210 du 20 décembre 2023 - art. 13 · Décret 1934-07-20 annexe art. 143
+> CGI 2006 (AL. 1) · Décret 53-701 1953-08-09 art. 4 (al. 3) · Loi n°71-575 du 16 juillet 1971 - art. 20 (V) · Ordonnance n°2023-1210 du 20 décembre 2023 - art. 13 · Décret 1934-07-20 annexe art. 143 · Loi 1914-07-15 art. 23
 
 #### Article L103 A
 
@@ -2968,6 +2968,12 @@ Les agents de la direction générale des finances publiques chargés du recouvr
 Les destinataires de ces informations sont astreints, pour les données dont ils ont à connaître en application du présent article, au secret professionnel sous les sanctions prévues à l'article 226-13 du code pénal.
 
 > LOI n° 2013-1279 du 29 décembre 2013 - art. 20 (V)
+
+##### Article L135 ZBA
+
+Les agents de l'administration fiscale peuvent communiquer aux agents habilités mentionnés à l'article L. 250-5-1 du code rural et de la pêche maritime les informations et documents nécessaires à l'exercice de leurs missions.
+
+> Ordonnance n°2026-1200 du 17 décembre 2026 - art. 20
 
 ##### Article L135 ZD
 
