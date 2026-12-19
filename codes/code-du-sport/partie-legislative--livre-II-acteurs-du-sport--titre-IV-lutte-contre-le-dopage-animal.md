@@ -2,8 +2,8 @@
 code: "Code du sport"
 cid_texte: LEGITEXT000006071318
 section: "partie-legislative — livre-II-acteurs-du-sport — titre-IV-lutte-contre-le-dopage-animal"
-version_du: 2026-10-08
-articles: 10
+version_du: 2026-12-19
+articles: 7
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -67,18 +67,6 @@ II.-Il est interdit de soustraire un animal ou de s'opposer par quelque moyen qu
 
 > LOI n°2012-158 du 1er février 2012 - art. 21 · Code de la santé publique - art. L3641-3 (MMN)
 
-### Article L241-4
-
-Les dispositions de la section 3 du chapitre II du titre III du présent livre, à l'exception des articles L. 232-9, L. 232-9-2, L. 232-9-3, L. 232-10, L. 232-10-3 et L. 232-10-4 s'appliquent aux contrôles et constats des infractions en matière de dopage animal dans les conditions prévues par le décret en Conseil d'Etat mentionné à l'article L. 241-9.
-
-Pour l'application du premier alinéa, les prélèvements sur tout animal destinés à mettre en évidence l'utilisation de substances et procédés prohibés ou à déceler la présence dans l'organisme de substances interdites sont réalisés sous la responsabilité des personnes mentionnées à l'article L. 232-11, ayant la qualité de vétérinaire ; les examens cliniques et biologiques doivent être réalisés directement par un vétérinaire.
-
-Pour l'application du premier alinéa du présent article, les conditions d'accès prévues aux locaux mentionnés au 3° de l'article L. 232-18-4 s'appliquent aux lieux où se déroulent les manifestations mentionnées à l'article L. 241-2 et les entraînements y préparant, ainsi qu'aux locaux dans lesquels les animaux prenant part à ces manifestations ou entraînements sont habituellement gardés.
-
-Pour l'application du premier alinéa du présent article, la constatation des infractions prévues à l'article L. 241-2 et aux 2° et 3° du I de l'article L. 241-3 peut s'effectuer dans les conditions prévues à l'article L. 232-18-9.
-
-> LOI n°2021-1539 du 30 novembre 2021 - art. 22 · Code de la santé publique - art. L3641-4 (MMN)
-
 ### Article L241-5
 
 I.-Les dispositions de l'article L. 232-30 sont applicables aux infractions prévues au présent titre.
@@ -99,38 +87,6 @@ V.-Les personnes morales reconnues pénalement responsables des délits prévus 
 >
 
 > Ordonnance 2006-596 2006-05-23 JORF 25 mai 2006 · Code de la santé publique - art. L3641-5 (MMN)
-
-### Article L241-6
-
-L'agence française de lutte contre le dopage peut interdire provisoirement, temporairement ou définitivement selon les modalités prévues à la section 4 du chapitre II du titre III du présent livre au propriétaire ou à l'entraîneur d'un animal auquel a été administrée une substance prohibée ou appliqué un procédé interdit de faire participer son animal aux compétitions et manifestations mentionnées à l'article L. 241-2.
-
-Le propriétaire ou l'entraîneur de cet animal présente ses observations dans le cadre de la procédure disciplinaire prévue par la section 4 du chapitre II du titre III du présent livre. Il peut également demander une nouvelle expertise.
-
-**Notes :**
-
-> Conformément à l'article 37 de l'ordonnance n° 2018-1178 du 19 décembre 2018, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 1er mars 2019.
->
-
-> Ordonnance n°2006-596 du 23 mai 2006 · Ordonnance n° 2018-1178 du 19 décembre 2018 - art. 36 · Code de la santé publique - art. L3641-6 (MMN) · Code de la santé publique L3641-6, alinéas 1 et 2
-
-### Article L241-7
-
-Le propriétaire, l'entraîneur et le cas échéant le sportif qui ont enfreint ou tenté d'enfreindre les dispositions du présent titre encourent les sanctions administratives suivantes :
-
-1° Une interdiction temporaire ou définitive de participer aux manifestations mentionnées à l'article L. 241-2 ;
-
-2° Une interdiction temporaire ou définitive de participer directement ou indirectement à l'organisation et au déroulement des manifestations sportives mentionnées à l'article L. 241-2 et aux entraînements y préparant ;
-
-3° Lorsqu'ils sont licenciés d'une fédération sportive agréée, une interdiction temporaire ou définitive d'exercer les fonctions définies à l'article L. 212-1.
-
-Ces sanctions sont prononcées dans les conditions prévues à la section 4 du chapitre II du titre III du présent livre par l'Agence française de lutte contre le dopage.
-
-**Notes :**
-
-> Conformément à l'article 37 de l'ordonnance n° 2018-1178 du 19 décembre 2018, ces dispositions entrent en vigueur le jour suivant la publication au Journal officiel du décret en Conseil d'Etat prévu par l'article L. 232-31 du code du sport et, au plus tard, le 1er mars 2019.
->
-
-> Ordonnance n° 2018-1178 du 19 décembre 2018 - art. 36 · Code de la santé publique - art. L3641-6 (MMN) · Code de la santé publique L3641-6, alinéas 3 à 7
 
 ### Article L241-8
 

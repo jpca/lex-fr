@@ -2,7 +2,7 @@
 code: "Code du sport"
 cid_texte: LEGITEXT000006071318
 section: "partie-reglementaire-arretes — livre-Ier-organisation-des-activites-phy — titre-III-federations-sportives-et-ligues-professionnelles"
-version_du: 2026-10-08
+version_du: 2026-12-19
 articles: 4
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance

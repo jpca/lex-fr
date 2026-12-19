@@ -2,8 +2,8 @@
 code: "Code du sport"
 cid_texte: LEGITEXT000006071318
 section: "partie-legislative — livre-IV-dispositions-diverses — titre-II-dispositions-applicables-a-l-outre-mer"
-version_du: 2026-10-08
-articles: 27
+version_du: 2026-12-19
+articles: 26
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -55,14 +55,6 @@ Pour l'application du présent code à Saint-Pierre-et-Miquelon, le mot "départ
 
 ## Chapitre III : Dispositions applicables à Wallis et Futuna
 
-
-### Article L423-1
-
-Sont applicables dans les îles Wallis et Futuna les dispositions des articles L. 231-5 et L. 333-9.
-
-Sont également applicables dans les îles Wallis et Futuna les articles L. 333-10 à L. 333-15 dans leur rédaction résultant de la loi n° 2026-725 du 3 août 2026 relative à l'organisation, à la gestion et au financement du sport professionnel.
-
-> Ordonnance n°2006-596 du 23 mai 2006 · LOI n°2026-725 du 3 août 2026 - art. 44 (V)
 
 ## Chapitre IV : Dispositions applicables en Polynésie française
 

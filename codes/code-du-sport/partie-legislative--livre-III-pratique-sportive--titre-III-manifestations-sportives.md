@@ -2,7 +2,7 @@
 code: "Code du sport"
 cid_texte: LEGITEXT000006071318
 section: "partie-legislative — livre-III-pratique-sportive — titre-III-manifestations-sportives"
-version_du: 2026-10-08
+version_du: 2026-12-19
 articles: 69
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006071318/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
