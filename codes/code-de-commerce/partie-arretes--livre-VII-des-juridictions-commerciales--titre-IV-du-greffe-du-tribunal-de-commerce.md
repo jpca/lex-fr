@@ -3,7 +3,7 @@ code: "Code de commerce"
 cid_texte: LEGITEXT000005634379
 section: "partie-arretes — livre-VII-des-juridictions-commerciales — titre-IV-du-greffe-du-tribunal-de-commerce"
 version_du: 2026-10-01
-articles: 39
+articles: 40
 source: https://www.legifrance.gouv.fr/codes/id/LEGITEXT000005634379/
 licence: Licence Ouverte 2.0 (Etalab) — données DILA/Légifrance
 ---
@@ -361,7 +361,7 @@ Le garde des sceaux, ministre de la justice, dresse la liste des sociétés de p
 
 #### Article A743-8
 
-Les prestations figurant au tableau 2 de l'article annexe 4-7 donnent lieu à la perception par le greffier de tribunal de commerce d'émoluments fixés conformément aux dispositions des sous-sections 1 à 9 de la présente section.
+Les prestations figurant au tableau 2 de l'article annexe 4-7 donnent lieu à la perception par le greffier de tribunal de commerce d'émoluments fixés conformément aux dispositions des sous-sections 1 à 9 bis de la présente section.
 
 Les remboursements forfaitaires de frais et débours sont régis par la sous-section 10 de la présente section.
 
@@ -369,12 +369,7 @@ En application du II de l'article R. 743-142, les émoluments mentionnés au pre
 
 Les émoluments applicables jusqu'au 29 février 2028 sont ceux qui sont prévus par la présente section.
 
-**Notes :**
-
-> Conformément à l'article 13 de l’arrêté du 25 février 2026 (NOR : ECOC2604870A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1er mars 2026.
->
-
-> Arrêté du 25 février 2026 - art. 2
+> Arrêté du 9 décembre 2026 - art. 2
 
 #### Sous-section 1 : Actes judiciaires
 
@@ -2503,6 +2498,69 @@ III.-Les transmissions figurant au numéro 146 du tableau mentionné à l'articl
 >
 
 > Arrêté du 25 février 2026 - art. 12
+
+#### Sous-section 9 : Procédure de recouvrement des créances commerciales incontestées
+
+
+##### Article A743-17-1
+
+Les prestations figurant aux numéros 147 à 149 du tableau mentionné à l'article A. 743-8 donnent lieu à la perception des émoluments suivants :
+
+ |
+
+Numéro
+
+de la prestation (tableau 2
+
+de l'article
+
+annexe 4-7)
+ |
+
+Sous-catégorie
+ |
+
+Désignation de la prestation
+ |
+
+Émolument
+
+ |
+
+147
+ |
+
+Prestations relatives au recouvrement des créances commerciales incontestées
+ |
+
+Décision relative à l'apposition de la formule exécutoire (vérifications, apposition ou rejet) prévue à l'article R. 126-5 du code des procédures civiles d'exécution
+
+ |
+
+17,40 €
+
+ |
+
+148
+ |
+
+Traitement de l'opposition prévue aux articles R. 126-8 et R.126-9 du code des procédures civiles d'exécution
+
+ |
+
+6,15 €
+
+ |
+
+149
+ |
+
+Copie certifiée conforme du procès-verbal revêtu de la formule exécutoire prévue à l'article L. 126-4 du code des procédures civiles d'exécution
+ |
+
+3,04 €
+
+> Arrêté du 9 décembre 2026 - art. 2
 
 #### Sous-section 10 : Remboursement des frais et débours
 
