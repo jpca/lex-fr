@@ -1640,7 +1640,7 @@ Elles peuvent porter sur des animaux d'espèces soumises à plan de chasse en ap
 
 Ces opérations de destruction ne peuvent porter sur des animaux d'espèces mentionnées au I de l'article L. 411-1. Le cas échéant, elles peuvent être adaptées aux spécificités des territoires de montagne, en particulier en matière de protection des prairies permanentes, dans le cadre et les limites fixés à l'échelon national.
 
-> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · Code rural L227-6 · LOI n°2026-796 du 18 août 2026 - art. 39 (V) · Code rural - art. L227-6 (Ab)
+> Ordonnance n° 2000-914 du 18 septembre 2000 · LOI n° 2003-591 du 2 juillet 2003 · LOI n°2026-796 du 18 août 2026 - art. 39 (V) · Code rural - art. L227-6 (Ab) · Code rural L227-6
 
 ##### Article L427-7
 
